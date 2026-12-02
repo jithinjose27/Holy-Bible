@@ -159,14 +159,28 @@ export default function App() {
     }
   });
 
+  const [textHighlights, setTextHighlights] = useState(() => {
+    try {
+      const saved = localStorage.getItem('holy_bible_text_highlights');
+      return saved ? JSON.parse(saved) : [];
+    } catch {
+      return [];
+    }
+  });
+
   // Modal states
   const [isSearchOpen, setIsSearchOpen] = useState(() => {
     const urlParams = new URLSearchParams(window.location.search);
     return urlParams.get('action') === 'search';
   });
+  const [drawerTab, setDrawerTab] = useState(() => {
+    const urlParams = new URLSearchParams(window.location.search);
+    return urlParams.get('action') === 'highlights' ? 'highlights' : 'bookmarks';
+  });
   const [isBookmarksOpen, setIsBookmarksOpen] = useState(() => {
     const urlParams = new URLSearchParams(window.location.search);
-    return urlParams.get('action') === 'bookmarks';
+    const action = urlParams.get('action');
+    return action === 'bookmarks' || action === 'highlights';
   });
   const [isBookReviewOpen, setIsBookReviewOpen] = useState(() => {
     const urlParams = new URLSearchParams(window.location.search);
@@ -279,6 +293,10 @@ export default function App() {
   useEffect(() => {
     localStorage.setItem('holy_bible_highlights', JSON.stringify(highlights));
   }, [highlights]);
+
+  useEffect(() => {
+    localStorage.setItem('holy_bible_text_highlights', JSON.stringify(textHighlights));
+  }, [textHighlights]);
 
   // Global keyboard shortcuts (Ctrl+K for search)
   useEffect(() => {
@@ -570,17 +588,49 @@ export default function App() {
     setBookmarks((prev) => prev.filter((b) => !((b.bookId || 'GEN') === targetBookId && b.chapter === ch && b.verse === verseNum)));
   };
 
-  const handleSetHighlight = (verseKey, color) => {
+  const handleSetHighlight = (verseKey, color, metaText = '') => {
     const scopedKey = `${currentBookId}-${verseKey}`;
     setHighlights((prev) => {
       const updated = { ...prev };
       if (!color) {
         delete updated[scopedKey];
       } else {
-        updated[scopedKey] = color;
+        const [chPart, vPart] = String(verseKey).split('-');
+        updated[scopedKey] = {
+          color,
+          bookId: currentBookId,
+          bookName: currentBookMeta.name,
+          chapter: Number(chPart) || currentChapter,
+          verse: Number(vPart) || 1,
+          text: metaText || '',
+          updatedAt: new Date().toISOString()
+        };
       }
       return updated;
     });
+  };
+
+  const handleRemoveVerseHighlight = (scopedKey) => {
+    setHighlights((prev) => {
+      const updated = { ...prev };
+      delete updated[scopedKey];
+      return updated;
+    });
+  };
+
+  const handleAddTextHighlights = (entries) => {
+    if (!entries || entries.length === 0) return;
+    setTextHighlights((prev) => [...entries, ...prev]);
+  };
+
+  const handleUpdateTextHighlightColor = (id, color) => {
+    setTextHighlights((prev) =>
+      prev.map((h) => (h.id === id ? { ...h, color } : h))
+    );
+  };
+
+  const handleRemoveTextHighlight = (id) => {
+    setTextHighlights((prev) => prev.filter((h) => h.id !== id));
   };
 
   const handleSelectVerseFromSearchOrBookmark = (ch, verseNum, bId) => {
@@ -626,7 +676,14 @@ export default function App() {
         fontSize={fontSize}
         onChangeFontSize={setFontSize}
         onOpenSearch={() => setIsSearchOpen(true)}
-        onOpenBookmarks={() => setIsBookmarksOpen(true)}
+        onOpenBookmarks={() => {
+          setDrawerTab('bookmarks');
+          setIsBookmarksOpen(true);
+        }}
+        onOpenHighlights={() => {
+          setDrawerTab('highlights');
+          setIsBookmarksOpen(true);
+        }}
         onOpenCopyright={() => setIsCopyrightOpen(true)}
         onOpenInstall={() => setIsInstallModalOpen(true)}
         onOpenBookReview={() => setIsBookReviewOpen(true)}
@@ -635,6 +692,7 @@ export default function App() {
         isInstalled={isInstalled}
         isOnline={isOnline}
         bookmarkCount={bookmarks.length}
+        highlightCount={textHighlights.length + Object.keys(highlights).length}
       />
 
       {/* Main View: Dedicated Bible Reader */}
@@ -662,6 +720,14 @@ export default function App() {
             clearTargetVerse={() => setTargetVerse(null)}
             highlights={highlights}
             onSetHighlight={handleSetHighlight}
+            textHighlights={textHighlights}
+            onAddTextHighlights={handleAddTextHighlights}
+            onUpdateTextHighlightColor={handleUpdateTextHighlightColor}
+            onRemoveTextHighlight={handleRemoveTextHighlight}
+            onOpenHighlights={() => {
+              setDrawerTab('highlights');
+              setIsBookmarksOpen(true);
+            }}
             onReadingPositionChange={handleReadingPositionChange}
             continueReadingSpot={continueReadingSpot}
             onContinueReading={handleContinueReading}
@@ -694,8 +760,13 @@ export default function App() {
       <BookmarksDrawer
         isOpen={isBookmarksOpen}
         onClose={() => setIsBookmarksOpen(false)}
+        initialTab={drawerTab}
         bookmarks={bookmarks}
         onRemoveBookmark={handleRemoveBookmark}
+        verseHighlights={highlights}
+        textHighlights={textHighlights}
+        onRemoveVerseHighlight={handleRemoveVerseHighlight}
+        onRemoveTextHighlight={handleRemoveTextHighlight}
         onSelectVerse={handleSelectVerseFromSearchOrBookmark}
         currentChapter={currentChapter}
         totalChapters={currentBookMeta.chapters}

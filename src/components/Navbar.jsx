@@ -16,7 +16,8 @@ import {
   Trophy,
   Filter,
   X,
-  Play
+  Play,
+  Highlighter
 } from 'lucide-react';
 import bibleCatalog from '../data/bible_catalog.json';
 
@@ -35,6 +36,7 @@ export default function Navbar({
   onChangeFontSize,
   onOpenSearch,
   onOpenBookmarks,
+  onOpenHighlights,
   onOpenCopyright,
   onOpenInstall,
   onOpenBookReview,
@@ -42,7 +44,8 @@ export default function Navbar({
   onContinueReading = null,
   isInstalled = false,
   isOnline = true,
-  bookmarkCount = 0
+  bookmarkCount = 0,
+  highlightCount = 0
 }) {
   const [isBookMenuOpen, setIsBookMenuOpen] = useState(false);
   const [isChapterMenuOpen, setIsChapterMenuOpen] = useState(false);
@@ -169,6 +172,20 @@ export default function Navbar({
                   <span className="absolute top-1 right-1 w-2 h-2 rounded-full bg-amber-600" />
                 )}
               </button>
+
+              {onOpenHighlights && (
+                <button
+                  onClick={onOpenHighlights}
+                  className="relative p-1.5 rounded-lg text-stone-700 dark:text-stone-300 hover:bg-stone-200/60 dark:hover:bg-stone-800 transition cursor-pointer"
+                  title="Highlighted Texts"
+                  aria-label="Highlights"
+                >
+                  <Highlighter className="w-4 h-4" />
+                  {highlightCount > 0 && (
+                    <span className="absolute top-1 right-1 w-2 h-2 rounded-full bg-amber-500" />
+                  )}
+                </button>
+              )}
 
               <button
                 onClick={handleCycleTheme}
@@ -594,6 +611,20 @@ export default function Navbar({
                 <span className="absolute top-1 right-1 w-2 h-2 rounded-full bg-amber-600" />
               )}
             </button>
+
+            {onOpenHighlights && (
+              <button
+                onClick={onOpenHighlights}
+                className="relative p-2 text-stone-600 dark:text-stone-300 hover:bg-stone-200/60 dark:hover:bg-stone-800 rounded-lg transition cursor-pointer"
+                title="View Highlighted Texts"
+                aria-label="Highlights"
+              >
+                <Highlighter className="w-4 h-4" />
+                {highlightCount > 0 && (
+                  <span className="absolute top-1 right-1 w-2 h-2 rounded-full bg-amber-500" />
+                )}
+              </button>
+            )}
 
             {/* Desktop Theme Selector Toggle */}
             <div className="flex items-center bg-stone-200/60 dark:bg-stone-800/80 rounded-lg p-0.5">
