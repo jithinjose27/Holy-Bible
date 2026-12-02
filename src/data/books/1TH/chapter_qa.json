@@ -1,765 +1,393 @@
 {
+  "book": "1 Thessalonians",
   "bookId": "1TH",
-  "bookName": "1 Thessalonians",
+  "totalChapters": 5,
+  "totalQuestions": 25,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "1th-1-q1",
         "questionNumber": 1,
-        "question": "According to 1 Thessalonians 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Thessalonians Chapter 1 begin?",
         "options": [
-          "It records: “This letter is from Paul, Silas and Timothy. We are writing to th...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Thessalonians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus became human to save people from their sins",
+          "Paul writes to the Christians in Thessalonica",
+          "John baptizes Jesus and Satan tests Jesus",
+          "Christians should trust God and should not worry"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This letter is from Paul, Silas and Timothy. We are writing to th...”",
-        "reference": "1 Thessalonians 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This letter is from Paul, Silas and Timothy. We are writing to the people of the church in Thessalonica. You belong to God the Father and to the Lord Jesus Christ. We pray that God will continue to help you. We pray that he will give you peace in your minds.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Paul writes to the Christians in Thessalonica",
+        "reference": "1 Thessalonians 1:1–1",
+        "explanation": "1 Thessalonians Chapter 1 opens with \"Paul writes to the Christians in Thessalonica\"."
       },
       {
         "id": "1th-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Thessalonians 1:2?",
+        "question": "In 1 Thessalonians 1:1 (Paul writes to the Christians in Thessalonica), what teaching or encouragement is given?",
         "options": [
-          "“When we told you God's good news, it was...”",
-          "“We always thank God for all of you. Every time that...”",
-          "“Those people themselves speak about how you accepted us....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I am writing to you, Titus",
+          "We are writing to the people of the church in Thessalonica",
+          "When we came to you, our God helped us to be brave",
+          "We worked during the day and even during the night"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“We always thank God for all of you. Every time that...”",
-        "reference": "1 Thessalonians 1:2",
-        "explanation": "1 Thessalonians 1:2 records: 'We always thank God for all of you. Every time that we pray, we pray for you.'."
+        "correctAnswer": "We are writing to the people of the church in Thessalonica",
+        "reference": "1 Thessalonians 1:1",
+        "explanation": "1 Thessalonians 1:1 notes: we are writing to the people of the church in Thessalonica."
       },
       {
         "id": "1th-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Thessalonians 1:3?",
+        "question": "In 1 Thessalonians Chapter 1, what happens after \"Paul writes to the Christians in Thessalonica\"?",
         "options": [
-          "“In your lives also, you copied our example and...”",
-          "“This letter is from Paul, Silas and Timothy. We...”",
-          "“As we pray to our Father God, we remember how you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul teaches about Christian marriage",
+          "Serve God in a way that pleases him",
+          "Paul tells Timothy to teach God's message faithfully",
+          "Paul thanks God for the lives of the Thessalonian Christians"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“As we pray to our Father God, we remember how you...”",
-        "reference": "1 Thessalonians 1:3",
-        "explanation": "1 Thessalonians 1:3 records: 'As we pray to our Father God, we remember how you live. You do good things because you believe in Christ. You work hard to help other people because you love them and you love God. You are also strong and patient because you hope in our Lord Jesus Christ.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Paul thanks God for the lives of the Thessalonian Christians",
+        "reference": "1 Thessalonians 1:2–10",
+        "explanation": "Following Paul writes to the Christians in Thessalonica, the chapter moves to Paul thanks God for the lives of the Thessalonian Christians."
       },
       {
         "id": "1th-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Thessalonians 1:4?",
+        "question": "In 1 Thessalonians 1:3 (Paul thanks God for the lives of the Thessalonian Christians), what teaching or encouragement is given?",
         "options": [
-          "“As a result, you became an example to all...”",
-          "“This letter is from Paul, Silas and Timothy. We...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Our Christian friends, God loves you. We know that he has...”"
+          "So we must not forget God's message about his great way to save us",
+          "As a result, you can do what is right, like God does",
+          "God will bless those people, if they show that they really trust him",
+          "As we pray to our Father God, we remember how you live"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Our Christian friends, God loves you. We know that he has...”",
-        "reference": "1 Thessalonians 1:4",
-        "explanation": "1 Thessalonians 1:4 records: 'Our Christian friends, God loves you. We know that he has chosen you to belong to him.'."
+        "correctAnswer": "As we pray to our Father God, we remember how you live",
+        "reference": "1 Thessalonians 1:3",
+        "explanation": "1 Thessalonians 1:3 notes: as we pray to our Father God, we remember how you live."
       },
       {
         "id": "1th-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Thessalonians 1:5?",
+        "question": "In 1 Thessalonians 1:4 (Paul thanks God for the lives of the Thessalonian Christians), what teaching or encouragement is given?",
         "options": [
-          "“When we told you God's good news, it was not only...”",
-          "“Because of you, people in many places have clearly...”",
-          "“We always thank God for all of you. Every...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We know that he has chosen you to belong to him",
+          "There is nothing dark in him",
+          "If I only wanted to make people happy, then I would not be a servant of Christ",
+          "Some Christian friends came here to tell me about you"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“When we told you God's good news, it was not only...”",
-        "reference": "1 Thessalonians 1:5",
-        "explanation": "1 Thessalonians 1:5 records: 'When we told you God's good news, it was not only words that we spoke to you. God helped us with his power and with the Holy Spirit. As a result, you were sure that our message was true. You also know that we lived among you in a good way. We had come to help you.'."
-      },
-      {
-        "id": "1th-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Thessalonians 1:6?",
-        "options": [
-          "“Those people themselves speak about how you accepted us....”",
-          "“In your lives also, you copied our example and the example...”",
-          "“As we pray to our Father God, we remember...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“In your lives also, you copied our example and the example...”",
-        "reference": "1 Thessalonians 1:6",
-        "explanation": "1 Thessalonians 1:6 records: 'In your lives also, you copied our example and the example of the Lord Jesus. When you believed our message, people caused you to suffer very much. But God's Holy Spirit helped you to be happy.'."
-      },
-      {
-        "id": "1th-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Thessalonians 1:7?",
-        "options": [
-          "“This letter is from Paul, Silas and Timothy. We...”",
-          "“Our Christian friends, God loves you. We know that...”",
-          "“As a result, you became an example to all the believers...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“As a result, you became an example to all the believers...”",
-        "reference": "1 Thessalonians 1:7",
-        "explanation": "1 Thessalonians 1:7 records: 'As a result, you became an example to all the believers in Macedonia and in Achaia.'."
-      },
-      {
-        "id": "1th-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Thessalonians 1:8?",
-        "options": [
-          "“This letter is from Paul, Silas and Timothy. We...”",
-          "“When we told you God's good news, it was...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Because of you, people in many places have clearly heard the...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Because of you, people in many places have clearly heard the...”",
-        "reference": "1 Thessalonians 1:8",
-        "explanation": "1 Thessalonians 1:8 records: 'Because of you, people in many places have clearly heard the message about the Lord. It is not only the people in Macedonia and in Achaia who have heard it. People everywhere now know that you trust God. So, as we travel to different places, we do not need to tell people anything.'."
-      },
-      {
-        "id": "1th-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Thessalonians 1:9?",
-        "options": [
-          "“Those people themselves speak about how you accepted us. They tell...”",
-          "“We always thank God for all of you. Every...”",
-          "“In your lives also, you copied our example and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Those people themselves speak about how you accepted us. They tell...”",
-        "reference": "1 Thessalonians 1:9",
-        "explanation": "1 Thessalonians 1:9 records: 'Those people themselves speak about how you accepted us. They tell us how you stopped worshipping false gods. They know that you now serve the true God who always lives.'."
-      },
-      {
-        "id": "1th-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Thessalonians 1:10?",
-        "options": [
-          "“As we pray to our Father God, we remember...”",
-          "“They also tell us that you are waiting patiently for God's...”",
-          "“As a result, you became an example to all...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They also tell us that you are waiting patiently for God's...”",
-        "reference": "1 Thessalonians 1:10",
-        "explanation": "1 Thessalonians 1:10 records: 'They also tell us that you are waiting patiently for God's Son to return from heaven. God raised him up after his death on the cross. He is Jesus, the one who saves us. He keeps us safe from God's anger that will surely come.'."
+        "correctAnswer": "We know that he has chosen you to belong to him",
+        "reference": "1 Thessalonians 1:4",
+        "explanation": "1 Thessalonians 1:4 notes: we know that he has chosen you to belong to him."
       }
     ],
     "2": [
       {
         "id": "1th-2-q1",
         "questionNumber": 1,
-        "question": "According to 1 Thessalonians 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Thessalonians Chapter 2 begin?",
         "options": [
-          "It records: “Our Christian friends, you yourselves know that our visit to you ...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Thessalonians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "John writes to his friend Gaius",
+          "Jesus feeds 5,000 men and their families",
+          "Paul has served God among the Thessalonian Christians",
+          "Paul writes to the Christians in Rome"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Our Christian friends, you yourselves know that our visit to you ...”",
-        "reference": "1 Thessalonians 2:1",
-        "explanation": "The chapter begins directly with the statement: 'Our Christian friends, you yourselves know that our visit to you had good results.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Paul has served God among the Thessalonian Christians",
+        "reference": "1 Thessalonians 2:1–16",
+        "explanation": "1 Thessalonians Chapter 2 opens with \"Paul has served God among the Thessalonian Christians\"."
       },
       {
         "id": "1th-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Thessalonians 2:2?",
+        "question": "In 1 Thessalonians 2:2 (Paul has served God among the Thessalonian Christians), what teaching or encouragement is given?",
         "options": [
-          "“When we came to you, we did not say...”",
-          "“You know what happened to us before we came to you....”",
-          "“Our Christian friends, remember how we worked so hard...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Manasseh was the father of Amon",
+          "Other people might say that the message came from us",
+          "You know what happened to us before we came to you",
+          "You have heard that command from the beginning"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You know what happened to us before we came to you....”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "You know what happened to us before we came to you",
         "reference": "1 Thessalonians 2:2",
-        "explanation": "1 Thessalonians 2:2 records: 'You know what happened to us before we came to you. The people at Philippi had done bad things to us. They had caused us to suffer. When we came to you, our God helped us to be brave. We were not afraid to tell you his good news. Many people tried to stop us, but we told you God's message.'."
+        "explanation": "1 Thessalonians 2:2 notes: you know what happened to us before we came to you."
       },
       {
         "id": "1th-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Thessalonians 2:4?",
+        "question": "In 1 Thessalonians 2:3 (Paul has served God among the Thessalonian Christians), what teaching or encouragement is given?",
         "options": [
-          "“We could have used our authority over you, because...”",
-          "“You know that we helped you, like a father...”",
-          "“Instead, we say what God wants us to say. He has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "When we tell people to obey God's message, we are not saying anything that is not true",
+          "As a result, you are very happy",
+          "You know that they are completely true",
+          "John told people about the Word"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Instead, we say what God wants us to say. He has...”",
-        "reference": "1 Thessalonians 2:4",
-        "explanation": "1 Thessalonians 2:4 records: 'Instead, we say what God wants us to say. He has chosen us to tell his good news to people. So we are not trying to please people. God is the one that we want to please. He knows all our thoughts.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "When we tell people to obey God's message, we are not saying anything that is not true",
+        "reference": "1 Thessalonians 2:3",
+        "explanation": "1 Thessalonians 2:3 notes: when we tell people to obey God's message, we are not saying anything that is not true."
       },
       {
         "id": "1th-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Thessalonians 2:6?",
+        "question": "In 1 Thessalonians 2:4 (Paul has served God among the Thessalonian Christians), what teaching or encouragement is given?",
         "options": [
-          "“Our Christian friends, remember how we worked so hard...”",
-          "“There is another reason why we always continue to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We did not want you, or anyone else, to praise us.”"
+          "Instead, we say what God wants us to say",
+          "We have already told you that you must do these things",
+          "Jesus offered himself as a sacrifice because of all the wrong things that we have done",
+          "I have already been able to help other Gentiles in this way"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“We did not want you, or anyone else, to praise us.”",
-        "reference": "1 Thessalonians 2:6",
-        "explanation": "1 Thessalonians 2:6 records: 'We did not want you, or anyone else, to praise us.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Instead, we say what God wants us to say",
+        "reference": "1 Thessalonians 2:4",
+        "explanation": "1 Thessalonians 2:4 notes: instead, we say what God wants us to say."
       },
       {
         "id": "1th-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Thessalonians 2:8?",
+        "question": "In 1 Thessalonians Chapter 2, what happens after \"Paul has served God among the Thessalonian Christians\"?",
         "options": [
-          "“We loved you very much, so we wanted to tell you...”",
-          "“You know that we helped you, like a father...”",
-          "“It was people like that who killed the Lord...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We loved you very much, so we wanted to tell you...”",
-        "reference": "1 Thessalonians 2:8",
-        "explanation": "1 Thessalonians 2:8 records: 'We loved you very much, so we wanted to tell you God's good news. We wanted to share our lives with you too.'."
-      },
-      {
-        "id": "1th-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Thessalonians 2:10?",
-        "options": [
-          "“There is another reason why we always continue to...”",
-          "“You know that we lived in a good way when we...”",
-          "“Our friends, we have had to go away from...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You know that we lived in a good way when we...”",
-        "reference": "1 Thessalonians 2:10",
-        "explanation": "1 Thessalonians 2:10 records: 'You know that we lived in a good way when we were with you. God also knows that. We were completely honest with you believers. Nobody could say that we did anything wrong.'."
-      },
-      {
-        "id": "1th-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Thessalonians 2:12?",
-        "options": [
-          "“It was people like that who killed the Lord...”",
-          "“You are the people who make us very happy!...”",
-          "“We taught you clearly what is true. We helped you to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Jewish leaders kill Stephen",
+          "God works powerfully when you pray",
+          "Paul wants to return to Thessalonica",
+          "The Lord Jesus will return for his people"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“We taught you clearly what is true. We helped you to...”",
-        "reference": "1 Thessalonians 2:12",
-        "explanation": "1 Thessalonians 2:12 records: 'We taught you clearly what is true. We helped you to be strong as believers. God has chosen you to be his own people. You belong to his great kingdom, where he rules. So we told you to live in a way that pleases him.'."
-      },
-      {
-        "id": "1th-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Thessalonians 2:14?",
-        "options": [
-          "“Our friends, we have had to go away from...”",
-          "“Our Christian friends, you yourselves know that our visit...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Our Christian friends, you have suffered in the same way that...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Our Christian friends, you have suffered in the same way that...”",
-        "reference": "1 Thessalonians 2:14",
-        "explanation": "1 Thessalonians 2:14 records: 'Our Christian friends, you have suffered in the same way that the people in the churches of Judea suffered. People in your own country have caused you to suffer. The people in Judea who believed in Christ Jesus received trouble from their own Jewish people.'."
-      },
-      {
-        "id": "1th-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Thessalonians 2:16?",
-        "options": [
-          "“because they try to stop us speaking to Gentiles. They do...”",
-          "“You are the people who make us very happy!...”",
-          "“When we tell people to obey God's message, we...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“because they try to stop us speaking to Gentiles. They do...”",
-        "reference": "1 Thessalonians 2:16",
-        "explanation": "1 Thessalonians 2:16 records: 'because they try to stop us speaking to Gentiles. They do not want God to save anyone from another nation. In this way, they continue to do more and more bad things. When their sins become too many, God has to stop them. Now he has become so angry that he will finally punish them.'."
-      },
-      {
-        "id": "1th-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Thessalonians 2:18?",
-        "options": [
-          "“Our Christian friends, you yourselves know that our visit...”",
-          "“Yes, we really wanted to visit you. Certainly, I, Paul, tried...”",
-          "“When we came to you, we did not say...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Yes, we really wanted to visit you. Certainly, I, Paul, tried...”",
-        "reference": "1 Thessalonians 2:18",
-        "explanation": "1 Thessalonians 2:18 records: 'Yes, we really wanted to visit you. Certainly, I, Paul, tried many times to come to you, but Satan stopped us.'."
+        "correctAnswer": "Paul wants to return to Thessalonica",
+        "reference": "1 Thessalonians 2:17–20",
+        "explanation": "Following Paul has served God among the Thessalonian Christians, the chapter moves to Paul wants to return to Thessalonica."
       }
     ],
     "3": [
       {
         "id": "1th-3-q1",
         "questionNumber": 1,
-        "question": "According to 1 Thessalonians 3:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of 1 Thessalonians Chapter 3?",
         "options": [
-          "It records: “After a long time, we could not be patient any longer. So we sent...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Thessalonians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul works to serve the church",
+          "Continue to help other believers",
+          "Christ's sacrifice is necessary for the new covenant",
+          "Timothy has brought news from Thessalonica to Paul"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “After a long time, we could not be patient any longer. So we sent...”",
-        "reference": "1 Thessalonians 3:1",
-        "explanation": "The chapter begins directly with the statement: 'After a long time, we could not be patient any longer. So we sent our friend Timothy to come to you. We ourselves decided to stay here in Athens. Timothy serves God with us here. He tells people the good news about Christ. We sent him to you so that he could help you to trust Christ more and more.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Timothy has brought news from Thessalonica to Paul",
+        "reference": "1 Thessalonians 3:1–12",
+        "explanation": "1 Thessalonians Chapter 3 centers on timothy has brought news from Thessalonica to Paul."
       },
       {
         "id": "1th-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Thessalonians 3:2?",
+        "question": "In 1 Thessalonians 3:1 (Timothy has brought news from Thessalonica to Paul), what teaching or encouragement is given?",
         "options": [
-          "“That is why I had to send Timothy to...”",
-          "“You are suffering very much. We did not want anyone among...”",
-          "“We thank God very much for you! You make...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I thank God that I myself did not baptize any of you except Crispus and Gaius",
+          "After a long time, we could not be patient any longer",
+          "How do we show real love?",
+          "When you believed in Christ, God gave his Holy Spirit to you"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“You are suffering very much. We did not want anyone among...”",
-        "reference": "1 Thessalonians 3:2",
-        "explanation": "1 Thessalonians 3:2 records: 'You are suffering very much. We did not want anyone among you to turn away from Christ because of that. You already know that we who are believers must receive these kinds of troubles.'."
+        "correctAnswer": "After a long time, we could not be patient any longer",
+        "reference": "1 Thessalonians 3:1",
+        "explanation": "1 Thessalonians 3:1 notes: after a long time, we could not be patient any longer."
       },
       {
         "id": "1th-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Thessalonians 3:3?",
+        "question": "In 1 Thessalonians 3:3 (Timothy has brought news from Thessalonica to Paul), what teaching or encouragement is given?",
         "options": [
-          "“But now Timothy has come back to us. And...”",
-          "“We pray very much for you, during the day...”",
-          "“You are suffering very much. We did not want anyone among...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I am happy because together we tell people the good news about Christ",
+          "Let those words be an example to you, so that you also teach what is true",
+          "You are suffering very much",
+          "You are patient and brave, even when people cause you to suffer"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“You are suffering very much. We did not want anyone among...”",
+        "correctAnswer": "You are suffering very much",
         "reference": "1 Thessalonians 3:3",
-        "explanation": "1 Thessalonians 3:3 records: 'You are suffering very much. We did not want anyone among you to turn away from Christ because of that. You already know that we who are believers must receive these kinds of troubles.'."
+        "explanation": "1 Thessalonians 3:3 notes: you are suffering very much."
       },
       {
         "id": "1th-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Thessalonians 3:4?",
+        "question": "In 1 Thessalonians 3:4 (Timothy has brought news from Thessalonica to Paul), what teaching or encouragement is given?",
         "options": [
-          "“So we have become happy again because of you,...”",
-          "“We pray that our Father God himself and our...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Even when we were there with you, we told you that...”"
+          "You should continue to grow as believers in all these ways",
+          "A long time ago, God's prophets spoke about this",
+          "I want you to know more and more how much God loves you",
+          "Even when we were there with you, we told you that people would cause us to suffer"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Even when we were there with you, we told you that...”",
+        "correctAnswer": "Even when we were there with you, we told you that people would cause us to suffer",
         "reference": "1 Thessalonians 3:4",
-        "explanation": "1 Thessalonians 3:4 records: 'Even when we were there with you, we told you that people would cause us to suffer. Now it has really happened, so you know that it is true.'."
+        "explanation": "1 Thessalonians 3:4 notes: even when we were there with you, we told you that people would cause us to suffer."
       },
       {
         "id": "1th-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Thessalonians 3:5?",
+        "question": "In 1 Thessalonians 3:7, why are but we happy?",
         "options": [
-          "“That is why I had to send Timothy to come to...”",
-          "“Yes, we are like people who have become alive...”",
-          "“After a long time, we could not be patient...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“That is why I had to send Timothy to come to...”",
-        "reference": "1 Thessalonians 3:5",
-        "explanation": "1 Thessalonians 3:5 records: 'That is why I had to send Timothy to come to you. I could not wait to hear news about you any longer. I wanted to know whether you still trusted Christ. I was afraid that Satan had deceived you. If he had made you turn away from Christ, our work among you would have had no results.'."
-      },
-      {
-        "id": "1th-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Thessalonians 3:6?",
-        "options": [
-          "“We thank God very much for you! You make...”",
-          "“But now Timothy has come back to us. And he has...”",
-          "“After a long time, we could not be patient...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But now Timothy has come back to us. And he has...”",
-        "reference": "1 Thessalonians 3:6",
-        "explanation": "1 Thessalonians 3:6 records: 'But now Timothy has come back to us. And he has told us good news about you. He has told us that you continue to trust Christ and you love one another. He says that you always think about us in a good way. You want very much to meet us again, as we also want to meet you.'."
-      },
-      {
-        "id": "1th-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Thessalonians 3:7?",
-        "options": [
-          "“We pray very much for you, during the day...”",
-          "“You are suffering very much. We did not want...”",
-          "“So we have become happy again because of you, our Christian...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So we have become happy again because of you, our Christian...”",
-        "reference": "1 Thessalonians 3:7",
-        "explanation": "1 Thessalonians 3:7 records: 'So we have become happy again because of you, our Christian friends. We continue to suffer and we have much trouble. But we are happy because you continue to trust Christ.'."
-      },
-      {
-        "id": "1th-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Thessalonians 3:8?",
-        "options": [
-          "“We pray that our Father God himself and our...”",
-          "“You are suffering very much. We did not want...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Yes, we are like people who have become alive again. We...”"
+          "You belong to Jesus",
+          "You have authority over bad spirits",
+          "We belong to Jesus, we know that God will also raise us up after we die",
+          "You continue to trust Christ"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Yes, we are like people who have become alive again. We...”",
-        "reference": "1 Thessalonians 3:8",
-        "explanation": "1 Thessalonians 3:8 records: 'Yes, we are like people who have become alive again. We know that you are strong as you trust the Lord.'."
-      },
-      {
-        "id": "1th-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Thessalonians 3:9?",
-        "options": [
-          "“We thank God very much for you! You make us very...”",
-          "“After a long time, we could not be patient...”",
-          "“Even when we were there with you, we told...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We thank God very much for you! You make us very...”",
-        "reference": "1 Thessalonians 3:9",
-        "explanation": "1 Thessalonians 3:9 records: 'We thank God very much for you! You make us very happy when we talk to God about you.'."
-      },
-      {
-        "id": "1th-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Thessalonians 3:10?",
-        "options": [
-          "“After a long time, we could not be patient...”",
-          "“We pray very much for you, during the day and during...”",
-          "“That is why I had to send Timothy to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“We pray very much for you, during the day and during...”",
-        "reference": "1 Thessalonians 3:10",
-        "explanation": "1 Thessalonians 3:10 records: 'We pray very much for you, during the day and during the night. We ask God to give us the chance to visit you again. We want to help you to understand the things that you still need to know. Then you will be able to trust Christ even more.'."
+        "correctAnswer": "You continue to trust Christ",
+        "reference": "1 Thessalonians 3:7",
+        "explanation": "1 Thessalonians 3:7 explains that but we are happy because you continue to trust Christ."
       }
     ],
     "4": [
       {
         "id": "1th-4-q1",
         "questionNumber": 1,
-        "question": "According to 1 Thessalonians 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Thessalonians Chapter 4 begin?",
         "options": [
-          "It records: “Christian friends, there are a few more things that we need to sa...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Thessalonians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul explains about true worship",
+          "Live in a way that pleases God",
+          "John hopes to visit Gaius soon",
+          "Jesus helps a man who has a bad disease of his skin"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Christian friends, there are a few more things that we need to sa...”",
-        "reference": "1 Thessalonians 4:1",
-        "explanation": "The chapter begins directly with the statement: 'Christian friends, there are a few more things that we need to say. We have already taught you how to live in a way that pleases God. And we know that you are living in that way. Now we ask you to continue to live like that even more. On behalf of the Lord Jesus, we seriously ask you to do this.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Live in a way that pleases God",
+        "reference": "1 Thessalonians 4:1–12",
+        "explanation": "1 Thessalonians Chapter 4 opens with \"Live in a way that pleases God\"."
       },
       {
         "id": "1th-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Thessalonians 4:2?",
+        "question": "In 1 Thessalonians 4:1 (Live in a way that pleases God), what teaching or encouragement is given?",
         "options": [
-          "“People who do not know God want to have...”",
-          "“You surely remember what we taught you with the authority of...”",
-          "“But I do not need to write to you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christian friends, there are a few more things that we need to say",
+          "So you must not have sex in a way that is wrong",
+          "God sent him to tell people about the light",
+          "When Christ died as a sacrifice on the cross, he paid the price to make us free"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You surely remember what we taught you with the authority of...”",
-        "reference": "1 Thessalonians 4:2",
-        "explanation": "1 Thessalonians 4:2 records: 'You surely remember what we taught you with the authority of the Lord Jesus.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Christian friends, there are a few more things that we need to say",
+        "reference": "1 Thessalonians 4:1",
+        "explanation": "1 Thessalonians 4:1 notes: Christian friends, there are a few more things that we need to say."
       },
       {
         "id": "1th-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Thessalonians 4:3?",
+        "question": "In 1 Thessalonians 4:2 (Live in a way that pleases God), what teaching or encouragement is given?",
         "options": [
-          "“No man among you should ever have sex with...”",
-          "“Certainly, you love all the believers in all the...”",
-          "“This is how God wants you to live: as his own...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You surely remember what we taught you with the authority of the Lord Jesus",
+          "So he will do all this for you",
+          "John did not refuse to answer",
+          "Timothy, you are like my own child"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“This is how God wants you to live: as his own...”",
-        "reference": "1 Thessalonians 4:3",
-        "explanation": "1 Thessalonians 4:3 records: 'This is how God wants you to live: as his own people, he wants you to be completely good. So you must not have sex in a way that is wrong.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "You surely remember what we taught you with the authority of the Lord Jesus",
+        "reference": "1 Thessalonians 4:2",
+        "explanation": "1 Thessalonians 4:2 notes: you surely remember what we taught you with the authority of the Lord Jesus."
       },
       {
         "id": "1th-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Thessalonians 4:4?",
+        "question": "In 1 Thessalonians 4:3 (Live in a way that pleases God), what teaching or encouragement is given?",
         "options": [
-          "“God has chosen us to belong to him. He...”",
-          "“Try very much to live at peace with other...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Each of you men must learn to control his own body...”"
+          "Always be happy",
+          "So you must not have sex in a way that is wrong",
+          "God is great and we should praise him for ever!",
+          "Jesus was a descendant of King David"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Each of you men must learn to control his own body...”",
-        "reference": "1 Thessalonians 4:4",
-        "explanation": "1 Thessalonians 4:4 records: 'Each of you men must learn to control his own body properly. Then you will do only what is pure and right.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "So you must not have sex in a way that is wrong",
+        "reference": "1 Thessalonians 4:3",
+        "explanation": "1 Thessalonians 4:3 notes: so you must not have sex in a way that is wrong."
       },
       {
         "id": "1th-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Thessalonians 4:5?",
+        "question": "In 1 Thessalonians Chapter 4, what happens after \"Live in a way that pleases God\"?",
         "options": [
-          "“People who do not know God want to have sex in...”",
-          "“You should accept what I am saying. If not,...”",
-          "“If you live in this way, other people who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lord Jesus will return for his people",
+          "Jesus' message to the Christians in Ephesus",
+          "God has chosen Paul to help the Gentiles",
+          "The true message about Jesus Christ"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“People who do not know God want to have sex in...”",
-        "reference": "1 Thessalonians 4:5",
-        "explanation": "1 Thessalonians 4:5 records: 'People who do not know God want to have sex in a wrong way. They cannot control themselves. You must not be like those people.'."
-      },
-      {
-        "id": "1th-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Thessalonians 4:6?",
-        "options": [
-          "“But I do not need to write to you...”",
-          "“No man among you should ever have sex with the wife...”",
-          "“Our Christian friends, we want you to understand properly...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“No man among you should ever have sex with the wife...”",
-        "reference": "1 Thessalonians 4:6",
-        "explanation": "1 Thessalonians 4:6 records: 'No man among you should ever have sex with the wife of a Christian friend. That would be the same as if you robbed him. It would be a bad thing to do against him. Remember that the Lord will punish everyone who does things like that. We have already told you this. We warned you very seriously about it.'."
-      },
-      {
-        "id": "1th-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Thessalonians 4:7?",
-        "options": [
-          "“Certainly, you love all the believers in all the...”",
-          "“We believe that Jesus died and he rose again...”",
-          "“God has chosen us to belong to him. He does not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God has chosen us to belong to him. He does not...”",
-        "reference": "1 Thessalonians 4:7",
-        "explanation": "1 Thessalonians 4:7 records: 'God has chosen us to belong to him. He does not want us to do disgusting things. As his people, he wants us to be holy.'."
-      },
-      {
-        "id": "1th-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Thessalonians 4:8?",
-        "options": [
-          "“Try very much to live at peace with other...”",
-          "“We are telling you the message that the Lord...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You should accept what I am saying. If not, it is...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“You should accept what I am saying. If not, it is...”",
-        "reference": "1 Thessalonians 4:8",
-        "explanation": "1 Thessalonians 4:8 records: 'You should accept what I am saying. If not, it is not just human teaching that you refuse to obey. You are refusing to obey God himself. And God is the one who has given his Holy Spirit to you.'."
-      },
-      {
-        "id": "1th-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Thessalonians 4:9?",
-        "options": [
-          "“But I do not need to write to you about how...”",
-          "“If you live in this way, other people who...”",
-          "“On that day, the Lord himself will come down...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But I do not need to write to you about how...”",
-        "reference": "1 Thessalonians 4:9",
-        "explanation": "1 Thessalonians 4:9 records: 'But I do not need to write to you about how you should love other believers. God himself has taught you how to love each other.'."
-      },
-      {
-        "id": "1th-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Thessalonians 4:10?",
-        "options": [
-          "“Our Christian friends, we want you to understand properly...”",
-          "“Certainly, you love all the believers in all the region of...”",
-          "“After that, those of us who are still alive...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Certainly, you love all the believers in all the region of...”",
-        "reference": "1 Thessalonians 4:10",
-        "explanation": "1 Thessalonians 4:10 records: 'Certainly, you love all the believers in all the region of Macedonia. And now we ask you, as our Christian friends, ‘Please love each other more and more.’'."
+        "correctAnswer": "The Lord Jesus will return for his people",
+        "reference": "1 Thessalonians 4:13–18",
+        "explanation": "Following live in a way that pleases God, the chapter moves to the Lord Jesus will return for his people."
       }
     ],
     "5": [
       {
         "id": "1th-5-q1",
         "questionNumber": 1,
-        "question": "According to 1 Thessalonians 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Thessalonians Chapter 5 begin?",
         "options": [
-          "It records: “Friends, we do not need to write anything to you about the dates ...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Thessalonians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Christians must be ready for the day of the Lord",
+          "Christians should obey people who have authority",
+          "Those who belong to Christ become new people",
+          "The Word came into the world as a man"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Friends, we do not need to write anything to you about the dates ...”",
-        "reference": "1 Thessalonians 5:1",
-        "explanation": "The chapter begins directly with the statement: 'Friends, we do not need to write anything to you about the dates and times when these things will happen.'."
+        "correctAnswer": "Christians must be ready for the day of the Lord",
+        "reference": "1 Thessalonians 5:1–11",
+        "explanation": "1 Thessalonians Chapter 5 opens with \"Christians must be ready for the day of the Lord\"."
       },
       {
         "id": "1th-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Thessalonians 5:2?",
+        "question": "In 1 Thessalonians 5:2 (Christians must be ready for the day of the Lord), what teaching or encouragement is given?",
         "options": [
-          "“All of you are people who belong to the...”",
-          "“You know very well about how the great day of the...”",
-          "“God did not choose us as his people so...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I thank Christ Jesus our Lord, who has made me strong to serve him",
+          "Then an angel of the Lord appeared to Zechariah",
+          "Praise God, the King who rules for ever!",
+          "You know very well about how the great day of the Lord will happen"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You know very well about how the great day of the...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "You know very well about how the great day of the Lord will happen",
         "reference": "1 Thessalonians 5:2",
-        "explanation": "1 Thessalonians 5:2 records: 'You know very well about how the great day of the Lord will happen. That day will surprise people very much, like when a robber comes in the night.'."
+        "explanation": "1 Thessalonians 5:2 notes: you know very well about how the great day of the Lord will happen."
       },
       {
         "id": "1th-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Thessalonians 5:4?",
+        "question": "In 1 Thessalonians 5:3 (Christians must be ready for the day of the Lord), what teaching or encouragement is given?",
         "options": [
-          "“It is at night that people sleep. It is...”",
-          "“Because of that, you should help each other to...”",
-          "“But you, our Christian friends, know about these things. You are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Word was God",
+          "God made all things through the Word",
+          "At that time, people will be saying, But then, when they are not ready for it",
+          "So I am now sending him back to you"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“But you, our Christian friends, know about these things. You are...”",
-        "reference": "1 Thessalonians 5:4",
-        "explanation": "1 Thessalonians 5:4 records: 'But you, our Christian friends, know about these things. You are not like people who live in the dark. So when the great day of the Lord happens, it should not suddenly surprise you, like a robber might surprise you.'."
+        "correctAnswer": "At that time, people will be saying, But then, when they are not ready for it",
+        "reference": "1 Thessalonians 5:3",
+        "explanation": "1 Thessalonians 5:3 notes: at that time, people will be saying, But then, when they are not ready for it."
       },
       {
         "id": "1th-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Thessalonians 5:6?",
+        "question": "In 1 Thessalonians 5:10, why did Jesus die on our behalf?",
         "options": [
-          "“God did not choose us as his people so...”",
-          "“Show them how valuable they are to you. And...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So we must watch carefully. We should be like people who...”"
+          "We can live together with him",
+          "Because of Jesus, God will not punish us for the bad things that we have done",
+          "Because of the faith of our ancestors that God said good things about them",
+          "Because of what Jesus has done for us"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So we must watch carefully. We should be like people who...”",
-        "reference": "1 Thessalonians 5:6",
-        "explanation": "1 Thessalonians 5:6 records: 'So we must watch carefully. We should be like people who stay awake. We should not be like other people who are sleeping.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "We can live together with him",
+        "reference": "1 Thessalonians 5:10",
+        "explanation": "In 1 Thessalonians 5:10, this took place so that we can live together with him."
       },
       {
         "id": "1th-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Thessalonians 5:8?",
+        "question": "In 1 Thessalonians Chapter 5, what happens after \"Christians must be ready for the day of the Lord\"?",
         "options": [
-          "“But we belong to the day, not to the night. So...”",
-          "“Because of that, you should help each other to...”",
-          "“If someone does something bad against you, do not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But we belong to the day, not to the night. So...”",
-        "reference": "1 Thessalonians 5:8",
-        "explanation": "1 Thessalonians 5:8 records: 'But we belong to the day, not to the night. So we should think clearly. We must prepare ourselves like a soldier who puts on his armour. We must continue to trust God and to love him. That will be like a metal shirt that keeps our body safe. We must also continue to hope that God will save us. That will be like a strong helmet that keeps our head safe.'."
-      },
-      {
-        "id": "1th-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Thessalonians 5:10?",
-        "options": [
-          "“Show them how valuable they are to you. And...”",
-          "“Jesus died on our behalf so that we can live together...”",
-          "“Pray at all times.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Jesus died on our behalf so that we can live together...”",
-        "reference": "1 Thessalonians 5:10",
-        "explanation": "1 Thessalonians 5:10 records: 'Jesus died on our behalf so that we can live together with him. It does not matter whether we are alive or dead when he returns. We will all go to live with him.'."
-      },
-      {
-        "id": "1th-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Thessalonians 5:12?",
-        "options": [
-          "“If someone does something bad against you, do not...”",
-          "“Do not stop the work of God's Spirit.”",
-          "“Our friends, we ask you to respect your leaders who work...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus is born",
+          "Jesus starts to speak God's message in Galilee",
+          "Paul finishes his letter",
+          "God wants everyone to be right with him"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Our friends, we ask you to respect your leaders who work...”",
-        "reference": "1 Thessalonians 5:12",
-        "explanation": "1 Thessalonians 5:12 records: 'Our friends, we ask you to respect your leaders who work hard among you. On the Lord's behalf, they lead you and they teach you what is right.'."
-      },
-      {
-        "id": "1th-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Thessalonians 5:14?",
-        "options": [
-          "“Pray at all times.”",
-          "“Instead, think carefully about everything, to see if it...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Friends, you must warn lazy people. Tell them that they should...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Friends, you must warn lazy people. Tell them that they should...”",
-        "reference": "1 Thessalonians 5:14",
-        "explanation": "1 Thessalonians 5:14 records: 'Friends, you must warn lazy people. Tell them that they should work. If people are afraid, help them to be brave. If people are weak, take care of them. Be patient with everyone.'."
-      },
-      {
-        "id": "1th-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Thessalonians 5:16?",
-        "options": [
-          "“Always be happy.”",
-          "“Do not stop the work of God's Spirit.”",
-          "“I pray that God will help you to be...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Always be happy.”",
-        "reference": "1 Thessalonians 5:16",
-        "explanation": "1 Thessalonians 5:16 records: 'Always be happy.'."
-      },
-      {
-        "id": "1th-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Thessalonians 5:18?",
-        "options": [
-          "“Instead, think carefully about everything, to see if it...”",
-          "“Whatever may happen to you, continue to thank God. God wants...”",
-          "“Our Christian friends, please pray for us.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Whatever may happen to you, continue to thank God. God wants...”",
-        "reference": "1 Thessalonians 5:18",
-        "explanation": "1 Thessalonians 5:18 records: 'Whatever may happen to you, continue to thank God. God wants you to do that, because you belong to Christ Jesus.'."
+        "correctAnswer": "Paul finishes his letter",
+        "reference": "1 Thessalonians 5:12–28",
+        "explanation": "Following Christians must be ready for the day of the Lord, the chapter moves to Paul finishes his letter."
       }
     ]
   }

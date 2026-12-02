@@ -1,157 +1,85 @@
 {
+  "book": "2 John",
   "bookId": "2JN",
-  "bookName": "2 John",
+  "totalChapters": 1,
+  "totalQuestions": 5,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "2jn-1-q1",
         "questionNumber": 1,
-        "question": "According to 2 John 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 John Chapter 1 begin?",
         "options": [
-          "It records: “This letter comes from me, the leader of the believers. I am writ...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 John",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The day when the Lord Jesus will return",
+          "Christians must not judge one another",
+          "Paul writes to Christians in Philippi",
+          "John writes to a special lady and her children"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This letter comes from me, the leader of the believers. I am writ...”",
-        "reference": "2 John 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This letter comes from me, the leader of the believers. I am writing to you, a special lady that God has chosen, and to your children. I love all of you, because you have believed God's true message. And I am not the only one who loves you. Everyone who knows the true message about God really loves you.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "John writes to a special lady and her children",
+        "reference": "2 John 1:1–4",
+        "explanation": "2 John Chapter 1 opens with \"John writes to a special lady and her children\"."
       },
       {
         "id": "2jn-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 John 1:2?",
+        "question": "In 2 John 1:3, why will this happen?",
         "options": [
-          "“So now, dear lady, I want you to do...”",
-          "“I love you because we have all come to understand what...”",
-          "“Remember the message which Christ taught. Anyone who teaches...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God loves us and because we believe his true message",
+          "God's Holy Spirit is in you",
+          "There was no law for them to obey",
+          "Because of what their leaders taught them"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I love you because we have all come to understand what...”",
-        "reference": "2 John 1:2",
-        "explanation": "2 John 1:2 records: 'I love you because we have all come to understand what is true. It will remain with us for ever.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "God loves us and because we believe his true message",
+        "reference": "2 John 1:3",
+        "explanation": "2 John 1:3 explains that this will happen because God loves us and because we believe his true message."
       },
       {
         "id": "2jn-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 John 1:3?",
+        "question": "In 2 John Chapter 1, what happens right after \"John writes to a special lady and her children\"?",
         "options": [
-          "“How do we show real love? We show it...”",
-          "“Someone may come to you and teach you something...”",
-          "“God our Father, and his Son Jesus Christ will help us....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lamb opens the last seal on the scroll",
+          "Continue to love each other",
+          "Paul tells Timothy how to serve God well",
+          "John the Baptist prepares people to meet Jesus"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God our Father, and his Son Jesus Christ will help us....”",
-        "reference": "2 John 1:3",
-        "explanation": "2 John 1:3 records: 'God our Father, and his Son Jesus Christ will help us. He will be kind to us and he will give us peace in our minds. This will happen because God loves us and because we believe his true message.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Continue to love each other",
+        "reference": "2 John 1:5–6",
+        "explanation": "After John writes to a special lady and her children, the narrative moves to continue to love each other."
       },
       {
         "id": "2jn-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 John 1:4?",
+        "question": "In 2 John Chapter 1, what happens right after \"Continue to love each other\"?",
         "options": [
-          "“I say this because many false teachers are travelling...”",
-          "“If you receive people like that as Christian people,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I was very happy to hear about some of your children....”"
+          "Do not believe false teachers",
+          "Christians are free from the authority of God's Law",
+          "Christians must help each other to trust God",
+          "Christians should live as God's holy people"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I was very happy to hear about some of your children....”",
-        "reference": "2 John 1:4",
-        "explanation": "2 John 1:4 records: 'I was very happy to hear about some of your children. I am happy because they are living in a good way. They are obeying the true message about God. They are doing what God our Father has told us to do.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Do not believe false teachers",
+        "reference": "2 John 1:7–11",
+        "explanation": "After continue to love each other, the narrative moves to do not believe false teachers."
       },
       {
         "id": "2jn-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 John 1:5?",
+        "question": "Which event brings 2 John Chapter 1 to a close?",
         "options": [
-          "“So now, dear lady, I want you to do something. I...”",
-          "“So be careful! Do not believe their lies. Do...”",
-          "“I want to tell you many more things, but...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So now, dear lady, I want you to do something. I...”",
-        "reference": "2 John 1:5",
-        "explanation": "2 John 1:5 records: 'So now, dear lady, I want you to do something. I want all of us to love one another. I am not telling you a new command to obey. This is a command that we have had from the beginning.'."
-      },
-      {
-        "id": "2jn-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 John 1:6?",
-        "options": [
-          "“Remember the message which Christ taught. Anyone who teaches...”",
-          "“How do we show real love? We show it when we...”",
-          "“This letter comes from me, the leader of the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“How do we show real love? We show it when we...”",
-        "reference": "2 John 1:6",
-        "explanation": "2 John 1:6 records: 'How do we show real love? We show it when we live in a way that makes God happy. We obey his commands. He tells us to love one another, and that is how you should live. You have heard that command from the beginning.'."
-      },
-      {
-        "id": "2jn-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 John 1:7?",
-        "options": [
-          "“Someone may come to you and teach you something...”",
-          "“This letter comes from me, the leader of the...”",
-          "“I say this because many false teachers are travelling around everywhere....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus teaches about where he belongs",
+          "God's message shows what we are really like",
+          "John hopes to visit the believers",
+          "Paul finishes his letter"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“I say this because many false teachers are travelling around everywhere....”",
-        "reference": "2 John 1:7",
-        "explanation": "2 John 1:7 records: 'I say this because many false teachers are travelling around everywhere. They do not agree that Jesus Christ was born as a human baby. People like that are telling lies. They are enemies of Christ.'."
-      },
-      {
-        "id": "2jn-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 John 1:8?",
-        "options": [
-          "“If you receive people like that as Christian people,...”",
-          "“I love you because we have all come to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So be careful! Do not believe their lies. Do not lose...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So be careful! Do not believe their lies. Do not lose...”",
-        "reference": "2 John 1:8",
-        "explanation": "2 John 1:8 records: 'So be careful! Do not believe their lies. Do not lose the good things that we have worked for. Make sure that you receive all the good things that God has promised to give you.'."
-      },
-      {
-        "id": "2jn-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 John 1:9?",
-        "options": [
-          "“Remember the message which Christ taught. Anyone who teaches his own...”",
-          "“I want to tell you many more things, but...”",
-          "“God our Father, and his Son Jesus Christ will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Remember the message which Christ taught. Anyone who teaches his own...”",
-        "reference": "2 John 1:9",
-        "explanation": "2 John 1:9 records: 'Remember the message which Christ taught. Anyone who teaches his own ideas instead of Christ's true message does not belong to God. Continue to believe what Christ taught. Anyone who does that belongs to God the Father and to his Son, Jesus.'."
-      },
-      {
-        "id": "2jn-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 John 1:10?",
-        "options": [
-          "“This letter comes from me, the leader of the...”",
-          "“Someone may come to you and teach you something that is...”",
-          "“I was very happy to hear about some of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Someone may come to you and teach you something that is...”",
-        "reference": "2 John 1:10",
-        "explanation": "2 John 1:10 records: 'Someone may come to you and teach you something that is different. Do not receive that person into your house. Do not receive him as a Christian.'."
+        "correctAnswer": "John hopes to visit the believers",
+        "reference": "2 John 1:12–13",
+        "explanation": "The final section of 2 John Chapter 1 covers John hopes to visit the believers."
       }
     ]
   }

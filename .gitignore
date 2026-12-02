@@ -12,3 +12,5 @@ src/data/books_backup/
 *.apk
 package-lock.json
 .idea/
+.vercel
+.env*

@@ -1,613 +1,316 @@
 {
+  "book": "Jonah",
   "bookId": "JON",
-  "bookName": "Jonah",
+  "totalChapters": 4,
+  "totalQuestions": 20,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "jon-1-q1",
         "questionNumber": 1,
-        "question": "According to Jonah 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Jonah Chapter 1 begin?",
         "options": [
-          "It records: “The Lord spoke a message to Jonah, Amittai's son.”",
-          "It begins with a prayer of thanksgiving for deliverance in Jonah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Israelites must not turn away from God",
+          "Guilt offerings for people who deceive others",
+          "The Israelites suffer in Egypt",
+          "Jonah runs away from God"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The Lord spoke a message to Jonah, Amittai's son.”",
-        "reference": "Jonah 1:1",
-        "explanation": "The chapter begins directly with the statement: 'The Lord spoke a message to Jonah, Amittai's son.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Jonah runs away from God",
+        "reference": "Jonah 1:1–3",
+        "explanation": "Jonah Chapter 1 opens with \"Jonah runs away from God\"."
       },
       {
         "id": "jon-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Jonah 1:2?",
+        "question": "In Jonah Chapter 1, what happens right after \"Jonah runs away from God\"?",
         "options": [
-          "“The sailors were very frightened. Each of them called...”",
-          "“He said, ‘Go now to the great city of Nineveh. Tell...”",
-          "“Jonah answered them, ‘I am a Hebrew man. I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God promises to bring his people back together",
+          "Nehemiah tells the Israelites to obey God's Law",
+          "Adam's descendants",
+          "God sends a storm to warn Jonah"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“He said, ‘Go now to the great city of Nineveh. Tell...”",
-        "reference": "Jonah 1:2",
-        "explanation": "Jonah 1:2 records: 'He said, ‘Go now to the great city of Nineveh. Tell the people in the city that I know how wicked they are. Tell them that I will punish them because of their sins.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God sends a storm to warn Jonah",
+        "reference": "Jonah 1:4–16",
+        "explanation": "After jonah runs away from God, the narrative moves to God sends a storm to warn Jonah."
       },
       {
         "id": "jon-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Jonah 1:3?",
+        "question": "In Jonah 1:11, why were the waves in the sea becoming bigger?",
         "options": [
-          "“The ship's captain went to Jonah. He said, ‘Why...”",
-          "“This made the sailors even more afraid. Jonah had...”",
-          "“But Jonah did not want to obey the Lord's command. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Because of the storm",
+          "You have done this, I will bless you",
+          "The people had not been faithful to God",
+          "Because of our sins you have caused foreign kings to rule over us"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But Jonah did not want to obey the Lord's command. He...”",
-        "reference": "Jonah 1:3",
-        "explanation": "Jonah 1:3 records: 'But Jonah did not want to obey the Lord's command. He decided to run away to Tarshish. He went down to Joppa. There he found a ship that was ready to sail to Tarshish. After he had paid for the journey, he got into the ship. He wanted to go on the ship to Tarshish, to get far away from the Lord.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Because of the storm",
+        "reference": "Jonah 1:11",
+        "explanation": "Jonah 1:11 explains that this happened because of the storm."
       },
       {
         "id": "jon-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Jonah 1:4?",
+        "question": "In Jonah 1:14, why are do not say that we guilty?",
         "options": [
-          "“Then the sailors said to each other, ‘We should...”",
-          "“The waves in the sea were becoming bigger because...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Then the Lord sent a strong wind on the sea. The...”"
+          "We have killed someone who has done nothing wrong",
+          "These people turned away from the covenant that the Lord had made with them",
+          "Judah's people have turned away from me",
+          "Because of a promise that they have made to the Lord"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Then the Lord sent a strong wind on the sea. The...”",
-        "reference": "Jonah 1:4",
-        "explanation": "Jonah 1:4 records: 'Then the Lord sent a strong wind on the sea. The storm was so powerful that it almost broke the ship into pieces.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "We have killed someone who has done nothing wrong",
+        "reference": "Jonah 1:14",
+        "explanation": "Jonah 1:14 explains that do not say that we are guilty because we have killed someone who has done nothing wrong."
       },
       {
         "id": "jon-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Jonah 1:5?",
+        "question": "Which event brings Jonah Chapter 1 to a close?",
         "options": [
-          "“The sailors were very frightened. Each of them called out to...”",
-          "“So they said to Jonah, ‘Tell us, who has...”",
-          "“Jonah replied, ‘Pick me up and throw me into...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The sailors were very frightened. Each of them called out to...”",
-        "reference": "Jonah 1:5",
-        "explanation": "Jonah 1:5 records: 'The sailors were very frightened. Each of them called out to his own god for help. They threw into the sea all the things that the ship carried. They wanted to make the ship as light as they could. Jonah had gone down into the bottom of the ship. He was lying down and he was asleep.'."
-      },
-      {
-        "id": "jon-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Jonah 1:6?",
-        "options": [
-          "“Jonah answered them, ‘I am a Hebrew man. I...”",
-          "“The ship's captain went to Jonah. He said, ‘Why are you...”",
-          "“But the sailors did not do what Jonah said....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The half tribe of Manasseh in the east",
+          "A big fish swallows Jonah",
+          "Elisha helps a rich woman who lives in Shunem",
+          "4: Flies destroy the whole land"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“The ship's captain went to Jonah. He said, ‘Why are you...”",
-        "reference": "Jonah 1:6",
-        "explanation": "Jonah 1:6 records: 'The ship's captain went to Jonah. He said, ‘Why are you sleeping like that? Get up now! Call to your god for help! Maybe he will listen to us and we will not die.’'."
-      },
-      {
-        "id": "jon-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Jonah 1:7?",
-        "options": [
-          "“This made the sailors even more afraid. Jonah had...”",
-          "“So the sailors called aloud to the Lord. They...”",
-          "“Then the sailors said to each other, ‘We should throw dice...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Then the sailors said to each other, ‘We should throw dice...”",
-        "reference": "Jonah 1:7",
-        "explanation": "Jonah 1:7 records: 'Then the sailors said to each other, ‘We should throw dice to find out who has brought all this trouble to us.’ So they threw dice. The dice showed that Jonah had caused the storm.'."
-      },
-      {
-        "id": "jon-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Jonah 1:8?",
-        "options": [
-          "“The waves in the sea were becoming bigger because...”",
-          "“Then the sailors took hold of Jonah and they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So they said to Jonah, ‘Tell us, who has caused all...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So they said to Jonah, ‘Tell us, who has caused all...”",
-        "reference": "Jonah 1:8",
-        "explanation": "Jonah 1:8 records: 'So they said to Jonah, ‘Tell us, who has caused all this trouble for us? What is your job? Where do you come from? What country do you live in? Who is your family?’'."
-      },
-      {
-        "id": "jon-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Jonah 1:9?",
-        "options": [
-          "“Jonah answered them, ‘I am a Hebrew man. I worship the...”",
-          "“Jonah replied, ‘Pick me up and throw me into...”",
-          "“When they saw what had happened, the sailors became...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Jonah answered them, ‘I am a Hebrew man. I worship the...”",
-        "reference": "Jonah 1:9",
-        "explanation": "Jonah 1:9 records: 'Jonah answered them, ‘I am a Hebrew man. I worship the Lord who is the God of heaven. He made the sea and the land.’'."
-      },
-      {
-        "id": "jon-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Jonah 1:10?",
-        "options": [
-          "“But the sailors did not do what Jonah said....”",
-          "“This made the sailors even more afraid. Jonah had already told...”",
-          "“The Lord spoke a message to Jonah, Amittai's son.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“This made the sailors even more afraid. Jonah had already told...”",
-        "reference": "Jonah 1:10",
-        "explanation": "Jonah 1:10 records: 'This made the sailors even more afraid. Jonah had already told them that he was running away from the Lord. So they said to him, ‘Why did you do a thing like that?’'."
+        "correctAnswer": "A big fish swallows Jonah",
+        "reference": "Jonah 1:17–17",
+        "explanation": "The final section of Jonah Chapter 1 covers a big fish swallows Jonah."
       }
     ],
     "2": [
       {
         "id": "jon-2-q1",
         "questionNumber": 1,
-        "question": "According to Jonah 2:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Jonah Chapter 2?",
         "options": [
-          "It records: “From inside the fish's stomach, Jonah prayed to the Lord his God.”",
-          "It begins with a prayer of thanksgiving for deliverance in Jonah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "How may we live to please God?",
+          "David wins Jerusalem from the Jebusites",
+          "Jonah prays for God's help from inside the fish",
+          "King Nebuchadnezzar writes a letter to praise God"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “From inside the fish's stomach, Jonah prayed to the Lord his God.”",
-        "reference": "Jonah 2:1",
-        "explanation": "The chapter begins directly with the statement: 'From inside the fish's stomach, Jonah prayed to the Lord his God.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Jonah prays for God's help from inside the fish",
+        "reference": "Jonah 2:1–10",
+        "explanation": "Jonah Chapter 2 centers on jonah prays for God's help from inside the fish."
       },
       {
         "id": "jon-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Jonah 2:2?",
+        "question": "During \"Jonah prays for God's help from inside the fish\" (Jonah 2:1), what takes place?",
         "options": [
-          "“The deep water of the sea covered me, so...”",
-          "“He said, ‘When I was in trouble, I called out to...”",
-          "“But as for me, I will sing to thank...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Saul turned round and he saw me",
+          "So the sailors asked Jonah",
+          "From inside the fish's stomach, Jonah prayed to the Lord his God",
+          "Ophir, Havilah and Jobab"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“He said, ‘When I was in trouble, I called out to...”",
-        "reference": "Jonah 2:2",
-        "explanation": "Jonah 2:2 records: 'He said, ‘When I was in trouble, I called out to the Lord, and he answered my prayer. Yes, I called out to you for help from the deep hole of death, and you heard my prayer.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "From inside the fish's stomach, Jonah prayed to the Lord his God",
+        "reference": "Jonah 2:1",
+        "explanation": "Jonah 2:1 notes: from inside the fish's stomach, Jonah prayed to the Lord his God."
       },
       {
         "id": "jon-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Jonah 2:3?",
+        "question": "During \"Jonah prays for God's help from inside the fish\" (Jonah 2:2), what takes place?",
         "options": [
-          "“I went very deep in the water, as far...”",
-          "“From inside the fish's stomach, Jonah prayed to the...”",
-          "“You threw me into the deep water, and I fell into...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But now she is alone, like a widow",
+          "Please do not kill me and my 50 soldiers",
+          "Then I will judge the people of all the nations",
+          "Yes, I called out to you for help from the deep hole of death, and you heard my prayer"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“You threw me into the deep water, and I fell into...”",
-        "reference": "Jonah 2:3",
-        "explanation": "Jonah 2:3 records: 'You threw me into the deep water, and I fell into the middle of the sea. The deep water covered me. You sent big waves to roll over me.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Yes, I called out to you for help from the deep hole of death, and you heard my prayer",
+        "reference": "Jonah 2:2",
+        "explanation": "Jonah 2:2 notes: yes, I called out to you for help from the deep hole of death, and you heard my prayer."
       },
       {
         "id": "jon-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Jonah 2:4?",
+        "question": "During \"Jonah prays for God's help from inside the fish\" (Jonah 2:3), what takes place?",
         "options": [
-          "“When my life was nearly gone, I prayed to...”",
-          "“From inside the fish's stomach, Jonah prayed to the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I said to myself, “You have sent me far away from...”"
+          "You threw me into the deep water, and I fell into the middle of the sea",
+          "But you people in Beth-Leaphrah, roll in the dirt to show that you are upset",
+          "We will send them quickly to their graves",
+          "Nobody travels along them to come to the festivals"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I said to myself, “You have sent me far away from...”",
-        "reference": "Jonah 2:4",
-        "explanation": "Jonah 2:4 records: 'I said to myself, “You have sent me far away from you. Now I will never see your holy temple again.”'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "You threw me into the deep water, and I fell into the middle of the sea",
+        "reference": "Jonah 2:3",
+        "explanation": "Jonah 2:3 notes: you threw me into the deep water, and I fell into the middle of the sea."
       },
       {
         "id": "jon-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Jonah 2:5?",
+        "question": "During \"Jonah prays for God's help from inside the fish\" (Jonah 2:4), what takes place?",
         "options": [
-          "“The deep water of the sea covered me, so that my...”",
-          "“Idols cannot help. People who worship them have turned...”",
-          "“He said, ‘When I was in trouble, I called...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The deep water of the sea covered me, so that my...”",
-        "reference": "Jonah 2:5",
-        "explanation": "Jonah 2:5 records: 'The deep water of the sea covered me, so that my life was in danger. The plants in the sea were all around my head.'."
-      },
-      {
-        "id": "jon-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Jonah 2:6?",
-        "options": [
-          "“But as for me, I will sing to thank...”",
-          "“I went very deep in the water, as far as the...”",
-          "“You threw me into the deep water, and I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I went very deep in the water, as far as the...”",
-        "reference": "Jonah 2:6",
-        "explanation": "Jonah 2:6 records: 'I went very deep in the water, as far as the bottom of the mountains. Deep in the earth, I was in a prison, and its gates had shut for ever. But, Lord, my God, you brought me up from that deep hole.'."
-      },
-      {
-        "id": "jon-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Jonah 2:7?",
-        "options": [
-          "“From inside the fish's stomach, Jonah prayed to the...”",
-          "“I said to myself, “You have sent me far...”",
-          "“When my life was nearly gone, I prayed to you, Lord....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Go to the land of Canaan and to Lebanon, even as far as the great Euphrates River",
+          "You would not believe it even if someone told you",
+          "I said to myself",
+          "You will come to a final end"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“When my life was nearly gone, I prayed to you, Lord....”",
-        "reference": "Jonah 2:7",
-        "explanation": "Jonah 2:7 records: 'When my life was nearly gone, I prayed to you, Lord. In your holy temple, you heard my prayer for help.'."
-      },
-      {
-        "id": "jon-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Jonah 2:8?",
-        "options": [
-          "“From inside the fish's stomach, Jonah prayed to the...”",
-          "“The deep water of the sea covered me, so...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Idols cannot help. People who worship them have turned away from...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Idols cannot help. People who worship them have turned away from...”",
-        "reference": "Jonah 2:8",
-        "explanation": "Jonah 2:8 records: 'Idols cannot help. People who worship them have turned away from God's faithful love.'."
-      },
-      {
-        "id": "jon-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Jonah 2:9?",
-        "options": [
-          "“But as for me, I will sing to thank you. I...”",
-          "“He said, ‘When I was in trouble, I called...”",
-          "“I went very deep in the water, as far...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But as for me, I will sing to thank you. I...”",
-        "reference": "Jonah 2:9",
-        "explanation": "Jonah 2:9 records: 'But as for me, I will sing to thank you. I will offer a sacrifice to you. I will do everything that I have promised to do. The Lord is the one who saves people!’'."
-      },
-      {
-        "id": "jon-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Jonah 2:10?",
-        "options": [
-          "“You threw me into the deep water, and I...”",
-          "“Then the Lord told the great fish to spit Jonah out...”",
-          "“When my life was nearly gone, I prayed to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then the Lord told the great fish to spit Jonah out...”",
-        "reference": "Jonah 2:10",
-        "explanation": "Jonah 2:10 records: 'Then the Lord told the great fish to spit Jonah out from its stomach. So it dropped Jonah onto the shore.'."
+        "correctAnswer": "I said to myself",
+        "reference": "Jonah 2:4",
+        "explanation": "Jonah 2:4 notes: I said to myself."
       }
     ],
     "3": [
       {
         "id": "jon-3-q1",
         "questionNumber": 1,
-        "question": "According to Jonah 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Jonah Chapter 3 begin?",
         "options": [
-          "It records: “The Lord spoke to Jonah a second time.”",
-          "It begins with a prayer of thanksgiving for deliverance in Jonah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The new temple will be very beautiful",
+          "God will punish Jerusalem",
+          "Jonah tells God's message to Nineveh's people",
+          "Hosea rescues his wife"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The Lord spoke to Jonah a second time.”",
-        "reference": "Jonah 3:1",
-        "explanation": "The chapter begins directly with the statement: 'The Lord spoke to Jonah a second time.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Jonah tells God's message to Nineveh's people",
+        "reference": "Jonah 3:1–5",
+        "explanation": "Jonah Chapter 3 opens with \"Jonah tells God's message to Nineveh's people\"."
       },
       {
         "id": "jon-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Jonah 3:2?",
+        "question": "Where did jonah obey the Lord and he went in Jonah 3:3?",
         "options": [
-          "“The people who lived in Nineveh believed God's message....”",
-          "“He said, ‘Now go to that great city, Nineveh. Tell the...”",
-          "“Then perhaps God may agree to forgive us. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Damascus",
+          "Egypt",
+          "Nineveh",
+          "Midian"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“He said, ‘Now go to that great city, Nineveh. Tell the...”",
-        "reference": "Jonah 3:2",
-        "explanation": "Jonah 3:2 records: 'He said, ‘Now go to that great city, Nineveh. Tell the people there the message that I will give to you.’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Nineveh",
+        "reference": "Jonah 3:3",
+        "explanation": "Jonah 3:3 places this event in/at Nineveh."
       },
       {
         "id": "jon-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Jonah 3:3?",
+        "question": "During \"Jonah tells God's message to Nineveh's people\" (Jonah 3:4), what takes place?",
         "options": [
-          "“The king of Nineveh heard about God's message. He...”",
-          "“The Lord spoke to Jonah a second time.”",
-          "“Jonah obeyed the Lord and he went to Nineveh. Nineveh was...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "If she does not return to me, I will remove all her clothes",
+          "Please do not kill me and my 50 soldiers",
+          "When Jonah arrived in Nineveh, he walked for one day into the city",
+          "Any of God's people who live among you may now return to Jerusalem"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Jonah obeyed the Lord and he went to Nineveh. Nineveh was...”",
-        "reference": "Jonah 3:3",
-        "explanation": "Jonah 3:3 records: 'Jonah obeyed the Lord and he went to Nineveh. Nineveh was a very large city. Somebody would need three days to walk all through it.'."
+        "correctAnswer": "When Jonah arrived in Nineveh, he walked for one day into the city",
+        "reference": "Jonah 3:4",
+        "explanation": "Jonah 3:4 notes: when Jonah arrived in Nineveh, he walked for one day into the city."
       },
       {
         "id": "jon-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Jonah 3:4?",
+        "question": "In Jonah Chapter 3, what happens after \"Jonah tells God's message to Nineveh's people\"?",
         "options": [
-          "“Then the king sent this message to all the...”",
-          "“The Lord spoke to Jonah a second time.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“When Jonah arrived in Nineveh, he walked for one day into...”"
+          "Jonah prays for God's help from inside the fish",
+          "Nineveh's people ask God to forgive them",
+          "Solomon asks King Huram for help",
+          "God warns the Israelites"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“When Jonah arrived in Nineveh, he walked for one day into...”",
-        "reference": "Jonah 3:4",
-        "explanation": "Jonah 3:4 records: 'When Jonah arrived in Nineveh, he walked for one day into the city. Then he shouted out to the people, ‘After 40 more days, God will destroy Nineveh.’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Nineveh's people ask God to forgive them",
+        "reference": "Jonah 3:6–10",
+        "explanation": "Following jonah tells God's message to Nineveh's people, the chapter moves to nineveh's people ask God to forgive them."
       },
       {
         "id": "jon-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Jonah 3:5?",
+        "question": "Where did God see what the people in Jonah 3:10?",
         "options": [
-          "“The people who lived in Nineveh believed God's message. They told...”",
-          "“Everyone must wear sackcloth. You must cover all your...”",
-          "“He said, ‘Now go to that great city, Nineveh....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Nineveh",
+          "Red Sea",
+          "Ur",
+          "Samaria"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“The people who lived in Nineveh believed God's message. They told...”",
-        "reference": "Jonah 3:5",
-        "explanation": "Jonah 3:5 records: 'The people who lived in Nineveh believed God's message. They told everyone that they must not eat any food for several days. Everyone had to wear sackcloth to show that they were sorry. The most important people and the ordinary people all did that.'."
-      },
-      {
-        "id": "jon-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Jonah 3:6?",
-        "options": [
-          "“Then perhaps God may agree to forgive us. He...”",
-          "“The king of Nineveh heard about God's message. He got up...”",
-          "“Jonah obeyed the Lord and he went to Nineveh....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The king of Nineveh heard about God's message. He got up...”",
-        "reference": "Jonah 3:6",
-        "explanation": "Jonah 3:6 records: 'The king of Nineveh heard about God's message. He got up from his throne and he removed his royal clothes. He dressed himself in sackcloth and he sat in ashes on the ground.'."
-      },
-      {
-        "id": "jon-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Jonah 3:7?",
-        "options": [
-          "“The Lord spoke to Jonah a second time.”",
-          "“When Jonah arrived in Nineveh, he walked for one...”",
-          "“Then the king sent this message to all the people in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Then the king sent this message to all the people in...”",
-        "reference": "Jonah 3:7",
-        "explanation": "Jonah 3:7 records: 'Then the king sent this message to all the people in Nineveh. He said, ‘This command comes from the king and his officers. No person or any of your animals may eat any food or drink any water.'."
-      },
-      {
-        "id": "jon-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Jonah 3:8?",
-        "options": [
-          "“The Lord spoke to Jonah a second time.”",
-          "“The people who lived in Nineveh believed God's message....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Everyone must wear sackcloth. You must cover all your animals with...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Everyone must wear sackcloth. You must cover all your animals with...”",
-        "reference": "Jonah 3:8",
-        "explanation": "Jonah 3:8 records: 'Everyone must wear sackcloth. You must cover all your animals with sackcloth too. Everyone must pray to God with all their strength. You must all stop doing bad and cruel things.'."
-      },
-      {
-        "id": "jon-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Jonah 3:9?",
-        "options": [
-          "“Then perhaps God may agree to forgive us. He may decide...”",
-          "“He said, ‘Now go to that great city, Nineveh....”",
-          "“The king of Nineveh heard about God's message. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Then perhaps God may agree to forgive us. He may decide...”",
-        "reference": "Jonah 3:9",
-        "explanation": "Jonah 3:9 records: 'Then perhaps God may agree to forgive us. He may decide that he will not be angry with us. Then perhaps we will not all die.’'."
-      },
-      {
-        "id": "jon-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Jonah 3:10?",
-        "options": [
-          "“Jonah obeyed the Lord and he went to Nineveh....”",
-          "“God saw what the people in Nineveh did. He saw that...”",
-          "“Then the king sent this message to all the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God saw what the people in Nineveh did. He saw that...”",
+        "correctAnswer": "Nineveh",
         "reference": "Jonah 3:10",
-        "explanation": "Jonah 3:10 records: 'God saw what the people in Nineveh did. He saw that they stopped doing evil things. He had said that he would punish them for their sins. But now he decided that he would not destroy them.'."
+        "explanation": "Jonah 3:10 places this event in/at Nineveh."
       }
     ],
     "4": [
       {
         "id": "jon-4-q1",
         "questionNumber": 1,
-        "question": "According to Jonah 4:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Jonah Chapter 4?",
         "options": [
-          "It records: “Jonah was not happy when God decided not to destroy Nineveh. He b...”",
-          "It begins with a prayer of thanksgiving for deliverance in Jonah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jonah is angry when God forgives Nineveh's people",
+          "Mordecai refuses to give honour to Haman",
+          "Isaiah's vision and message",
+          "Land for Caleb"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Jonah was not happy when God decided not to destroy Nineveh. He b...”",
-        "reference": "Jonah 4:1",
-        "explanation": "The chapter begins directly with the statement: 'Jonah was not happy when God decided not to destroy Nineveh. He became very angry.'."
+        "correctAnswer": "Jonah is angry when God forgives Nineveh's people",
+        "reference": "Jonah 4:1–11",
+        "explanation": "Jonah Chapter 4 centers on jonah is angry when God forgives Nineveh's people."
       },
       {
         "id": "jon-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Jonah 4:2?",
+        "question": "During \"Jonah is angry when God forgives Nineveh's people\" (Jonah 4:2), what takes place?",
         "options": [
-          "“Jonah went out of Nineveh. He built a little...”",
-          "“He prayed to the Lord. He said, ‘Lord, this is what...”",
-          "“But God said to Jonah, ‘You are not right...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But now she has become a slave",
+          "Why do you say nothing?",
+          "So I decided to run away to Tarshish, so that you could not be kind to the people of Nineveh",
+          "The sailors were very frightened"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“He prayed to the Lord. He said, ‘Lord, this is what...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "So I decided to run away to Tarshish, so that you could not be kind to the people of Nineveh",
         "reference": "Jonah 4:2",
-        "explanation": "Jonah 4:2 records: 'He prayed to the Lord. He said, ‘Lord, this is what I thought would happen when I was still at home. So I decided to run away to Tarshish, so that you could not be kind to the people of Nineveh. I know that you are a God who is very kind. I know that you forgive people. You do not become angry quickly. You always show your faithful love for people. Even when you have said that you will punish people, you decide that you will not do it.'."
+        "explanation": "Jonah 4:2 notes: so I decided to run away to Tarshish, so that you could not be kind to the people of Nineveh."
       },
       {
         "id": "jon-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Jonah 4:3?",
+        "question": "In Jonah 4:5, who went out of Nineveh?",
         "options": [
-          "“The Lord God made a little plant grow there....”",
-          "“But the Lord said to Jonah, ‘You are upset...”",
-          "“Lord, please kill me now! I would rather die than continue...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Boaz",
+          "Samson",
+          "Jonah",
+          "Joseph"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Lord, please kill me now! I would rather die than continue...”",
-        "reference": "Jonah 4:3",
-        "explanation": "Jonah 4:3 records: 'Lord, please kill me now! I would rather die than continue to live.’'."
+        "correctAnswer": "Jonah",
+        "reference": "Jonah 4:5",
+        "explanation": "Jonah 4:5 records that Jonah went out of Nineveh."
       },
       {
         "id": "jon-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Jonah 4:4?",
+        "question": "In Jonah 4:6, who was very happy about the plant?",
         "options": [
-          "“But at dawn the next day, God sent a...”",
-          "“Jonah was not happy when God decided not to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord replied to Jonah, ‘You are not right to be...”"
+          "Saul",
+          "Caleb",
+          "Jonah",
+          "Boaz"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord replied to Jonah, ‘You are not right to be...”",
-        "reference": "Jonah 4:4",
-        "explanation": "Jonah 4:4 records: 'The Lord replied to Jonah, ‘You are not right to be so angry.’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Jonah",
+        "reference": "Jonah 4:6",
+        "explanation": "Jonah 4:6 records that Jonah was very happy about the plant."
       },
       {
         "id": "jon-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Jonah 4:5?",
+        "question": "In Jonah 4:11, more than 120, how many people live in it?",
         "options": [
-          "“Jonah went out of Nineveh. He built a little hut on...”",
-          "“When the sun rose, God caused a hot wind...”",
-          "“Jonah was not happy when God decided not to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Jonah went out of Nineveh. He built a little hut on...”",
-        "reference": "Jonah 4:5",
-        "explanation": "Jonah 4:5 records: 'Jonah went out of Nineveh. He built a little hut on the east side of the city. He sat in the shade of the hut. He waited to see what would happen to the city.'."
-      },
-      {
-        "id": "jon-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Jonah 4:6?",
-        "options": [
-          "“But God said to Jonah, ‘You are not right...”",
-          "“The Lord God made a little plant grow there. He caused...”",
-          "“He prayed to the Lord. He said, ‘Lord, this...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord God made a little plant grow there. He caused...”",
-        "reference": "Jonah 4:6",
-        "explanation": "Jonah 4:6 records: 'The Lord God made a little plant grow there. He caused it to grow up over Jonah's head. It gave him shade from the hot sun. This comforted Jonah in his trouble. Jonah was very happy about the plant.'."
-      },
-      {
-        "id": "jon-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Jonah 4:7?",
-        "options": [
-          "“But the Lord said to Jonah, ‘You are upset...”",
-          "“Lord, please kill me now! I would rather die...”",
-          "“But at dawn the next day, God sent a worm to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "30 people",
+          "3 people",
+          "000 people",
+          "20 people"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“But at dawn the next day, God sent a worm to...”",
-        "reference": "Jonah 4:7",
-        "explanation": "Jonah 4:7 records: 'But at dawn the next day, God sent a worm to attack the plant. So then the plant died.'."
-      },
-      {
-        "id": "jon-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Jonah 4:8?",
-        "options": [
-          "“Jonah was not happy when God decided not to...”",
-          "“The Lord replied to Jonah, ‘You are not right...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“When the sun rose, God caused a hot wind to blow...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“When the sun rose, God caused a hot wind to blow...”",
-        "reference": "Jonah 4:8",
-        "explanation": "Jonah 4:8 records: 'When the sun rose, God caused a hot wind to blow from the east. The hot sun shone on Jonah's head so that he became very weak. He wanted to die. He said, ‘I would rather die than continue to live.’'."
-      },
-      {
-        "id": "jon-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Jonah 4:9?",
-        "options": [
-          "“But God said to Jonah, ‘You are not right to be...”",
-          "“Jonah was not happy when God decided not to...”",
-          "“Jonah went out of Nineveh. He built a little...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But God said to Jonah, ‘You are not right to be...”",
-        "reference": "Jonah 4:9",
-        "explanation": "Jonah 4:9 records: 'But God said to Jonah, ‘You are not right to be so angry about the plant.’ Jonah said, ‘I am right to be angry! I am so angry that I want to die.’'."
-      },
-      {
-        "id": "jon-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Jonah 4:10?",
-        "options": [
-          "“He prayed to the Lord. He said, ‘Lord, this...”",
-          "“But the Lord said to Jonah, ‘You are upset about what...”",
-          "“The Lord God made a little plant grow there....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But the Lord said to Jonah, ‘You are upset about what...”",
-        "reference": "Jonah 4:10",
-        "explanation": "Jonah 4:10 records: 'But the Lord said to Jonah, ‘You are upset about what happened to this little plant. But you did not plant it. You did not help it to grow. It grew up quickly during one night and then it died the next night. You are sorry about such a little thing!'."
+        "correctAnswer": "000 people",
+        "reference": "Jonah 4:11",
+        "explanation": "Jonah 4:11 notes 000 people in this passage."
       }
     ]
   }

@@ -1,2133 +1,1086 @@
 {
+  "book": "Zechariah",
   "bookId": "ZEC",
-  "bookName": "Zechariah",
+  "totalChapters": 14,
+  "totalQuestions": 70,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "zec-1-q1",
         "questionNumber": 1,
-        "question": "According to Zechariah 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Zechariah Chapter 1 begin?",
         "options": [
-          "It records: “The Lord gave his message to the prophet Zechariah in the second ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zechariah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God makes a covenant with Abram",
+          "Zechariah tells the people to turn back to God",
+          "Great trouble will soon come to God's people",
+          "Solomon asks God to give him wisdom"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The Lord gave his message to the prophet Zechariah in the second ...”",
-        "reference": "Zechariah 1:1",
-        "explanation": "The chapter begins directly with the statement: 'The Lord gave his message to the prophet Zechariah in the second year that Darius ruled Persia as king. It happened in the eighth month of that year. Zechariah was the son of Berekiah and the grandson of Iddo.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Zechariah tells the people to turn back to God",
+        "reference": "Zechariah 1:1–6",
+        "explanation": "Zechariah Chapter 1 opens with \"Zechariah tells the people to turn back to God\"."
       },
       {
         "id": "zec-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zechariah 1:2?",
+        "question": "During \"Zechariah tells the people to turn back to God\" (Zechariah 1:3), what takes place?",
         "options": [
-          "“Your ancestors have been dead for a long time....”",
-          "“This was the Lord's message: I, the Lord, was very angry...”",
-          "“I asked the angel who was talking with me,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So you must say to the people, That is the message from the Lord Almighty",
+          "The king and his officers liked this idea",
+          "I asked them for news about Jerusalem",
+          "Together they will be like brave soldiers who stamp on their enemies in the mud of the streets"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“This was the Lord's message: I, the Lord, was very angry...”",
-        "reference": "Zechariah 1:2",
-        "explanation": "Zechariah 1:2 records: 'This was the Lord's message: I, the Lord, was very angry with your ancestors.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "So you must say to the people, That is the message from the Lord Almighty",
+        "reference": "Zechariah 1:3",
+        "explanation": "Zechariah 1:3 notes: so you must say to the people, That is the message from the Lord Almighty."
       },
       {
         "id": "zec-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zechariah 1:4?",
+        "question": "During \"Zechariah tells the people to turn back to God\" (Zechariah 1:5), what takes place?",
         "options": [
-          "“On the 24th day of Shebat, the 11th month...”",
-          "“The men on the other horses agreed with the...”",
-          "“He says, “Do not be like your ancestors. Many years ago...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lord first spoke to him when Amon's son Josiah had been king of Judah for 13 years",
+          "Those prophets also are no longer alive",
+          "David also took the men who had been with him",
+          "Hanani, my brother, and some other men arrived from Judah"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“He says, “Do not be like your ancestors. Many years ago...”",
-        "reference": "Zechariah 1:4",
-        "explanation": "Zechariah 1:4 records: 'He says, “Do not be like your ancestors. Many years ago the prophets told them, ‘Stop doing those evil and wicked things.’ But they refused to obey me.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Those prophets also are no longer alive",
+        "reference": "Zechariah 1:5",
+        "explanation": "Zechariah 1:5 notes: those prophets also are no longer alive."
       },
       {
         "id": "zec-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zechariah 1:6?",
+        "question": "In Zechariah Chapter 1, what happens right after \"Zechariah tells the people to turn back to God\"?",
         "options": [
-          "“I asked the angel who was talking with me,...”",
-          "“The Lord answered the angel who was speaking to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But my commands and my laws which the prophets spoke to...”"
+          "God promises to send his Spirit on all people",
+          "God will punish Jerusalem's people as they deserve",
+          "King Solomon speaks to the Israelite people",
+          "Zechariah's vision of a man on a horse"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“But my commands and my laws which the prophets spoke to...”",
-        "reference": "Zechariah 1:6",
-        "explanation": "Zechariah 1:6 records: 'But my commands and my laws which the prophets spoke to the people are still true. I punished your ancestors, as I had warned them. Then they turned back to me. They said, ‘The Lord Almighty has punished us as we deserved for our sins. He has done as he said he would do.’ ” That is what the Lord says.’'."
+        "correctAnswer": "Zechariah's vision of a man on a horse",
+        "reference": "Zechariah 1:7–17",
+        "explanation": "After zechariah tells the people to turn back to God, the narrative moves to zechariah's vision of a man on a horse."
       },
       {
         "id": "zec-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zechariah 1:8?",
+        "question": "Which event brings Zechariah Chapter 1 to a close?",
         "options": [
-          "“During the night I had a vision. I saw a man...”",
-          "“The men on the other horses agreed with the...”",
-          "“I am very angry with the nations which think...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“During the night I had a vision. I saw a man...”",
-        "reference": "Zechariah 1:8",
-        "explanation": "Zechariah 1:8 records: 'During the night I had a vision. I saw a man who was sitting on a red horse. The horse was standing among some myrtle trees in a valley. Behind him there were red, brown and white horses.'."
-      },
-      {
-        "id": "zec-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zechariah 1:10?",
-        "options": [
-          "“The Lord answered the angel who was speaking to...”",
-          "“Then the man who was standing among the myrtle trees said,...”",
-          "“Tell the people clearly that the Lord Almighty says,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Eli's sons do wicked things",
+          "Zechariah's vision of four horns",
+          "Pharaoh refuses to obey God's message to him",
+          "Mordecai saves King Xerxes from death"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Then the man who was standing among the myrtle trees said,...”",
-        "reference": "Zechariah 1:10",
-        "explanation": "Zechariah 1:10 records: 'Then the man who was standing among the myrtle trees said, ‘The Lord has sent these horses to go and look in all the places on the earth.’'."
-      },
-      {
-        "id": "zec-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zechariah 1:12?",
-        "options": [
-          "“I am very angry with the nations which think...”",
-          "“I asked the angel who was speaking with me,...”",
-          "“Then the angel of the Lord said, ‘Lord Almighty, how long...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Then the angel of the Lord said, ‘Lord Almighty, how long...”",
-        "reference": "Zechariah 1:12",
-        "explanation": "Zechariah 1:12 records: 'Then the angel of the Lord said, ‘Lord Almighty, how long will you be angry with Jerusalem before you are kind to them? How long will you be angry with the cities of Judah? You have already been angry with them for 70 years.’'."
-      },
-      {
-        "id": "zec-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zechariah 1:14?",
-        "options": [
-          "“Tell the people clearly that the Lord Almighty says,...”",
-          "“The Lord gave his message to the prophet Zechariah...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The angel then spoke to me again. He said, ‘Give this...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The angel then spoke to me again. He said, ‘Give this...”",
-        "reference": "Zechariah 1:14",
-        "explanation": "Zechariah 1:14 records: 'The angel then spoke to me again. He said, ‘Give this message to the people. Tell them clearly that the Lord Almighty says, “I love Jerusalem and Mount Zion very much. It is my special place.'."
-      },
-      {
-        "id": "zec-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zechariah 1:16?",
-        "options": [
-          "“So this is what the Lord says: “Now I will return...”",
-          "“I asked the angel who was speaking with me,...”",
-          "“This was the Lord's message: I, the Lord, was...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So this is what the Lord says: “Now I will return...”",
-        "reference": "Zechariah 1:16",
-        "explanation": "Zechariah 1:16 records: 'So this is what the Lord says: “Now I will return to Jerusalem and I will be kind to the people there. I will build my house there again.” That is what the Lord Almighty says. “Builders will measure the land in the city and they will build houses there again.”'."
-      },
-      {
-        "id": "zec-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zechariah 1:18?",
-        "options": [
-          "“The Lord gave his message to the prophet Zechariah...”",
-          "“Then I looked up and I saw four horns.”",
-          "“He says, “Do not be like your ancestors. Many...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then I looked up and I saw four horns.”",
-        "reference": "Zechariah 1:18",
-        "explanation": "Zechariah 1:18 records: 'Then I looked up and I saw four horns.'."
+        "correctAnswer": "Zechariah's vision of four horns",
+        "reference": "Zechariah 1:18–21",
+        "explanation": "The final section of Zechariah Chapter 1 covers zechariah's vision of four horns."
       }
     ],
     "2": [
       {
         "id": "zec-2-q1",
         "questionNumber": 1,
-        "question": "According to Zechariah 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Zechariah Chapter 2 begin?",
         "options": [
-          "It records: “Then I looked up and I saw a young man in front of me. He had a s...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zechariah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Job's friend Bildad gives him advice",
+          "God gives Ahaz a sign about Immanuel",
+          "Zechariah's vision of a man who wants to measure Jerusalem",
+          "David chooses his son Solomon to be king"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Then I looked up and I saw a young man in front of me. He had a s...”",
-        "reference": "Zechariah 2:1",
-        "explanation": "The chapter begins directly with the statement: 'Then I looked up and I saw a young man in front of me. He had a string in his hand that he could use to measure things.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Zechariah's vision of a man who wants to measure Jerusalem",
+        "reference": "Zechariah 2:1–5",
+        "explanation": "Zechariah Chapter 2 opens with \"Zechariah's vision of a man who wants to measure Jerusalem\"."
       },
       {
         "id": "zec-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zechariah 2:2?",
+        "question": "During \"Zechariah's vision of a man who wants to measure Jerusalem\" (Zechariah 2:1), what takes place?",
         "options": [
-          "“The Lord himself promises that he will protect Jerusalem....”",
-          "“I asked the man, ‘Where are you going?’ He replied, ‘I...”",
-          "“The Lord says, ‘I will use my power to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Escape from the country in the north where you have been prisoners",
+          "Then I looked up and I saw a young man in front of me",
+          "The horses that pulled it were also burning with fire",
+          "Deep water covered the earth and everywhere was dark"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“I asked the man, ‘Where are you going?’ He replied, ‘I...”",
-        "reference": "Zechariah 2:2",
-        "explanation": "Zechariah 2:2 records: 'I asked the man, ‘Where are you going?’ He replied, ‘I am going to measure Jerusalem. I want to see how wide it is and how long it is.’'."
+        "correctAnswer": "Then I looked up and I saw a young man in front of me",
+        "reference": "Zechariah 2:1",
+        "explanation": "Zechariah 2:1 notes: then I looked up and I saw a young man in front of me."
       },
       {
         "id": "zec-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zechariah 2:3?",
+        "question": "During \"Zechariah's vision of a man who wants to measure Jerusalem\" (Zechariah 2:3), what takes place?",
         "options": [
-          "“This is the Lord's message: ‘Run away! Escape from...”",
-          "“The Lord says, ‘Sing and be happy, you people...”",
-          "“The angel who had been speaking with me now went away...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Issachar, Zebulun and Benjamin",
+          "God called the dry ground",
+          "I asked them for news about Jerusalem",
+          "The angel who had been speaking with me now went away from me"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The angel who had been speaking with me now went away...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The angel who had been speaking with me now went away from me",
         "reference": "Zechariah 2:3",
-        "explanation": "Zechariah 2:3 records: 'The angel who had been speaking with me now went away from me. Another angel came to meet him.'."
+        "explanation": "Zechariah 2:3 notes: the angel who had been speaking with me now went away from me."
       },
       {
         "id": "zec-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zechariah 2:4?",
+        "question": "During \"Zechariah's vision of a man who wants to measure Jerusalem\" (Zechariah 2:5), what takes place?",
         "options": [
-          "“Now escape, you people of Zion! Return home from...”",
-          "“At that time, people will come from many nations...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The second angel said to the first angel, ‘Run to that...”"
+          "Each man took his family",
+          "All the women will say",
+          "Lord, you have always been God, since the beginning",
+          "The Lord himself promises that he will protect Jerusalem"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“The second angel said to the first angel, ‘Run to that...”",
-        "reference": "Zechariah 2:4",
-        "explanation": "Zechariah 2:4 records: 'The second angel said to the first angel, ‘Run to that young man. Tell him, “Jerusalem will no longer be a city that has walls around it. This is because there will be many people and many animals that live in it.'."
+        "correctAnswer": "The Lord himself promises that he will protect Jerusalem",
+        "reference": "Zechariah 2:5",
+        "explanation": "Zechariah 2:5 notes: the Lord himself promises that he will protect Jerusalem."
       },
       {
         "id": "zec-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zechariah 2:5?",
+        "question": "In Zechariah Chapter 2, what happens after \"Zechariah's vision of a man who wants to measure Jerusalem\"?",
         "options": [
-          "“The Lord himself promises that he will protect Jerusalem. He will...”",
-          "“Return home, because the Lord Almighty has sent me,...”",
-          "“Judah will again belong to the Lord as his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "A message to tell God's people to return",
+          "The work of Gershon's clan",
+          "God always punishes his enemies",
+          "The Jews finish the temple"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord himself promises that he will protect Jerusalem. He will...”",
-        "reference": "Zechariah 2:5",
-        "explanation": "Zechariah 2:5 records: 'The Lord himself promises that he will protect Jerusalem. He will be like a wall of fire around the city. His own glory will shine inside the city.” ’'."
-      },
-      {
-        "id": "zec-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zechariah 2:6?",
-        "options": [
-          "“The Lord says, ‘I will use my power to...”",
-          "“This is the Lord's message: ‘Run away! Escape from the country...”",
-          "“Then I looked up and I saw a young...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“This is the Lord's message: ‘Run away! Escape from the country...”",
-        "reference": "Zechariah 2:6",
-        "explanation": "Zechariah 2:6 records: 'This is the Lord's message: ‘Run away! Escape from the country in the north where you have been prisoners. I sent you away in every direction, north, south, east and west.'."
-      },
-      {
-        "id": "zec-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zechariah 2:7?",
-        "options": [
-          "“The Lord says, ‘Sing and be happy, you people...”",
-          "“Then I looked up and I saw a young...”",
-          "“Now escape, you people of Zion! Return home from Babylon where...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Now escape, you people of Zion! Return home from Babylon where...”",
-        "reference": "Zechariah 2:7",
-        "explanation": "Zechariah 2:7 records: 'Now escape, you people of Zion! Return home from Babylon where you have been living.’'."
-      },
-      {
-        "id": "zec-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zechariah 2:8?",
-        "options": [
-          "“At that time, people will come from many nations...”",
-          "“I asked the man, ‘Where are you going?’ He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Return home, because the Lord Almighty has sent me, Zechariah, with...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Return home, because the Lord Almighty has sent me, Zechariah, with...”",
-        "reference": "Zechariah 2:8",
-        "explanation": "Zechariah 2:8 records: 'Return home, because the Lord Almighty has sent me, Zechariah, with a message. He has sent me to warn the nations who have robbed you. He will use me to bring glory to himself. You are his special people. If anyone hurts you, it is the same as if they hurt God's own eye.'."
-      },
-      {
-        "id": "zec-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zechariah 2:9?",
-        "options": [
-          "“The Lord says, ‘I will use my power to punish your...”",
-          "“Judah will again belong to the Lord as his...”",
-          "“The angel who had been speaking with me now...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord says, ‘I will use my power to punish your...”",
-        "reference": "Zechariah 2:9",
-        "explanation": "Zechariah 2:9 records: 'The Lord says, ‘I will use my power to punish your enemies. Even their own slaves will rob them.’ When that happens, you will know that the Lord Almighty has sent me to you.'."
-      },
-      {
-        "id": "zec-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zechariah 2:10?",
-        "options": [
-          "“Then I looked up and I saw a young...”",
-          "“The Lord says, ‘Sing and be happy, you people of Zion....”",
-          "“The second angel said to the first angel, ‘Run...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord says, ‘Sing and be happy, you people of Zion....”",
-        "reference": "Zechariah 2:10",
-        "explanation": "Zechariah 2:10 records: 'The Lord says, ‘Sing and be happy, you people of Zion. Yes, I am coming to you! I will live among you.'."
+        "correctAnswer": "A message to tell God's people to return",
+        "reference": "Zechariah 2:6–13",
+        "explanation": "Following zechariah's vision of a man who wants to measure Jerusalem, the chapter moves to a message to tell God's people to return."
       }
     ],
     "3": [
       {
         "id": "zec-3-q1",
         "questionNumber": 1,
-        "question": "According to Zechariah 3:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Zechariah Chapter 3?",
         "options": [
-          "It records: “In another vision I saw Joshua, the leader of the priests. He was...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zechariah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God will destroy Babylon",
+          "The Most Holy Place inside the temple",
+          "Zechariah's vision of the leader of the priests",
+          "The Israelites make an agreement to obey God"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “In another vision I saw Joshua, the leader of the priests. He was...”",
-        "reference": "Zechariah 3:1",
-        "explanation": "The chapter begins directly with the statement: 'In another vision I saw Joshua, the leader of the priests. He was standing in front of the angel of the Lord. Satan stood at the right side of Joshua. He was ready to say that Joshua had done bad things.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Zechariah's vision of the leader of the priests",
+        "reference": "Zechariah 3:1–10",
+        "explanation": "Zechariah Chapter 3 centers on zechariah's vision of the leader of the priests."
       },
       {
         "id": "zec-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zechariah 3:2?",
+        "question": "During \"Zechariah's vision of the leader of the priests\" (Zechariah 3:1), what takes place?",
         "options": [
-          "“Then I said, ‘Put a clean hat on his...”",
-          "“The Lord said to Satan, ‘The Lord says that you are...”",
-          "“Look! I have put a big stone in front...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "In another vision I saw Joshua, the leader of the priests",
+          "There, Zadok the priest and Nathan the prophet can anoint him to be king over Israel",
+          "The people suffer as slaves of cruel enemies",
+          "I will destroy those people who have turned away from me, the Lord"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord said to Satan, ‘The Lord says that you are...”",
-        "reference": "Zechariah 3:2",
-        "explanation": "Zechariah 3:2 records: 'The Lord said to Satan, ‘The Lord says that you are wrong, Satan. The Lord has chosen Jerusalem for himself. He says that you are wrong! Joshua is like a stick that someone pulls quickly out of the fire to keep it safe.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "In another vision I saw Joshua, the leader of the priests",
+        "reference": "Zechariah 3:1",
+        "explanation": "Zechariah 3:1 notes: in another vision I saw Joshua, the leader of the priests."
       },
       {
         "id": "zec-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zechariah 3:3?",
+        "question": "During \"Zechariah's vision of the leader of the priests\" (Zechariah 3:2), what takes place?",
         "options": [
-          "“Then the angel of the Lord spoke seriously to...”",
-          "“In another vision I saw Joshua, the leader of...”",
-          "“Joshua was wearing very dirty clothes when he stood there, in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "People who explain the meaning of dreams tell lies",
+          "The Lord said to Satan",
+          "I have caused you, my people, to suffer, but I will not punish you any more",
+          "But I will make her gardens become like a forest"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Joshua was wearing very dirty clothes when he stood there, in...”",
-        "reference": "Zechariah 3:3",
-        "explanation": "Zechariah 3:3 records: 'Joshua was wearing very dirty clothes when he stood there, in front of the angel.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The Lord said to Satan",
+        "reference": "Zechariah 3:2",
+        "explanation": "Zechariah 3:2 notes: the Lord said to Satan."
       },
       {
         "id": "zec-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zechariah 3:4?",
+        "question": "In Zechariah 3:3, who was wearing very dirty clothes when he stood there, in front of the angel?",
         "options": [
-          "“He said, ‘The Lord Almighty says to you, “You...”",
-          "“In another vision I saw Joshua, the leader of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The angel said to the people who stood around him, ‘Remove...”"
+          "Samson",
+          "Jonathan",
+          "Nebuchadnezzar",
+          "Joshua"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“The angel said to the people who stood around him, ‘Remove...”",
-        "reference": "Zechariah 3:4",
-        "explanation": "Zechariah 3:4 records: 'The angel said to the people who stood around him, ‘Remove his dirty clothes.’ Then he said to Joshua, ‘See what I have done. I have taken away your sin. Now I will give you new clothes to wear.’'."
+        "correctAnswer": "Joshua",
+        "reference": "Zechariah 3:3",
+        "explanation": "Zechariah 3:3 records that Joshua was wearing very dirty clothes when he stood there, in front of the angel."
       },
       {
         "id": "zec-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zechariah 3:5?",
+        "question": "During \"Zechariah's vision of the leader of the priests\" (Zechariah 3:4), what takes place?",
         "options": [
-          "“Then I said, ‘Put a clean hat on his head.’ So...”",
-          "“Joshua, leader of the priests, you and all the...”",
-          "“The Lord said to Satan, ‘The Lord says that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The angel said to the people who stood around him, Then he said to Joshua",
+          "Mizraim was the ancestor of the Ludites, Anamites, Lehabites, Naphtuhites",
+          "But I will continue to love the people of Judah",
+          "I will remove all the wicked people who cause trouble"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Then I said, ‘Put a clean hat on his head.’ So...”",
-        "reference": "Zechariah 3:5",
-        "explanation": "Zechariah 3:5 records: 'Then I said, ‘Put a clean hat on his head.’ So they put a clean hat on his head and they dressed him in new clothes. The angel of the Lord stood near to them while they did this.'."
-      },
-      {
-        "id": "zec-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zechariah 3:6?",
-        "options": [
-          "“Look! I have put a big stone in front...”",
-          "“Then the angel of the Lord spoke seriously to Joshua.”",
-          "“Joshua was wearing very dirty clothes when he stood...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then the angel of the Lord spoke seriously to Joshua.”",
-        "reference": "Zechariah 3:6",
-        "explanation": "Zechariah 3:6 records: 'Then the angel of the Lord spoke seriously to Joshua.'."
-      },
-      {
-        "id": "zec-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zechariah 3:7?",
-        "options": [
-          "“In another vision I saw Joshua, the leader of...”",
-          "“The angel said to the people who stood around...”",
-          "“He said, ‘The Lord Almighty says to you, “You must live...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“He said, ‘The Lord Almighty says to you, “You must live...”",
-        "reference": "Zechariah 3:7",
-        "explanation": "Zechariah 3:7 records: 'He said, ‘The Lord Almighty says to you, “You must live in ways that please me. You must do the things that I tell you to do. If you do that, you will rule over my temple and all its yards. I will allow you to come with the angels who are standing around you.'."
-      },
-      {
-        "id": "zec-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zechariah 3:8?",
-        "options": [
-          "“In another vision I saw Joshua, the leader of...”",
-          "“Then I said, ‘Put a clean hat on his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Joshua, leader of the priests, you and all the other priests...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Joshua, leader of the priests, you and all the other priests...”",
-        "reference": "Zechariah 3:8",
-        "explanation": "Zechariah 3:8 records: 'Joshua, leader of the priests, you and all the other priests who are sitting with you must listen carefully. You are all like a sign of what will happen in the future. Yes, I will bring my servant, who is called the Branch.'."
-      },
-      {
-        "id": "zec-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zechariah 3:9?",
-        "options": [
-          "“Look! I have put a big stone in front of Joshua!...”",
-          "“The Lord said to Satan, ‘The Lord says that...”",
-          "“Then the angel of the Lord spoke seriously to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Look! I have put a big stone in front of Joshua!...”",
-        "reference": "Zechariah 3:9",
-        "explanation": "Zechariah 3:9 records: 'Look! I have put a big stone in front of Joshua! It has seven sides. I will cut the words of a message in the stone. The message is that I will remove the sin of this guilty land in one day.” That is what the Lord Almighty says.'."
-      },
-      {
-        "id": "zec-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zechariah 3:10?",
-        "options": [
-          "“Joshua was wearing very dirty clothes when he stood...”",
-          "“He says, “On that day, you will all ask your friends...”",
-          "“He said, ‘The Lord Almighty says to you, “You...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“He says, “On that day, you will all ask your friends...”",
-        "reference": "Zechariah 3:10",
-        "explanation": "Zechariah 3:10 records: 'He says, “On that day, you will all ask your friends to come and sit with you. They will sit safely with you under your own vines and fig trees.” ’'."
+        "correctAnswer": "The angel said to the people who stood around him, Then he said to Joshua",
+        "reference": "Zechariah 3:4",
+        "explanation": "Zechariah 3:4 notes: the angel said to the people who stood around him, Then he said to Joshua."
       }
     ],
     "4": [
       {
         "id": "zec-4-q1",
         "questionNumber": 1,
-        "question": "According to Zechariah 4:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Zechariah Chapter 4?",
         "options": [
-          "It records: “Then the angel who had been speaking with me returned. He woke me...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zechariah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God will rule the whole earth",
+          "Zechariah's vision of a lampstand",
+          "Solomon prepares to build God's temple",
+          "Nineveh's people will not save themselves"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Then the angel who had been speaking with me returned. He woke me...”",
-        "reference": "Zechariah 4:1",
-        "explanation": "The chapter begins directly with the statement: 'Then the angel who had been speaking with me returned. He woke me up, like someone who had been asleep.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Zechariah's vision of a lampstand",
+        "reference": "Zechariah 4:1–14",
+        "explanation": "Zechariah Chapter 4 centers on zechariah's vision of a lampstand."
       },
       {
         "id": "zec-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zechariah 4:2?",
+        "question": "During \"Zechariah's vision of a lampstand\" (Zechariah 4:1), what takes place?",
         "options": [
-          "“He said, ‘Do you not know what these lamps...”",
-          "“He asked me, ‘What do you see?’ I answered, ‘I see...”",
-          "“‘Zerubbabel has built the foundation of the temple. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I will protect it like a guard",
+          "Raamah's sons were: Sheba and Dedan",
+          "Then the angel who had been speaking with me returned",
+          "Shem's sons were: Elam, Asshur, Arphaxad, Lud and Aram"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“He asked me, ‘What do you see?’ I answered, ‘I see...”",
-        "reference": "Zechariah 4:2",
-        "explanation": "Zechariah 4:2 records: 'He asked me, ‘What do you see?’ I answered, ‘I see a lampstand that is made of gold. It has a bowl on top and there are seven lamps. There are seven pipes that take oil from the bowl to each lamp.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Then the angel who had been speaking with me returned",
+        "reference": "Zechariah 4:1",
+        "explanation": "Zechariah 4:1 notes: then the angel who had been speaking with me returned."
       },
       {
         "id": "zec-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zechariah 4:3?",
+        "question": "During \"Zechariah's vision of a lampstand\" (Zechariah 4:2), what takes place?",
         "options": [
-          "“Then the angel said to me, ‘These lamps are...”",
-          "“It may seem that only a little work has...”",
-          "“I also see two olive trees that are standing beside the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Listen to him, you people on the earth!",
+          "The men of Zebulun's tribe could not chase away the people who lived in Kitron and Nahalol",
+          "There are seven pipes that take oil from the bowl to each lamp",
+          "Saul's sword also cut down his enemies"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“I also see two olive trees that are standing beside the...”",
-        "reference": "Zechariah 4:3",
-        "explanation": "Zechariah 4:3 records: 'I also see two olive trees that are standing beside the lampstand. One tree is on the right side of the bowl and one tree is on the left side.’'."
+        "correctAnswer": "There are seven pipes that take oil from the bowl to each lamp",
+        "reference": "Zechariah 4:2",
+        "explanation": "Zechariah 4:2 notes: there are seven pipes that take oil from the bowl to each lamp."
       },
       {
         "id": "zec-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zechariah 4:4?",
+        "question": "During \"Zechariah's vision of a lampstand\" (Zechariah 4:3), what takes place?",
         "options": [
-          "“It may seem that a great mountain stands in...”",
-          "“Then I asked the angel, ‘What are these two...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I asked the angel who was speaking with me, ‘What do...”"
+          "I also see two olive trees that are standing beside the lampstand",
+          "I was very sad for many days",
+          "The second chariot had black horses",
+          "If you want to know how to live in a good way"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I asked the angel who was speaking with me, ‘What do...”",
-        "reference": "Zechariah 4:4",
-        "explanation": "Zechariah 4:4 records: 'I asked the angel who was speaking with me, ‘What do these lamps mean, sir?’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "I also see two olive trees that are standing beside the lampstand",
+        "reference": "Zechariah 4:3",
+        "explanation": "Zechariah 4:3 notes: I also see two olive trees that are standing beside the lampstand."
       },
       {
         "id": "zec-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zechariah 4:5?",
+        "question": "During \"Zechariah's vision of a lampstand\" (Zechariah 4:4), what takes place?",
         "options": [
-          "“He said, ‘Do you not know what these lamps are?’ I...”",
-          "“Then the Lord's message came to me again. He...”",
-          "“I also asked him, ‘I see two branches of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“He said, ‘Do you not know what these lamps are?’ I...”",
-        "reference": "Zechariah 4:5",
-        "explanation": "Zechariah 4:5 records: 'He said, ‘Do you not know what these lamps are?’ I said, ‘No, sir, I do not know.’'."
-      },
-      {
-        "id": "zec-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zechariah 4:6?",
-        "options": [
-          "“‘Zerubbabel has built the foundation of the temple. He...”",
-          "“Then the angel said to me, ‘These lamps are a picture...”",
-          "“The angel replied, ‘Do you not know what they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then the angel said to me, ‘These lamps are a picture...”",
-        "reference": "Zechariah 4:6",
-        "explanation": "Zechariah 4:6 records: 'Then the angel said to me, ‘These lamps are a picture of the message that the Lord says to Zerubbabel: “Your own strength and your own power will not give you success. It is my Spirit that will give you success.” That is what the Lord Almighty says.'."
-      },
-      {
-        "id": "zec-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zechariah 4:7?",
-        "options": [
-          "“It may seem that only a little work has...”",
-          "“Then the angel who had been speaking with me...”",
-          "“It may seem that a great mountain stands in front of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Israelites became very upset because of all the hard work",
+          "And anything that the second army left, the next army has eaten",
+          "I asked the angel who was speaking with me",
+          "Hophni and Phinehas served the Lord at Shiloh as his priests"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“It may seem that a great mountain stands in front of...”",
-        "reference": "Zechariah 4:7",
-        "explanation": "Zechariah 4:7 records: 'It may seem that a great mountain stands in front of Zerubbabel. But it will become flat ground! One day, Zerubbabel will bring the last stone to finish the temple building. Then the people will shout, “God is kind! He will bless it!” ’'."
-      },
-      {
-        "id": "zec-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zechariah 4:8?",
-        "options": [
-          "“Then I asked the angel, ‘What are these two...”",
-          "“Then the angel who had been speaking with me...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Then the Lord's message came to me again. He said,”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Then the Lord's message came to me again. He said,”",
-        "reference": "Zechariah 4:8",
-        "explanation": "Zechariah 4:8 records: 'Then the Lord's message came to me again. He said,'."
-      },
-      {
-        "id": "zec-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zechariah 4:9?",
-        "options": [
-          "“‘Zerubbabel has built the foundation of the temple. He will also...”",
-          "“I also asked him, ‘I see two branches of...”",
-          "“He asked me, ‘What do you see?’ I answered,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“‘Zerubbabel has built the foundation of the temple. He will also...”",
-        "reference": "Zechariah 4:9",
-        "explanation": "Zechariah 4:9 records: '‘Zerubbabel has built the foundation of the temple. He will also finish the building.’ When that happens, you will know that the Lord Almighty has sent me to you.'."
-      },
-      {
-        "id": "zec-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zechariah 4:10?",
-        "options": [
-          "“The angel replied, ‘Do you not know what they...”",
-          "“It may seem that only a little work has begun. But...”",
-          "“I also see two olive trees that are standing...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“It may seem that only a little work has begun. But...”",
-        "reference": "Zechariah 4:10",
-        "explanation": "Zechariah 4:10 records: 'It may seem that only a little work has begun. But do not think that it is useless. The seven eyes of the Lord see everything that happens in the world. They will see Zerubbabel as he continues the work on the temple building. That will cause everyone to be happy.'."
+        "correctAnswer": "I asked the angel who was speaking with me",
+        "reference": "Zechariah 4:4",
+        "explanation": "Zechariah 4:4 notes: I asked the angel who was speaking with me."
       }
     ],
     "5": [
       {
         "id": "zec-5-q1",
         "questionNumber": 1,
-        "question": "According to Zechariah 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Zechariah Chapter 5 begin?",
         "options": [
-          "It records: “I looked up again. I saw a scroll that was flying in the air.”",
-          "It begins with a prayer of thanksgiving for deliverance in Zechariah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God punishes Achan for his sin",
+          "A song to praise God for his help",
+          "Money does not make people happy",
+          "Zechariah's vision of a scroll"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I looked up again. I saw a scroll that was flying in the air.”",
-        "reference": "Zechariah 5:1",
-        "explanation": "The chapter begins directly with the statement: 'I looked up again. I saw a scroll that was flying in the air.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Zechariah's vision of a scroll",
+        "reference": "Zechariah 5:1–4",
+        "explanation": "Zechariah Chapter 5 opens with \"Zechariah's vision of a scroll\"."
       },
       {
         "id": "zec-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zechariah 5:2?",
+        "question": "During \"Zechariah's vision of a scroll\" (Zechariah 5:3), what takes place?",
         "options": [
-          "“Then the angel who was speaking to me came...”",
-          "“The angel asked me, ‘What do you see?’ I answered, ‘I...”",
-          "“Then I looked up and I saw two women....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But the two women respected God",
+          "The Teacher says",
+          "The curse tells about punishment for people who rob other people",
+          "Half of it will go towards the sea in the west"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The angel asked me, ‘What do you see?’ I answered, ‘I...”",
-        "reference": "Zechariah 5:2",
-        "explanation": "Zechariah 5:2 records: 'The angel asked me, ‘What do you see?’ I answered, ‘I see a scroll that is flying in the air. It is about 10 metres long and 5 metres wide.’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The curse tells about punishment for people who rob other people",
+        "reference": "Zechariah 5:3",
+        "explanation": "Zechariah 5:3 notes: the curse tells about punishment for people who rob other people."
       },
       {
         "id": "zec-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zechariah 5:3?",
+        "question": "In Zechariah Chapter 5, what happens after \"Zechariah's vision of a scroll\"?",
         "options": [
-          "“I asked, ‘What is it?’ He said, ‘It is...”",
-          "“I asked the angel who was speaking with me,...”",
-          "“The angel said to me, ‘The words on the scroll are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "A prayer for help against wicked people",
+          "Saul prepares to fight the Philistines",
+          "Zechariah's vision of a woman in a basket",
+          "God tells Noah to build a big ship"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The angel said to me, ‘The words on the scroll are...”",
-        "reference": "Zechariah 5:3",
-        "explanation": "Zechariah 5:3 records: 'The angel said to me, ‘The words on the scroll are a curse that is going out over the whole land. The curse tells about punishment for people who rob other people. God will remove them from the land. God will also remove from the land those people who tell lies against other people.'."
+        "correctAnswer": "Zechariah's vision of a woman in a basket",
+        "reference": "Zechariah 5:5–11",
+        "explanation": "Following zechariah's vision of a scroll, the chapter moves to zechariah's vision of a woman in a basket."
       },
       {
         "id": "zec-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zechariah 5:4?",
+        "question": "During \"Zechariah's vision of a woman in a basket\" (Zechariah 5:7), what takes place?",
         "options": [
-          "“There was a heavy metal lid that covered the...”",
-          "“I looked up again. I saw a scroll that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord Almighty says, “I will send out this scroll to...”"
+          "You will knock down and destroy some of them",
+          "Even if I did marry a man immediately, when might I give birth to sons?",
+          "I will watch from there",
+          "There was a heavy metal lid that covered the basket"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord Almighty says, “I will send out this scroll to...”",
-        "reference": "Zechariah 5:4",
-        "explanation": "Zechariah 5:4 records: 'The Lord Almighty says, “I will send out this scroll to take a curse into the house of robbers. I will also send it into the house of people who use my name to tell lies. The curse will remain in their houses. It will completely destroy all the wood and the stones of their houses.” ’'."
+        "correctAnswer": "There was a heavy metal lid that covered the basket",
+        "reference": "Zechariah 5:7",
+        "explanation": "Zechariah 5:7 notes: there was a heavy metal lid that covered the basket."
       },
       {
         "id": "zec-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zechariah 5:5?",
+        "question": "In Zechariah 5:9, then I looked up and I saw how many women?",
         "options": [
-          "“Then the angel who was speaking to me came forward. He...”",
-          "“The angel said, ‘This woman shows what sin is.’...”",
-          "“I looked up again. I saw a scroll that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Then the angel who was speaking to me came forward. He...”",
-        "reference": "Zechariah 5:5",
-        "explanation": "Zechariah 5:5 records: 'Then the angel who was speaking to me came forward. He said, ‘Look up. See the thing that has now appeared.’'."
-      },
-      {
-        "id": "zec-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zechariah 5:6?",
-        "options": [
-          "“Then I looked up and I saw two women....”",
-          "“I asked, ‘What is it?’ He said, ‘It is a basket...”",
-          "“The angel asked me, ‘What do you see?’ I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "14 women",
+          "Two women",
+          "7 women",
+          "3 women"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“I asked, ‘What is it?’ He said, ‘It is a basket...”",
-        "reference": "Zechariah 5:6",
-        "explanation": "Zechariah 5:6 records: 'I asked, ‘What is it?’ He said, ‘It is a basket that people use to measure grain.’ He also said, ‘It shows the sin of all the people in the land.’'."
-      },
-      {
-        "id": "zec-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zechariah 5:7?",
-        "options": [
-          "“I asked the angel who was speaking with me,...”",
-          "“The angel said to me, ‘The words on the...”",
-          "“There was a heavy metal lid that covered the basket. As...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“There was a heavy metal lid that covered the basket. As...”",
-        "reference": "Zechariah 5:7",
-        "explanation": "Zechariah 5:7 records: 'There was a heavy metal lid that covered the basket. As I looked, the angel lifted up the lid. I could see a woman who was sitting in the basket.'."
-      },
-      {
-        "id": "zec-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zechariah 5:8?",
-        "options": [
-          "“I looked up again. I saw a scroll that...”",
-          "“The Lord Almighty says, “I will send out this...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The angel said, ‘This woman shows what sin is.’ Then he...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The angel said, ‘This woman shows what sin is.’ Then he...”",
-        "reference": "Zechariah 5:8",
-        "explanation": "Zechariah 5:8 records: 'The angel said, ‘This woman shows what sin is.’ Then he pushed her down into the basket again. He put the heavy metal lid back on top of the basket.'."
-      },
-      {
-        "id": "zec-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zechariah 5:9?",
-        "options": [
-          "“Then I looked up and I saw two women. They had...”",
-          "“I looked up again. I saw a scroll that...”",
-          "“Then the angel who was speaking to me came...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Then I looked up and I saw two women. They had...”",
+        "correctAnswer": "Two women",
         "reference": "Zechariah 5:9",
-        "explanation": "Zechariah 5:9 records: 'Then I looked up and I saw two women. They had strong wings, like the wings of a large bird. The wind carried them towards me. They lifted the big basket up high into the sky.'."
-      },
-      {
-        "id": "zec-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zechariah 5:10?",
-        "options": [
-          "“The angel asked me, ‘What do you see?’ I...”",
-          "“I asked the angel who was speaking with me, ‘Where will...”",
-          "“I asked, ‘What is it?’ He said, ‘It is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I asked the angel who was speaking with me, ‘Where will...”",
-        "reference": "Zechariah 5:10",
-        "explanation": "Zechariah 5:10 records: 'I asked the angel who was speaking with me, ‘Where will these women take the basket?’'."
+        "explanation": "Zechariah 5:9 notes two women in this passage."
       }
     ],
     "6": [
       {
         "id": "zec-6-q1",
         "questionNumber": 1,
-        "question": "According to Zechariah 6:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Zechariah Chapter 6 begin?",
         "options": [
-          "It records: “I looked up again and I saw four chariots. They came out from bet...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zechariah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Zechariah's vision of four chariots",
+          "King Belshazzar has a big party",
+          "The young woman's brothers",
+          "Job replies to Bildad"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I looked up again and I saw four chariots. They came out from bet...”",
-        "reference": "Zechariah 6:1",
-        "explanation": "The chapter begins directly with the statement: 'I looked up again and I saw four chariots. They came out from between two mountains that were made of bronze.'."
+        "correctAnswer": "Zechariah's vision of four chariots",
+        "reference": "Zechariah 6:1–8",
+        "explanation": "Zechariah Chapter 6 opens with \"Zechariah's vision of four chariots\"."
       },
       {
         "id": "zec-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zechariah 6:2?",
+        "question": "During \"Zechariah's vision of four chariots\" (Zechariah 6:2), what takes place?",
         "options": [
-          "“The angel answered me, ‘These are the four spirits...”",
-          "“The first chariot had red horses to pull it. The second...”",
-          "“The Lord gave this message to me:”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Then the Lord touched my mouth with his hand",
+          "When the Israelites had a strong army, they made the Canaanites do hard work for them",
+          "The first chariot had red horses to pull it",
+          "So I will certainly punish them!"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The first chariot had red horses to pull it. The second...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The first chariot had red horses to pull it",
         "reference": "Zechariah 6:2",
-        "explanation": "Zechariah 6:2 records: 'The first chariot had red horses to pull it. The second chariot had black horses.'."
+        "explanation": "Zechariah 6:2 notes: the first chariot had red horses to pull it."
       },
       {
         "id": "zec-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zechariah 6:3?",
+        "question": "During \"Zechariah's vision of four chariots\" (Zechariah 6:3), what takes place?",
         "options": [
-          "“The chariot with the black horses is going towards...”",
-          "“‘Three men have come back from Babylon, where they...”",
-          "“The third chariot had white horses. The fourth chariot had grey...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The third chariot had white horses",
+          "You will knock down and destroy some of them",
+          "I will live wherever you live",
+          "I did not know where they had come from"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The third chariot had white horses. The fourth chariot had grey...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "The third chariot had white horses",
         "reference": "Zechariah 6:3",
-        "explanation": "Zechariah 6:3 records: 'The third chariot had white horses. The fourth chariot had grey horses. All the horses were strong.'."
+        "explanation": "Zechariah 6:3 notes: the third chariot had white horses."
       },
       {
         "id": "zec-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zechariah 6:4?",
+        "question": "In Zechariah Chapter 6, what happens after \"Zechariah's vision of four chariots\"?",
         "options": [
-          "“When these strong horses came out, they were in...”",
-          "“Use some of the gold and silver to make...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Then I asked the angel who was speaking with me, ‘What...”"
+          "Solomon asks God for wisdom",
+          "A crown for Joshua",
+          "Joshua attacks other cities and he takes them",
+          "Ruth chooses to stay with Naomi"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Then I asked the angel who was speaking with me, ‘What...”",
-        "reference": "Zechariah 6:4",
-        "explanation": "Zechariah 6:4 records: 'Then I asked the angel who was speaking with me, ‘What are these chariots, sir?’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "A crown for Joshua",
+        "reference": "Zechariah 6:9–15",
+        "explanation": "Following zechariah's vision of four chariots, the chapter moves to a crown for Joshua."
       },
       {
         "id": "zec-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zechariah 6:5?",
+        "question": "Where will people come in Zechariah 6:15?",
         "options": [
-          "“The angel answered me, ‘These are the four spirits of heaven....”",
-          "“Then the Lord called to me. He said, ‘Look!...”",
-          "“Say to Joshua, “The Lord Almighty says, ‘Here is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The angel answered me, ‘These are the four spirits of heaven....”",
-        "reference": "Zechariah 6:5",
-        "explanation": "Zechariah 6:5 records: 'The angel answered me, ‘These are the four spirits of heaven. They have come from the Lord of all the earth.'."
-      },
-      {
-        "id": "zec-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zechariah 6:6?",
-        "options": [
-          "“The Lord gave this message to me:”",
-          "“The chariot with the black horses is going towards the north...”",
-          "“Yes, he is the one who will build the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Beersheba",
+          "Jerusalem",
+          "Bashan",
+          "Bethel"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“The chariot with the black horses is going towards the north...”",
-        "reference": "Zechariah 6:6",
-        "explanation": "Zechariah 6:6 records: 'The chariot with the black horses is going towards the north country. The chariot with the white horses is going after them. The chariot with the grey horses is going towards the south country.’'."
-      },
-      {
-        "id": "zec-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zechariah 6:7?",
-        "options": [
-          "“‘Three men have come back from Babylon, where they...”",
-          "“They will put the crown in the Lord's temple....”",
-          "“When these strong horses came out, they were in a hurry...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“When these strong horses came out, they were in a hurry...”",
-        "reference": "Zechariah 6:7",
-        "explanation": "Zechariah 6:7 records: 'When these strong horses came out, they were in a hurry to leave. They wanted to travel everywhere on the earth. The Lord had told them, ‘Go and look everywhere in the whole earth.’ So that is what the horses did.'."
-      },
-      {
-        "id": "zec-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zechariah 6:8?",
-        "options": [
-          "“Use some of the gold and silver to make...”",
-          "“I looked up again and I saw four chariots....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Then the Lord called to me. He said, ‘Look! The horses...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Then the Lord called to me. He said, ‘Look! The horses...”",
-        "reference": "Zechariah 6:8",
-        "explanation": "Zechariah 6:8 records: 'Then the Lord called to me. He said, ‘Look! The horses that have gone to the north country have caused my Spirit to have peace. I am no longer angry about the north country.’'."
-      },
-      {
-        "id": "zec-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zechariah 6:9?",
-        "options": [
-          "“The Lord gave this message to me:”",
-          "“Say to Joshua, “The Lord Almighty says, ‘Here is...”",
-          "“I looked up again and I saw four chariots....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord gave this message to me:”",
-        "reference": "Zechariah 6:9",
-        "explanation": "Zechariah 6:9 records: 'The Lord gave this message to me:'."
-      },
-      {
-        "id": "zec-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zechariah 6:10?",
-        "options": [
-          "“Yes, he is the one who will build the...”",
-          "“‘Three men have come back from Babylon, where they were prisoners....”",
-          "“The first chariot had red horses to pull it....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“‘Three men have come back from Babylon, where they were prisoners....”",
-        "reference": "Zechariah 6:10",
-        "explanation": "Zechariah 6:10 records: '‘Three men have come back from Babylon, where they were prisoners. Their names are Heldai, Tobijah and Jedaiah. Take the gifts that they have brought with them. Then go immediately to the house of Zephaniah's son, Josiah.'."
+        "correctAnswer": "Jerusalem",
+        "reference": "Zechariah 6:15",
+        "explanation": "Zechariah 6:15 places this event in/at Jerusalem."
       }
     ],
     "7": [
       {
         "id": "zec-7-q1",
         "questionNumber": 1,
-        "question": "According to Zechariah 7:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Zechariah Chapter 7?",
         "options": [
-          "It records: “In the fourth year that Darius was king, the Lord spoke to Zechar...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zechariah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God wants people to be fair and kind",
+          "God will punish Israel's enemies",
+          "Everyone must die",
+          "An enemy from the north will attack Judah"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “In the fourth year that Darius was king, the Lord spoke to Zechar...”",
-        "reference": "Zechariah 7:1",
-        "explanation": "The chapter begins directly with the statement: 'In the fourth year that Darius was king, the Lord spoke to Zechariah. It happened on the fourth day of the ninth month that is called Kislev.'."
+        "correctAnswer": "God wants people to be fair and kind",
+        "reference": "Zechariah 7:1–14",
+        "explanation": "Zechariah Chapter 7 centers on God wants people to be fair and kind."
       },
       {
         "id": "zec-7-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zechariah 7:2?",
+        "question": "During \"God wants people to be fair and kind\" (Zechariah 7:1), what takes place?",
         "options": [
-          "“He said, ‘Speak to all the people in this...”",
-          "“At that time, the people of Bethel had sent Sharezer and...”",
-          "“He said, ‘This is what the Lord Almighty says...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You live among the high rocks where no enemy can attack you",
+          "In the fourth year that Darius was king, the Lord spoke to Zechariah",
+          "Why do you let that happen?",
+          "Kilion married a woman called Orpah"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“At that time, the people of Bethel had sent Sharezer and...”",
-        "reference": "Zechariah 7:2",
-        "explanation": "Zechariah 7:2 records: 'At that time, the people of Bethel had sent Sharezer and Regem-Melech and their men to Jerusalem. They came to ask the Lord to bless them.'."
+        "correctAnswer": "In the fourth year that Darius was king, the Lord spoke to Zechariah",
+        "reference": "Zechariah 7:1",
+        "explanation": "Zechariah 7:1 notes: in the fourth year that Darius was king, the Lord spoke to Zechariah."
       },
       {
         "id": "zec-7-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zechariah 7:3?",
+        "question": "During \"God wants people to be fair and kind\" (Zechariah 7:2), what takes place?",
         "options": [
-          "“Also, when you eat and you drink at special...”",
-          "“Do not be cruel to widows or to children...”",
-          "“They came to the temple of the Lord Almighty to speak...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You should take away from him all the things that he has",
+          "At that time, the people of Bethel had sent Sharezer and Regem-Melech and their men",
+          "The Lord will then be king to rule over all the earth",
+          "So the Egyptians made the Israelites work as their slaves"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“They came to the temple of the Lord Almighty to speak...”",
-        "reference": "Zechariah 7:3",
-        "explanation": "Zechariah 7:3 records: 'They came to the temple of the Lord Almighty to speak to the priests and to the prophets. They asked, ‘Should we continue to weep and to fast in the fifth month each year? We have done this for many years.’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "At that time, the people of Bethel had sent Sharezer and Regem-Melech and their men",
+        "reference": "Zechariah 7:2",
+        "explanation": "Zechariah 7:2 notes: at that time, the people of Bethel had sent Sharezer and Regem-Melech and their men."
       },
       {
         "id": "zec-7-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zechariah 7:4?",
+        "question": "During \"God wants people to be fair and kind\" (Zechariah 7:4), what takes place?",
         "options": [
-          "“This is the same message from the Lord that...”",
-          "“But the people did not obey the Lord's commands....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord Almighty then gave this message to me.”"
+          "In the fourth year that Darius was king, the Lord spoke to Zechariah",
+          "Listen carefully, everyone who lives in this country",
+          "The Lord Almighty then gave this message to me",
+          "And they sold poor people for only the price of shoes"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord Almighty then gave this message to me.”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The Lord Almighty then gave this message to me",
         "reference": "Zechariah 7:4",
-        "explanation": "Zechariah 7:4 records: 'The Lord Almighty then gave this message to me.'."
+        "explanation": "Zechariah 7:4 notes: the Lord Almighty then gave this message to me."
       },
       {
         "id": "zec-7-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zechariah 7:5?",
+        "question": "During \"God wants people to be fair and kind\" (Zechariah 7:5), what takes place?",
         "options": [
-          "“He said, ‘Speak to all the people in this land and...”",
-          "“The Lord spoke again to Zechariah.”",
-          "“They were too proud to accept his laws. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“He said, ‘Speak to all the people in this land and...”",
-        "reference": "Zechariah 7:5",
-        "explanation": "Zechariah 7:5 records: 'He said, ‘Speak to all the people in this land and to the priests. Tell them, “You were prisoners in another country for 70 years. At that time, you were sad and you fasted in the fifth month and in the seventh month of each year. But you did not really do this to give me honour.'."
-      },
-      {
-        "id": "zec-7-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zechariah 7:6?",
-        "options": [
-          "“He said, ‘This is what the Lord Almighty says...”",
-          "“Also, when you eat and you drink at special times, you...”",
-          "“The Lord Almighty says, ‘When I called out to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Also, when you eat and you drink at special times, you...”",
-        "reference": "Zechariah 7:6",
-        "explanation": "Zechariah 7:6 records: 'Also, when you eat and you drink at special times, you do that to please yourselves.” ’'."
-      },
-      {
-        "id": "zec-7-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zechariah 7:7?",
-        "options": [
-          "“Do not be cruel to widows or to children...”",
-          "“In the fourth year that Darius was king, the...”",
-          "“This is the same message from the Lord that the prophets...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“This is the same message from the Lord that the prophets...”",
-        "reference": "Zechariah 7:7",
-        "explanation": "Zechariah 7:7 records: 'This is the same message from the Lord that the prophets spoke in past years. At that time, many people lived in Jerusalem and they were happy. Many people also lived in the towns around Jerusalem, in the Negev region and in the low hills in the west.'."
-      },
-      {
-        "id": "zec-7-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zechariah 7:8?",
-        "options": [
-          "“But the people did not obey the Lord's commands....”",
-          "“In the fourth year that Darius was king, the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord spoke again to Zechariah.”"
+          "There were 5,400 things made from gold and silver",
+          "Will you foolish people continue to be so silly?",
+          "I will cause their riders to be crazy",
+          "At that time, you were sad and you fasted in the fifth month and in the seventh month of each"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord spoke again to Zechariah.”",
-        "reference": "Zechariah 7:8",
-        "explanation": "Zechariah 7:8 records: 'The Lord spoke again to Zechariah.'."
-      },
-      {
-        "id": "zec-7-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zechariah 7:9?",
-        "options": [
-          "“He said, ‘This is what the Lord Almighty says to the...”",
-          "“They were too proud to accept his laws. They...”",
-          "“At that time, the people of Bethel had sent...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“He said, ‘This is what the Lord Almighty says to the...”",
-        "reference": "Zechariah 7:9",
-        "explanation": "Zechariah 7:9 records: 'He said, ‘This is what the Lord Almighty says to the people: “Be sure that you do what is right and fair. Be kind and help each other.'."
-      },
-      {
-        "id": "zec-7-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zechariah 7:10?",
-        "options": [
-          "“The Lord Almighty says, ‘When I called out to...”",
-          "“Do not be cruel to widows or to children who have...”",
-          "“They came to the temple of the Lord Almighty...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Do not be cruel to widows or to children who have...”",
-        "reference": "Zechariah 7:10",
-        "explanation": "Zechariah 7:10 records: 'Do not be cruel to widows or to children who have no family. Do not cheat foreigners or poor people. Do not think of ways to do bad things to each other.” ’'."
+        "correctAnswer": "At that time, you were sad and you fasted in the fifth month and in the seventh month of each",
+        "reference": "Zechariah 7:5",
+        "explanation": "Zechariah 7:5 notes: at that time, you were sad and you fasted in the fifth month and in the seventh month of each."
       }
     ],
     "8": [
       {
         "id": "zec-8-q1",
         "questionNumber": 1,
-        "question": "According to Zechariah 8:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Zechariah Chapter 8?",
         "options": [
-          "It records: “The Lord Almighty gave this message to me:”",
-          "It begins with a prayer of thanksgiving for deliverance in Zechariah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Israelites killed Sihon, king of Heshbon",
+          "Moses had given land to some of Israel's tribes",
+          "Jeremiah complains to God",
+          "God promises to bless Jerusalem"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The Lord Almighty gave this message to me:”",
-        "reference": "Zechariah 8:1",
-        "explanation": "The chapter begins directly with the statement: 'The Lord Almighty gave this message to me:'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God promises to bless Jerusalem",
+        "reference": "Zechariah 8:1–23",
+        "explanation": "Zechariah Chapter 8 centers on God promises to bless Jerusalem."
       },
       {
         "id": "zec-8-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zechariah 8:2?",
+        "question": "During \"God promises to bless Jerusalem\" (Zechariah 8:1), what takes place?",
         "options": [
-          "“Many boys and girls will play in the city's...”",
-          "“‘I love Zion very much because it is my special place....”",
-          "“The Lord Almighty also says, ‘You have heard the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The feast continued for seven days",
+          "The Lord Almighty gave this message to me",
+          "Here are the names of the Israelites who went to Egypt with Jacob",
+          "But I will make her gardens become like a forest"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“‘I love Zion very much because it is my special place....”",
-        "reference": "Zechariah 8:2",
-        "explanation": "Zechariah 8:2 records: '‘I love Zion very much because it is my special place. I am very angry with anyone who hurts my people who live there.’ That is what the Lord Almighty says.'."
+        "correctAnswer": "The Lord Almighty gave this message to me",
+        "reference": "Zechariah 8:1",
+        "explanation": "Zechariah 8:1 notes: the Lord Almighty gave this message to me."
       },
       {
         "id": "zec-8-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zechariah 8:4?",
+        "question": "During \"God promises to bless Jerusalem\" (Zechariah 8:6), what takes place?",
         "options": [
-          "“The Lord Almighty says, ‘I will rescue my people...”",
-          "“But I will no longer do that to my...”",
-          "“The Lord Almighty also says, ‘Old men and old women will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "People will make their homes in the city",
+          "The wheels were made like this: Each wheel had another wheel that went across the middle of it",
+          "The Lord Almighty says, That is what the Lord Almighty says",
+          "On the 24th day of Shebat, the 11th month of the year"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The Lord Almighty also says, ‘Old men and old women will...”",
-        "reference": "Zechariah 8:4",
-        "explanation": "Zechariah 8:4 records: 'The Lord Almighty also says, ‘Old men and old women will walk in Jerusalem's streets with their walking sticks. They will sit and talk together in the public places.'."
+        "correctAnswer": "The Lord Almighty says, That is what the Lord Almighty says",
+        "reference": "Zechariah 8:6",
+        "explanation": "Zechariah 8:6 notes: the Lord Almighty says, That is what the Lord Almighty says."
       },
       {
         "id": "zec-8-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zechariah 8:6?",
+        "question": "During \"God promises to bless Jerusalem\" (Zechariah 8:8), what takes place?",
         "options": [
-          "“The Lord Almighty also says, ‘You have heard the...”",
-          "“People of Judah and Israel, in past times other...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord Almighty says, ‘For the few people who remain in...”"
+          "I said to them, So they decided to pay me 30 silver coins",
+          "I will bring them back to live in Jerusalem",
+          "Noah's sons were Shem, Ham and Japheth",
+          "The Lord spoke to me again"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord Almighty says, ‘For the few people who remain in...”",
-        "reference": "Zechariah 8:6",
-        "explanation": "Zechariah 8:6 records: 'The Lord Almighty says, ‘For the few people who remain in those days, this may seem an impossible thing to happen. But it is not a difficult thing for me to do.’ That is what the Lord Almighty says.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "I will bring them back to live in Jerusalem",
+        "reference": "Zechariah 8:8",
+        "explanation": "Zechariah 8:8 notes: I will bring them back to live in Jerusalem."
       },
       {
         "id": "zec-8-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zechariah 8:8?",
+        "question": "During \"God promises to bless Jerusalem\" (Zechariah 8:9), what takes place?",
         "options": [
-          "“I will bring them back to live in Jerusalem. They will...”",
-          "“But I will no longer do that to my...”",
-          "“But now I have decided to be kind to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I will bring them back to live in Jerusalem. They will...”",
-        "reference": "Zechariah 8:8",
-        "explanation": "Zechariah 8:8 records: 'I will bring them back to live in Jerusalem. They will be my people and I will be their God. I will rule them in a way that is faithful and right.’'."
-      },
-      {
-        "id": "zec-8-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zechariah 8:10?",
-        "options": [
-          "“People of Judah and Israel, in past times other...”",
-          "“Before that time, there was not enough money to pay for...”",
-          "“Do not think of evil things that you can...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I also chose other officers for each tribe",
+          "So now be strong and brave!",
+          "All those men were Joktan's sons",
+          "God has completely destroyed them"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Before that time, there was not enough money to pay for...”",
-        "reference": "Zechariah 8:10",
-        "explanation": "Zechariah 8:10 records: 'Before that time, there was not enough money to pay for work that men or animals did. People could not travel safely anywhere because of their enemies. I caused people to hate each other.'."
-      },
-      {
-        "id": "zec-8-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zechariah 8:12?",
-        "options": [
-          "“But now I have decided to be kind to...”",
-          "“He said, ‘There are special times each year when...”",
-          "“My people will be able to plant seeds safely in their...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“My people will be able to plant seeds safely in their...”",
-        "reference": "Zechariah 8:12",
-        "explanation": "Zechariah 8:12 records: 'My people will be able to plant seeds safely in their fields. Their vines will provide plenty of grapes. Crops will grow well in their fields. There will be plenty of rain. My people who remain will enjoy all these things for themselves.'."
-      },
-      {
-        "id": "zec-8-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zechariah 8:14?",
-        "options": [
-          "“Do not think of evil things that you can...”",
-          "“The people of one city will go and speak...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord Almighty says, ‘When your ancestors made me angry, I...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord Almighty says, ‘When your ancestors made me angry, I...”",
-        "reference": "Zechariah 8:14",
-        "explanation": "Zechariah 8:14 records: 'The Lord Almighty says, ‘When your ancestors made me angry, I decided to punish you. I would not change my mind about that.'."
-      },
-      {
-        "id": "zec-8-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zechariah 8:16?",
-        "options": [
-          "“These are the things that you must do. Each of you...”",
-          "“He said, ‘There are special times each year when...”",
-          "“The Lord Almighty gave this message to me:”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“These are the things that you must do. Each of you...”",
-        "reference": "Zechariah 8:16",
-        "explanation": "Zechariah 8:16 records: 'These are the things that you must do. Each of you must speak true words to each other. In your courts, do what is right and fair.'."
-      },
-      {
-        "id": "zec-8-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zechariah 8:18?",
-        "options": [
-          "“The people of one city will go and speak...”",
-          "“The Lord Almighty gave me another message.”",
-          "“‘I love Zion very much because it is my...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord Almighty gave me another message.”",
-        "reference": "Zechariah 8:18",
-        "explanation": "Zechariah 8:18 records: 'The Lord Almighty gave me another message.'."
+        "correctAnswer": "So now be strong and brave!",
+        "reference": "Zechariah 8:9",
+        "explanation": "Zechariah 8:9 notes: so now be strong and brave!."
       }
     ],
     "9": [
       {
         "id": "zec-9-q1",
         "questionNumber": 1,
-        "question": "According to Zechariah 9:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Zechariah Chapter 9 begin?",
         "options": [
-          "It records: “This is a message from the Lord against the land of Hadrach. It s...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zechariah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "David's song to remember Saul and Jonathan",
+          "God will punish Israel's enemies",
+          "Tattenai writes to King Darius about the Jews",
+          "Moses anoints Aaron and his sons"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is a message from the Lord against the land of Hadrach. It s...”",
-        "reference": "Zechariah 9:1",
-        "explanation": "The chapter begins directly with the statement: 'This is a message from the Lord against the land of Hadrach. It speaks about the city of Damascus. Everyone looks to see what the Lord will do, including all the tribes of Israel.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God will punish Israel's enemies",
+        "reference": "Zechariah 9:1–8",
+        "explanation": "Zechariah Chapter 9 opens with \"God will punish Israel's enemies\"."
       },
       {
         "id": "zec-9-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zechariah 9:2?",
+        "question": "During \"God will punish Israel's enemies\" (Zechariah 9:1), what takes place?",
         "options": [
-          "“The people in Ashkelon will see what has happened...”",
-          "“The people of Hamath, which is near Damascus, also wait to...”",
-          "“Be happy and sing, people of Zion! Shout with...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Everyone looks to see what the Lord will do, including all the tribes of Israel",
+          "Each of Job's sons would give parties for each other in their homes",
+          "50 men who belonged to the group of prophets went and they stood near the Jordan River",
+          "I said to myself, But I realized that this too had no purpose"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The people of Hamath, which is near Damascus, also wait to...”",
-        "reference": "Zechariah 9:2",
-        "explanation": "Zechariah 9:2 records: 'The people of Hamath, which is near Damascus, also wait to see what the Lord will do. The people in the cities of Tyre and Sidon also do this, even though they are very wise.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Everyone looks to see what the Lord will do, including all the tribes of Israel",
+        "reference": "Zechariah 9:1",
+        "explanation": "Zechariah 9:1 notes: everyone looks to see what the Lord will do, including all the tribes of Israel."
       },
       {
         "id": "zec-9-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zechariah 9:3?",
+        "question": "During \"God will punish Israel's enemies\" (Zechariah 9:2), what takes place?",
         "options": [
-          "“Foreign people will make Ashdod their home. I, the...”",
-          "“I will remove the chariots from Ephraim. I will...”",
-          "“Tyre's people have built strong walls around their city to keep...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Kenan, Mahalalel, Jared",
+          "We have not obeyed you",
+          "Hit all my enemies in the face",
+          "The people of Hamath, which is near Damascus, also wait to see what the Lord will do"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Tyre's people have built strong walls around their city to keep...”",
-        "reference": "Zechariah 9:3",
-        "explanation": "Zechariah 9:3 records: 'Tyre's people have built strong walls around their city to keep it safe. They have stored a lot of silver and gold, as much as the dirt and mud in their streets!'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The people of Hamath, which is near Damascus, also wait to see what the Lord will do",
+        "reference": "Zechariah 9:2",
+        "explanation": "Zechariah 9:2 notes: the people of Hamath, which is near Damascus, also wait to see what the Lord will do."
       },
       {
         "id": "zec-9-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zechariah 9:4?",
+        "question": "During \"God will punish Israel's enemies\" (Zechariah 9:3), what takes place?",
         "options": [
-          "“I will remove from their mouths the meat of...”",
-          "“I made a covenant with you, my people. The...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But now the Lord God will take away all Tyre's valuable...”"
+          "I gave her grain, wine and olive oil",
+          "Tyre's people have built strong walls around their city to keep it safe",
+          "Break the teeth of those bad people",
+          "But do not think that it is useless"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But now the Lord God will take away all Tyre's valuable...”",
-        "reference": "Zechariah 9:4",
-        "explanation": "Zechariah 9:4 records: 'But now the Lord God will take away all Tyre's valuable things. He will throw all its power into the sea! Fire will destroy the whole city.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Tyre's people have built strong walls around their city to keep it safe",
+        "reference": "Zechariah 9:3",
+        "explanation": "Zechariah 9:3 notes: tyre's people have built strong walls around their city to keep it safe."
       },
       {
         "id": "zec-9-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zechariah 9:5?",
+        "question": "In Zechariah Chapter 9, what happens after \"God will punish Israel's enemies\"?",
         "options": [
-          "“The people in Ashkelon will see what has happened to Tyre....”",
-          "“Then I will keep my temple safe. I will...”",
-          "“Yes, you prisoners who now hope for better things,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The people in Ashkelon will see what has happened to Tyre....”",
-        "reference": "Zechariah 9:5",
-        "explanation": "Zechariah 9:5 records: 'The people in Ashkelon will see what has happened to Tyre. They will be afraid. The people in Gaza will shake with fear. The people in Ekron will also be afraid. They will no longer hope for good things. The people of Gaza will no longer have a king. Ashkelon will become an empty place.'."
-      },
-      {
-        "id": "zec-9-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zechariah 9:6?",
-        "options": [
-          "“Be happy and sing, people of Zion! Shout with...”",
-          "“Foreign people will make Ashdod their home. I, the Lord, will...”",
-          "“I will use Judah as my bow and Ephraim...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Foreign people will make Ashdod their home. I, the Lord, will...”",
-        "reference": "Zechariah 9:6",
-        "explanation": "Zechariah 9:6 records: 'Foreign people will make Ashdod their home. I, the Lord, will cause the proud Philistine people to be ashamed.'."
-      },
-      {
-        "id": "zec-9-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zechariah 9:7?",
-        "options": [
-          "“I will remove the chariots from Ephraim. I will...”",
-          "“Then the Lord will appear above his people. He...”",
-          "“I will remove from their mouths the meat of sacrifices that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I will remove from their mouths the meat of sacrifices that...”",
-        "reference": "Zechariah 9:7",
-        "explanation": "Zechariah 9:7 records: 'I will remove from their mouths the meat of sacrifices that they have offered to their idols. Those Philistines who remain will become a group of people who belong to me. They will be like a clan in the tribe of Judah. The Philistines of Ekron will join the people of Judah, as the Jebusites did long ago.'."
-      },
-      {
-        "id": "zec-9-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zechariah 9:8?",
-        "options": [
-          "“I made a covenant with you, my people. The...”",
-          "“The Lord Almighty will protect his people. They will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Then I will keep my temple safe. I will protect it...”"
+          "Abraham's sons and their descendants",
+          "The people of Judah must not copy Israel's sins",
+          "Esther prepares a meal for King Xerxes and Haman",
+          "The king of Zion comes to rule his people"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Then I will keep my temple safe. I will protect it...”",
-        "reference": "Zechariah 9:8",
-        "explanation": "Zechariah 9:8 records: 'Then I will keep my temple safe. I will protect it like a guard. I will not allow an enemy to attack my people any more. Now I am watching carefully and I will take care of them.'."
-      },
-      {
-        "id": "zec-9-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zechariah 9:9?",
-        "options": [
-          "“Be happy and sing, people of Zion! Shout with joy, people...”",
-          "“Yes, you prisoners who now hope for better things,...”",
-          "“On that day, the Lord their God will rescue...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Be happy and sing, people of Zion! Shout with joy, people...”",
-        "reference": "Zechariah 9:9",
-        "explanation": "Zechariah 9:9 records: 'Be happy and sing, people of Zion! Shout with joy, people of Jerusalem! Look! Your king is coming to you. He is righteous and he has won against his enemies. He is humble and he is riding on a donkey. Yes, he is riding on a young donkey.'."
-      },
-      {
-        "id": "zec-9-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zechariah 9:10?",
-        "options": [
-          "“I will use Judah as my bow and Ephraim...”",
-          "“I will remove the chariots from Ephraim. I will remove the...”",
-          "“This is a message from the Lord against the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I will remove the chariots from Ephraim. I will remove the...”",
-        "reference": "Zechariah 9:10",
-        "explanation": "Zechariah 9:10 records: 'I will remove the chariots from Ephraim. I will remove the soldiers' horses from Jerusalem, and I will destroy their bows and their arrows. The king will tell the nations that they will live in peace. He will rule as king from the sea in the west to the sea in the east. He will rule everywhere, from the Euphrates River to the furthest places on the earth.'."
+        "correctAnswer": "The king of Zion comes to rule his people",
+        "reference": "Zechariah 9:9–17",
+        "explanation": "Following God will punish Israel's enemies, the chapter moves to the king of Zion comes to rule his people."
       }
     ],
     "10": [
       {
         "id": "zec-10-q1",
         "questionNumber": 1,
-        "question": "According to Zechariah 10:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Zechariah Chapter 10?",
         "options": [
-          "It records: “Ask the Lord for rain in spring. It is the Lord who makes the clo...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zechariah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Moses speaks about the new stones with God's commands",
+          "God will keep his people safe",
+          "God speaks to Jeremiah",
+          "God will take care of his people in Judah"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Ask the Lord for rain in spring. It is the Lord who makes the clo...”",
-        "reference": "Zechariah 10:1",
-        "explanation": "The chapter begins directly with the statement: 'Ask the Lord for rain in spring. It is the Lord who makes the clouds that give us rain. He will provide rain for everyone, so that crops grow in the fields.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God will take care of his people in Judah",
+        "reference": "Zechariah 10:1–12",
+        "explanation": "Zechariah Chapter 10 centers on God will take care of his people in Judah."
       },
       {
         "id": "zec-10-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zechariah 10:2?",
+        "question": "During \"God will take care of his people in Judah\" (Zechariah 10:1), what takes place?",
         "options": [
-          "“Together they will be like brave soldiers who stamp...”",
-          "“When people ask their idols for help, the idols deceive them....”",
-          "“I have sent them away to live among other...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Then put it on the head of Jehozadak's son, Joshua, the leader of the priests",
+          "Then the Lord called to me",
+          "Ask the Lord for rain in spring",
+          "Issachar, Zebulun and Benjamin"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“When people ask their idols for help, the idols deceive them....”",
-        "reference": "Zechariah 10:2",
-        "explanation": "Zechariah 10:2 records: 'When people ask their idols for help, the idols deceive them. People who use magic to know what will happen see false visions. People who explain the meaning of dreams tell lies. They cannot help anyone to be strong. As a result, people have nobody to show them the right way. They move around like sheep that have no shepherd to take care of them.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Ask the Lord for rain in spring",
+        "reference": "Zechariah 10:1",
+        "explanation": "Zechariah 10:1 notes: ask the Lord for rain in spring."
       },
       {
         "id": "zec-10-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zechariah 10:3?",
+        "question": "During \"God will take care of his people in Judah\" (Zechariah 10:2), what takes place?",
         "options": [
-          "“The Lord says, ‘I will make Judah's people strong....”",
-          "“I will bring my people back from Egypt and...”",
-          "“The Lord says, ‘I am very angry with the shepherds of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Every year, when Elkanah offered his sacrifices to God",
+          "When people ask their idols for help, the idols deceive them",
+          "These are the proverbs of Solomon, David's son, king of Israel",
+          "1,254 descendants of Elam"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The Lord says, ‘I am very angry with the shepherds of...”",
-        "reference": "Zechariah 10:3",
-        "explanation": "Zechariah 10:3 records: 'The Lord says, ‘I am very angry with the shepherds of my people. I will punish the leaders.’ Like a shepherd, the Lord Almighty takes care of his people. He will cause Judah's people to become strong, like horses that are ready to fight in a battle.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "When people ask their idols for help, the idols deceive them",
+        "reference": "Zechariah 10:2",
+        "explanation": "Zechariah 10:2 notes: when people ask their idols for help, the idols deceive them."
       },
       {
         "id": "zec-10-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zechariah 10:4?",
+        "question": "During \"God will take care of his people in Judah\" (Zechariah 10:3), what takes place?",
         "options": [
-          "“Israel's people will be like brave soldiers. They will...”",
-          "“When my people need to go across the sea...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“From among Judah's descendants a strong leader will appear. He is...”"
+          "So David went up to Hebron",
+          "You make us happy",
+          "God showed it to Isaiah during the time when Uzziah, then Jotham",
+          "The Lord says, Like a shepherd, the Lord Almighty takes care of his people"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“From among Judah's descendants a strong leader will appear. He is...”",
-        "reference": "Zechariah 10:4",
-        "explanation": "Zechariah 10:4 records: 'From among Judah's descendants a strong leader will appear. He is like the most important stone at the corner of a building. He is like a strong peg in a wall. He is like a bow that is ready to shoot arrows. Every strong ruler will come from Judah's descendants.'."
+        "correctAnswer": "The Lord says, Like a shepherd, the Lord Almighty takes care of his people",
+        "reference": "Zechariah 10:3",
+        "explanation": "Zechariah 10:3 notes: the Lord says, Like a shepherd, the Lord Almighty takes care of his people."
       },
       {
         "id": "zec-10-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zechariah 10:5?",
+        "question": "During \"God will take care of his people in Judah\" (Zechariah 10:4), what takes place?",
         "options": [
-          "“Together they will be like brave soldiers who stamp on their...”",
-          "“I will call out to my people to come...”",
-          "“Ask the Lord for rain in spring. It is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Together they will be like brave soldiers who stamp on their...”",
-        "reference": "Zechariah 10:5",
-        "explanation": "Zechariah 10:5 records: 'Together they will be like brave soldiers who stamp on their enemies in the mud of the streets. The Lord is with them as they fight. They will pull down the enemy soldiers who ride on horses.'."
-      },
-      {
-        "id": "zec-10-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zechariah 10:6?",
-        "options": [
-          "“I have sent them away to live among other...”",
-          "“The Lord says, ‘I will make Judah's people strong. I will...”",
-          "“Ask the Lord for rain in spring. It is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I will let you hear my message",
+          "From among Judah's descendants a strong leader will appear",
+          "There was a lion's face on the right side",
+          "So when they called out to me, I refused to listen to them"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord says, ‘I will make Judah's people strong. I will...”",
-        "reference": "Zechariah 10:6",
-        "explanation": "Zechariah 10:6 records: 'The Lord says, ‘I will make Judah's people strong. I will rescue Israel's people. I will bring them back home, because I am sorry for them. It will seem as if I had never turned away from them. I am the Lord, their God, so I will answer their prayers.'."
-      },
-      {
-        "id": "zec-10-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zechariah 10:7?",
-        "options": [
-          "“I will bring my people back from Egypt and...”",
-          "“When people ask their idols for help, the idols...”",
-          "“Israel's people will be like brave soldiers. They will be as...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Israel's people will be like brave soldiers. They will be as...”",
-        "reference": "Zechariah 10:7",
-        "explanation": "Zechariah 10:7 records: 'Israel's people will be like brave soldiers. They will be as happy as men that have drunk wine. Their children will also see this and they will be happy too. They will sing with joy because of the things that the Lord has done.'."
-      },
-      {
-        "id": "zec-10-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zechariah 10:8?",
-        "options": [
-          "“When my people need to go across the sea...”",
-          "“The Lord says, ‘I am very angry with the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I will call out to my people to come home. I...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I will call out to my people to come home. I...”",
-        "reference": "Zechariah 10:8",
-        "explanation": "Zechariah 10:8 records: 'I will call out to my people to come home. I have done what is necessary to rescue them. They will grow in number to be as many people as they were before.'."
-      },
-      {
-        "id": "zec-10-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zechariah 10:9?",
-        "options": [
-          "“I have sent them away to live among other nations. But...”",
-          "“Ask the Lord for rain in spring. It is...”",
-          "“From among Judah's descendants a strong leader will appear....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I have sent them away to live among other nations. But...”",
-        "reference": "Zechariah 10:9",
-        "explanation": "Zechariah 10:9 records: 'I have sent them away to live among other nations. But they will remember me in those countries far away. They and their children will remain alive. They will return home together.'."
-      },
-      {
-        "id": "zec-10-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zechariah 10:10?",
-        "options": [
-          "“Ask the Lord for rain in spring. It is...”",
-          "“I will bring my people back from Egypt and from Assyria....”",
-          "“Together they will be like brave soldiers who stamp...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I will bring my people back from Egypt and from Assyria....”",
-        "reference": "Zechariah 10:10",
-        "explanation": "Zechariah 10:10 records: 'I will bring my people back from Egypt and from Assyria. I will bring them to live in Gilead and in Lebanon. Their own land will not be big enough for all of them.'."
+        "correctAnswer": "From among Judah's descendants a strong leader will appear",
+        "reference": "Zechariah 10:4",
+        "explanation": "Zechariah 10:4 notes: from among Judah's descendants a strong leader will appear."
       }
     ],
     "11": [
       {
         "id": "zec-11-q1",
         "questionNumber": 1,
-        "question": "According to Zechariah 11:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Zechariah Chapter 11 begin?",
         "options": [
-          "It records: “Open the gates of your land, Lebanon, so that the fire can destro...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zechariah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Job again complains to God",
+          "How proverbs help us",
+          "Punishment for Lebanon",
+          "Japheth's descendants"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Open the gates of your land, Lebanon, so that the fire can destro...”",
-        "reference": "Zechariah 11:1",
-        "explanation": "The chapter begins directly with the statement: 'Open the gates of your land, Lebanon, so that the fire can destroy your cedar trees.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Punishment for Lebanon",
+        "reference": "Zechariah 11:1–3",
+        "explanation": "Zechariah Chapter 11 opens with \"Punishment for Lebanon\"."
       },
       {
         "id": "zec-11-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zechariah 11:2?",
+        "question": "During \"Punishment for Lebanon\" (Zechariah 11:1), what takes place?",
         "options": [
-          "“The people who buy the sheep will kill them....”",
-          "“Cry aloud, pine trees, because the cedar trees have fallen. The...”",
-          "“I said, ‘I will not be a shepherd for...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Open the gates of your land, Lebanon, so that the fire can destroy your cedar trees",
+          "One day, the angels came to meet with the Lord in heaven",
+          "Yes, it is because of the sins of Israel's people",
+          "And finally another army has completely destroyed everything"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Cry aloud, pine trees, because the cedar trees have fallen. The...”",
-        "reference": "Zechariah 11:2",
-        "explanation": "Zechariah 11:2 records: 'Cry aloud, pine trees, because the cedar trees have fallen. The great trees are completely spoiled. Cry aloud, Bashan's oak trees. Enemies have cut down the whole forest.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Open the gates of your land, Lebanon, so that the fire can destroy your cedar trees",
+        "reference": "Zechariah 11:1",
+        "explanation": "Zechariah 11:1 notes: open the gates of your land, Lebanon, so that the fire can destroy your cedar trees."
       },
       {
         "id": "zec-11-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zechariah 11:3?",
+        "question": "During \"Punishment for Lebanon\" (Zechariah 11:2), what takes place?",
         "options": [
-          "“The Lord says, ‘I myself will no longer feel...”",
-          "“I took hold of my stick that was called...”",
-          "“Listen to the shepherds as they cry aloud! Enemies have destroyed...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Then, if there is a war, they will join our enemies and they will fight against us",
+          "People will come to Jerusalem from places that are far away",
+          "Will you let them continue to do that?",
+          "Cry aloud, pine trees, because the cedar trees have fallen"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Listen to the shepherds as they cry aloud! Enemies have destroyed...”",
-        "reference": "Zechariah 11:3",
-        "explanation": "Zechariah 11:3 records: 'Listen to the shepherds as they cry aloud! Enemies have destroyed the fields where their sheep feed. Listen to the young lions as they roar! The trees of the Jordan Valley are completely spoiled.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Cry aloud, pine trees, because the cedar trees have fallen",
+        "reference": "Zechariah 11:2",
+        "explanation": "Zechariah 11:2 notes: cry aloud, pine trees, because the cedar trees have fallen."
       },
       {
         "id": "zec-11-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zechariah 11:4?",
+        "question": "During \"Punishment for Lebanon\" (Zechariah 11:3), what takes place?",
         "options": [
-          "“So I became a shepherd for the sheep that...”",
-          "“It was on that day that the covenant finished....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord my God said this: ‘You must take care of...”"
+          "Listen to the shepherds as they cry aloud!",
+          "And the fish in the sea",
+          "In the first year that Cyrus, king of Persia, was ruling Babylon",
+          "God blessed the animals and the birds"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord my God said this: ‘You must take care of...”",
-        "reference": "Zechariah 11:4",
-        "explanation": "Zechariah 11:4 records: 'The Lord my God said this: ‘You must take care of my people, as a shepherd takes care of his sheep. My people are like sheep that people will soon kill.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Listen to the shepherds as they cry aloud!",
+        "reference": "Zechariah 11:3",
+        "explanation": "Zechariah 11:3 notes: listen to the shepherds as they cry aloud!."
       },
       {
         "id": "zec-11-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zechariah 11:5?",
+        "question": "In Zechariah Chapter 11, what happens after \"Punishment for Lebanon\"?",
         "options": [
-          "“The people who buy the sheep will kill them. But nobody...”",
-          "“In one month, I removed the three other shepherds....”",
-          "“I said to them, ‘If you think it is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The people who buy the sheep will kill them. But nobody...”",
-        "reference": "Zechariah 11:5",
-        "explanation": "Zechariah 11:5 records: 'The people who buy the sheep will kill them. But nobody will punish them for this. The people who sell the sheep are happy. They say, “ Praise the Lord! Now I am rich.” Even the shepherds do not feel sorry for their own sheep.’'."
-      },
-      {
-        "id": "zec-11-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zechariah 11:6?",
-        "options": [
-          "“I said, ‘I will not be a shepherd for...”",
-          "“The Lord says, ‘I myself will no longer feel sorry for...”",
-          "“The Lord said to me, ‘Throw the money to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God's people will return home",
+          "God's message about good and bad shepherds",
+          "God accuses Israel's people of sin",
+          "Solomon builds the temple"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord says, ‘I myself will no longer feel sorry for...”",
-        "reference": "Zechariah 11:6",
-        "explanation": "Zechariah 11:6 records: 'The Lord says, ‘I myself will no longer feel sorry for the people of this land. I will put them under the power of other people. I will put them under the power of their own king. Those powerful people will destroy the land, and I will not rescue the people.’'."
-      },
-      {
-        "id": "zec-11-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zechariah 11:7?",
-        "options": [
-          "“I took hold of my stick that was called...”",
-          "“Then I broke the second stick into two pieces....”",
-          "“So I became a shepherd for the sheep that people would...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So I became a shepherd for the sheep that people would...”",
-        "reference": "Zechariah 11:7",
-        "explanation": "Zechariah 11:7 records: 'So I became a shepherd for the sheep that people would soon kill. I took good care of the weakest sheep. Then I took two shepherd's sticks. I called one stick ‘Kind’ and I called the other stick ‘Together’. I took good care of the sheep.'."
-      },
-      {
-        "id": "zec-11-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zechariah 11:8?",
-        "options": [
-          "“It was on that day that the covenant finished....”",
-          "“Then the Lord said to me, ‘Take again the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“In one month, I removed the three other shepherds. I could...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“In one month, I removed the three other shepherds. I could...”",
-        "reference": "Zechariah 11:8",
-        "explanation": "Zechariah 11:8 records: 'In one month, I removed the three other shepherds. I could not be patient with them and they hated me.'."
-      },
-      {
-        "id": "zec-11-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zechariah 11:9?",
-        "options": [
-          "“I said, ‘I will not be a shepherd for you any...”",
-          "“I said to them, ‘If you think it is...”",
-          "“I will now bring another shepherd to rule in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I said, ‘I will not be a shepherd for you any...”",
-        "reference": "Zechariah 11:9",
-        "explanation": "Zechariah 11:9 records: 'I said, ‘I will not be a shepherd for you any longer. If sheep are dying, I will allow them to die. If sheep are becoming lost, I will allow them to be lost. As for the sheep that still remain, they can destroy each other.’'."
-      },
-      {
-        "id": "zec-11-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zechariah 11:10?",
-        "options": [
-          "“The Lord said to me, ‘Throw the money to...”",
-          "“I took hold of my stick that was called ‘Kind’. I...”",
-          "“Open the gates of your land, Lebanon, so that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I took hold of my stick that was called ‘Kind’. I...”",
-        "reference": "Zechariah 11:10",
-        "explanation": "Zechariah 11:10 records: 'I took hold of my stick that was called ‘Kind’. I broke it into two pieces. This showed that I had caused my covenant to finish. That was the covenant that I had agreed with all the people.'."
+        "correctAnswer": "God's message about good and bad shepherds",
+        "reference": "Zechariah 11:4–17",
+        "explanation": "Following punishment for Lebanon, the chapter moves to God's message about good and bad shepherds."
       }
     ],
     "12": [
       {
         "id": "zec-12-q1",
         "questionNumber": 1,
-        "question": "According to Zechariah 12:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Zechariah Chapter 12 begin?",
         "options": [
-          "It records: “This is the Lord's message that he spoke about Israel. He is the ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zechariah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The priests and Levites praise God with music",
+          "God will destroy Jerusalem's enemies",
+          "8: Locusts",
+          "Life is short so enjoy it"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is the Lord's message that he spoke about Israel. He is the ...”",
-        "reference": "Zechariah 12:1",
-        "explanation": "The chapter begins directly with the statement: 'This is the Lord's message that he spoke about Israel. He is the Lord who made all the heavens and who created the whole earth. He is the one who gives life to men and women. He says:'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God will destroy Jerusalem's enemies",
+        "reference": "Zechariah 12:1–9",
+        "explanation": "Zechariah Chapter 12 opens with \"God will destroy Jerusalem's enemies\"."
       },
       {
         "id": "zec-12-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zechariah 12:2?",
+        "question": "During \"God will destroy Jerusalem's enemies\" (Zechariah 12:2), what takes place?",
         "options": [
-          "“Then the leaders of Judah will say to themselves,...”",
-          "“‘Look! I will cause Jerusalem to become like a bowl that...”",
-          "“On that day, I will begin to destroy all...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I will cause Jerusalem to become like a bowl that is full of wine!",
+          "Then I will be able to travel safely on the journey to Judah",
+          "You people of Lachish, get your horses and chariots ready to run away!",
+          "The Lord began to speak to Hosea with a message for his people"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“‘Look! I will cause Jerusalem to become like a bowl that...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "I will cause Jerusalem to become like a bowl that is full of wine!",
         "reference": "Zechariah 12:2",
-        "explanation": "Zechariah 12:2 records: '‘Look! I will cause Jerusalem to become like a bowl that is full of wine! The nations that are near will drink from it and they will become drunk. They will attack Jerusalem and the other cities of Judah.'."
+        "explanation": "Zechariah 12:2 notes: I will cause Jerusalem to become like a bowl that is full of wine!."
       },
       {
         "id": "zec-12-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zechariah 12:3?",
+        "question": "During \"God will destroy Jerusalem's enemies\" (Zechariah 12:3), what takes place?",
         "options": [
-          "“On that day, I will make Judah's leaders like...”",
-          "“I, the Lord, will pour a new spirit on...”",
-          "“On that day, I will cause Jerusalem to be like a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We will send them quickly to their graves",
+          "So why do you let these wicked people live?",
+          "On that day, I will cause Jerusalem to be like a heavy rock",
+          "I took hold of my stick that was called"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“On that day, I will cause Jerusalem to be like a...”",
+        "correctAnswer": "On that day, I will cause Jerusalem to be like a heavy rock",
         "reference": "Zechariah 12:3",
-        "explanation": "Zechariah 12:3 records: 'On that day, I will cause Jerusalem to be like a heavy rock. Any army that tries to move it will hurt themselves very much. But all the nations of the earth will come together to attack Jerusalem.’'."
+        "explanation": "Zechariah 12:3 notes: on that day, I will cause Jerusalem to be like a heavy rock."
       },
       {
         "id": "zec-12-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zechariah 12:4?",
+        "question": "During \"God will destroy Jerusalem's enemies\" (Zechariah 12:4), what takes place?",
         "options": [
-          "“I, the Lord, will save the homes of Judah...”",
-          "“On that day, the people in Jerusalem will weep...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord says, ‘On that day, I will cause every horse...”"
+          "Will they continue to destroy other nations and never stop?",
+          "We Israelites will burn sweet incense for him there",
+          "I will cause their riders to be crazy",
+          "Because of that, you will become very ashamed"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord says, ‘On that day, I will cause every horse...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "I will cause their riders to be crazy",
         "reference": "Zechariah 12:4",
-        "explanation": "Zechariah 12:4 records: 'The Lord says, ‘On that day, I will cause every horse to become confused. I will cause their riders to be crazy. I will take care of Judah's people. But I will make the horses of their enemies blind.'."
+        "explanation": "Zechariah 12:4 notes: I will cause their riders to be crazy."
       },
       {
         "id": "zec-12-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zechariah 12:5?",
+        "question": "In Zechariah Chapter 12, what happens after \"God will destroy Jerusalem's enemies\"?",
         "options": [
-          "“Then the leaders of Judah will say to themselves, “Jerusalem's people...”",
-          "“On that day, the Lord will save the people...”",
-          "“All the people in the land of Judah will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Then the leaders of Judah will say to themselves, “Jerusalem's people...”",
-        "reference": "Zechariah 12:5",
-        "explanation": "Zechariah 12:5 records: 'Then the leaders of Judah will say to themselves, “Jerusalem's people are strong because the Lord Almighty is their God.”'."
-      },
-      {
-        "id": "zec-12-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zechariah 12:6?",
-        "options": [
-          "“On that day, I will begin to destroy all...”",
-          "“On that day, I will make Judah's leaders like a flame...”",
-          "“The clan of Levi's descendants will also weep as...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“On that day, I will make Judah's leaders like a flame...”",
-        "reference": "Zechariah 12:6",
-        "explanation": "Zechariah 12:6 records: 'On that day, I will make Judah's leaders like a flame that starts a fire in a heap of wood. They will be like a fire in a field of dry grass. They will destroy all the nations that are everywhere around them. Then the people of Jerusalem will live safely in the city.'."
-      },
-      {
-        "id": "zec-12-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zechariah 12:7?",
-        "options": [
-          "“I, the Lord, will pour a new spirit on...”",
-          "“This is the Lord's message that he spoke about...”",
-          "“I, the Lord, will save the homes of Judah first, before...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "A crown for Joshua",
+          "Zechariah tells the people to turn back to God",
+          "God's people will weep for the one that they killed",
+          "The tribe of Gad"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“I, the Lord, will save the homes of Judah first, before...”",
-        "reference": "Zechariah 12:7",
-        "explanation": "Zechariah 12:7 records: 'I, the Lord, will save the homes of Judah first, before I rescue Jerusalem's people. As a result, the descendants of King David and the people of Jerusalem will not receive greater honour than other places in Judah.'."
-      },
-      {
-        "id": "zec-12-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zechariah 12:8?",
-        "options": [
-          "“On that day, the people in Jerusalem will weep...”",
-          "“This is the Lord's message that he spoke about...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“On that day, the Lord will save the people who live...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“On that day, the Lord will save the people who live...”",
-        "reference": "Zechariah 12:8",
-        "explanation": "Zechariah 12:8 records: 'On that day, the Lord will save the people who live in Jerusalem. Even the people who are very weak will become strong again, like great King David. King David's descendants will rule the people, as if the angel of the Lord himself is leading them.'."
-      },
-      {
-        "id": "zec-12-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zechariah 12:9?",
-        "options": [
-          "“On that day, I will begin to destroy all the nations...”",
-          "“All the people in the land of Judah will...”",
-          "“‘Look! I will cause Jerusalem to become like a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“On that day, I will begin to destroy all the nations...”",
-        "reference": "Zechariah 12:9",
-        "explanation": "Zechariah 12:9 records: 'On that day, I will begin to destroy all the nations that attack Jerusalem.'."
-      },
-      {
-        "id": "zec-12-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zechariah 12:10?",
-        "options": [
-          "“The clan of Levi's descendants will also weep as...”",
-          "“I, the Lord, will pour a new spirit on David's descendants...”",
-          "“On that day, I will cause Jerusalem to be...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I, the Lord, will pour a new spirit on David's descendants...”",
-        "reference": "Zechariah 12:10",
-        "explanation": "Zechariah 12:10 records: 'I, the Lord, will pour a new spirit on David's descendants and on the people who live in Jerusalem. That spirit will cause them to be kind and to pray for help. So they will look towards me. They will see the one that they have pushed a spear into. They will be sad and weep, as parents weep after the death of their only son. They will weep loudly, as if their firstborn son has died.'."
+        "correctAnswer": "God's people will weep for the one that they killed",
+        "reference": "Zechariah 12:10–14",
+        "explanation": "Following God will destroy Jerusalem's enemies, the chapter moves to God's people will weep for the one that they killed."
       }
     ],
     "13": [
       {
         "id": "zec-13-q1",
         "questionNumber": 1,
-        "question": "According to Zechariah 13:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Zechariah Chapter 13 begin?",
         "options": [
-          "It records: “‘On that day, water will start to pour from a fountain for King D...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zechariah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God warns Jerusalem's women",
+          "The Levites must be ready to serve God",
+          "God makes his people clean from their sins",
+          "Moses warns the people about false prophets"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “‘On that day, water will start to pour from a fountain for King D...”",
-        "reference": "Zechariah 13:1",
-        "explanation": "The chapter begins directly with the statement: '‘On that day, water will start to pour from a fountain for King David's descendants and for Jerusalem's people. It will make them clean from their sins and the things that have made them unclean.’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God makes his people clean from their sins",
+        "reference": "Zechariah 13:1–6",
+        "explanation": "Zechariah Chapter 13 opens with \"God makes his people clean from their sins\"."
       },
       {
         "id": "zec-13-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zechariah 13:2?",
+        "question": "During \"God makes his people clean from their sins\" (Zechariah 13:2), what takes place?",
         "options": [
-          "“Instead, he will say, “Do not think that I...”",
-          "“The Lord Almighty says, ‘On that day, I will remove the...”",
-          "“‘On that day, water will start to pour from...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Nobody will remember them any more",
+          "But see what has happened!",
+          "The blood of their enemies will make them full",
+          "A messenger is coming with good news for you"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord Almighty says, ‘On that day, I will remove the...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Nobody will remember them any more",
         "reference": "Zechariah 13:2",
-        "explanation": "Zechariah 13:2 records: 'The Lord Almighty says, ‘On that day, I will remove the names of idols from the land. Nobody will remember them any more. I will also remove from the land the false prophets and the bad spirit that deceives them.'."
+        "explanation": "Zechariah 13:2 notes: nobody will remember them any more."
       },
       {
         "id": "zec-13-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zechariah 13:3?",
+        "question": "During \"God makes his people clean from their sins\" (Zechariah 13:3), what takes place?",
         "options": [
-          "“People may ask him, “What caused those wounds on...”",
-          "“‘On that day, water will start to pour from...”",
-          "“Because of that, if anyone continues to prophesy, his own father...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Now escape, you people of Zion!",
+          "Because of that, if anyone continues to prophesy, his own father and mother will say to him",
+          "On that day, there will be no light, as the sun will not shine in the day",
+          "Each of them worked on behalf of the tribe of their ancestor"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Because of that, if anyone continues to prophesy, his own father...”",
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Because of that, if anyone continues to prophesy, his own father and mother will say to him",
         "reference": "Zechariah 13:3",
-        "explanation": "Zechariah 13:3 records: 'Because of that, if anyone continues to prophesy, his own father and mother will say to him, “You must die. You say that you speak with the Lord's authority, but you tell lies.” Then his own parents will use a sword to kill him as he prophesies lies.'."
+        "explanation": "Zechariah 13:3 notes: because of that, if anyone continues to prophesy, his own father and mother will say to him."
       },
       {
         "id": "zec-13-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zechariah 13:4?",
+        "question": "During \"God makes his people clean from their sins\" (Zechariah 13:4), what takes place?",
         "options": [
-          "“The Lord Almighty says, ‘Wake up, my sword! Attack...”",
-          "“The Lord Almighty says, ‘On that day, I will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“On that day, every prophet will be ashamed of his visions....”"
+          "There, Zadok the priest and Nathan the prophet can anoint him to be king over Israel",
+          "On the seventh day of the feast, King Xerxes was feeling happy",
+          "The flowers of Lebanon die too",
+          "On that day, every prophet will be ashamed of his visions"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“On that day, every prophet will be ashamed of his visions....”",
+        "correctAnswer": "On that day, every prophet will be ashamed of his visions",
         "reference": "Zechariah 13:4",
-        "explanation": "Zechariah 13:4 records: 'On that day, every prophet will be ashamed of his visions. He will no longer wear a prophet's rough clothes to pretend that he is a prophet.'."
+        "explanation": "Zechariah 13:4 notes: on that day, every prophet will be ashamed of his visions."
       },
       {
         "id": "zec-13-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zechariah 13:5?",
+        "question": "In Zechariah Chapter 13, what happens after \"God makes his people clean from their sins\"?",
         "options": [
-          "“Instead, he will say, “Do not think that I am a...”",
-          "“The Lord says, ‘In the whole land, only one...”",
-          "“Because of that, if anyone continues to prophesy, his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God's message about his shepherd and the sheep",
+          "Shamgar leads the Israelites",
+          "Ruth chooses to stay with Naomi",
+          "The three clans of Levi"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Instead, he will say, “Do not think that I am a...”",
-        "reference": "Zechariah 13:5",
-        "explanation": "Zechariah 13:5 records: 'Instead, he will say, “Do not think that I am a prophet. No, I am a farmer. From the time that I was a boy, I have always worked on the land.”'."
-      },
-      {
-        "id": "zec-13-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zechariah 13:6?",
-        "options": [
-          "“‘On that day, water will start to pour from...”",
-          "“People may ask him, “What caused those wounds on your body?”...”",
-          "“On that day, every prophet will be ashamed of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“People may ask him, “What caused those wounds on your body?”...”",
-        "reference": "Zechariah 13:6",
-        "explanation": "Zechariah 13:6 records: 'People may ask him, “What caused those wounds on your body?” He will tell them, “I received those wounds when I was at the house of my friends.” ’'."
-      },
-      {
-        "id": "zec-13-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zechariah 13:7?",
-        "options": [
-          "“‘On that day, water will start to pour from...”",
-          "“Instead, he will say, “Do not think that I...”",
-          "“The Lord Almighty says, ‘Wake up, my sword! Attack my shepherd,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The Lord Almighty says, ‘Wake up, my sword! Attack my shepherd,...”",
-        "reference": "Zechariah 13:7",
-        "explanation": "Zechariah 13:7 records: 'The Lord Almighty says, ‘Wake up, my sword! Attack my shepherd, the man who is near to me. Kill the shepherd and the sheep will run away. I will attack the little sheep.’'."
-      },
-      {
-        "id": "zec-13-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zechariah 13:8?",
-        "options": [
-          "“The Lord Almighty says, ‘On that day, I will...”",
-          "“People may ask him, “What caused those wounds on...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord says, ‘In the whole land, only one third of...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord says, ‘In the whole land, only one third of...”",
-        "reference": "Zechariah 13:8",
-        "explanation": "Zechariah 13:8 records: 'The Lord says, ‘In the whole land, only one third of the people will remain alive. Two-thirds of the people will die.'."
-      },
-      {
-        "id": "zec-13-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zechariah 13:9?",
-        "options": [
-          "“I will use fire to test those people who remain. I...”",
-          "“Because of that, if anyone continues to prophesy, his...”",
-          "“The Lord Almighty says, ‘Wake up, my sword! Attack...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I will use fire to test those people who remain. I...”",
-        "reference": "Zechariah 13:9",
-        "explanation": "Zechariah 13:9 records: 'I will use fire to test those people who remain. I will make them pure, as men use fire to make gold and silver pure. They will call to me for help and I will answer them. I will say, “These are my people.” They will say, “The Lord is our God.” ’'."
-      },
-      {
-        "id": "zec-13-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zechariah 13:9?",
-        "options": [
-          "“Because of that, if anyone continues to prophesy, his...”",
-          "“I will use fire to test those people who remain. I...”",
-          "“The Lord Almighty says, ‘Wake up, my sword! Attack...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I will use fire to test those people who remain. I...”",
-        "reference": "Zechariah 13:9",
-        "explanation": "Zechariah 13:9 records: 'I will use fire to test those people who remain. I will make them pure, as men use fire to make gold and silver pure. They will call to me for help and I will answer them. I will say, “These are my people.” They will say, “The Lord is our God.” ’'."
+        "correctAnswer": "God's message about his shepherd and the sheep",
+        "reference": "Zechariah 13:7–9",
+        "explanation": "Following God makes his people clean from their sins, the chapter moves to God's message about his shepherd and the sheep."
       }
     ],
     "14": [
       {
         "id": "zec-14-q1",
         "questionNumber": 1,
-        "question": "According to Zechariah 14:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Zechariah Chapter 14?",
         "options": [
-          "It records: “Listen! A day will soon come when the Lord will judge people. At ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zechariah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God will rule the whole earth",
+          "Two ways to live",
+          "Daniel has a vision about four animals and a little horn",
+          "God promises to bless his people"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Listen! A day will soon come when the Lord will judge people. At ...”",
-        "reference": "Zechariah 14:1",
-        "explanation": "The chapter begins directly with the statement: 'Listen! A day will soon come when the Lord will judge people. At that time, Jerusalem's enemies will take your valuable things. They will share your things among themselves as you watch.'."
+        "correctAnswer": "God will rule the whole earth",
+        "reference": "Zechariah 14:1–21",
+        "explanation": "Zechariah Chapter 14 centers on God will rule the whole earth."
       },
       {
         "id": "zec-14-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zechariah 14:2?",
+        "question": "During \"God will rule the whole earth\" (Zechariah 14:1), what takes place?",
         "options": [
-          "“The valley will reach as far as Azel. You...”",
-          "“I will bring all the other nations together to attack Jerusalem....”",
-          "“The Lord will then be king to rule over...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "When they could see Job from far away, they did not easily recognize him",
+          "A day will soon come when the Lord will judge people",
+          "But the earth continues and it never changes",
+          "I will remove all the people who live in the Aven Valley"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“I will bring all the other nations together to attack Jerusalem....”",
-        "reference": "Zechariah 14:2",
-        "explanation": "Zechariah 14:2 records: 'I will bring all the other nations together to attack Jerusalem. They will take the city for themselves. They will rob the houses. They will take hold of the women to have sex with them. They will take half the people away to other countries as their prisoners. They will allow the other people to remain in Jerusalem.'."
+        "correctAnswer": "A day will soon come when the Lord will judge people",
+        "reference": "Zechariah 14:1",
+        "explanation": "Zechariah 14:1 notes: a day will soon come when the Lord will judge people."
       },
       {
         "id": "zec-14-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zechariah 14:4?",
+        "question": "During \"God will rule the whole earth\" (Zechariah 14:2), what takes place?",
         "options": [
-          "“It will happen in one special day, a day...”",
-          "“People will make their homes in the city. They...”",
-          "“On that day, the Lord's feet will stand on the Mount...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The seven eyes of the Lord see everything that happens in the world",
+          "You will knock down and destroy some of them",
+          "I will bring all the other nations together to attack Jerusalem",
+          "I could see a woman who was sitting in the basket"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“On that day, the Lord's feet will stand on the Mount...”",
-        "reference": "Zechariah 14:4",
-        "explanation": "Zechariah 14:4 records: 'On that day, the Lord's feet will stand on the Mount of Olives that is on the east side of Jerusalem. The Mount of Olives will break in two pieces. Half of the mountain will move north and half of the mountain will move south. There will be a great valley in the middle that goes from east to west.'."
+        "correctAnswer": "I will bring all the other nations together to attack Jerusalem",
+        "reference": "Zechariah 14:2",
+        "explanation": "Zechariah 14:2 notes: I will bring all the other nations together to attack Jerusalem."
       },
       {
         "id": "zec-14-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zechariah 14:6?",
+        "question": "During \"God will rule the whole earth\" (Zechariah 14:3), what takes place?",
         "options": [
-          "“The Lord will then be king to rule over...”",
-          "“On that day, the Lord will cause them to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“On that day, there will be no light, as the sun...”"
+          "945 descendants of Zattu",
+          "The day of the Lord will come soon",
+          "Then the Lord will prepare for battle",
+          "You must do the things that I tell you to do"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“On that day, there will be no light, as the sun...”",
-        "reference": "Zechariah 14:6",
-        "explanation": "Zechariah 14:6 records: 'On that day, there will be no light, as the sun will not shine in the day.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Then the Lord will prepare for battle",
+        "reference": "Zechariah 14:3",
+        "explanation": "Zechariah 14:3 notes: then the Lord will prepare for battle."
       },
       {
         "id": "zec-14-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zechariah 14:8?",
+        "question": "Where will Judah's people also go in Zechariah 14:14?",
         "options": [
-          "“On that day, fresh water will pour out from Jerusalem. Half...”",
-          "“People will make their homes in the city. They...”",
-          "“The animals that belong to those other nations will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“On that day, fresh water will pour out from Jerusalem. Half...”",
-        "reference": "Zechariah 14:8",
-        "explanation": "Zechariah 14:8 records: 'On that day, fresh water will pour out from Jerusalem. Half of this water will go towards the sea in the east. Half of it will go towards the sea in the west. This will happen during both summer and winter.'."
-      },
-      {
-        "id": "zec-14-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zechariah 14:10?",
-        "options": [
-          "“On that day, the Lord will cause them to...”",
-          "“All the land will change. From Geba to Rimmon, south of...”",
-          "“If the people of any nation on the earth...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Shiloh",
+          "Jerusalem",
+          "Jordan River",
+          "Goshen"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“All the land will change. From Geba to Rimmon, south of...”",
-        "reference": "Zechariah 14:10",
-        "explanation": "Zechariah 14:10 records: 'All the land will change. From Geba to Rimmon, south of Jerusalem, the land will become flat. But Jerusalem itself will rise up high above the land around it. It will remain in its own place, from the Benjamin Gate to the First Gate and on to the Corner Gate, and from the Tower of Hananel as far as the royal winepresses.'."
-      },
-      {
-        "id": "zec-14-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zechariah 14:12?",
-        "options": [
-          "“The animals that belong to those other nations will...”",
-          "“They must all go to worship the Lord during...”",
-          "“But the Lord will punish the all nations that fought against...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But the Lord will punish the all nations that fought against...”",
-        "reference": "Zechariah 14:12",
-        "explanation": "Zechariah 14:12 records: 'But the Lord will punish the all nations that fought against Jerusalem. He will cause them to become very ill. Even as the people stand on their feet, their bodies will become weak and useless. Their eyes will become useless in their heads. Their tongues will become useless in their mouths.'."
-      },
-      {
-        "id": "zec-14-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zechariah 14:14?",
-        "options": [
-          "“If the people of any nation on the earth...”",
-          "“Listen! A day will soon come when the Lord...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Judah's people will also go to Jerusalem to fight there. They...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Judah's people will also go to Jerusalem to fight there. They...”",
+        "correctAnswer": "Jerusalem",
         "reference": "Zechariah 14:14",
-        "explanation": "Zechariah 14:14 records: 'Judah's people will also go to Jerusalem to fight there. They will take for themselves the valuable things of all the nations around them. They will take gold and silver and lots of beautiful clothes.'."
-      },
-      {
-        "id": "zec-14-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zechariah 14:16?",
-        "options": [
-          "“After that, the people who are still alive from the nations...”",
-          "“They must all go to worship the Lord during...”",
-          "“I will bring all the other nations together to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“After that, the people who are still alive from the nations...”",
-        "reference": "Zechariah 14:16",
-        "explanation": "Zechariah 14:16 records: 'After that, the people who are still alive from the nations that attacked Jerusalem will return there. They will go to Jerusalem each year during the Festival of Huts. They will go to worship the King, the Lord Almighty.'."
-      },
-      {
-        "id": "zec-14-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zechariah 14:18?",
-        "options": [
-          "“Listen! A day will soon come when the Lord...”",
-          "“If the Egyptian people refuse to go, their land will have...”",
-          "“On that day, the Lord's feet will stand on...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If the Egyptian people refuse to go, their land will have...”",
-        "reference": "Zechariah 14:18",
-        "explanation": "Zechariah 14:18 records: 'If the Egyptian people refuse to go, their land will have no rain. Instead, the Lord will cause them to become very ill. That is how he will punish the people of any nation who refuse to go to Jerusalem for the Festival of Huts.'."
+        "explanation": "Zechariah 14:14 places this event in/at Jerusalem."
       }
     ]
   }

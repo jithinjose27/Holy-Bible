@@ -1,157 +1,85 @@
 {
+  "book": "Philemon",
   "bookId": "PHM",
-  "bookName": "Philemon",
+  "totalChapters": 1,
+  "totalQuestions": 5,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "phm-1-q1",
         "questionNumber": 1,
-        "question": "According to Philemon 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Philemon Chapter 1 begin?",
         "options": [
-          "It records: “This letter is from me, Paul. I am in prison because I serve Chri...”",
-          "It begins with a prayer of thanksgiving for deliverance in Philemon",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God has prepared good things for his servants",
+          "Jesus tells a story about a tree and its fruit",
+          "Paul writes a letter to Philemon",
+          "John hopes to visit the believers"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This letter is from me, Paul. I am in prison because I serve Chri...”",
-        "reference": "Philemon 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This letter is from me, Paul. I am in prison because I serve Christ Jesus. Our Christian friend Timothy is here with me. We are writing to you, Philemon. You are our friend, and we love you. You work on behalf of Christ, as we do.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Paul writes a letter to Philemon",
+        "reference": "Philemon 1:1–3",
+        "explanation": "Philemon Chapter 1 opens with \"Paul writes a letter to Philemon\"."
       },
       {
         "id": "phm-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Philemon 1:2?",
+        "question": "In Philemon Chapter 1, what happens right after \"Paul writes a letter to Philemon\"?",
         "options": [
-          "“I thank God because people tell me good things...”",
-          "“We say ‘hello’ also to Apphia, who is like a sister...”",
-          "“But instead, because of love, I will ask you,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul uses Israel's history to warn Christians",
+          "Paul writes to Christians in Galatia",
+          "How to help widows in the church",
+          "Paul thanks God for Philemon's love and faith"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“We say ‘hello’ also to Apphia, who is like a sister...”",
-        "reference": "Philemon 1:2",
-        "explanation": "Philemon 1:2 records: 'We say ‘hello’ also to Apphia, who is like a sister to us. And we say ‘hello’ to Archippus, who serves Christ like a soldier, as we do. We also say ‘hello’ to the group of Christians who meet in your home.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Paul thanks God for Philemon's love and faith",
+        "reference": "Philemon 1:4–7",
+        "explanation": "After Paul writes a letter to Philemon, the narrative moves to Paul thanks God for Philemon's love and faith."
       },
       {
         "id": "phm-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Philemon 1:4?",
+        "question": "In Philemon Chapter 1, what happens right after \"Paul thanks God for Philemon's love and faith\"?",
         "options": [
-          "“My friend, you have helped God's people to feel...”",
-          "“Before he trusted Jesus, Onesimus did not really help...”",
-          "“When I pray for you, I always thank my God as...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "People will turn away from God in the last days",
+          "Wise men come to worship Jesus",
+          "Paul asks Philemon to help Onesimus",
+          "Paul thanks God who comforts his people"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“When I pray for you, I always thank my God as...”",
-        "reference": "Philemon 1:4",
-        "explanation": "Philemon 1:4 records: 'When I pray for you, I always thank my God as I think about you.'."
+        "correctAnswer": "Paul asks Philemon to help Onesimus",
+        "reference": "Philemon 1:8–22",
+        "explanation": "After Paul thanks God for Philemon's love and faith, the narrative moves to Paul asks Philemon to help Onesimus."
       },
       {
         "id": "phm-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Philemon 1:6?",
+        "question": "In Philemon 1:15, why did onesimus leave you for a short time?",
         "options": [
-          "“But instead, because of love, I will ask you,...”",
-          "“I wanted to keep him here with me, to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We each have the same faith in Christ as we serve...”"
+          "I have heard these good things about you",
+          "Because of Christ that you now believe in God",
+          "You do not know the Bible",
+          "You could now have him back for ever"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“We each have the same faith in Christ as we serve...”",
-        "reference": "Philemon 1:6",
-        "explanation": "Philemon 1:6 records: 'We each have the same faith in Christ as we serve him. So I pray that, as a result, you will become strong. I pray that you will understand more about every good thing that is ours because of Christ.'."
+        "correctAnswer": "You could now have him back for ever",
+        "reference": "Philemon 1:15",
+        "explanation": "In Philemon 1:15, this took place so that you could now have him back for ever."
       },
       {
         "id": "phm-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Philemon 1:8?",
+        "question": "Which event brings Philemon Chapter 1 to a close?",
         "options": [
-          "“I want to ask you to do something. I am sure...”",
-          "“Before he trusted Jesus, Onesimus did not really help...”",
-          "“When Onesimus ran away from you, perhaps God let...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I want to ask you to do something. I am sure...”",
-        "reference": "Philemon 1:8",
-        "explanation": "Philemon 1:8 records: 'I want to ask you to do something. I am sure that Christ has given me authority. So I could tell you strongly what you should do.'."
-      },
-      {
-        "id": "phm-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Philemon 1:10?",
-        "options": [
-          "“I wanted to keep him here with me, to...”",
-          "“So I am asking you to help Onesimus, who is like...”",
-          "“I am your friend. Together we serve God. If...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So I am asking you to help Onesimus, who is like...”",
-        "reference": "Philemon 1:10",
-        "explanation": "Philemon 1:10 records: 'So I am asking you to help Onesimus, who is like my own child. I taught him about Jesus while I was in prison. Because of that, he now has life with God. I am like his father.'."
-      },
-      {
-        "id": "phm-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Philemon 1:12?",
-        "options": [
-          "“When Onesimus ran away from you, perhaps God let...”",
-          "“I, Paul, am writing this myself: ‘I will pay...”",
-          "“So I am now sending him back to you. He is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Christians in Corinth have made Paul happy",
+          "God is pure like light",
+          "Paul finishes his letter",
+          "People at Nazareth do not respect Jesus"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“So I am now sending him back to you. He is...”",
-        "reference": "Philemon 1:12",
-        "explanation": "Philemon 1:12 records: 'So I am now sending him back to you. He is someone that I love very much.'."
-      },
-      {
-        "id": "phm-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Philemon 1:14?",
-        "options": [
-          "“I am your friend. Together we serve God. If...”",
-          "“I am sure that you will do what I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But I did not want to do anything unless you agreed....”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But I did not want to do anything unless you agreed....”",
-        "reference": "Philemon 1:14",
-        "explanation": "Philemon 1:14 records: 'But I did not want to do anything unless you agreed. I wanted you to help me because you really want to help. I did not want to make you do it.'."
-      },
-      {
-        "id": "phm-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Philemon 1:16?",
-        "options": [
-          "“You can have him back again not only as your slave....”",
-          "“I, Paul, am writing this myself: ‘I will pay...”",
-          "“Epaphras is also here in prison with me because...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You can have him back again not only as your slave....”",
-        "reference": "Philemon 1:16",
-        "explanation": "Philemon 1:16 records: 'You can have him back again not only as your slave. He will be something much better than a slave for you. He will be like a brother that you love. I love him very much. But now you will love him even more. He will serve you as a slave, but he will also serve the Lord, as you do.'."
-      },
-      {
-        "id": "phm-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Philemon 1:18?",
-        "options": [
-          "“I am sure that you will do what I...”",
-          "“If Onesimus has done anything wrong to you, I will make...”",
-          "“This letter is from me, Paul. I am in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If Onesimus has done anything wrong to you, I will make...”",
-        "reference": "Philemon 1:18",
-        "explanation": "Philemon 1:18 records: 'If Onesimus has done anything wrong to you, I will make it right again. If he took money from you, I will pay it back.'."
+        "correctAnswer": "Paul finishes his letter",
+        "reference": "Philemon 1:23–25",
+        "explanation": "The final section of Philemon Chapter 1 covers Paul finishes his letter."
       }
     ]
   }

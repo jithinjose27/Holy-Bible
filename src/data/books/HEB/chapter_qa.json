@@ -1,1981 +1,1009 @@
 {
+  "book": "Hebrews",
   "bookId": "HEB",
-  "bookName": "Hebrews",
+  "totalChapters": 13,
+  "totalQuestions": 65,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "heb-1-q1",
         "questionNumber": 1,
-        "question": "According to Hebrews 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hebrews Chapter 1 begin?",
         "options": [
-          "It records: “Many years ago, God spoke to our ancestors by his prophets. He sp...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hebrews",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "A history of people who trusted God",
+          "Paul writes to Christians in Corinth",
+          "Paul warns the Christians as their spiritual father",
+          "Jesus is God's complete message about himself"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Many years ago, God spoke to our ancestors by his prophets. He sp...”",
-        "reference": "Hebrews 1:1",
-        "explanation": "The chapter begins directly with the statement: 'Many years ago, God spoke to our ancestors by his prophets. He spoke many times and in many different ways.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Jesus is God's complete message about himself",
+        "reference": "Hebrews 1:1–3",
+        "explanation": "Hebrews Chapter 1 opens with \"Jesus is God's complete message about himself\"."
       },
       {
         "id": "heb-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hebrews 1:2?",
+        "question": "In Hebrews 1:1 (Jesus is God's complete message about himself), what teaching or encouragement is given?",
         "options": [
-          "“God never said this to any angel: ‘You are...”",
-          "“But in these last days, he has spoken to us in...”",
-          "“You love everything that is right. And you hate...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Those rules have never helped the people who tried to obey them",
+          "You should already know all about them, but you must never forget them",
+          "Many years ago, God spoke to our ancestors by his prophets",
+          "If we do, he will certainly punish us"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But in these last days, he has spoken to us in...”",
-        "reference": "Hebrews 1:2",
-        "explanation": "Hebrews 1:2 records: 'But in these last days, he has spoken to us in his Son. In the beginning, God worked through his Son to make the whole universe. He decided that everything should belong to his Son.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Many years ago, God spoke to our ancestors by his prophets",
+        "reference": "Hebrews 1:1",
+        "explanation": "Hebrews 1:1 notes: many years ago, God spoke to our ancestors by his prophets."
       },
       {
         "id": "heb-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hebrews 1:3?",
+        "question": "In Hebrews 1:2 (Jesus is God's complete message about himself), what teaching or encouragement is given?",
         "options": [
-          "“Also, when God was ready to bring his firstborn...”",
-          "“God also says this to his Son: ‘ Lord,...”",
-          "“The Son shows us completely what God is like. He shines...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But in these last days, he has spoken to us in his Son",
+          "We could even say that is a picture of what really happened",
+          "You love everything that is right",
+          "Later, John was in prison"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The Son shows us completely what God is like. He shines...”",
-        "reference": "Hebrews 1:3",
-        "explanation": "Hebrews 1:3 records: 'The Son shows us completely what God is like. He shines with God's great glory. His nature is the same as God's nature. The Son's powerful word causes everything to continue. He himself made it possible for us to be clean from our sins. After he had done that, he returned to heaven. He went and he sat at the right side of God, who rules with all authority.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "But in these last days, he has spoken to us in his Son",
+        "reference": "Hebrews 1:2",
+        "explanation": "Hebrews 1:2 notes: but in these last days, he has spoken to us in his Son."
       },
       {
         "id": "heb-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hebrews 1:4?",
+        "question": "In Hebrews 1:3 (Jesus is God's complete message about himself), what teaching or encouragement is given?",
         "options": [
-          "“God speaks about the angels like this: ‘God makes...”",
-          "“All these things will come to an end. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“That shows us that God's Son is much greater than the...”"
+          "The Son shows us completely what God is like",
+          "You should not only please God, but you should be kind to other believers",
+          "As a result they will live in a way that pleases God",
+          "God has given this message to his special people and his message will never change"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“That shows us that God's Son is much greater than the...”",
-        "reference": "Hebrews 1:4",
-        "explanation": "Hebrews 1:4 records: 'That shows us that God's Son is much greater than the angels. God has given him a name that shows he is more important than they are.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "The Son shows us completely what God is like",
+        "reference": "Hebrews 1:3",
+        "explanation": "Hebrews 1:3 notes: the Son shows us completely what God is like."
       },
       {
         "id": "heb-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hebrews 1:5?",
+        "question": "In Hebrews Chapter 1, what happens after \"Jesus is God's complete message about himself\"?",
         "options": [
-          "“God never said this to any angel: ‘You are my Son....”",
-          "“But this is what God says to his Son:...”",
-          "“Then you will put them away like an old...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“God never said this to any angel: ‘You are my Son....”",
-        "reference": "Hebrews 1:5",
-        "explanation": "Hebrews 1:5 records: 'God never said this to any angel: ‘You are my Son. Today I have become your Father.’ In another place in the Bible, God says, ‘I will be his Father, and he will be my Son.’'."
-      },
-      {
-        "id": "heb-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hebrews 1:6?",
-        "options": [
-          "“You love everything that is right. And you hate...”",
-          "“Also, when God was ready to bring his firstborn Son into...”",
-          "“Also, God has never said this to any of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God's Spirit shows Christians how to live",
+          "Jesus is much greater than the angels",
+          "Jesus makes many people well",
+          "Be happy to share what God has given to you"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Also, when God was ready to bring his firstborn Son into...”",
-        "reference": "Hebrews 1:6",
-        "explanation": "Hebrews 1:6 records: 'Also, when God was ready to bring his firstborn Son into the world, he said: ‘All God's angels must worship him.’'."
-      },
-      {
-        "id": "heb-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hebrews 1:7?",
-        "options": [
-          "“God also says this to his Son: ‘ Lord,...”",
-          "“Many years ago, God spoke to our ancestors by...”",
-          "“God speaks about the angels like this: ‘God makes his angels...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God speaks about the angels like this: ‘God makes his angels...”",
-        "reference": "Hebrews 1:7",
-        "explanation": "Hebrews 1:7 records: 'God speaks about the angels like this: ‘God makes his angels like winds. They serve him like fires that burn brightly.’'."
-      },
-      {
-        "id": "heb-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hebrews 1:8?",
-        "options": [
-          "“All these things will come to an end. But...”",
-          "“Many years ago, God spoke to our ancestors by...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But this is what God says to his Son: ‘You are...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But this is what God says to his Son: ‘You are...”",
-        "reference": "Hebrews 1:8",
-        "explanation": "Hebrews 1:8 records: 'But this is what God says to his Son: ‘You are God and you will rule as King for ever! You will rule your kingdom in a completely good way.'."
-      },
-      {
-        "id": "heb-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hebrews 1:9?",
-        "options": [
-          "“You love everything that is right. And you hate everything that...”",
-          "“Then you will put them away like an old...”",
-          "“But in these last days, he has spoken to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You love everything that is right. And you hate everything that...”",
-        "reference": "Hebrews 1:9",
-        "explanation": "Hebrews 1:9 records: 'You love everything that is right. And you hate everything that is wrong. Because of that, you will be completely happy. I am your God and I have blessed you. I have chosen you to be greater than all other people.’'."
-      },
-      {
-        "id": "heb-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hebrews 1:10?",
-        "options": [
-          "“Also, God has never said this to any of...”",
-          "“God also says this to his Son: ‘ Lord, in the...”",
-          "“The Son shows us completely what God is like....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God also says this to his Son: ‘ Lord, in the...”",
-        "reference": "Hebrews 1:10",
-        "explanation": "Hebrews 1:10 records: 'God also says this to his Son: ‘ Lord, in the beginning you made the earth. With your own power, you also made everything above the earth.'."
+        "correctAnswer": "Jesus is much greater than the angels",
+        "reference": "Hebrews 1:4–14",
+        "explanation": "Following Jesus is God's complete message about himself, the chapter moves to Jesus is much greater than the angels."
       }
     ],
     "2": [
       {
         "id": "heb-2-q1",
         "questionNumber": 1,
-        "question": "According to Hebrews 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hebrews Chapter 2 begin?",
         "options": [
-          "It records: “So we must be very careful. We must continue to remember the mess...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hebrews",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The apostles in Jerusalem agree with Paul",
+          "Jesus chooses four men to be his first disciples",
+          "We must not turn away from God's message",
+          "Paul writes to Christians in Ephesus"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “So we must be very careful. We must continue to remember the mess...”",
-        "reference": "Hebrews 2:1",
-        "explanation": "The chapter begins directly with the statement: 'So we must be very careful. We must continue to remember the message that we have heard about God's Son. Then we will not go in the wrong direction, and turn away from God.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "We must not turn away from God's message",
+        "reference": "Hebrews 2:1–4",
+        "explanation": "Hebrews Chapter 2 opens with \"We must not turn away from God's message\"."
       },
       {
         "id": "heb-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hebrews 2:2?",
+        "question": "In Hebrews 2:1 (We must not turn away from God's message), what teaching or encouragement is given?",
         "options": [
-          "“We are speaking about the new world that will...”",
-          "“The message that God spoke by angels was certainly powerful. God...”",
-          "“But we do see Jesus! God made him less...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So we should always praise God, because of what Jesus has done for us",
+          "Then those people became clean again in their bodies, and they could worship God",
+          "And in another place in the Bible God says this",
+          "So we must be very careful"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The message that God spoke by angels was certainly powerful. God...”",
-        "reference": "Hebrews 2:2",
-        "explanation": "Hebrews 2:2 records: 'The message that God spoke by angels was certainly powerful. God punished people when they did not obey the Law that he gave to Moses. He punished people who did anything wrong, as they deserved.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "So we must be very careful",
+        "reference": "Hebrews 2:1",
+        "explanation": "Hebrews 2:1 notes: so we must be very careful."
       },
       {
         "id": "heb-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hebrews 2:3?",
+        "question": "In Hebrews 2:2 (We must not turn away from God's message), what teaching or encouragement is given?",
         "options": [
-          "“No! Instead, someone wrote this somewhere in the Bible:...”",
-          "“It was right that God should bring Jesus back...”",
-          "“As for us, God has shown us the way that he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Then Jesus left the meeting place",
+          "The message that God spoke by angels was certainly powerful",
+          "You are also strong and patient because you hope in our Lord Jesus Christ",
+          "But the true things in heaven need better sacrifices to make them clean than the sacrifices"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“As for us, God has shown us the way that he...”",
-        "reference": "Hebrews 2:3",
-        "explanation": "Hebrews 2:3 records: 'As for us, God has shown us the way that he will save us from our sins. So we must not forget God's message about his great way to save us. If we do, he will certainly punish us. The Lord Jesus himself first spoke that message about how God would save people. Then the people who heard Jesus told the message to us. That is how we know that it is true.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The message that God spoke by angels was certainly powerful",
+        "reference": "Hebrews 2:2",
+        "explanation": "Hebrews 2:2 notes: the message that God spoke by angels was certainly powerful."
       },
       {
         "id": "heb-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hebrews 2:4?",
+        "question": "In Hebrews 2:3 (We must not turn away from God's message), what teaching or encouragement is given?",
         "options": [
-          "“For a short time, you made them less important...”",
-          "“Jesus is the one who makes people clean in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God himself also showed clearly that what these people said is...”"
+          "God wanted many people to become his children",
+          "God had promised to give that country to him, but Abraham lived there in tents",
+          "As for us, God has shown us the way that he will save us from our sins",
+          "If anyone does that, I pray that God would curse them"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“God himself also showed clearly that what these people said is...”",
-        "reference": "Hebrews 2:4",
-        "explanation": "Hebrews 2:4 records: 'God himself also showed clearly that what these people said is true. He did many miracles and powerful things which showed that he was with them. He also helped them with gifts from the Holy Spirit, in the way that he wanted.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "As for us, God has shown us the way that he will save us from our sins",
+        "reference": "Hebrews 2:3",
+        "explanation": "Hebrews 2:3 notes: as for us, God has shown us the way that he will save us from our sins."
       },
       {
         "id": "heb-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hebrews 2:5?",
+        "question": "In Hebrews Chapter 2, what happens after \"We must not turn away from God's message\"?",
         "options": [
-          "“We are speaking about the new world that will come. God...”",
-          "“You caused them to rule over everything.’ It says...”",
-          "“He says this to God: ‘I will tell my...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We are speaking about the new world that will come. God...”",
-        "reference": "Hebrews 2:5",
-        "explanation": "Hebrews 2:5 records: 'We are speaking about the new world that will come. God did not choose angels to rule over that world.'."
-      },
-      {
-        "id": "heb-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hebrews 2:6?",
-        "options": [
-          "“But we do see Jesus! God made him less...”",
-          "“No! Instead, someone wrote this somewhere in the Bible: ‘ Lord...”",
-          "“He also says this: ‘I will trust God completely.’...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“No! Instead, someone wrote this somewhere in the Bible: ‘ Lord...”",
-        "reference": "Hebrews 2:6",
-        "explanation": "Hebrews 2:6 records: 'No! Instead, someone wrote this somewhere in the Bible: ‘ Lord God, why do you even think about people? You take care of men and women, even though they seem to be so small.'."
-      },
-      {
-        "id": "heb-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hebrews 2:7?",
-        "options": [
-          "“It was right that God should bring Jesus back...”",
-          "“So, those people who become God's children are human....”",
-          "“For a short time, you made them less important than the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christians must not judge one another",
+          "Jesus' brothers do not believe in him",
+          "Jesus became human to save people from their sins",
+          "Jesus prays alone in a quiet place"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“For a short time, you made them less important than the...”",
-        "reference": "Hebrews 2:7",
-        "explanation": "Hebrews 2:7 records: 'For a short time, you made them less important than the angels. But then you made them great and powerful, like kings.'."
-      },
-      {
-        "id": "heb-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hebrews 2:8?",
-        "options": [
-          "“Jesus is the one who makes people clean in...”",
-          "“Before, we were like slaves all our lives because...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You caused them to rule over everything.’ It says that God...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“You caused them to rule over everything.’ It says that God...”",
-        "reference": "Hebrews 2:8",
-        "explanation": "Hebrews 2:8 records: 'You caused them to rule over everything.’ It says that God has caused people to rule over everything. That means that there is nothing that people do not have authority over. But at this time, we do not yet see that people rule over everything.'."
-      },
-      {
-        "id": "heb-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hebrews 2:9?",
-        "options": [
-          "“But we do see Jesus! God made him less important than...”",
-          "“He says this to God: ‘I will tell my...”",
-          "“It is clear that Jesus did not come to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But we do see Jesus! God made him less important than...”",
-        "reference": "Hebrews 2:9",
-        "explanation": "Hebrews 2:9 records: 'But we do see Jesus! God made him less important than the angels for a short time. And now God has made him the great and powerful king. God did this because Jesus died as a sacrifice on behalf of all people. His death showed that God is very kind.'."
-      },
-      {
-        "id": "heb-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hebrews 2:10?",
-        "options": [
-          "“He also says this: ‘I will trust God completely.’...”",
-          "“It was right that God should bring Jesus back to heaven...”",
-          "“Because of that, it was necessary for Jesus to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“It was right that God should bring Jesus back to heaven...”",
-        "reference": "Hebrews 2:10",
-        "explanation": "Hebrews 2:10 records: 'It was right that God should bring Jesus back to heaven as king. All things belong to God, and he causes all things to continue. God wanted many people to become his children. He wanted them to live with him in heaven. Jesus made this possible because he died with much pain as a sacrifice.'."
+        "correctAnswer": "Jesus became human to save people from their sins",
+        "reference": "Hebrews 2:5–18",
+        "explanation": "Following we must not turn away from God's message, the chapter moves to Jesus became human to save people from their sins."
       }
     ],
     "3": [
       {
         "id": "heb-3-q1",
         "questionNumber": 1,
-        "question": "According to Hebrews 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hebrews Chapter 3 begin?",
         "options": [
-          "It records: “So, Christian friends, think carefully about who Jesus is. Like u...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hebrews",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul talks about wives and husbands",
+          "Philip tells God's good news to people in Samaria",
+          "Jesus' message to the Christians in Laodicea",
+          "Jesus is greater than Moses"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “So, Christian friends, think carefully about who Jesus is. Like u...”",
-        "reference": "Hebrews 3:1",
-        "explanation": "The chapter begins directly with the statement: 'So, Christian friends, think carefully about who Jesus is. Like us, God has chosen you to serve him. We tell people that we believe in Jesus as the messenger that God has sent. He helps us as God's great priest.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Jesus is greater than Moses",
+        "reference": "Hebrews 3:1–6",
+        "explanation": "Hebrews Chapter 3 opens with \"Jesus is greater than Moses\"."
       },
       {
         "id": "heb-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hebrews 3:2?",
+        "question": "In Hebrews Chapter 3, what happens after \"Jesus is greater than Moses\"?",
         "options": [
-          "“We say that Moses served God well, like a...”",
-          "“God is the one who chose him for this work. He...”",
-          "“For 40 years your ancestors saw the great things...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus chooses his first disciples",
+          "Jesus helps a man who cannot walk",
+          "The apostles see Jesus go up to heaven",
+          "God has a special place of rest for his people"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God is the one who chose him for this work. He...”",
-        "reference": "Hebrews 3:2",
-        "explanation": "Hebrews 3:2 records: 'God is the one who chose him for this work. He serves God faithfully, as Moses also faithfully served God's people long ago.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God has a special place of rest for his people",
+        "reference": "Hebrews 3:7–19",
+        "explanation": "Following Jesus is greater than Moses, the chapter moves to God has a special place of rest for his people."
       },
       {
         "id": "heb-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hebrews 3:3?",
+        "question": "According to Hebrews 3:9, how many years are involved in this account?",
         "options": [
-          "“But Christ serves in God's house as a son,...”",
-          "“That is why I became angry with them. I...”",
-          "“We know that someone who builds a house is more important...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "70 years",
+          "30 years",
+          "7 years",
+          "40 years"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We know that someone who builds a house is more important...”",
-        "reference": "Hebrews 3:3",
-        "explanation": "Hebrews 3:3 records: 'We know that someone who builds a house is more important than the house itself. In the same way, we should praise Jesus more than we praise Moses, because Jesus is greater.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "40 years",
+        "reference": "Hebrews 3:9",
+        "explanation": "Hebrews 3:9 notes 40 years in this passage."
       },
       {
         "id": "heb-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hebrews 3:4?",
+        "question": "From where were all of them the people that Moses led away in Hebrews 3:16?",
         "options": [
-          "“God's Holy Spirit says this: ‘You must listen when...”",
-          "“Because of that, I promised to punish them. Because...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Every house has someone who built it. But God is the...”"
+          "Egypt",
+          "Nazareth",
+          "Sea of Galilee",
+          "Rome"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Every house has someone who built it. But God is the...”",
-        "reference": "Hebrews 3:4",
-        "explanation": "Hebrews 3:4 records: 'Every house has someone who built it. But God is the one who has built all things.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Egypt",
+        "reference": "Hebrews 3:16",
+        "explanation": "Hebrews 3:16 places this event in/at Egypt."
       },
       {
         "id": "heb-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hebrews 3:5?",
+        "question": "In Hebrews 3:17, who was God angry with how many years?",
         "options": [
-          "“We say that Moses served God well, like a servant in...”",
-          "“Do not refuse to obey him. Do not be...”",
-          "“So be careful, my Christian friends. Do not refuse...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We say that Moses served God well, like a servant in...”",
-        "reference": "Hebrews 3:5",
-        "explanation": "Hebrews 3:5 records: 'We say that Moses served God well, like a servant in God's house. He took care of all God's people. In this way, Moses showed clearly the message that God would speak later.'."
-      },
-      {
-        "id": "heb-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hebrews 3:6?",
-        "options": [
-          "“For 40 years your ancestors saw the great things...”",
-          "“But Christ serves in God's house as a son, not only...”",
-          "“Instead, help each other to be strong every day....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "12 years",
+          "40 years",
+          "7 years",
+          "10 years"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“But Christ serves in God's house as a son, not only...”",
-        "reference": "Hebrews 3:6",
-        "explanation": "Hebrews 3:6 records: 'But Christ serves in God's house as a son, not only as a servant. He is the leader of God's family. We belong to God's family if we continue to believe in Christ. We must be brave. We must continue to show people clearly that we trust God. He will do what he has promised to do.'."
-      },
-      {
-        "id": "heb-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hebrews 3:7?",
-        "options": [
-          "“That is why I became angry with them. I...”",
-          "“We must continue to trust Christ very well, as...”",
-          "“God's Holy Spirit says this: ‘You must listen when you hear...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God's Holy Spirit says this: ‘You must listen when you hear...”",
-        "reference": "Hebrews 3:7",
-        "explanation": "Hebrews 3:7 records: 'God's Holy Spirit says this: ‘You must listen when you hear God speak today.'."
-      },
-      {
-        "id": "heb-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hebrews 3:8?",
-        "options": [
-          "“Because of that, I promised to punish them. Because...”",
-          "“We have seen what the Bible says: ‘You must...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Do not refuse to obey him. Do not be like God's...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Do not refuse to obey him. Do not be like God's...”",
-        "reference": "Hebrews 3:8",
-        "explanation": "Hebrews 3:8 records: 'Do not refuse to obey him. Do not be like God's people many years ago. When they travelled in the wilderness, they turned against me. They wanted to see if I would punish them.'."
-      },
-      {
-        "id": "heb-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hebrews 3:9?",
-        "options": [
-          "“For 40 years your ancestors saw the great things that I...”",
-          "“So be careful, my Christian friends. Do not refuse...”",
-          "“Who were those people who heard God speak? All...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“For 40 years your ancestors saw the great things that I...”",
-        "reference": "Hebrews 3:9",
-        "explanation": "Hebrews 3:9 records: 'For 40 years your ancestors saw the great things that I did. But still they did not obey me.'."
-      },
-      {
-        "id": "heb-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hebrews 3:10?",
-        "options": [
-          "“Instead, help each other to be strong every day....”",
-          "“That is why I became angry with them. I said, “They...”",
-          "“Who was God angry with for 40 years? He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“That is why I became angry with them. I said, “They...”",
-        "reference": "Hebrews 3:10",
-        "explanation": "Hebrews 3:10 records: 'That is why I became angry with them. I said, “They always want to do what is wrong. They refuse to understand my message.”'."
+        "correctAnswer": "40 years",
+        "reference": "Hebrews 3:17",
+        "explanation": "Hebrews 3:17 notes 40 years in this passage."
       }
     ],
     "4": [
       {
         "id": "heb-4-q1",
         "questionNumber": 1,
-        "question": "According to Hebrews 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hebrews Chapter 4 begin?",
         "options": [
-          "It records: “God promised his people that they could go to his special place o...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hebrews",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "John the Baptist is not the Messiah",
+          "God's place of rest is for people who trust him",
+          "Christians must be ready to suffer",
+          "People argue about who Jesus is"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “God promised his people that they could go to his special place o...”",
-        "reference": "Hebrews 4:1",
-        "explanation": "The chapter begins directly with the statement: 'God promised his people that they could go to his special place of rest. That promise is still true for us today. So we must be very careful. Do not fail to arrive in that place. We certainly do not want that to happen.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God's place of rest is for people who trust him",
+        "reference": "Hebrews 4:1–11",
+        "explanation": "Hebrews Chapter 4 opens with \"God's place of rest is for people who trust him\"."
       },
       {
         "id": "heb-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hebrews 4:2?",
+        "question": "In Hebrews 4:2 (God's place of rest is for people who trust him), what teaching or encouragement is given?",
         "options": [
-          "“As we have already seen, God said something later...”",
-          "“We have heard God's good news, just like God's people in...”",
-          "“So we see this: God still has a place...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "People who are not sure that God will help them are like the waves in the sea",
+          "And we have been like that with you even more",
+          "Later, God had to speak again about another day of rest",
+          "We have heard God's good news, just like God's people in the wilderness heard his message"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“We have heard God's good news, just like God's people in...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "We have heard God's good news, just like God's people in the wilderness heard his message",
         "reference": "Hebrews 4:2",
-        "explanation": "Hebrews 4:2 records: 'We have heard God's good news, just like God's people in the wilderness heard his message. But that message did not help them, because they did not believe it. They did not trust God, like those who obeyed him.'."
+        "explanation": "Hebrews 4:2 notes: we have heard God's good news, just like God's people in the wilderness heard his message."
       },
       {
         "id": "heb-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hebrews 4:3?",
+        "question": "In Hebrews 4:3 (God's place of rest is for people who trust him), what teaching or encouragement is given?",
         "options": [
-          "“So we see that there is still a chance...”",
-          "“When God made the world and everything, he rested...”",
-          "“But those of us who trust God do enjoy his special...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "In the old covenant, the leader of the priests brings the blood from the animal sacrifices",
+          "And with a very hot fire",
+          "But those of us who trust God do enjoy his special place of rest",
+          "I have already been able to help other Gentiles in this way"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“But those of us who trust God do enjoy his special...”",
+        "correctAnswer": "But those of us who trust God do enjoy his special place of rest",
         "reference": "Hebrews 4:3",
-        "explanation": "Hebrews 4:3 records: 'But those of us who trust God do enjoy his special place of rest. This is what God said: ‘Because I was angry with them, I promised this: “They will never arrive in my special place of rest.” ’ God said that, even though he had finished his work when he made the world.'."
+        "explanation": "Hebrews 4:3 notes: but those of us who trust God do enjoy his special place of rest."
       },
       {
         "id": "heb-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hebrews 4:4?",
+        "question": "In Hebrews Chapter 4, what happens right after \"God's place of rest is for people who trust him\"?",
         "options": [
-          "“So God chose another time for people to go...”",
-          "“So we must do everything possible to arrive in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“In the Bible God has spoken about the seventh day like...”"
+          "God's message shows what we are really like",
+          "Jesus talks about Satan",
+          "Love is God's most important gift to his people",
+          "Jesus chooses his 12 apostles"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“In the Bible God has spoken about the seventh day like...”",
-        "reference": "Hebrews 4:4",
-        "explanation": "Hebrews 4:4 records: 'In the Bible God has spoken about the seventh day like this: ‘God rested from all his work on the seventh day.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "God's message shows what we are really like",
+        "reference": "Hebrews 4:12–13",
+        "explanation": "After God's place of rest is for people who trust him, the narrative moves to God's message shows what we are really like."
       },
       {
         "id": "heb-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hebrews 4:5?",
+        "question": "Which event brings Hebrews Chapter 4 to a close?",
         "options": [
-          "“As we have already seen, God said something later about his...”",
-          "“This shows that Joshua did not bring God's people...”",
-          "“So be careful! God's message to us is alive...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“As we have already seen, God said something later about his...”",
-        "reference": "Hebrews 4:5",
-        "explanation": "Hebrews 4:5 records: 'As we have already seen, God said something later about his rest: ‘They will never arrive in my special place of rest.’'."
-      },
-      {
-        "id": "heb-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hebrews 4:6?",
-        "options": [
-          "“So we see this: God still has a place...”",
-          "“So we see that there is still a chance for people...”",
-          "“There is nothing in the whole world that can...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So we see that there is still a chance for people...”",
-        "reference": "Hebrews 4:6",
-        "explanation": "Hebrews 4:6 records: 'So we see that there is still a chance for people to go to God's place of rest. But those people who first heard God's message in the wilderness refused to obey him. As a result, they did not arrive in his special place of rest.'."
-      },
-      {
-        "id": "heb-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hebrews 4:7?",
-        "options": [
-          "“When God made the world and everything, he rested...”",
-          "“Jesus, the Son of God, helps us as God's...”",
-          "“So God chose another time for people to go to his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So God chose another time for people to go to his...”",
-        "reference": "Hebrews 4:7",
-        "explanation": "Hebrews 4:7 records: 'So God chose another time for people to go to his place of rest. He called it ‘Today’. A long time after Moses, David spoke God's message. As we already know, he said: ‘You must listen when you hear God speak today. Do not refuse to obey him.’'."
-      },
-      {
-        "id": "heb-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hebrews 4:8?",
-        "options": [
-          "“So we must do everything possible to arrive in...”",
-          "“Jesus, our great priest understands us. He knows how...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“This shows that Joshua did not bring God's people to the...”"
+          "Jesus feeds 5,000 men and their families",
+          "Jesus makes a man able to walk at Bethesda pool",
+          "John the Baptist says more things about Jesus",
+          "Jesus is the great priest in heaven for his people"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“This shows that Joshua did not bring God's people to the...”",
-        "reference": "Hebrews 4:8",
-        "explanation": "Hebrews 4:8 records: 'This shows that Joshua did not bring God's people to the place where they could rest. Later, God had to speak again about another day of rest.'."
-      },
-      {
-        "id": "heb-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hebrews 4:9?",
-        "options": [
-          "“So we see this: God still has a place ready for...”",
-          "“So be careful! God's message to us is alive...”",
-          "“God promised his people that they could go to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So we see this: God still has a place ready for...”",
-        "reference": "Hebrews 4:9",
-        "explanation": "Hebrews 4:9 records: 'So we see this: God still has a place ready for his people, where they can rest. They will rest as God rested on the seventh day.'."
-      },
-      {
-        "id": "heb-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hebrews 4:10?",
-        "options": [
-          "“There is nothing in the whole world that can...”",
-          "“When God made the world and everything, he rested after he...”",
-          "“God promised his people that they could go to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“When God made the world and everything, he rested after he...”",
-        "reference": "Hebrews 4:10",
-        "explanation": "Hebrews 4:10 records: 'When God made the world and everything, he rested after he had finished his work. It is the same for everyone who goes to God's place of rest. They too will rest. They will no longer need to work.'."
+        "correctAnswer": "Jesus is the great priest in heaven for his people",
+        "reference": "Hebrews 4:14–16",
+        "explanation": "The final section of Hebrews Chapter 4 covers Jesus is the great priest in heaven for his people."
       }
     ],
     "5": [
       {
         "id": "heb-5-q1",
         "questionNumber": 1,
-        "question": "According to Hebrews 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hebrews Chapter 5 begin?",
         "options": [
-          "It records: “Every leader of God's priests comes from among the people. That s...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hebrews",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul writes to Christians in Colossae",
+          "God teaches us good things when we suffer",
+          "God chose Jesus to be a priest for ever",
+          "Jesus explains that his authority comes from God the Father"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Every leader of God's priests comes from among the people. That s...”",
-        "reference": "Hebrews 5:1",
-        "explanation": "The chapter begins directly with the statement: 'Every leader of God's priests comes from among the people. That special priest's work is to serve God on behalf of God's people. He offers gifts and sacrifices to God, so that God will forgive the people's sins.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God chose Jesus to be a priest for ever",
+        "reference": "Hebrews 5:1–10",
+        "explanation": "Hebrews Chapter 5 opens with \"God chose Jesus to be a priest for ever\"."
       },
       {
         "id": "heb-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hebrews 5:2?",
+        "question": "In Hebrews 5:2 (God chose Jesus to be a priest for ever), what teaching or encouragement is given?",
         "options": [
-          "“It is the same with Christ. He did not...”",
-          "“That priest himself may often do wrong things, because he is...”",
-          "“As a result, Jesus became the person who can...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "In the same way, people who have been believers for a long time should understand more about",
+          "As a result, he understands other people who make mistakes",
+          "Some of them died when people cut them into two pieces",
+          "Rehoboam was the father of Abijah"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“That priest himself may often do wrong things, because he is...”",
+        "correctAnswer": "As a result, he understands other people who make mistakes",
         "reference": "Hebrews 5:2",
-        "explanation": "Hebrews 5:2 records: 'That priest himself may often do wrong things, because he is weak and human. As a result, he understands other people who make mistakes. He can be kind to people who do wrong things.'."
+        "explanation": "Hebrews 5:2 notes: as a result, he understands other people who make mistakes."
       },
       {
         "id": "heb-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hebrews 5:3?",
+        "question": "In Hebrews 5:3 (God chose Jesus to be a priest for ever), what teaching or encouragement is given?",
         "options": [
-          "“And in another place in the Bible God says...”",
-          "“God has chosen Jesus to be his great priest...”",
-          "“He offers sacrifices to God on behalf of the people. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The agreement only has authority after the death of the person who made it",
+          "But those sacrifices can never take away people's sins",
+          "But he himself also does wrong things, so he must offer sacrifices for his own sins too",
+          "Then you can do everything that he wants"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“He offers sacrifices to God on behalf of the people. But...”",
+        "correctAnswer": "But he himself also does wrong things, so he must offer sacrifices for his own sins too",
         "reference": "Hebrews 5:3",
-        "explanation": "Hebrews 5:3 records: 'He offers sacrifices to God on behalf of the people. But he himself also does wrong things, so he must offer sacrifices for his own sins too.'."
+        "explanation": "Hebrews 5:3 notes: but he himself also does wrong things, so he must offer sacrifices for his own sins too."
       },
       {
         "id": "heb-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hebrews 5:4?",
+        "question": "In Hebrews 5:7, why did and God listen to Jesus when he prayed,?",
         "options": [
-          "“When Jesus Christ lived on earth as a man,...”",
-          "“We have a lot more to say to you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Nobody decides for himself to become a leader of the priests....”"
+          "God has given us his Spirit",
+          "Jesus respected his authority",
+          "Because of the blood of Jesus' death on the cross",
+          "We are united with Christ"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Nobody decides for himself to become a leader of the priests....”",
-        "reference": "Hebrews 5:4",
-        "explanation": "Hebrews 5:4 records: 'Nobody decides for himself to become a leader of the priests. God himself must choose him. That is how Aaron became a priest.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Jesus respected his authority",
+        "reference": "Hebrews 5:7",
+        "explanation": "Hebrews 5:7 explains that and God listened to Jesus when he prayed, because Jesus respected his authority."
       },
       {
         "id": "heb-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hebrews 5:5?",
+        "question": "In Hebrews Chapter 5, what happens after \"God chose Jesus to be a priest for ever\"?",
         "options": [
-          "“It is the same with Christ. He did not choose himself...”",
-          "“Jesus is God's Son, but it was necessary for...”",
-          "“After all this time as believers in Jesus, you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“It is the same with Christ. He did not choose himself...”",
-        "reference": "Hebrews 5:5",
-        "explanation": "Hebrews 5:5 records: 'It is the same with Christ. He did not choose himself to be God's great priest. He did not choose to make himself important like that. God chose him. God showed that Christ was very important. God said to him: ‘You are my Son. Today I have become your Father.’'."
-      },
-      {
-        "id": "heb-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hebrews 5:6?",
-        "options": [
-          "“As a result, Jesus became the person who can...”",
-          "“And in another place in the Bible God says this: ‘You...”",
-          "“Anyone who still thinks like a baby does not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“And in another place in the Bible God says this: ‘You...”",
-        "reference": "Hebrews 5:6",
-        "explanation": "Hebrews 5:6 records: 'And in another place in the Bible God says this: ‘You will be a priest for ever, in the same way that Melchizedek was a priest long ago.’'."
-      },
-      {
-        "id": "heb-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hebrews 5:7?",
-        "options": [
-          "“God has chosen Jesus to be his great priest...”",
-          "“Every leader of God's priests comes from among the...”",
-          "“When Jesus Christ lived on earth as a man, he prayed...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus is the bread that gives people life with God",
+          "Christians receive a prize that will never spoil",
+          "God's message helps us to grow strong as believers",
+          "Christians must help each other"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“When Jesus Christ lived on earth as a man, he prayed...”",
-        "reference": "Hebrews 5:7",
-        "explanation": "Hebrews 5:7 records: 'When Jesus Christ lived on earth as a man, he prayed to God. He asked God to help him. He prayed strongly and he cried loudly with many tears. He knew that God could save him from death. And God listened to Jesus when he prayed, because Jesus respected his authority.'."
-      },
-      {
-        "id": "heb-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hebrews 5:8?",
-        "options": [
-          "“We have a lot more to say to you...”",
-          "“Every leader of God's priests comes from among the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Jesus is God's Son, but it was necessary for him to...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Jesus is God's Son, but it was necessary for him to...”",
-        "reference": "Hebrews 5:8",
-        "explanation": "Hebrews 5:8 records: 'Jesus is God's Son, but it was necessary for him to suffer. In that way, he learned to obey God completely.'."
-      },
-      {
-        "id": "heb-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hebrews 5:9?",
-        "options": [
-          "“As a result, Jesus became the person who can save everyone...”",
-          "“After all this time as believers in Jesus, you...”",
-          "“That priest himself may often do wrong things, because...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“As a result, Jesus became the person who can save everyone...”",
-        "reference": "Hebrews 5:9",
-        "explanation": "Hebrews 5:9 records: 'As a result, Jesus became the person who can save everyone who obeys him. Because of Jesus, God forgives their sins for ever.'."
-      },
-      {
-        "id": "heb-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hebrews 5:10?",
-        "options": [
-          "“Anyone who still thinks like a baby does not...”",
-          "“God has chosen Jesus to be his great priest in the...”",
-          "“He offers sacrifices to God on behalf of the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God has chosen Jesus to be his great priest in the...”",
-        "reference": "Hebrews 5:10",
-        "explanation": "Hebrews 5:10 records: 'God has chosen Jesus to be his great priest in the same way that Melchizedek was.'."
+        "correctAnswer": "God's message helps us to grow strong as believers",
+        "reference": "Hebrews 5:11–14",
+        "explanation": "Following God chose Jesus to be a priest for ever, the chapter moves to God's message helps us to grow strong as believers."
       }
     ],
     "6": [
       {
         "id": "heb-6-q1",
         "questionNumber": 1,
-        "question": "According to Hebrews 6:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hebrews Chapter 6 begin?",
         "options": [
-          "It records: “So we must go on from the first lessons that we learned about Chr...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hebrews",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God judges all people in a fair way",
+          "Paul talks about slaves and masters",
+          "A final prayer",
+          "Christians must continue to learn from God"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “So we must go on from the first lessons that we learned about Chr...”",
-        "reference": "Hebrews 6:1",
-        "explanation": "The chapter begins directly with the statement: 'So we must go on from the first lessons that we learned about Christ. We must grow as believers so that we understand more and more. We should not go back to those first lessons again and again. We already know that we must turn away from wrong things that lead to death. We know that we must trust God.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Christians must continue to learn from God",
+        "reference": "Hebrews 6:1–12",
+        "explanation": "Hebrews Chapter 6 opens with \"Christians must continue to learn from God\"."
       },
       {
         "id": "heb-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hebrews 6:2?",
+        "question": "In Hebrews 6:1 (Christians must continue to learn from God), what teaching or encouragement is given?",
         "options": [
-          "“They have started to enjoy God's good message. They...”",
-          "“We have already learned about how to become clean. We know...”",
-          "“We are telling you this, our good friends, because...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You already know these things",
+          "Then I can give you some gift from God's Spirit",
+          "So we must go on from the first lessons that we learned about Christ",
+          "Because of their faith, Israel's people walked across the Red Sea"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“We have already learned about how to become clean. We know...”",
-        "reference": "Hebrews 6:2",
-        "explanation": "Hebrews 6:2 records: 'We have already learned about how to become clean. We know that leaders put their hands on other Christians to pray for God's help. We know that God will raise dead people to live again. And we know that God will judge every person one day at the end of time.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "So we must go on from the first lessons that we learned about Christ",
+        "reference": "Hebrews 6:1",
+        "explanation": "Hebrews 6:1 notes: so we must go on from the first lessons that we learned about Christ."
       },
       {
         "id": "heb-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hebrews 6:4?",
+        "question": "In Hebrews 6:2 (Christians must continue to learn from God), what teaching or encouragement is given?",
         "options": [
-          "“Think about a field where rain has fallen many...”",
-          "“But we very much want each of you to...”",
-          "“We must not turn away from Christ, after we have first...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Then, when troubles come, you can still be patient and strong",
+          "If you receive people like that as Christian people, you are making yourself the same as them",
+          "But I do not want to write them in a letter",
+          "We have already learned about how to become clean"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We must not turn away from Christ, after we have first...”",
-        "reference": "Hebrews 6:4",
-        "explanation": "Hebrews 6:4 records: 'We must not turn away from Christ, after we have first believed in him. Some people have come into God's light. They have understood God's message. They have started to enjoy the true life that God has given them. They have received the Holy Spirit, like other believers.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "We have already learned about how to become clean",
+        "reference": "Hebrews 6:2",
+        "explanation": "Hebrews 6:2 notes: we have already learned about how to become clean."
       },
       {
         "id": "heb-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hebrews 6:6?",
+        "question": "In Hebrews 6:3 (Christians must continue to learn from God), what teaching or encouragement is given?",
         "options": [
-          "“We are telling you this, our good friends, because...”",
-          "“God made a promise to Abraham many years ago....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But after all that, they have turned against God. Then it...”"
+          "You are also strong and patient because you hope in our Lord Jesus Christ",
+          "When I saw him, I fell down at his feet like a dead person",
+          "Yes, we must choose to go on from those early lessons!",
+          "As a result, God's Spirit has helped you with every kind of gift that you need to serve him"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But after all that, they have turned against God. Then it...”",
-        "reference": "Hebrews 6:6",
-        "explanation": "Hebrews 6:6 records: 'But after all that, they have turned against God. Then it is impossible for them to turn away from their sins again. It is like they are killing the Son of God on the cross again for themselves. In this way, they cause other people to insult Christ.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Yes, we must choose to go on from those early lessons!",
+        "reference": "Hebrews 6:3",
+        "explanation": "Hebrews 6:3 notes: yes, we must choose to go on from those early lessons!."
       },
       {
         "id": "heb-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hebrews 6:8?",
+        "question": "In Hebrews Chapter 6, what happens after \"Christians must continue to learn from God\"?",
         "options": [
-          "“But a field where only weeds and thorn bushes grow is...”",
-          "“But we very much want each of you to...”",
-          "“Abraham waited patiently for a long time. Finally, he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But a field where only weeds and thorn bushes grow is...”",
-        "reference": "Hebrews 6:8",
-        "explanation": "Hebrews 6:8 records: 'But a field where only weeds and thorn bushes grow is worth nothing. God will very soon curse that ground. In the end, fire will burn all of it.'."
-      },
-      {
-        "id": "heb-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hebrews 6:10?",
-        "options": [
-          "“God made a promise to Abraham many years ago....”",
-          "“God is always right and fair. He will not forget all...”",
-          "“God wanted to show very clearly that he would...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God is always right and fair. He will not forget all...”",
-        "reference": "Hebrews 6:10",
-        "explanation": "Hebrews 6:10 records: 'God is always right and fair. He will not forget all the good things that you have done. You have shown that you love him very much, because you have helped the other believers. And you continue to help them as God's servants.'."
-      },
-      {
-        "id": "heb-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hebrews 6:12?",
-        "options": [
-          "“Abraham waited patiently for a long time. Finally, he...”",
-          "“We know that we will receive what God has...”",
-          "“Then you will not be lazy. Instead, you will copy the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Then you will not be lazy. Instead, you will copy the...”",
-        "reference": "Hebrews 6:12",
-        "explanation": "Hebrews 6:12 records: 'Then you will not be lazy. Instead, you will copy the example of those people who continue to trust God. They continue to be patient when trouble happens to them. People like that receive what God has promised to his people.'."
-      },
-      {
-        "id": "heb-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hebrews 6:14?",
-        "options": [
-          "“God wanted to show very clearly that he would...”",
-          "“So we must go on from the first lessons...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God said to Abraham, ‘I will certainly bless you. I will...”"
+          "Christians are God's children",
+          "God gives his Spirit to those who believe in Jesus",
+          "Simeon speaks about Jesus",
+          "We can trust God to do what he has promised"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“God said to Abraham, ‘I will certainly bless you. I will...”",
-        "reference": "Hebrews 6:14",
-        "explanation": "Hebrews 6:14 records: 'God said to Abraham, ‘I will certainly bless you. I will give you many children and many descendants.’'."
-      },
-      {
-        "id": "heb-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hebrews 6:16?",
-        "options": [
-          "“When someone makes a strong promise, he uses the authority of...”",
-          "“We know that we will receive what God has...”",
-          "“Yes, we must choose to go on from those...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“When someone makes a strong promise, he uses the authority of...”",
-        "reference": "Hebrews 6:16",
-        "explanation": "Hebrews 6:16 records: 'When someone makes a strong promise, he uses the authority of a person who is greater than himself. This shows that he will certainly obey his promise. Then nobody can argue about it.'."
-      },
-      {
-        "id": "heb-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hebrews 6:18?",
-        "options": [
-          "“So we must go on from the first lessons...”",
-          "“These two things can never change. God cannot tell a lie....”",
-          "“They have started to enjoy God's good message. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“These two things can never change. God cannot tell a lie....”",
-        "reference": "Hebrews 6:18",
-        "explanation": "Hebrews 6:18 records: 'These two things can never change. God cannot tell a lie. As a result, we can be brave and strong. We have trusted God to keep us safe with him. He will bless us as he has promised to do. We are sure about that.'."
+        "correctAnswer": "We can trust God to do what he has promised",
+        "reference": "Hebrews 6:13–20",
+        "explanation": "Following Christians must continue to learn from God, the chapter moves to we can trust God to do what he has promised."
       }
     ],
     "7": [
       {
         "id": "heb-7-q1",
         "questionNumber": 1,
-        "question": "According to Hebrews 7:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hebrews Chapter 7 begin?",
         "options": [
-          "It records: “Melchizedek was the king of a city called Salem. He was also a pr...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hebrews",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Melchizedek served God as a king and a priest",
+          "Paul thanks God for the Thessalonian Christians",
+          "Clear messages from God help the church",
+          "Be patient until the Lord Jesus comes again"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Melchizedek was the king of a city called Salem. He was also a pr...”",
-        "reference": "Hebrews 7:1",
-        "explanation": "The chapter begins directly with the statement: 'Melchizedek was the king of a city called Salem. He was also a priest of God who rules over all. Melchizedek met Abraham when Abraham was returning from a war. Abraham's men had just won a battle against four kings with their armies. At that time, Melchizedek asked God to bless Abraham.'."
+        "correctAnswer": "Melchizedek served God as a king and a priest",
+        "reference": "Hebrews 7:1–14",
+        "explanation": "Hebrews Chapter 7 opens with \"Melchizedek served God as a king and a priest\"."
       },
       {
         "id": "heb-7-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hebrews 7:2?",
+        "question": "In Hebrews 7:2 (Melchizedek served God as a king and a priest), what teaching or encouragement is given?",
         "options": [
-          "“The descendants of Levi who become priests receive gifts...”",
-          "“Abraham gave Melchizedek a tenth part of everything that he had...”",
-          "“The Levite priests receive their gifts from the people....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "All of them were the people that Moses led away from Egypt",
+          "Think about what that would be like, if you were there with them",
+          "Abraham gave Melchizedek a tenth part of everything that he had won in the fight",
+          "The special table with the bread which they offered to God was there too"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Abraham gave Melchizedek a tenth part of everything that he had...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Abraham gave Melchizedek a tenth part of everything that he had won in the fight",
         "reference": "Hebrews 7:2",
-        "explanation": "Hebrews 7:2 records: 'Abraham gave Melchizedek a tenth part of everything that he had won in the fight. The name ‘Melchizedek’ means ‘king of everything that is right’. His other name, ‘king of Salem’, means ‘king of peace’.'."
+        "explanation": "Hebrews 7:2 notes: Abraham gave Melchizedek a tenth part of everything that he had won in the fight."
       },
       {
         "id": "heb-7-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hebrews 7:4?",
+        "question": "In Hebrews Chapter 7, what happens right after \"Melchizedek served God as a king and a priest\"?",
         "options": [
-          "“It is always the more important person who asks...”",
-          "“The Levite priests were a necessary part of God's...”",
-          "“So think about how great this man, Melchizedek, was! Even Abraham,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Like Melchizedek, Jesus is greater than the Levite priests",
+          "Jesus helps a man who has a bad disease of his skin",
+          "Paul teaches about people who have not yet married",
+          "Paul thanks God for the Christians in Philippi"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So think about how great this man, Melchizedek, was! Even Abraham,...”",
-        "reference": "Hebrews 7:4",
-        "explanation": "Hebrews 7:4 records: 'So think about how great this man, Melchizedek, was! Even Abraham, the ancestor of all Israel's people, gave gifts to Melchizedek. Abraham gave him a tenth part of everything that he had won in the fight.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Like Melchizedek, Jesus is greater than the Levite priests",
+        "reference": "Hebrews 7:15–25",
+        "explanation": "After melchizedek served God as a king and a priest, the narrative moves to like Melchizedek, Jesus is greater than the Levite priests."
       },
       {
         "id": "heb-7-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hebrews 7:6?",
+        "question": "In Hebrews 7:16, why did Jesus not become a priest?",
         "options": [
-          "“The Levite priests receive their gifts from the people....”",
-          "“It is the Lord Jesus Christ that the Bible...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“As for Melchizedek, he was not a descendant of Levi. But...”"
+          "You could not help me yourselves",
+          "I am the Son of Man",
+          "Because of all this, nobody can be proud of themselves in front of God",
+          "Because of a law about which family he came from"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“As for Melchizedek, he was not a descendant of Levi. But...”",
-        "reference": "Hebrews 7:6",
-        "explanation": "Hebrews 7:6 records: 'As for Melchizedek, he was not a descendant of Levi. But he still received a tenth part of what Abraham had. He also asked God to bless Abraham. But Abraham was the one who had already received God's promises.'."
+        "correctAnswer": "Because of a law about which family he came from",
+        "reference": "Hebrews 7:16",
+        "explanation": "Hebrews 7:16 explains that this happened because of a law about which family he came from."
       },
       {
         "id": "heb-7-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hebrews 7:8?",
+        "question": "Which event brings Hebrews Chapter 7 to a close?",
         "options": [
-          "“The Levite priests receive gifts, and they are people who one...”",
-          "“The Levite priests were a necessary part of God's...”",
-          "“What we have said becomes even clearer now. Another...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Levite priests receive gifts, and they are people who one...”",
-        "reference": "Hebrews 7:8",
-        "explanation": "Hebrews 7:8 records: 'The Levite priests receive gifts, and they are people who one day will die. Melchizedek also received gifts, but we are told that he continues to live.'."
-      },
-      {
-        "id": "heb-7-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hebrews 7:10?",
-        "options": [
-          "“It is the Lord Jesus Christ that the Bible...”",
-          "“The Levite priests were a necessary part of God's Law for...”",
-          "“The Bible speaks about him as a priest like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Levite priests were a necessary part of God's Law for...”",
-        "reference": "Hebrews 7:10",
-        "explanation": "Hebrews 7:10 records: 'The Levite priests were a necessary part of God's Law for Israel's people. But those priests could not make the people completely right with God. If that had been possible, the Levite priests could have continued their work. But we see that God has chosen a different kind of priest to serve him. That priest is not someone from Aaron's family, as the Levite priests were. Instead, he is a priest in the same way that Melchizedek was God's priest.'."
-      },
-      {
-        "id": "heb-7-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hebrews 7:12?",
-        "options": [
-          "“What we have said becomes even clearer now. Another...”",
-          "“God's Laws that he gave to Moses could not...”",
-          "“When there is a change in the kind of priest like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“When there is a change in the kind of priest like...”",
-        "reference": "Hebrews 7:12",
-        "explanation": "Hebrews 7:12 records: 'When there is a change in the kind of priest like that, there must also be a change in the law.'."
-      },
-      {
-        "id": "heb-7-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hebrews 7:14?",
-        "options": [
-          "“The Bible speaks about him as a priest like...”",
-          "“But when Jesus became God's priest, God made a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We know that our Lord came from Judah's tribe. Moses never...”"
+          "Zechariah's sings to praise God",
+          "God blesses those who belong to Christ",
+          "Paul warns the Christians as their spiritual father",
+          "Jesus offered himself as the complete sacrifice for sins"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“We know that our Lord came from Judah's tribe. Moses never...”",
-        "reference": "Hebrews 7:14",
-        "explanation": "Hebrews 7:14 records: 'We know that our Lord came from Judah's tribe. Moses never said that priests could come from Judah's tribe. So we see that the old law has changed.'."
-      },
-      {
-        "id": "heb-7-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hebrews 7:16?",
-        "options": [
-          "“Jesus did not become a priest because of a law about...”",
-          "“God's Laws that he gave to Moses could not...”",
-          "“In the past, there were many Levite priests. Each...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Jesus did not become a priest because of a law about...”",
-        "reference": "Hebrews 7:16",
-        "explanation": "Hebrews 7:16 records: 'Jesus did not become a priest because of a law about which family he came from. He became God's priest because of his powerful life that nothing could ever destroy.'."
-      },
-      {
-        "id": "heb-7-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hebrews 7:18?",
-        "options": [
-          "“But when Jesus became God's priest, God made a...”",
-          "“So the old law about priests no longer has authority. It...”",
-          "“Jesus is alive and he is always asking God...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So the old law about priests no longer has authority. It...”",
-        "reference": "Hebrews 7:18",
-        "explanation": "Hebrews 7:18 records: 'So the old law about priests no longer has authority. It could not help people and it was useless.'."
+        "correctAnswer": "Jesus offered himself as the complete sacrifice for sins",
+        "reference": "Hebrews 7:26–28",
+        "explanation": "The final section of Hebrews Chapter 7 covers Jesus offered himself as the complete sacrifice for sins."
       }
     ],
     "8": [
       {
         "id": "heb-8-q1",
         "questionNumber": 1,
-        "question": "According to Hebrews 8:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hebrews Chapter 8 begin?",
         "options": [
-          "It records: “The most important thing that we are saying is this: In Jesus, we...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hebrews",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Christians fight against sin in their lives",
+          "Jesus is our priest in heaven",
+          "Paul prays that the Christians will know God more",
+          "Paul uses Israel's history to warn Christians"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The most important thing that we are saying is this: In Jesus, we...”",
-        "reference": "Hebrews 8:1",
-        "explanation": "The chapter begins directly with the statement: 'The most important thing that we are saying is this: In Jesus, we do have this kind of great priest. He has now sat down to rule with God in heaven. He sits at the right side of God, who rules with all authority.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Jesus is our priest in heaven",
+        "reference": "Hebrews 8:1–5",
+        "explanation": "Hebrews Chapter 8 opens with \"Jesus is our priest in heaven\"."
       },
       {
         "id": "heb-8-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hebrews 8:2?",
+        "question": "In Hebrews 8:1 (Jesus is our priest in heaven), what teaching or encouragement is given?",
         "options": [
-          "“But the way that those Levite priests work is...”",
-          "“He serves as priest in heaven on our behalf. He is...”",
-          "“It will not be like the old covenant that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The most important thing that we are saying is this: In Jesus",
+          "I am always ready to work for God",
+          "Always be ready to listen when God speaks",
+          "So continue to be strong in your thoughts"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“He serves as priest in heaven on our behalf. He is...”",
-        "reference": "Hebrews 8:2",
-        "explanation": "Hebrews 8:2 records: 'He serves as priest in heaven on our behalf. He is in God's very special place, near to God himself. It is like the special place in the tabernacle of long ago. But it is not a tent that people have made. The Lord himself has made this special place, and it is the true tabernacle.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "The most important thing that we are saying is this: In Jesus",
+        "reference": "Hebrews 8:1",
+        "explanation": "Hebrews 8:1 notes: the most important thing that we are saying is this: In Jesus."
       },
       {
         "id": "heb-8-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hebrews 8:3?",
+        "question": "In Hebrews 8:2 (Jesus is our priest in heaven), what teaching or encouragement is given?",
         "options": [
-          "“But now God has given Jesus a much better...”",
-          "“But now the Lord says this: After the time...”",
-          "“It is the duty of every leader of the priests to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "And you should live in a way that pleases God",
+          "I have already been able to help other Gentiles in this way",
+          "But it is not a tent that people have made",
+          "A long time after Moses, David spoke God's message"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“It is the duty of every leader of the priests to...”",
-        "reference": "Hebrews 8:3",
-        "explanation": "Hebrews 8:3 records: 'It is the duty of every leader of the priests to offer gifts and sacrifices to God. So Jesus, as our great priest, must also have something to offer.'."
+        "correctAnswer": "But it is not a tent that people have made",
+        "reference": "Hebrews 8:2",
+        "explanation": "Hebrews 8:2 notes: but it is not a tent that people have made."
       },
       {
         "id": "heb-8-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hebrews 8:4?",
+        "question": "In Hebrews 8:3 (Jesus is our priest in heaven), what teaching or encouragement is given?",
         "options": [
-          "“If there had been nothing wrong with that first...”",
-          "“Then nobody will have to teach their friends or...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“If he were now living on earth, then he would not...”"
+          "So Jesus, as our great priest, must also have something to offer",
+          "Yes, it is true!",
+          "You know that the Lord will return soon",
+          "Amon was the father of Josiah"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“If he were now living on earth, then he would not...”",
-        "reference": "Hebrews 8:4",
-        "explanation": "Hebrews 8:4 records: 'If he were now living on earth, then he would not be a priest. There are already priests on earth who offer gifts to God. They do this in the way that Moses' Law tells them.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "So Jesus, as our great priest, must also have something to offer",
+        "reference": "Hebrews 8:3",
+        "explanation": "Hebrews 8:3 notes: so Jesus, as our great priest, must also have something to offer."
       },
       {
         "id": "heb-8-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hebrews 8:5?",
+        "question": "In Hebrews Chapter 8, what happens after \"Jesus is our priest in heaven\"?",
         "options": [
-          "“But the way that those Levite priests work is only like...”",
-          "“But God did find something wrong with it. As...”",
-          "“I will be kind to them. I will forgive...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But the way that those Levite priests work is only like...”",
-        "reference": "Hebrews 8:5",
-        "explanation": "Hebrews 8:5 records: 'But the way that those Levite priests work is only like a picture of the true things in heaven. It is like a shadow of what would happen in heaven. Long ago, when Moses was ready to make the tabernacle, God warned him about it. God said to Moses, ‘Be careful to make everything just like the plan which I showed you on the mountain.’'."
-      },
-      {
-        "id": "heb-8-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hebrews 8:6?",
-        "options": [
-          "“It will not be like the old covenant that...”",
-          "“But now God has given Jesus a much better way to...”",
-          "“The most important thing that we are saying is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But now God has given Jesus a much better way to...”",
-        "reference": "Hebrews 8:6",
-        "explanation": "Hebrews 8:6 records: 'But now God has given Jesus a much better way to serve him as a priest. The new covenant that God makes with his people is possible because of Jesus. Because of Jesus' work on our behalf, the new covenant is better than the old one. It is much better because it started with better promises.'."
-      },
-      {
-        "id": "heb-8-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hebrews 8:7?",
-        "options": [
-          "“But now the Lord says this: After the time...”",
-          "“The most important thing that we are saying is...”",
-          "“If there had been nothing wrong with that first covenant, nobody...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“If there had been nothing wrong with that first covenant, nobody...”",
-        "reference": "Hebrews 8:7",
-        "explanation": "Hebrews 8:7 records: 'If there had been nothing wrong with that first covenant, nobody would have needed a second covenant.'."
-      },
-      {
-        "id": "heb-8-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hebrews 8:8?",
-        "options": [
-          "“Then nobody will have to teach their friends or...”",
-          "“He serves as priest in heaven on our behalf....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But God did find something wrong with it. As a result,...”"
+          "Philip tells God's good news to people in Samaria",
+          "The Jewish leaders warn the apostles again",
+          "Jesus teaches a new way",
+          "God's new covenant is possible because of Jesus"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“But God did find something wrong with it. As a result,...”",
-        "reference": "Hebrews 8:8",
-        "explanation": "Hebrews 8:8 records: 'But God did find something wrong with it. As a result, he said this to his people: ‘Listen to this! The Lord God says: A time will come when I make a new covenant with my people, with Israel's people and with Judah's people.'."
-      },
-      {
-        "id": "heb-8-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hebrews 8:9?",
-        "options": [
-          "“It will not be like the old covenant that I made...”",
-          "“I will be kind to them. I will forgive...”",
-          "“It is the duty of every leader of the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“It will not be like the old covenant that I made...”",
-        "reference": "Hebrews 8:9",
-        "explanation": "Hebrews 8:9 records: 'It will not be like the old covenant that I made with their ancestors. At that time, I brought my people safely out of Egypt. I led them like a father who takes his child's hand. But they did not continue to obey my covenant with them. So I turned away from them. That is what the Lord says.'."
-      },
-      {
-        "id": "heb-8-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hebrews 8:10?",
-        "options": [
-          "“The most important thing that we are saying is...”",
-          "“But now the Lord says this: After the time of that...”",
-          "“If he were now living on earth, then he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But now the Lord says this: After the time of that...”",
-        "reference": "Hebrews 8:10",
-        "explanation": "Hebrews 8:10 records: 'But now the Lord says this: After the time of that old covenant I will make a new covenant with Israel's people. It will be like this: I will put my laws into their thoughts. I will write my laws deep inside them. I will be their God and they will be my people.'."
+        "correctAnswer": "God's new covenant is possible because of Jesus",
+        "reference": "Hebrews 8:6–13",
+        "explanation": "Following Jesus is our priest in heaven, the chapter moves to God's new covenant is possible because of Jesus."
       }
     ],
     "9": [
       {
         "id": "heb-9-q1",
         "questionNumber": 1,
-        "question": "According to Hebrews 9:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hebrews Chapter 9 begin?",
         "options": [
-          "It records: “The first covenant included rules about how people should worship...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hebrews",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The tabernacle was necessary for the old covenant",
+          "How to be truly wise",
+          "Christians should trust God and should not worry",
+          "Jesus will bring justice when he returns"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The first covenant included rules about how people should worship...”",
-        "reference": "Hebrews 9:1",
-        "explanation": "The chapter begins directly with the statement: 'The first covenant included rules about how people should worship God. It also spoke about a special place for people to worship God on this earth.'."
+        "correctAnswer": "The tabernacle was necessary for the old covenant",
+        "reference": "Hebrews 9:1–10",
+        "explanation": "Hebrews Chapter 9 opens with \"The tabernacle was necessary for the old covenant\"."
       },
       {
         "id": "heb-9-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hebrews 9:2?",
+        "question": "In Hebrews 9:2 (The tabernacle was necessary for the old covenant), what teaching or encouragement is given?",
         "options": [
-          "“The shapes of two special angels stood on the...”",
-          "“Israel's people made a special tent for God. The first room...”",
-          "“This is like a picture that means something for...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But he fell down in that field and he died",
+          "So the old law about priests no longer has authority",
+          "Israel's people made a special tent for God",
+          "I say this because many false teachers are travelling around everywhere"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Israel's people made a special tent for God. The first room...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Israel's people made a special tent for God",
         "reference": "Hebrews 9:2",
-        "explanation": "Hebrews 9:2 records: 'Israel's people made a special tent for God. The first room in that tent was called the Holy Place. The special lampstand was in this room. The special table with the bread which they offered to God was there too.'."
+        "explanation": "Hebrews 9:2 notes: Israel's people made a special tent for God."
       },
       {
         "id": "heb-9-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hebrews 9:4?",
+        "question": "In Hebrews 9:3 (The tabernacle was necessary for the old covenant), what teaching or encouragement is given?",
         "options": [
-          "“But only the leader of the priests could go...”",
-          "“But now Christ has come as our great priest....”",
-          "“The gold altar for incense was in there. The Covenant Box...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "If anyone reads aloud the words of this prophecy, God will bless that person",
+          "Behind a second curtain, there was a very special room",
+          "And you know what it is",
+          "God is able to make all things happen just like he decides"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The gold altar for incense was in there. The Covenant Box...”",
-        "reference": "Hebrews 9:4",
-        "explanation": "Hebrews 9:4 records: 'The gold altar for incense was in there. The Covenant Box was there too. The box had gold on all its sides. Inside the box was the gold pot that contained the special food called manna. The box also contained Aaron's stick that had grown leaves. It also contained the two flat stones on which God had written the rules of his covenant with his people.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Behind a second curtain, there was a very special room",
+        "reference": "Hebrews 9:3",
+        "explanation": "Hebrews 9:3 notes: behind a second curtain, there was a very special room."
       },
       {
         "id": "heb-9-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hebrews 9:6?",
+        "question": "In Hebrews Chapter 9, what happens right after \"The tabernacle was necessary for the old covenant\"?",
         "options": [
-          "“This is like a picture that means something for...”",
-          "“The old rules said that the priest must use...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So that was how they prepared the special tent. Then the...”"
+          "Be kind to all people, rich and poor",
+          "Timothy has brought news from Thessalonica to Paul",
+          "Paul will send Titus to Corinth",
+          "Christ's sacrifice is necessary for the new covenant"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“So that was how they prepared the special tent. Then the...”",
-        "reference": "Hebrews 9:6",
-        "explanation": "Hebrews 9:6 records: 'So that was how they prepared the special tent. Then the priests would go into the first room of the tent every day. They went in there to serve God, as his rules taught.'."
+        "correctAnswer": "Christ's sacrifice is necessary for the new covenant",
+        "reference": "Hebrews 9:11–22",
+        "explanation": "After the tabernacle was necessary for the old covenant, the narrative moves to Christ's sacrifice is necessary for the new covenant."
       },
       {
         "id": "heb-9-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hebrews 9:8?",
+        "question": "Which event brings Hebrews Chapter 9 to a close?",
         "options": [
-          "“In this way, God's Holy Spirit was showing that the most...”",
-          "“But now Christ has come as our great priest....”",
-          "“So, by Christ's death, God brings a new covenant...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“In this way, God's Holy Spirit was showing that the most...”",
-        "reference": "Hebrews 9:8",
-        "explanation": "Hebrews 9:8 records: 'In this way, God's Holy Spirit was showing that the most holy place was not yet open to everyone. While the tent with its first room was still there, those were the rules for people to worship God.'."
-      },
-      {
-        "id": "heb-9-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hebrews 9:10?",
-        "options": [
-          "“The old rules said that the priest must use...”",
-          "“The old rules taught people about different kinds of food and...”",
-          "“The agreement only has authority after the death of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The old rules taught people about different kinds of food and...”",
-        "reference": "Hebrews 9:10",
-        "explanation": "Hebrews 9:10 records: 'The old rules taught people about different kinds of food and drink. They taught about how people should wash in special ways. Those rules were about people's bodies. They had authority only until the time when God would make things new and better.'."
-      },
-      {
-        "id": "heb-9-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hebrews 9:12?",
-        "options": [
-          "“So, by Christ's death, God brings a new covenant...”",
-          "“It was like this. Moses read God's laws aloud...”",
-          "“Christ went into the Most Holy Place on our behalf. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Christ went into the Most Holy Place on our behalf. He...”",
-        "reference": "Hebrews 9:12",
-        "explanation": "Hebrews 9:12 records: 'Christ went into the Most Holy Place on our behalf. He did this once, for all time. He did not take with him the blood of goats or young cows when he went in there. Instead, he took the blood of his own death to offer to God. In that way, he made us free from sin for ever.'."
-      },
-      {
-        "id": "heb-9-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hebrews 9:14?",
-        "options": [
-          "“The agreement only has authority after the death of...”",
-          "“In the same way, Moses threw some of the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But the blood of Christ's sacrifice will do much more than...”"
+          "The fifth and sixth angels with trumpets bring more troubles",
+          "Christians should live to please the Lord",
+          "Jesus explains about the work that he must do",
+          "Christ's death on the cross was the final sacrifice"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“But the blood of Christ's sacrifice will do much more than...”",
-        "reference": "Hebrews 9:14",
-        "explanation": "Hebrews 9:14 records: 'But the blood of Christ's sacrifice will do much more than that! Christ offered himself to God, in the power of his Spirit, who lives for ever. That sacrifice was completely good. There was no wrong thing in Christ. He offered his own blood to make us completely clean inside ourselves. We no longer have to do things that lead to death. Instead, we can serve the God who lives for ever.'."
-      },
-      {
-        "id": "heb-9-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hebrews 9:16?",
-        "options": [
-          "“Think about this. A person may make an agreement about who...”",
-          "“It was like this. Moses read God's laws aloud...”",
-          "“The tabernacle and the things that were in it...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Think about this. A person may make an agreement about who...”",
-        "reference": "Hebrews 9:16",
-        "explanation": "Hebrews 9:16 records: 'Think about this. A person may make an agreement about who will receive his things after his death. But nobody receives anything until it is clear that the person has really died.'."
-      },
-      {
-        "id": "heb-9-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hebrews 9:18?",
-        "options": [
-          "“In the same way, Moses threw some of the...”",
-          "“So even God's first covenant with his people needed the blood...”",
-          "“The leader of the priests here on earth goes...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So even God's first covenant with his people needed the blood...”",
-        "reference": "Hebrews 9:18",
-        "explanation": "Hebrews 9:18 records: 'So even God's first covenant with his people needed the blood of an animal. The covenant only had authority after a death.'."
+        "correctAnswer": "Christ's death on the cross was the final sacrifice",
+        "reference": "Hebrews 9:23–28",
+        "explanation": "The final section of Hebrews Chapter 9 covers Christ's death on the cross was the final sacrifice."
       }
     ],
     "10": [
       {
         "id": "heb-10-q1",
         "questionNumber": 1,
-        "question": "According to Hebrews 10:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hebrews Chapter 10 begin?",
         "options": [
-          "It records: “The laws which God gave to Moses are like a shadow of the good th...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hebrews",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Jewish leaders warn the apostles again",
+          "Christ's death has opened the way to come to God",
+          "Jesus causes a bad spirit to leave a man",
+          "Jesus changes water into wine at a marriage party"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The laws which God gave to Moses are like a shadow of the good th...”",
-        "reference": "Hebrews 10:1",
-        "explanation": "The chapter begins directly with the statement: 'The laws which God gave to Moses are like a shadow of the good things that would come later. But those laws do not show exactly what those good things are like. They say that the priests must continue to offer the same sacrifices on behalf of the people, year after year. So those sacrifices can never make the people completely clean when they come to worship God.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Christ's death has opened the way to come to God",
+        "reference": "Hebrews 10:1–18",
+        "explanation": "Hebrews Chapter 10 opens with \"Christ's death has opened the way to come to God\"."
       },
       {
         "id": "heb-10-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hebrews 10:3?",
+        "question": "In Hebrews 10:2 (Hebrews Chapter 10), what teaching or encouragement is given?",
         "options": [
-          "“Sacrifices do not make you happy. If people burn...”",
-          "“But as it is, those sacrifices every year cause people to...”",
-          "“Jesus Christ was ready to do what God wanted....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We know that the blood of bulls and of goats cannot remove the punishment for sins",
+          "If the old rules could do that, the priests would have stopped offering sacrifices",
+          "Christ's Spirit showed those prophets that the Messiah would suffer very much",
+          "John wore clothes made from the hair of a camel"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“But as it is, those sacrifices every year cause people to...”",
-        "reference": "Hebrews 10:3",
-        "explanation": "Hebrews 10:3 records: 'But as it is, those sacrifices every year cause people to remember their sins.'."
+        "correctAnswer": "If the old rules could do that, the priests would have stopped offering sacrifices",
+        "reference": "Hebrews 10:2",
+        "explanation": "Hebrews 10:2 notes: if the old rules could do that, the priests would have stopped offering sacrifices."
       },
       {
         "id": "heb-10-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hebrews 10:6?",
+        "question": "In Hebrews 10:25, why is that now even more important,?",
         "options": [
-          "“Then Christ said, ‘Here I am. I have come...”",
-          "“Since then, he waits for God to win against...”",
-          "“Sacrifices do not make you happy. If people burn whole animals...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lord Jesus is kind to us",
+          "God wanted them to do it",
+          "You belong to the Lord, as they do",
+          "The Lord's great day is coming"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Sacrifices do not make you happy. If people burn whole animals...”",
-        "reference": "Hebrews 10:6",
-        "explanation": "Hebrews 10:6 records: 'Sacrifices do not make you happy. If people burn whole animals as a sacrifice, or if they offer a sacrifice to make them clean from their sins, that does not make you happy.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The Lord's great day is coming",
+        "reference": "Hebrews 10:25",
+        "explanation": "Hebrews 10:25 explains that that is now even more important, because the Lord's great day is coming."
       },
       {
         "id": "heb-10-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hebrews 10:9?",
+        "question": "In Hebrews 10:28, if two or how many people said that he had done this, he had to die as punishment?",
         "options": [
-          "“But Christ, our special priest, offered one sacrifice to...”",
-          "“‘The Lord God says: After the time of the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Then Christ said, ‘Here I am. I have come to do...”"
+          "70 people",
+          "120 people",
+          "40 people",
+          "Three people"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Then Christ said, ‘Here I am. I have come to do...”",
-        "reference": "Hebrews 10:9",
-        "explanation": "Hebrews 10:9 records: 'Then Christ said, ‘Here I am. I have come to do what you want.’ In that way, Christ took away the first covenant and its rules about sacrifices. Christ's sacrifice of his own body is the new way that God forgives our sins.'."
+        "correctAnswer": "Three people",
+        "reference": "Hebrews 10:28",
+        "explanation": "Hebrews 10:28 notes three people in this passage."
       },
       {
         "id": "heb-10-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hebrews 10:12?",
+        "question": "Which event brings Hebrews Chapter 10 to a close?",
         "options": [
-          "“But Christ, our special priest, offered one sacrifice to take away...”",
-          "“God's Holy Spirit also shows us that these things...”",
-          "“So then, Christian friends, we see that Jesus died...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But Christ, our special priest, offered one sacrifice to take away...”",
-        "reference": "Hebrews 10:12",
-        "explanation": "Hebrews 10:12 records: 'But Christ, our special priest, offered one sacrifice to take away our sins. He did that once, for all time. After that, he sat down at God's right side to rule with him.'."
-      },
-      {
-        "id": "heb-10-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hebrews 10:15?",
-        "options": [
-          "“So that is the way that God forgives our...”",
-          "“God's Holy Spirit also shows us that these things are true....”",
-          "“So we should come near to God and we...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God's Holy Spirit also shows us that these things are true....”",
-        "reference": "Hebrews 10:15",
-        "explanation": "Hebrews 10:15 records: 'God's Holy Spirit also shows us that these things are true. He says this first:'."
-      },
-      {
-        "id": "heb-10-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hebrews 10:18?",
-        "options": [
-          "“We have a great priest who rules the people...”",
-          "“Some people have stopped meeting with the group of...”",
-          "“So that is the way that God forgives our sins. When...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So that is the way that God forgives our sins. When...”",
-        "reference": "Hebrews 10:18",
-        "explanation": "Hebrews 10:18 records: 'So that is the way that God forgives our sins. When God has done that, we do not need to have any other sacrifice to take away our sins.'."
-      },
-      {
-        "id": "heb-10-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hebrews 10:21?",
-        "options": [
-          "“We should think about how we can help one...”",
-          "“In the old covenant, if anyone refused to obey...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We have a great priest who rules the people of God's house.”"
+          "Jews and Gentiles are like branches on an olive tree",
+          "John sees God on his throne in heaven",
+          "The Holy Spirit gives spiritual gifts to Christians",
+          "When we suffer, we still need to trust God"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“We have a great priest who rules the people of God's house.”",
-        "reference": "Hebrews 10:21",
-        "explanation": "Hebrews 10:21 records: 'We have a great priest who rules the people of God's house.'."
-      },
-      {
-        "id": "heb-10-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hebrews 10:24?",
-        "options": [
-          "“We should think about how we can help one another. We...”",
-          "“We should then be very afraid because we know...”",
-          "“Yes, if God takes hold of you to punish...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We should think about how we can help one another. We...”",
-        "reference": "Hebrews 10:24",
-        "explanation": "Hebrews 10:24 records: 'We should think about how we can help one another. We want everyone to show love to each other. We want everyone to do good things to help one another.'."
-      },
-      {
-        "id": "heb-10-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hebrews 10:27?",
-        "options": [
-          "“We know God and his message. And God said...”",
-          "“We should then be very afraid because we know that God...”",
-          "“You were kind to Christians who were in prison....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“We should then be very afraid because we know that God...”",
-        "reference": "Hebrews 10:27",
-        "explanation": "Hebrews 10:27 records: 'We should then be very afraid because we know that God will judge us. He will punish everyone who is against him. That punishment will be a hot fire of God's anger that destroys people.'."
+        "correctAnswer": "When we suffer, we still need to trust God",
+        "reference": "Hebrews 10:32–39",
+        "explanation": "The final section of Hebrews Chapter 10 covers when we suffer, we still need to trust God."
       }
     ],
     "11": [
       {
         "id": "heb-11-q1",
         "questionNumber": 1,
-        "question": "According to Hebrews 11:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hebrews Chapter 11 begin?",
         "options": [
-          "It records: “This is what it means to trust God: We will be sure about the thi...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hebrews",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God chose Jesus to be a priest for ever",
+          "Jesus Christ is the only foundation for true teaching",
+          "What it means to trust God",
+          "Paul thanks the Christians in Philippi"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is what it means to trust God: We will be sure about the thi...”",
-        "reference": "Hebrews 11:1",
-        "explanation": "The chapter begins directly with the statement: 'This is what it means to trust God: We will be sure about the things that we hope for. We will be sure in our minds about things that we cannot even see.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "What it means to trust God",
+        "reference": "Hebrews 11:1–3",
+        "explanation": "Hebrews Chapter 11 opens with \"What it means to trust God\"."
       },
       {
         "id": "heb-11-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hebrews 11:4?",
+        "question": "In Hebrews Chapter 11, what happens after \"What it means to trust God\"?",
         "options": [
-          "“Noah believed God too. God told Noah about bad...”",
-          "“Abel believed God. So he offered a better sacrifice to God...”",
-          "“Abraham and his wife, Sarah, were too old to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus walks on the water",
+          "A history of people who trusted God",
+          "Paul will send Titus to Corinth",
+          "Jesus is greater than Moses"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Abel believed God. So he offered a better sacrifice to God...”",
-        "reference": "Hebrews 11:4",
-        "explanation": "Hebrews 11:4 records: 'Abel believed God. So he offered a better sacrifice to God than Cain did. And because of Abel's faith, God accepted him as a righteous man. God said that he was pleased with Abel's gifts. Because Abel trusted God, we can still learn from his faith. Abel died long ago, but it is like he is still speaking to us.'."
+        "correctAnswer": "A history of people who trusted God",
+        "reference": "Hebrews 11:4–40",
+        "explanation": "Following what it means to trust God, the chapter moves to a history of people who trusted God."
       },
       {
         "id": "heb-11-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hebrews 11:8?",
+        "question": "In Hebrews 11:23, when Moses was born, they hid him how many months?",
         "options": [
-          "“Abraham and his wife, Sarah, were too old to...”",
-          "“They were not thinking about the country that they...”",
-          "“Abraham also believed God. When God told him to leave his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "120 months",
+          "50 months",
+          "100 months",
+          "Three months"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Abraham also believed God. When God told him to leave his...”",
-        "reference": "Hebrews 11:8",
-        "explanation": "Hebrews 11:8 records: 'Abraham also believed God. When God told him to leave his home, he obeyed God. He left his home to go to another country, but he did not know where he was going. It was the place that God had promised to give to Abraham.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Three months",
+        "reference": "Hebrews 11:23",
+        "explanation": "Hebrews 11:23 notes three months in this passage."
       },
       {
         "id": "heb-11-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hebrews 11:12?",
+        "question": "Where could Moses have been very rich in Hebrews 11:26?",
         "options": [
-          "“They were not thinking about the country that they...”",
-          "“But Abraham was sure that, if Isaac died, God...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Abraham was so old that he was almost like a dead...”"
+          "Jordan River",
+          "Joppa",
+          "Ephesus",
+          "Egypt"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Abraham was so old that he was almost like a dead...”",
-        "reference": "Hebrews 11:12",
-        "explanation": "Hebrews 11:12 records: 'Abraham was so old that he was almost like a dead man. But from this one man there came very many descendants. There were so many that nobody could count them. They were like the number of stars in the sky. They were as many as the bits of sand on the shore of the sea.'."
+        "correctAnswer": "Egypt",
+        "reference": "Hebrews 11:26",
+        "explanation": "Hebrews 11:26 places this event in/at Egypt."
       },
       {
         "id": "heb-11-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hebrews 11:16?",
+        "question": "According to Hebrews 11:30, how many days are involved in this account?",
         "options": [
-          "“No, they wanted very much to go to a better place,...”",
-          "“But Abraham was sure that, if Isaac died, God...”",
-          "“Moses' parents believed God. When Moses was born, they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Seven days",
+          "3 days",
+          "10 days",
+          "120 days"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“No, they wanted very much to go to a better place,...”",
-        "reference": "Hebrews 11:16",
-        "explanation": "Hebrews 11:16 records: 'No, they wanted very much to go to a better place, in heaven. For that reason, God is not ashamed for them to call him their God. He has already prepared a city for them to live in.'."
-      },
-      {
-        "id": "heb-11-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hebrews 11:20?",
-        "options": [
-          "“Moses' parents believed God. When Moses was born, they...”",
-          "“Isaac himself also believed God. As a result of his faith,...”",
-          "“As a result of his faith, Moses left Egypt....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Isaac himself also believed God. As a result of his faith,...”",
-        "reference": "Hebrews 11:20",
-        "explanation": "Hebrews 11:20 records: 'Isaac himself also believed God. As a result of his faith, he asked God to bless his sons, Jacob and Esau. He trusted that God would help them in the future.'."
-      },
-      {
-        "id": "heb-11-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hebrews 11:24?",
-        "options": [
-          "“As a result of his faith, Moses left Egypt....”",
-          "“Rahab, who had been a prostitute in Jericho, also...”",
-          "“Moses himself also believed God. When he became a man, he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Moses himself also believed God. When he became a man, he...”",
-        "reference": "Hebrews 11:24",
-        "explanation": "Hebrews 11:24 records: 'Moses himself also believed God. When he became a man, he refused to be called the son of the king's daughter.'."
-      },
-      {
-        "id": "heb-11-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hebrews 11:28?",
-        "options": [
-          "“Rahab, who had been a prostitute in Jericho, also...”",
-          "“Some women who trusted God received their friends and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“As a result of his faith, Moses told Israel's people to...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“As a result of his faith, Moses told Israel's people to...”",
-        "reference": "Hebrews 11:28",
-        "explanation": "Hebrews 11:28 records: 'As a result of his faith, Moses told Israel's people to prepare the first Passover meal. He told them to put blood from the sacrifice round their doors. Then the angel who destroyed each family's oldest sons came to every home in Egypt. When he saw the blood, he did not kill anyone in the families of Israel's people.'."
-      },
-      {
-        "id": "heb-11-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hebrews 11:32?",
-        "options": [
-          "“I could say even more about other people who trusted God....”",
-          "“Some women who trusted God received their friends and...”",
-          "“God gave honour to all these people because they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I could say even more about other people who trusted God....”",
-        "reference": "Hebrews 11:32",
-        "explanation": "Hebrews 11:32 records: 'I could say even more about other people who trusted God. But there is not enough time to talk about all of them. I could tell you about Gideon, Barak, Samson, Jephthah, David, Samuel and all the prophets.'."
-      },
-      {
-        "id": "heb-11-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hebrews 11:36?",
-        "options": [
-          "“God gave honour to all these people because they...”",
-          "“Other people who trusted God suffered in different ways. People insulted...”",
-          "“Because of faith, we understand about how God made...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Other people who trusted God suffered in different ways. People insulted...”",
-        "reference": "Hebrews 11:36",
-        "explanation": "Hebrews 11:36 records: 'Other people who trusted God suffered in different ways. People insulted them, or they hit them with whips. Enemies of God tied these people up and they put them in prison.'."
+        "correctAnswer": "Seven days",
+        "reference": "Hebrews 11:30",
+        "explanation": "Hebrews 11:30 notes seven days in this passage."
       }
     ],
     "12": [
       {
         "id": "heb-12-q1",
         "questionNumber": 1,
-        "question": "According to Hebrews 12:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hebrews Chapter 12 begin?",
         "options": [
-          "It records: “So we have learned about many people who trusted God. They are li...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hebrews",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "John the Baptist baptizes Jesus",
+          "Jesus is the best example of someone who trusted God",
+          "Jesus tells a story about seeds that a farmer planted",
+          "The devil tries to make Jesus do wrong things"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “So we have learned about many people who trusted God. They are li...”",
-        "reference": "Hebrews 12:1",
-        "explanation": "The chapter begins directly with the statement: 'So we have learned about many people who trusted God. They are like a very big crowd all around us to show us what is right. We must be like people who run in a race. We must throw away everything that stops us from running well. The sins that we do make us fall down very easily. We must not let those sins rule us. We must continue to be strong as we run the race that God has prepared for us.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Jesus is the best example of someone who trusted God",
+        "reference": "Hebrews 12:1–6",
+        "explanation": "Hebrews Chapter 12 opens with \"Jesus is the best example of someone who trusted God\"."
       },
       {
         "id": "heb-12-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hebrews 12:2?",
+        "question": "In Hebrews 12:7, why is remember that God teaching you what is right?",
         "options": [
-          "“God speaks to you as his children. Do not...”",
-          "“As we run, we must always look towards Jesus. He is...”",
-          "“Also, we have all had human fathers who punished...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Many troubles will soon happen to you",
+          "The people would not believe in him",
+          "You are his children",
+          "You believe in Christ Jesus"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“As we run, we must always look towards Jesus. He is...”",
-        "reference": "Hebrews 12:2",
-        "explanation": "Hebrews 12:2 records: 'As we run, we must always look towards Jesus. He is the one who trusted God completely. Our faith starts with him, and he will help us to trust God all the way to the end. Jesus accepted punishment on the cross. He chose to receive much pain. He did not think about being ashamed to die like that. He knew that God had prepared something very good for him that would make him happy. Now he has sat down at the right side of God to rule with him in heaven.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "You are his children",
+        "reference": "Hebrews 12:7",
+        "explanation": "Hebrews 12:7 explains that remember that God is teaching you what is right because you are his children."
       },
       {
         "id": "heb-12-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hebrews 12:4?",
+        "question": "In Hebrews Chapter 12, what happens right after \"Jesus is the best example of someone who trusted God\"?",
         "options": [
-          "“When you suffer in your life, you must be...”",
-          "“Punishment never makes us happy at the time when...”",
-          "“You have been fighting against sin in your lives. But you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christians will have new bodies in heaven",
+          "Church leaders serve God as their master",
+          "God teaches us good things when we suffer",
+          "Saul teaches people in Damascus about Jesus"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“You have been fighting against sin in your lives. But you...”",
-        "reference": "Hebrews 12:4",
-        "explanation": "Hebrews 12:4 records: 'You have been fighting against sin in your lives. But you have not yet had to fight like that until someone killed you.'."
+        "correctAnswer": "God teaches us good things when we suffer",
+        "reference": "Hebrews 12:7–13",
+        "explanation": "After Jesus is the best example of someone who trusted God, the narrative moves to God teaches us good things when we suffer."
       },
       {
         "id": "heb-12-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hebrews 12:6?",
+        "question": "In Hebrews Chapter 12, what happens right after \"God teaches us good things when we suffer\"?",
         "options": [
-          "“Also, we have all had human fathers who punished...”",
-          "“Walk straight in front of you, step by step!...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord does that to everyone that he loves. He punishes...”"
+          "We must not refuse God's help",
+          "Jesus' message to the Christians in Laodicea",
+          "Jesus walks on the water",
+          "Anna thanks God for Jesus"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord does that to everyone that he loves. He punishes...”",
-        "reference": "Hebrews 12:6",
-        "explanation": "Hebrews 12:6 records: 'The Lord does that to everyone that he loves. He punishes everyone that he accepts as a son.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "We must not refuse God's help",
+        "reference": "Hebrews 12:14–17",
+        "explanation": "After God teaches us good things when we suffer, the narrative moves to we must not refuse God's help."
       },
       {
         "id": "heb-12-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hebrews 12:8?",
+        "question": "Which event brings Hebrews Chapter 12 to a close?",
         "options": [
-          "“God teaches all his children not to do wrong things. So...”",
-          "“Punishment never makes us happy at the time when...”",
-          "“Remember that God is very kind. Nobody should refuse...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“God teaches all his children not to do wrong things. So...”",
-        "reference": "Hebrews 12:8",
-        "explanation": "Hebrews 12:8 records: 'God teaches all his children not to do wrong things. So if he does not punish you, it shows that you are not really his children. Instead, you are like children who do not really belong to him.'."
-      },
-      {
-        "id": "heb-12-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hebrews 12:10?",
-        "options": [
-          "“Walk straight in front of you, step by step!...”",
-          "“Our human fathers punished us for a few years. They did...”",
-          "“As you know, after that, he still wanted to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Our human fathers punished us for a few years. They did...”",
-        "reference": "Hebrews 12:10",
-        "explanation": "Hebrews 12:10 records: 'Our human fathers punished us for a few years. They did this in a way that they thought was good. But God punishes us in a way that will really help us. As a result, we can become completely good, like he is.'."
-      },
-      {
-        "id": "heb-12-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hebrews 12:12?",
-        "options": [
-          "“Remember that God is very kind. Nobody should refuse...”",
-          "“There was the loud sound of a trumpet. There...”",
-          "“So be strong as you serve God! If your hands feel...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "John the Baptist says that Jesus is God's Son",
+          "Paul is a true apostle who wants to help the church",
+          "A picture of two mountains",
+          "The true message about Jesus Christ"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“So be strong as you serve God! If your hands feel...”",
-        "reference": "Hebrews 12:12",
-        "explanation": "Hebrews 12:12 records: 'So be strong as you serve God! If your hands feel weak, lift them up! If your knees are not strong, stand up straight!'."
-      },
-      {
-        "id": "heb-12-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hebrews 12:14?",
-        "options": [
-          "“As you know, after that, he still wanted to...”",
-          "“Even Moses was very afraid when he saw God's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Do everything that you can to live in peace with all...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Do everything that you can to live in peace with all...”",
-        "reference": "Hebrews 12:14",
-        "explanation": "Hebrews 12:14 records: 'Do everything that you can to live in peace with all people. Be faithful to the Lord. Nobody will see the Lord unless they are holy.'."
-      },
-      {
-        "id": "heb-12-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hebrews 12:16?",
-        "options": [
-          "“Make sure that nobody among you has sex in a wrong...”",
-          "“There was the loud sound of a trumpet. There...”",
-          "“All God's people meet together there. They are like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Make sure that nobody among you has sex in a wrong...”",
-        "reference": "Hebrews 12:16",
-        "explanation": "Hebrews 12:16 records: 'Make sure that nobody among you has sex in a wrong way. Be careful that nobody is careless about God's rules, like Esau was long ago. He gave away everything that he would have received as his father's firstborn son. He gave it all away so that he could get only one meal.'."
-      },
-      {
-        "id": "heb-12-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hebrews 12:18?",
-        "options": [
-          "“Even Moses was very afraid when he saw God's...”",
-          "“You have come near to God. But you have not come...”",
-          "“So be careful! Always be ready to listen when...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You have come near to God. But you have not come...”",
-        "reference": "Hebrews 12:18",
-        "explanation": "Hebrews 12:18 records: 'You have come near to God. But you have not come to a place that you can touch, like Mount Sinai. That mountain burned with fire. But where the people stood, it was completely dark. They could not see at all. There was also a very strong wind and a storm.'."
+        "correctAnswer": "A picture of two mountains",
+        "reference": "Hebrews 12:18–29",
+        "explanation": "The final section of Hebrews Chapter 12 covers a picture of two mountains."
       }
     ],
     "13": [
       {
         "id": "heb-13-q1",
         "questionNumber": 1,
-        "question": "According to Hebrews 13:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hebrews Chapter 13 begin?",
         "options": [
-          "It records: “Continue to love each other like brothers and sisters.”",
-          "It begins with a prayer of thanksgiving for deliverance in Hebrews",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Peter speaks about the Holy Spirit and about Jesus",
+          "Jesus sends a man's many bad spirits into pigs",
+          "The Holy Spirit sends Philip to a man from Ethiopia",
+          "How to live in a way that pleases God"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Continue to love each other like brothers and sisters.”",
-        "reference": "Hebrews 13:1",
-        "explanation": "The chapter begins directly with the statement: 'Continue to love each other like brothers and sisters.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "How to live in a way that pleases God",
+        "reference": "Hebrews 13:1–19",
+        "explanation": "Hebrews Chapter 13 opens with \"How to live in a way that pleases God\"."
       },
       {
         "id": "heb-13-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hebrews 13:2?",
+        "question": "In Hebrews 13:2 (How to live in a way that pleases God), what teaching or encouragement is given?",
         "options": [
-          "“In the way that you live, do not want...”",
-          "“Always remember to be kind to strangers. Let them stay in...”",
-          "“Some people teach all kinds of strange new things....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We thank God, the Father of our Lord Jesus Christ, because he is so good to us",
+          "Always remember to be kind to strangers",
+          "Then you will tell other people everywhere in the world about me",
+          "God is the one who has saved us"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Always remember to be kind to strangers. Let them stay in...”",
+        "correctAnswer": "Always remember to be kind to strangers",
         "reference": "Hebrews 13:2",
-        "explanation": "Hebrews 13:2 records: 'Always remember to be kind to strangers. Let them stay in your homes. In this way, some people have received angels as visitors, and they did not know that they were angels.'."
+        "explanation": "Hebrews 13:2 notes: always remember to be kind to strangers."
       },
       {
         "id": "heb-13-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hebrews 13:4?",
+        "question": "In Hebrews 13:3 (How to live in a way that pleases God), what teaching or encouragement is given?",
         "options": [
-          "“Remember your leaders, who taught God's message to you....”",
-          "“In the old covenant, the leader of the priests...”",
-          "“When a man and a woman have married each other, they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Remember that the Lord brought Israel's people out of Egypt where they had been slaves",
+          "God did this because Jesus died as a sacrifice on behalf of all people",
+          "Remember to help those believers who are in prison",
+          "As a result of his faith, God made it possible for him and Sarah to have a baby"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“When a man and a woman have married each other, they...”",
-        "reference": "Hebrews 13:4",
-        "explanation": "Hebrews 13:4 records: 'When a man and a woman have married each other, they must each respect the marriage. Husbands and wives must only have sex with each other. God will punish anyone who has sex with another person's husband or wife. He will punish anyone who has sex in a wrong way.'."
+        "correctAnswer": "Remember to help those believers who are in prison",
+        "reference": "Hebrews 13:3",
+        "explanation": "Hebrews 13:3 notes: remember to help those believers who are in prison."
       },
       {
         "id": "heb-13-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hebrews 13:6?",
+        "question": "In Hebrews Chapter 13, what happens right after \"How to live in a way that pleases God\"?",
         "options": [
-          "“Some people teach all kinds of strange new things....”",
-          "“Jesus died like that in a place where people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Because of that, we can bravely say this: ‘The Lord is...”"
+          "The believers share their lives together",
+          "A final prayer",
+          "Jesus teaches God's good news and he makes sick people well",
+          "Jesus' teaching is new teaching"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Because of that, we can bravely say this: ‘The Lord is...”",
-        "reference": "Hebrews 13:6",
-        "explanation": "Hebrews 13:6 records: 'Because of that, we can bravely say this: ‘The Lord is the one who helps me, so I will not be afraid. I will not be afraid of anything that people can do to me.’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "A final prayer",
+        "reference": "Hebrews 13:20–21",
+        "explanation": "After how to live in a way that pleases God, the narrative moves to a final prayer."
       },
       {
         "id": "heb-13-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hebrews 13:8?",
+        "question": "Which event brings Hebrews Chapter 13 to a close?",
         "options": [
-          "“Jesus Christ is always the same, yesterday, today and for ever.”",
-          "“In the old covenant, the leader of the priests...”",
-          "“So we should always praise God, because of what...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Jesus Christ is always the same, yesterday, today and for ever.”",
-        "reference": "Hebrews 13:8",
-        "explanation": "Hebrews 13:8 records: 'Jesus Christ is always the same, yesterday, today and for ever.'."
-      },
-      {
-        "id": "heb-13-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hebrews 13:10?",
-        "options": [
-          "“Jesus died like that in a place where people...”",
-          "“Jesus Christ is the sacrifice that saves us. Jewish priests do...”",
-          "“Respect your leaders and obey them. They watch over...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Jesus Christ is the sacrifice that saves us. Jewish priests do...”",
-        "reference": "Hebrews 13:10",
-        "explanation": "Hebrews 13:10 records: 'Jesus Christ is the sacrifice that saves us. Jewish priests do not have the authority to receive anything from his sacrifice.'."
-      },
-      {
-        "id": "heb-13-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hebrews 13:12?",
-        "options": [
-          "“So we should always praise God, because of what...”",
-          "“The most important thing is this: Pray that I...”",
-          "“In the same way, Jesus also died outside the city. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“In the same way, Jesus also died outside the city. He...”",
-        "reference": "Hebrews 13:12",
-        "explanation": "Hebrews 13:12 records: 'In the same way, Jesus also died outside the city. He died as a sacrifice on our behalf. His blood has made his people clean from their sins.'."
-      },
-      {
-        "id": "heb-13-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hebrews 13:14?",
-        "options": [
-          "“Respect your leaders and obey them. They watch over...”",
-          "“I pray that God will give you every good...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Here on earth, we who are believers do not have a...”"
+          "John hopes to visit Gaius soon",
+          "Peter speaks about Jesus to people in the temple",
+          "Paul is a true apostle who wants to help the church",
+          "The end of the letter"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Here on earth, we who are believers do not have a...”",
-        "reference": "Hebrews 13:14",
-        "explanation": "Hebrews 13:14 records: 'Here on earth, we who are believers do not have a city that will always be our home. But we are waiting for God's city that will come.'."
-      },
-      {
-        "id": "heb-13-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hebrews 13:16?",
-        "options": [
-          "“Remember to be kind to other people. Share with them the...”",
-          "“The most important thing is this: Pray that I...”",
-          "“I want to tell you about Timothy, who is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Remember to be kind to other people. Share with them the...”",
-        "reference": "Hebrews 13:16",
-        "explanation": "Hebrews 13:16 records: 'Remember to be kind to other people. Share with them the things that you have. God is happy with sacrifices like that.'."
-      },
-      {
-        "id": "heb-13-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hebrews 13:18?",
-        "options": [
-          "“I pray that God will give you every good...”",
-          "“Pray to God for us. We are sure in our minds...”",
-          "“Continue to love each other like brothers and sisters.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Pray to God for us. We are sure in our minds...”",
-        "reference": "Hebrews 13:18",
-        "explanation": "Hebrews 13:18 records: 'Pray to God for us. We are sure in our minds that we have done nothing wrong. We always want to do only what is right.'."
+        "correctAnswer": "The end of the letter",
+        "reference": "Hebrews 13:22–25",
+        "explanation": "The final section of Hebrews Chapter 13 covers the end of the letter."
       }
     ]
   }

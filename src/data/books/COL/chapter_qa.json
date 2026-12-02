@@ -1,613 +1,316 @@
 {
+  "book": "Colossians",
   "bookId": "COL",
-  "bookName": "Colossians",
+  "totalChapters": 4,
+  "totalQuestions": 20,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "col-1-q1",
         "questionNumber": 1,
-        "question": "According to Colossians 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Colossians Chapter 1 begin?",
         "options": [
-          "It records: “This letter is from me, Paul. God chose me to be an apostle of Ch...”",
-          "It begins with a prayer of thanksgiving for deliverance in Colossians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul writes to Christians in Colossae",
+          "Paul teaches about Christian marriage",
+          "God's people should work together like one body",
+          "God has given us the Bible to show us what is right"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This letter is from me, Paul. God chose me to be an apostle of Ch...”",
-        "reference": "Colossians 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This letter is from me, Paul. God chose me to be an apostle of Christ Jesus. Our friend Timothy is here with me while I write.'."
+        "correctAnswer": "Paul writes to Christians in Colossae",
+        "reference": "Colossians 1:1–2",
+        "explanation": "Colossians Chapter 1 opens with \"Paul writes to Christians in Colossae\"."
       },
       {
         "id": "col-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Colossians 1:2?",
+        "question": "In Colossians 1:2 (Paul writes to Christians in Colossae), what teaching or encouragement is given?",
         "options": [
-          "“You live like that because you have a strong...”",
-          "“We are writing to you, God's own people who live in...”",
-          "“Because of all that, we have not stopped praying...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Because of that, nobody should have a reason to say that the leader has done anything wrong",
+          "We are writing to you, God's own people who live in Colossae",
+          "You love all God's people and you trust in the Lord Jesus",
+          "I am writing to you people that God the Father loves"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“We are writing to you, God's own people who live in...”",
+        "correctAnswer": "We are writing to you, God's own people who live in Colossae",
         "reference": "Colossians 1:2",
-        "explanation": "Colossians 1:2 records: 'We are writing to you, God's own people who live in Colossae. You are like brothers and sisters to us because you continue to believe in Christ. I pray that God, our Father, will continue to help you. I pray that he will give you peace in your minds.'."
+        "explanation": "Colossians 1:2 notes: we are writing to you, God's own people who live in Colossae."
       },
       {
         "id": "col-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Colossians 1:4?",
+        "question": "In Colossians Chapter 1, what happens right after \"Paul writes to Christians in Colossae\"?",
         "options": [
-          "“It was our good friend Epaphras who first told...”",
-          "“God rules from heaven with great power. We pray...”",
-          "“We thank God because people have told us good things about...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Jewish leaders put Peter and John in prison",
+          "Christians should choose to do what is right",
+          "A great crowd of people from every nation",
+          "Paul thanks God for the Christians in Colossae"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We thank God because people have told us good things about...”",
-        "reference": "Colossians 1:4",
-        "explanation": "Colossians 1:4 records: 'We thank God because people have told us good things about you. You continue to trust Christ Jesus. You also love all God's people.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Paul thanks God for the Christians in Colossae",
+        "reference": "Colossians 1:3–8",
+        "explanation": "After Paul writes to Christians in Colossae, the narrative moves to Paul thanks God for the Christians in Colossae."
       },
       {
         "id": "col-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Colossians 1:6?",
+        "question": "In Colossians Chapter 1, what happens right after \"Paul thanks God for the Christians in Colossae\"?",
         "options": [
-          "“Because of all that, we have not stopped praying...”",
-          "“God has saved us from the dark kingdom where...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You have heard this good news, like people all over the...”"
+          "Paul prays that the Christians will know God more",
+          "Christians must live in a way that pleases God",
+          "The group of believers pray to God for help",
+          "People at Nazareth do not respect Jesus"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“You have heard this good news, like people all over the...”",
-        "reference": "Colossians 1:6",
-        "explanation": "Colossians 1:6 records: 'You have heard this good news, like people all over the world have heard it. It has caused good results among you since the time when you heard it first. At that time, you understood the true message about how kind God really is. As a result, God is blessing you more and more, like he blesses his people everywhere.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Paul prays that the Christians will know God more",
+        "reference": "Colossians 1:9–14",
+        "explanation": "After Paul thanks God for the Christians in Colossae, the narrative moves to Paul prays that the Christians will know God more."
       },
       {
         "id": "col-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Colossians 1:8?",
+        "question": "Which event brings Colossians Chapter 1 to a close?",
         "options": [
-          "“He has told us about the love that God's Spirit has...”",
-          "“God rules from heaven with great power. We pray...”",
-          "“We cannot see God. But Jesus Christ shows us...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“He has told us about the love that God's Spirit has...”",
-        "reference": "Colossians 1:8",
-        "explanation": "Colossians 1:8 records: 'He has told us about the love that God's Spirit has given to you.'."
-      },
-      {
-        "id": "col-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Colossians 1:10?",
-        "options": [
-          "“God has saved us from the dark kingdom where...”",
-          "“Then you will be able to live in a way that...”",
-          "“God's Son was there before anything else was there....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then you will be able to live in a way that...”",
-        "reference": "Colossians 1:10",
-        "explanation": "Colossians 1:10 records: 'Then you will be able to live in a way that the Lord wants you to live. Everything that you do will please him. We pray that all these good things will have good results. We pray that you will know God better and better.'."
-      },
-      {
-        "id": "col-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Colossians 1:12?",
-        "options": [
-          "“We cannot see God. But Jesus Christ shows us...”",
-          "“God chose to put his nature in Christ completely.”",
-          "“You will be able to thank God, our Father, and be...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul warns Christians to be careful how they live",
+          "False teachers do not understand the truth",
+          "Paul works to serve the church",
+          "The Holy Spirit gives spiritual gifts to Christians"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“You will be able to thank God, our Father, and be...”",
-        "reference": "Colossians 1:12",
-        "explanation": "Colossians 1:12 records: 'You will be able to thank God, our Father, and be happy. God has prepared good things for his people to receive in heaven. Because God has included you among his people, you will also share those good things in the kingdom of light.'."
-      },
-      {
-        "id": "col-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Colossians 1:14?",
-        "options": [
-          "“God's Son was there before anything else was there....”",
-          "“As for you, you were far away from God...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God's Son, Jesus, paid the price for our sins and he...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“God's Son, Jesus, paid the price for our sins and he...”",
-        "reference": "Colossians 1:14",
-        "explanation": "Colossians 1:14 records: 'God's Son, Jesus, paid the price for our sins and he made us free. Yes, God has forgiven us.'."
-      },
-      {
-        "id": "col-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Colossians 1:16?",
-        "options": [
-          "“When God created everything, it was his Son who did it....”",
-          "“God chose to put his nature in Christ completely.”",
-          "“But you must continue to believe God's true message....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“When God created everything, it was his Son who did it....”",
-        "reference": "Colossians 1:16",
-        "explanation": "Colossians 1:16 records: 'When God created everything, it was his Son who did it. His Son made everything that is on earth and in heaven. He created everything that we can see, as well as the things that we cannot see. He made rulers and leaders. He made everything that has power and authority. God gave his Son the authority to create everything, so that his Son would receive honour.'."
-      },
-      {
-        "id": "col-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Colossians 1:18?",
-        "options": [
-          "“As for you, you were far away from God...”",
-          "“The church is like Christ's body and he is its head....”",
-          "“I have become God's servant, so that I can...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The church is like Christ's body and he is its head....”",
-        "reference": "Colossians 1:18",
-        "explanation": "Colossians 1:18 records: 'The church is like Christ's body and he is its head. He is where it all begins. As God's special Son, he was the first person who became alive again after death. As a result, Christ is first and most important in all things.'."
+        "correctAnswer": "Paul works to serve the church",
+        "reference": "Colossians 1:24–29",
+        "explanation": "The final section of Colossians Chapter 1 covers Paul works to serve the church."
       }
     ],
     "2": [
       {
         "id": "col-2-q1",
         "questionNumber": 1,
-        "question": "According to Colossians 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Colossians Chapter 2 begin?",
         "options": [
-          "It records: “I want you to know that I am doing a difficult work on your behal...”",
-          "It begins with a prayer of thanksgiving for deliverance in Colossians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Many people believe Peter's message",
+          "Jesus talks with teachers in the temple as a young boy",
+          "Christians must be ready for the day of the Lord",
+          "God has raised Christians to live a new life"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I want you to know that I am doing a difficult work on your behal...”",
-        "reference": "Colossians 2:1",
-        "explanation": "The chapter begins directly with the statement: 'I want you to know that I am doing a difficult work on your behalf. I am also working to help the people at Laodicea and other people who have never met me.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God has raised Christians to live a new life",
+        "reference": "Colossians 2:1–5",
+        "explanation": "Colossians Chapter 2 opens with \"God has raised Christians to live a new life\"."
       },
       {
         "id": "col-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Colossians 2:2?",
+        "question": "In Colossians 2:1 (Colossians Chapter 2), what teaching or encouragement is given?",
         "options": [
-          "“My body is not there with you, but I...”",
-          "“I want all the believers to become strong in their spirits....”",
-          "“The whole nature of God himself lives in Christ,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "As we pray to our Father God, we remember how you live",
+          "When I write this to you, I am not giving you a new rule",
+          "I want you to know that I am doing a difficult work on your behalf",
+          "You will grow as believers because you know God and you know Jesus, our Lord"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I want all the believers to become strong in their spirits....”",
-        "reference": "Colossians 2:2",
-        "explanation": "Colossians 2:2 records: 'I want all the believers to become strong in their spirits. I want them to help each other because they love one another. Then God will bless them very much, because they understand God's secret message very well. They will be completely sure of it. And they will know Christ himself, who is God's secret.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "I want you to know that I am doing a difficult work on your behalf",
+        "reference": "Colossians 2:1",
+        "explanation": "Colossians 2:1 notes: I want you to know that I am doing a difficult work on your behalf."
       },
       {
         "id": "col-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Colossians 2:4?",
+        "question": "In Colossians 2:2 (Colossians Chapter 2), what teaching or encouragement is given?",
         "options": [
-          "“Get your strength from Christ himself, so that you...”",
-          "“Also, because you are united with Christ, you truly...”",
-          "“I am telling you these things so that false teachers will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But they had no children",
+          "You will become completely how you should be",
+          "I want all the believers to become strong in their spirits",
+          "And then also, God saves you"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“I am telling you these things so that false teachers will...”",
-        "reference": "Colossians 2:4",
-        "explanation": "Colossians 2:4 records: 'I am telling you these things so that false teachers will not deceive you. They may teach ideas that seem good, but do not listen to them.'."
+        "correctAnswer": "I want all the believers to become strong in their spirits",
+        "reference": "Colossians 2:2",
+        "explanation": "Colossians 2:2 notes: I want all the believers to become strong in their spirits."
       },
       {
         "id": "col-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Colossians 2:6?",
+        "question": "In Colossians 2:3 (Colossians Chapter 2), what teaching or encouragement is given?",
         "options": [
-          "“The whole nature of God himself lives in Christ,...”",
-          "“At one time, you were dead in your spirits,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You have accepted Christ Jesus as your Lord. So remember that...”"
+          "As a result, you are very happy",
+          "Zechariah asked the angel",
+          "Christ is the one who holds everything that makes people wise",
+          "Then I can give you some gift from God's Spirit"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“You have accepted Christ Jesus as your Lord. So remember that...”",
-        "reference": "Colossians 2:6",
-        "explanation": "Colossians 2:6 records: 'You have accepted Christ Jesus as your Lord. So remember that you belong to him as you live your lives.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Christ is the one who holds everything that makes people wise",
+        "reference": "Colossians 2:3",
+        "explanation": "Colossians 2:3 notes: Christ is the one who holds everything that makes people wise."
       },
       {
         "id": "col-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Colossians 2:8?",
+        "question": "In Colossians Chapter 2, what happens after \"God has raised Christians to live a new life\"?",
         "options": [
-          "“Be careful that you do not believe any false teachers. The...”",
-          "“Also, because you are united with Christ, you truly...”",
-          "“On the cross, Christ took away the power of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Be careful that you do not believe any false teachers. The...”",
-        "reference": "Colossians 2:8",
-        "explanation": "Colossians 2:8 records: 'Be careful that you do not believe any false teachers. The ideas that they teach may seem clever. But they really want to deceive you. They are ideas that have come from the human minds of our ancestors. Or ideas that come from spirits that belong to this world. They are not the true message about Christ.'."
-      },
-      {
-        "id": "col-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Colossians 2:10?",
-        "options": [
-          "“At one time, you were dead in your spirits,...”",
-          "“And because you are united with Christ, you are now complete....”",
-          "“Rules like that are only like shadows of real...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“And because you are united with Christ, you are now complete....”",
-        "reference": "Colossians 2:10",
-        "explanation": "Colossians 2:10 records: 'And because you are united with Christ, you are now complete. He is the one who rules over everything that has power or authority.'."
-      },
-      {
-        "id": "col-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Colossians 2:12?",
-        "options": [
-          "“On the cross, Christ took away the power of...”",
-          "“False teachers like that do not receive their message...”",
-          "“When they baptized you, it was like God buried you with...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God himself decides who will be his people",
+          "Jesus prays alone in a quiet place",
+          "Paul warns about ideas that do not come from God",
+          "Jesus causes a bad spirit to leave a man"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“When they baptized you, it was like God buried you with...”",
-        "reference": "Colossians 2:12",
-        "explanation": "Colossians 2:12 records: 'When they baptized you, it was like God buried you with Christ. And God also raised you to a new life with Christ. You believed that God has great power to do that. You believed that God raised Jesus to life after he died. Because you believed, God raised you to have a new life.'."
-      },
-      {
-        "id": "col-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Colossians 2:14?",
-        "options": [
-          "“Rules like that are only like shadows of real...”",
-          "“They teach, ‘Do not touch things like that!’ Or,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We are guilty of many wrong things that are against God's...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“We are guilty of many wrong things that are against God's...”",
-        "reference": "Colossians 2:14",
-        "explanation": "Colossians 2:14 records: 'We are guilty of many wrong things that are against God's laws. But Christ died on the cross on our behalf. He paid the debt of our sins. It is like he has destroyed the list of all the debts that we should pay to God.'."
-      },
-      {
-        "id": "col-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Colossians 2:16?",
-        "options": [
-          "“Some people may tell you that it is wrong for you...”",
-          "“False teachers like that do not receive their message...”",
-          "“I want you to know that I am doing...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Some people may tell you that it is wrong for you...”",
-        "reference": "Colossians 2:16",
-        "explanation": "Colossians 2:16 records: 'Some people may tell you that it is wrong for you to eat or to drink certain things. Or they make rules about special festival days, about new moons, or about the Jewish days for rest. Do not agree with people like that.'."
-      },
-      {
-        "id": "col-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Colossians 2:18?",
-        "options": [
-          "“They teach, ‘Do not touch things like that!’ Or,...”",
-          "“Some people may tell you that you must always serve other...”",
-          "“I want all the believers to become strong in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Some people may tell you that you must always serve other...”",
-        "reference": "Colossians 2:18",
-        "explanation": "Colossians 2:18 records: 'Some people may tell you that you must always serve other people like a slave. They may tell you that you must worship angels. Do not let those people speak bad things against you. They like to talk a lot about the special things that God has shown them. They think that they are very clever. But their ideas only come from human minds.'."
+        "correctAnswer": "Paul warns about ideas that do not come from God",
+        "reference": "Colossians 2:6–15",
+        "explanation": "Following God has raised Christians to live a new life, the chapter moves to Paul warns about ideas that do not come from God."
       }
     ],
     "3": [
       {
         "id": "col-3-q1",
         "questionNumber": 1,
-        "question": "According to Colossians 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Colossians Chapter 3 begin?",
         "options": [
-          "It records: “God has raised you with Christ to a new life. So you should want ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Colossians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus promises that the Holy Spirit will come",
+          "God has not turned away from Israel's people",
+          "People who belong to Christ have a new nature",
+          "Nobody is right with God"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “God has raised you with Christ to a new life. So you should want ...”",
-        "reference": "Colossians 3:1",
-        "explanation": "The chapter begins directly with the statement: 'God has raised you with Christ to a new life. So you should want more and more the things that belong to heaven. That is where Christ is now. He sits there at God's right side.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "People who belong to Christ have a new nature",
+        "reference": "Colossians 3:1–17",
+        "explanation": "Colossians Chapter 3 opens with \"People who belong to Christ have a new nature\"."
       },
       {
         "id": "col-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Colossians 3:2?",
+        "question": "In Colossians 3:2 (People who belong to Christ have a new nature), what teaching or encouragement is given?",
         "options": [
-          "“Your old nature likes to do bad things that...”",
-          "“So think about the good things that are there in heaven...”",
-          "“Do not deceive each other with lies. Remember that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So think about the good things that are there in heaven above",
+          "Now, as we live, we are sure that we will receive good things from God",
+          "John will teach people in Israel to turn back to the Lord their God and obey him",
+          "So the powerful spirits that rule this world no longer have any authority over you"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So think about the good things that are there in heaven...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "So think about the good things that are there in heaven above",
         "reference": "Colossians 3:2",
-        "explanation": "Colossians 3:2 records: 'So think about the good things that are there in heaven above. Do not think only about things that are on the earth.'."
+        "explanation": "Colossians 3:2 notes: so think about the good things that are there in heaven above."
       },
       {
         "id": "col-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Colossians 3:4?",
+        "question": "In Colossians 3:3 (People who belong to Christ have a new nature), what teaching or encouragement is given?",
         "options": [
-          "“At one time, you lived like that. You did...”",
-          "“People have this new nature only because they belong...”",
-          "“You have that new life because you belong to Christ. One...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Remember that your old nature has died",
+          "But later he destroyed all those same people who did not trust him",
+          "Love holds all these good things completely together",
+          "God's angels took care of him"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“You have that new life because you belong to Christ. One...”",
-        "reference": "Colossians 3:4",
-        "explanation": "Colossians 3:4 records: 'You have that new life because you belong to Christ. One day, Christ will show himself clearly to everyone. Then everyone will see that you are with him. They will see that you also have glory, as he does.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Remember that your old nature has died",
+        "reference": "Colossians 3:3",
+        "explanation": "Colossians 3:3 notes: remember that your old nature has died."
       },
       {
         "id": "col-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Colossians 3:6?",
+        "question": "In Colossians 3:18, why is that the right thing to do,?",
         "options": [
-          "“Do not deceive each other with lies. Remember that...”",
-          "“Do not become angry with each other. If you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God will certainly punish people who do those kinds of bad things.”"
+          "You belong to the Lord",
+          "You believed our message about the Lord Jesus",
+          "Because of Jesus Christ, God has been very kind to us",
+          "God had shown me that I should go"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“God will certainly punish people who do those kinds of bad things.”",
-        "reference": "Colossians 3:6",
-        "explanation": "Colossians 3:6 records: 'God will certainly punish people who do those kinds of bad things.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "You belong to the Lord",
+        "reference": "Colossians 3:18",
+        "explanation": "Colossians 3:18 explains that that is the right thing to do, because you belong to the Lord."
       },
       {
         "id": "col-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Colossians 3:8?",
+        "question": "In Colossians Chapter 3, what happens after \"People who belong to Christ have a new nature\"?",
         "options": [
-          "“But now you must refuse to do all kinds of things...”",
-          "“People have this new nature only because they belong...”",
-          "“Christ has given you peace in your minds. So...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul teaches about Christian families",
+          "What it means to trust God",
+          "Jesus' teaching is new teaching",
+          "John the Baptist is born"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“But now you must refuse to do all kinds of things...”",
-        "reference": "Colossians 3:8",
-        "explanation": "Colossians 3:8 records: 'But now you must refuse to do all kinds of things like that. Do not become angry with people or shout at them. Do not do anything or say anything that will hurt other people. Do not speak any bad or disgusting words.'."
-      },
-      {
-        "id": "col-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Colossians 3:10?",
-        "options": [
-          "“Do not become angry with each other. If you...”",
-          "“Now you have received a new nature. It is God who...”",
-          "“Show that you belong to the Lord Jesus with...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Now you have received a new nature. It is God who...”",
-        "reference": "Colossians 3:10",
-        "explanation": "Colossians 3:10 records: 'Now you have received a new nature. It is God who made it for you so that you can become more and more like him. You will learn to know him better and better.'."
-      },
-      {
-        "id": "col-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Colossians 3:12?",
-        "options": [
-          "“Christ has given you peace in your minds. So...”",
-          "“Husbands, love your wives. Do not bring trouble to...”",
-          "“God has chosen you to be his own special people. You...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God has chosen you to be his own special people. You...”",
-        "reference": "Colossians 3:12",
-        "explanation": "Colossians 3:12 records: 'God has chosen you to be his own special people. You belong to him and he loves you very much. So this is how you should live: Be kind to other people and help them. Do not think that you are better than other people. Instead, respect them and be patient with them.'."
-      },
-      {
-        "id": "col-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Colossians 3:14?",
-        "options": [
-          "“Show that you belong to the Lord Jesus with...”",
-          "“Fathers, do not cause your children to be upset....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“And you must also love each other. That is the most...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“And you must also love each other. That is the most...”",
-        "reference": "Colossians 3:14",
-        "explanation": "Colossians 3:14 records: 'And you must also love each other. That is the most important thing that you should do. Love holds all these good things completely together.'."
-      },
-      {
-        "id": "col-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Colossians 3:16?",
-        "options": [
-          "“Let Christ's message always be in your thoughts, with all the...”",
-          "“Husbands, love your wives. Do not bring trouble to...”",
-          "“Whatever things you are doing, do them well. Remember...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Let Christ's message always be in your thoughts, with all the...”",
-        "reference": "Colossians 3:16",
-        "explanation": "Colossians 3:16 records: 'Let Christ's message always be in your thoughts, with all the good things that it brings. Use that message to teach and to warn each other. Be very wise as you do that. And also sing all kinds of spiritual songs to praise God. Sing psalms and Christian songs. As you sing, thank God from inside yourselves.'."
-      },
-      {
-        "id": "col-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Colossians 3:18?",
-        "options": [
-          "“Fathers, do not cause your children to be upset....”",
-          "“Wives, obey your husbands. That is the right thing to do,...”",
-          "“God has raised you with Christ to a new...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Wives, obey your husbands. That is the right thing to do,...”",
-        "reference": "Colossians 3:18",
-        "explanation": "Colossians 3:18 records: 'Wives, obey your husbands. That is the right thing to do, because you belong to the Lord.'."
+        "correctAnswer": "Paul teaches about Christian families",
+        "reference": "Colossians 3:18–25",
+        "explanation": "Following people who belong to Christ have a new nature, the chapter moves to Paul teaches about Christian families."
       }
     ],
     "4": [
       {
         "id": "col-4-q1",
         "questionNumber": 1,
-        "question": "According to Colossians 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Colossians Chapter 4 begin?",
         "options": [
-          "It records: “Masters, be fair to your servants. Give them what is right. Remem...”",
-          "It begins with a prayer of thanksgiving for deliverance in Colossians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The believers share their lives together",
+          "The time for God to judge people is like a harvest",
+          "The apostles choose Matthias to take the place of Judas",
+          "Paul asks the Christians to pray for him"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Masters, be fair to your servants. Give them what is right. Remem...”",
-        "reference": "Colossians 4:1",
-        "explanation": "The chapter begins directly with the statement: 'Masters, be fair to your servants. Give them what is right. Remember that you also serve a master, and he is in heaven.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Paul asks the Christians to pray for him",
+        "reference": "Colossians 4:1–1",
+        "explanation": "Colossians Chapter 4 opens with \"Paul asks the Christians to pray for him\"."
       },
       {
         "id": "col-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Colossians 4:2?",
+        "question": "In Colossians Chapter 4, what happens after \"Paul asks the Christians to pray for him\"?",
         "options": [
-          "“When you are with people who do not believe...”",
-          "“Continue to pray seriously. Stay awake, like people who watch carefully....”",
-          "“Onesimus will travel with him. As you know, he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God's message is like a lamp that gives light",
+          "John the Baptist baptizes Jesus",
+          "God has raised Christians to a new life",
+          "Paul finishes his letter"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Continue to pray seriously. Stay awake, like people who watch carefully....”",
-        "reference": "Colossians 4:2",
-        "explanation": "Colossians 4:2 records: 'Continue to pray seriously. Stay awake, like people who watch carefully. And remember to thank God.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Paul finishes his letter",
+        "reference": "Colossians 4:2–6",
+        "explanation": "Following Paul asks the Christians to pray for him, the chapter moves to Paul finishes his letter."
       },
       {
         "id": "col-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Colossians 4:3?",
+        "question": "In Colossians 4:3 (Paul asks the Christians to pray for him), what teaching or encouragement is given?",
         "options": [
-          "“When you speak to people, always speak kind words....”",
-          "“Aristarchus is also here with me in the prison....”",
-          "“Also pray for us. Ask God to make it possible for...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Also pray for us",
+          "But I am not ashamed to be in prison",
+          "You will rule your kingdom in a completely good way",
+          "God's angels took care of him"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Also pray for us. Ask God to make it possible for...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Also pray for us",
         "reference": "Colossians 4:3",
-        "explanation": "Colossians 4:3 records: 'Also pray for us. Ask God to make it possible for us to tell people his message. We want people to understand the message about Christ that was a secret before. I am now in a prison because I taught people those things.'."
+        "explanation": "Colossians 4:3 notes: also pray for us."
       },
       {
         "id": "col-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Colossians 4:4?",
+        "question": "In Colossians 4:8, why is I want him to tell you what happening to us,?",
         "options": [
-          "“Our Christian friend, Tychicus, will tell you all the...”",
-          "“Jesus, who is also called Justus, says ‘hello’ to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Pray that I will be able to tell people this message...”"
+          "Jesus had made him alive again",
+          "You will feel stronger",
+          "Because of the crowd",
+          "The two servants of God are now dead"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Pray that I will be able to tell people this message...”",
-        "reference": "Colossians 4:4",
-        "explanation": "Colossians 4:4 records: 'Pray that I will be able to tell people this message clearly. That is what I should do.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "You will feel stronger",
+        "reference": "Colossians 4:8",
+        "explanation": "In Colossians 4:8, this took place so that you will feel stronger."
       },
       {
         "id": "col-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Colossians 4:5?",
+        "question": "According to Colossians 4:11, how many men are involved in this account?",
         "options": [
-          "“When you are with people who do not believe in Christ,...”",
-          "“I want him to tell you what is happening...”",
-          "“Epaphras says ‘hello’ to you. He is also one...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“When you are with people who do not believe in Christ,...”",
-        "reference": "Colossians 4:5",
-        "explanation": "Colossians 4:5 records: 'When you are with people who do not believe in Christ, be careful how you live. Use every chance to do good things.'."
-      },
-      {
-        "id": "col-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Colossians 4:6?",
-        "options": [
-          "“Onesimus will travel with him. As you know, he...”",
-          "“When you speak to people, always speak kind words. Say things...”",
-          "“I can tell you this about Epaphras: he has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "12 men",
+          "Three men",
+          "50 men",
+          "40 men"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“When you speak to people, always speak kind words. Say things...”",
-        "reference": "Colossians 4:6",
-        "explanation": "Colossians 4:6 records: 'When you speak to people, always speak kind words. Say things that will help them. Then, when someone asks you a question, you will know how to reply.'."
-      },
-      {
-        "id": "col-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Colossians 4:7?",
-        "options": [
-          "“Aristarchus is also here with me in the prison....”",
-          "“Our good friend Luke, the doctor, says ‘hello’ to...”",
-          "“Our Christian friend, Tychicus, will tell you all the news about...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Our Christian friend, Tychicus, will tell you all the news about...”",
-        "reference": "Colossians 4:7",
-        "explanation": "Colossians 4:7 records: 'Our Christian friend, Tychicus, will tell you all the news about me. He works hard to serve the Lord. Like me, he is the Lord's servant.'."
-      },
-      {
-        "id": "col-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Colossians 4:8?",
-        "options": [
-          "“Jesus, who is also called Justus, says ‘hello’ to...”",
-          "“Say ‘hello’ for me to all the believers at...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I want him to tell you what is happening to us,...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I want him to tell you what is happening to us,...”",
-        "reference": "Colossians 4:8",
-        "explanation": "Colossians 4:8 records: 'I want him to tell you what is happening to us, so that you will feel stronger. That is the reason why I am sending him to you.'."
-      },
-      {
-        "id": "col-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Colossians 4:9?",
-        "options": [
-          "“Onesimus will travel with him. As you know, he is one...”",
-          "“Epaphras says ‘hello’ to you. He is also one...”",
-          "“After someone has read this letter to all of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Onesimus will travel with him. As you know, he is one...”",
-        "reference": "Colossians 4:9",
-        "explanation": "Colossians 4:9 records: 'Onesimus will travel with him. As you know, he is one of your own people. He is a good Christian friend who serves Christ well. Onesimus and Tychicus will tell you everything that is happening here.'."
-      },
-      {
-        "id": "col-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Colossians 4:10?",
-        "options": [
-          "“I can tell you this about Epaphras: he has...”",
-          "“Aristarchus is also here with me in the prison. He says...”",
-          "“Say to Archippus, ‘As you serve the Lord, be...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Aristarchus is also here with me in the prison. He says...”",
-        "reference": "Colossians 4:10",
-        "explanation": "Colossians 4:10 records: 'Aristarchus is also here with me in the prison. He says ‘hello’ to you. Barnabas's cousin, Mark also says ‘hello’ to you. I have already told you about him. So, if he comes to you, be kind to him.'."
+        "correctAnswer": "Three men",
+        "reference": "Colossians 4:11",
+        "explanation": "Colossians 4:11 notes three men in this passage."
       }
     ]
   }

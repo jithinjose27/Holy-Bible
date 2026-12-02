@@ -1,2133 +1,1086 @@
 {
+  "book": "Hosea",
   "bookId": "HOS",
-  "bookName": "Hosea",
+  "totalChapters": 14,
+  "totalQuestions": 70,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "hos-1-q1",
         "questionNumber": 1,
-        "question": "According to Hosea 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hosea Chapter 1 begin?",
         "options": [
-          "It records: “This is the message that the Lord gave to Hosea, the son of Beeri...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hosea",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God will punish Moab and Ammon",
+          "Hosea's message to the Israelites",
+          "Jeremiah is sad about his people",
+          "David goes to live in Jerusalem"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is the message that the Lord gave to Hosea, the son of Beeri...”",
-        "reference": "Hosea 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This is the message that the Lord gave to Hosea, the son of Beeri. He gave this message during the time when Uzziah, Jotham, Ahaz and Hezekiah were kings of Judah. It was during the time when Joash's son Jeroboam was the king of Israel.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Hosea's message to the Israelites",
+        "reference": "Hosea 1:1–1",
+        "explanation": "Hosea Chapter 1 opens with \"Hosea's message to the Israelites\"."
       },
       {
         "id": "hos-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hosea 1:2?",
+        "question": "In Hosea Chapter 1, what happens right after \"Hosea's message to the Israelites\"?",
         "options": [
-          "“At that time, I will completely destroy the power...”",
-          "“The Lord began to speak to Hosea with a message for...”",
-          "“Then the Lord said, ‘Call him Lo-Ammi. This is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God will keep his people safe",
+          "God promises to punish the Assyrians",
+          "Hosea's wife and their children",
+          "Levi's tribe take care of the tabernacle"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord began to speak to Hosea with a message for...”",
-        "reference": "Hosea 1:2",
-        "explanation": "Hosea 1:2 records: 'The Lord began to speak to Hosea with a message for his people. The Lord said to Hosea, ‘Go and marry a prostitute. She will give birth to children, as a prostitute. That will show how my people have not been faithful to me. They have turned away from me, the Lord, and they have served other gods.’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Hosea's wife and their children",
+        "reference": "Hosea 1:2–9",
+        "explanation": "After hosea's message to the Israelites, the narrative moves to hosea's wife and their children."
       },
       {
         "id": "hos-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hosea 1:3?",
+        "question": "During \"Hosea's wife and their children\" (Hosea 1:3), what takes place?",
         "options": [
-          "“Gomer became pregnant again. She gave birth to a...”",
-          "“In the future, nobody will be able to count...”",
-          "“So Hosea married a woman called Gomer, the daughter of Diblaim....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So Hosea married a woman called Gomer, the daughter of Diblaim",
+          "The woman became pregnant and she gave birth to a son",
+          "We will find someone to murder",
+          "I said to myself"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So Hosea married a woman called Gomer, the daughter of Diblaim....”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "So Hosea married a woman called Gomer, the daughter of Diblaim",
         "reference": "Hosea 1:3",
-        "explanation": "Hosea 1:3 records: 'So Hosea married a woman called Gomer, the daughter of Diblaim. Then Gomer became pregnant. She gave birth to a son for Hosea.'."
+        "explanation": "Hosea 1:3 notes: so Hosea married a woman called Gomer, the daughter of Diblaim."
       },
       {
         "id": "hos-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hosea 1:4?",
+        "question": "During \"Hosea's wife and their children\" (Hosea 1:4), what takes place?",
         "options": [
-          "“But I will continue to love the people of...”",
-          "“This is the message that the Lord gave to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord said to Hosea, ‘Call him Jezreel. This is because...”"
+          "I will punish them because Jehu murdered people at Jezreel",
+          "Israel was like a healthy vine that had lots of grapes",
+          "Fire has destroyed your towns and cities",
+          "Then Naomi understood that Ruth would not agree to return to her own country"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord said to Hosea, ‘Call him Jezreel. This is because...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "I will punish them because Jehu murdered people at Jezreel",
         "reference": "Hosea 1:4",
-        "explanation": "Hosea 1:4 records: 'The Lord said to Hosea, ‘Call him Jezreel. This is because I will soon punish the family of Jehu. I will punish them because Jehu murdered people at Jezreel. I will cause the kingdom of Israel to come to an end.'."
+        "explanation": "Hosea 1:4 notes: I will punish them because Jehu murdered people at Jezreel."
       },
       {
         "id": "hos-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hosea 1:5?",
+        "question": "Which event brings Hosea Chapter 1 to a close?",
         "options": [
-          "“At that time, I will completely destroy the power of Israel's...”",
-          "“After Lo-Ruhamah stopped drinking Gomer's milk, Gomer became pregnant...”",
-          "“This is the message that the Lord gave to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“At that time, I will completely destroy the power of Israel's...”",
-        "reference": "Hosea 1:5",
-        "explanation": "Hosea 1:5 records: 'At that time, I will completely destroy the power of Israel's army in Jezreel Valley.’'."
-      },
-      {
-        "id": "hos-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hosea 1:6?",
-        "options": [
-          "“Then the Lord said, ‘Call him Lo-Ammi. This is...”",
-          "“Gomer became pregnant again. She gave birth to a daughter. The...”",
-          "“The Lord began to speak to Hosea with a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Gomer became pregnant again. She gave birth to a daughter. The...”",
-        "reference": "Hosea 1:6",
-        "explanation": "Hosea 1:6 records: 'Gomer became pregnant again. She gave birth to a daughter. The Lord said to Hosea, ‘Call her Lo-Ruhamah. This is because I will not continue to show love to Israel's people. I will not forgive their sins any more.'."
-      },
-      {
-        "id": "hos-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hosea 1:7?",
-        "options": [
-          "“In the future, nobody will be able to count...”",
-          "“So Hosea married a woman called Gomer, the daughter...”",
-          "“But I will continue to love the people of Judah. I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God appears again to Solomon",
+          "God punishes people for their own sins",
+          "A promise that God will rescue Israel",
+          "The Israelites must not turn away from God"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“But I will continue to love the people of Judah. I...”",
-        "reference": "Hosea 1:7",
-        "explanation": "Hosea 1:7 records: 'But I will continue to love the people of Judah. I will save them from the power of their enemies. I will not use weapons to do this in a battle. I will not use an army, or horses, or chariots. Instead, it will be the power of the Lord their God that saves them.’'."
-      },
-      {
-        "id": "hos-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hosea 1:8?",
-        "options": [
-          "“This is the message that the Lord gave to...”",
-          "“The Lord said to Hosea, ‘Call him Jezreel. This...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“After Lo-Ruhamah stopped drinking Gomer's milk, Gomer became pregnant again. She...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“After Lo-Ruhamah stopped drinking Gomer's milk, Gomer became pregnant again. She...”",
-        "reference": "Hosea 1:8",
-        "explanation": "Hosea 1:8 records: 'After Lo-Ruhamah stopped drinking Gomer's milk, Gomer became pregnant again. She gave birth to another son.'."
-      },
-      {
-        "id": "hos-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hosea 1:9?",
-        "options": [
-          "“Then the Lord said, ‘Call him Lo-Ammi. This is because you...”",
-          "“This is the message that the Lord gave to...”",
-          "“At that time, I will completely destroy the power...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Then the Lord said, ‘Call him Lo-Ammi. This is because you...”",
-        "reference": "Hosea 1:9",
-        "explanation": "Hosea 1:9 records: 'Then the Lord said, ‘Call him Lo-Ammi. This is because you Israelites are not my people. I am not your God.’'."
-      },
-      {
-        "id": "hos-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hosea 1:10?",
-        "options": [
-          "“The Lord began to speak to Hosea with a...”",
-          "“In the future, nobody will be able to count the number...”",
-          "“Gomer became pregnant again. She gave birth to a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“In the future, nobody will be able to count the number...”",
-        "reference": "Hosea 1:10",
-        "explanation": "Hosea 1:10 records: 'In the future, nobody will be able to count the number of Israel's people. They will be as much as the sand on the shore of the sea. God has said to them, ‘You are not my people.’ But at that time, he will say to them, ‘You are children of the God who lives!’'."
+        "correctAnswer": "A promise that God will rescue Israel",
+        "reference": "Hosea 1:10–11",
+        "explanation": "The final section of Hosea Chapter 1 covers a promise that God will rescue Israel."
       }
     ],
     "2": [
       {
         "id": "hos-2-q1",
         "questionNumber": 1,
-        "question": "According to Hosea 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hosea Chapter 2 begin?",
         "options": [
-          "It records: “Then you will tell your brothers, ‘Ammi: you are my people.’ You ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hosea",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God warns the Israelites about punishment",
+          "Elisha shows that he has God's authority",
+          "Solomon begins to build the temple in Jerusalem",
+          "God gives a sign to Gideon"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Then you will tell your brothers, ‘Ammi: you are my people.’ You ...”",
-        "reference": "Hosea 2:1",
-        "explanation": "The chapter begins directly with the statement: 'Then you will tell your brothers, ‘Ammi: you are my people.’ You will tell your sisters, ‘Ruhamah: he loves you.’'."
+        "correctAnswer": "God warns the Israelites about punishment",
+        "reference": "Hosea 2:1–1",
+        "explanation": "Hosea Chapter 2 opens with \"God warns the Israelites about punishment\"."
       },
       {
         "id": "hos-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hosea 2:2?",
+        "question": "During \"Hosea Chapter 2\" (Hosea 2:1), what takes place?",
         "options": [
-          "“Yes, their mother has lived as a prostitute. She...”",
-          "“My children, warn your mother! She is no longer my wife....”",
-          "“So now I will take back the grain and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You could eat all those good things, as well as the crops that you grew there",
+          "Then you will tell your brothers, You will tell your sisters",
+          "I will give my people shade to live in safely",
+          "Ephraim (Joseph's son): Elishama, the son of Ammihud"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“My children, warn your mother! She is no longer my wife....”",
-        "reference": "Hosea 2:2",
-        "explanation": "Hosea 2:2 records: 'My children, warn your mother! She is no longer my wife. I am not her husband. Tell her that she must stop living like a prostitute. She must stop having sex with other men instead of me.'."
+        "correctAnswer": "Then you will tell your brothers, You will tell your sisters",
+        "reference": "Hosea 2:1",
+        "explanation": "Hosea 2:1 notes: then you will tell your brothers, You will tell your sisters."
       },
       {
         "id": "hos-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hosea 2:4?",
+        "question": "In Hosea Chapter 2, what happens after \"God warns the Israelites about punishment\"?",
         "options": [
-          "“She will run after her lovers, but she will...”",
-          "“I will stop the feasts that she enjoys each...”",
-          "“I will not show love to her children, because she became...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Land on the west side of the Jordan River",
+          "Offerings for sins that are mistakes",
+          "Jephthah's message to the Ammonites",
+          "God still loves his people"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I will not show love to her children, because she became...”",
-        "reference": "Hosea 2:4",
-        "explanation": "Hosea 2:4 records: 'I will not show love to her children, because she became pregnant with them as a prostitute.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God still loves his people",
+        "reference": "Hosea 2:2–13",
+        "explanation": "Following God warns the Israelites about punishment, the chapter moves to God still loves his people."
       },
       {
         "id": "hos-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hosea 2:6?",
+        "question": "During \"God warns the Israelites about punishment\" (Hosea 2:3), what takes place?",
         "options": [
-          "“So now I will take back the grain and...”",
-          "“I will punish her because she burned incense to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So I will stop her living like that. I will put...”"
+          "Even if 10,000 enemies are all around me to attack me, I will not be afraid of them",
+          "The priests who serve the idol will cry too",
+          "Give me apples to keep me awake",
+          "If she does not return to me, I will remove all her clothes"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“So I will stop her living like that. I will put...”",
-        "reference": "Hosea 2:6",
-        "explanation": "Hosea 2:6 records: 'So I will stop her living like that. I will put thorn bushes around her, like a wall. Then she will not be able to go anywhere that she likes.'."
+        "correctAnswer": "If she does not return to me, I will remove all her clothes",
+        "reference": "Hosea 2:3",
+        "explanation": "Hosea 2:3 notes: if she does not return to me, I will remove all her clothes."
       },
       {
         "id": "hos-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hosea 2:8?",
+        "question": "During \"God warns the Israelites about punishment\" (Hosea 2:4), what takes place?",
         "options": [
-          "“She did not realize that I was the one who gave...”",
-          "“I will stop the feasts that she enjoys each...”",
-          "“There, I will give her the vineyards that she...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“She did not realize that I was the one who gave...”",
-        "reference": "Hosea 2:8",
-        "explanation": "Hosea 2:8 records: 'She did not realize that I was the one who gave her everything that she needed. I gave her grain, wine and olive oil. I even gave her lots of silver and gold. But she used my gifts to worship Baal instead of me.'."
-      },
-      {
-        "id": "hos-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hosea 2:10?",
-        "options": [
-          "“I will punish her because she burned incense to...”",
-          "“I will remove her clothes for all her lovers to see...”",
-          "“I will never again let you speak the names...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The wind destroyed the house where your children were",
+          "I will not show love to her children, because she became pregnant with them as a prostitute",
+          "I will change Trouble Valley into a place where people hope for good things",
+          "I will punish her because she did those things but she forgot about me"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“I will remove her clothes for all her lovers to see...”",
-        "reference": "Hosea 2:10",
-        "explanation": "Hosea 2:10 records: 'I will remove her clothes for all her lovers to see her as she really is. Nobody will be able to rescue her from my power.'."
-      },
-      {
-        "id": "hos-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hosea 2:12?",
-        "options": [
-          "“There, I will give her the vineyards that she...”",
-          "“Israel, I will make you my wife for ever....”",
-          "“I will destroy her vines and her fig trees. She said...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I will destroy her vines and her fig trees. She said...”",
-        "reference": "Hosea 2:12",
-        "explanation": "Hosea 2:12 records: 'I will destroy her vines and her fig trees. She said that those were the things that her lovers paid to her. But I will make her gardens become like a forest. Only wild animals will eat the fruit from those trees.'."
-      },
-      {
-        "id": "hos-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hosea 2:14?",
-        "options": [
-          "“I will never again let you speak the names...”",
-          "“The Lord says this: At that time, I will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But listen! One day, I will speak kind words to her....”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But listen! One day, I will speak kind words to her....”",
-        "reference": "Hosea 2:14",
-        "explanation": "Hosea 2:14 records: 'But listen! One day, I will speak kind words to her. I will lead her into the wilderness. I will tell her that I love her.'."
-      },
-      {
-        "id": "hos-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hosea 2:16?",
-        "options": [
-          "“The Lord says this: When that happens, you will call me...”",
-          "“Israel, I will make you my wife for ever....”",
-          "“Then you will tell your brothers, ‘Ammi: you are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord says this: When that happens, you will call me...”",
-        "reference": "Hosea 2:16",
-        "explanation": "Hosea 2:16 records: 'The Lord says this: When that happens, you will call me ‘My husband’. You will never again call me ‘ Baal, my master’.'."
-      },
-      {
-        "id": "hos-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hosea 2:18?",
-        "options": [
-          "“The Lord says this: At that time, I will...”",
-          "“At that time, I will make a promise that nothing will...”",
-          "“My children, warn your mother! She is no longer...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“At that time, I will make a promise that nothing will...”",
-        "reference": "Hosea 2:18",
-        "explanation": "Hosea 2:18 records: 'At that time, I will make a promise that nothing will hurt my people. I will make an agreement with the wild animals, with the birds in the fields and with the animals that move along the ground. I will remove from their land all the weapons that soldiers use to fight wars. I will destroy their swords and their bows and arrows. I will allow my people to live safely in peace.'."
+        "correctAnswer": "I will not show love to her children, because she became pregnant with them as a prostitute",
+        "reference": "Hosea 2:4",
+        "explanation": "Hosea 2:4 notes: I will not show love to her children, because she became pregnant with them as a prostitute."
       }
     ],
     "3": [
       {
         "id": "hos-3-q1",
         "questionNumber": 1,
-        "question": "According to Hosea 3:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Hosea Chapter 3?",
         "options": [
-          "It records: “Then the Lord said to me, ‘Go back to your wife and show that you...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hosea",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "A funeral song about Israel's leaders",
+          "King Jehoahaz rules Israel",
+          "Hosea rescues his wife",
+          "Ish-Bosheth becomes king of Israel"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Then the Lord said to me, ‘Go back to your wife and show that you...”",
-        "reference": "Hosea 3:1",
-        "explanation": "The chapter begins directly with the statement: 'Then the Lord said to me, ‘Go back to your wife and show that you love her. Do that, even though she loves another man and is not faithful to you. The Lord loves the Israelites in the same way. They turn away from him to worship other gods. They love to offer gifts of raisins to idols. But the Lord still loves them.’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Hosea rescues his wife",
+        "reference": "Hosea 3:1–5",
+        "explanation": "Hosea Chapter 3 centers on hosea rescues his wife."
       },
       {
         "id": "hos-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hosea 3:2?",
+        "question": "During \"Hosea rescues his wife\" (Hosea 3:1), what takes place?",
         "options": [
-          "“Then the Lord said to me, ‘Go back to...”",
-          "“So I paid 15 pieces of silver and 50 kilograms of...”",
-          "“In the same way, the Israelites will have to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "323 descendants of Bezai",
+          "Then the Lord said to me",
+          "But you priests do not serve me in the right way",
+          "But Lord, you are like a shield for me"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“So I paid 15 pieces of silver and 50 kilograms of...”",
-        "reference": "Hosea 3:2",
-        "explanation": "Hosea 3:2 records: 'So I paid 15 pieces of silver and 50 kilograms of grain to get my wife back.'."
+        "correctAnswer": "Then the Lord said to me",
+        "reference": "Hosea 3:1",
+        "explanation": "Hosea 3:1 notes: then the Lord said to me."
       },
       {
         "id": "hos-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hosea 3:3?",
+        "question": "During \"Hosea rescues his wife\" (Hosea 3:2), what takes place?",
         "options": [
-          "“Then the Lord said to me, ‘Go back to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Then I told her, ‘You must stay at home with me...”",
-          "A general genealogy and listing of tribal leaders (3)"
+          "So I paid 15 pieces of silver and 50 kilograms of grain to get my wife back",
+          "I gave her grain, wine and olive oil",
+          "So the guard no longer gave them the king's food and wine to eat",
+          "The men of Asher's tribe could not chase out the Canaanites who lived in Acco, Sidon, Ahlab"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Then I told her, ‘You must stay at home with me...”",
-        "reference": "Hosea 3:3",
-        "explanation": "Hosea 3:3 records: 'Then I told her, ‘You must stay at home with me for many days. You must not live as a prostitute. You must not have sex with any other man. I will also be faithful to you.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "So I paid 15 pieces of silver and 50 kilograms of grain to get my wife back",
+        "reference": "Hosea 3:2",
+        "explanation": "Hosea 3:2 notes: so I paid 15 pieces of silver and 50 kilograms of grain to get my wife back."
       },
       {
         "id": "hos-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hosea 3:4?",
+        "question": "During \"Hosea rescues his wife\" (Hosea 3:4), what takes place?",
         "options": [
-          "“So I paid 15 pieces of silver and 50...”",
-          "“Then the Lord said to me, ‘Go back to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“In the same way, the Israelites will have to live for...”"
+          "God helped these four young men to become clever and wise",
+          "At that time, Israel belonged to me as my special people",
+          "In the same way, the Israelites will have to live for many days without a king or any other",
+          "Israel, I cannot leave you alone"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“In the same way, the Israelites will have to live for...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "In the same way, the Israelites will have to live for many days without a king or any other",
         "reference": "Hosea 3:4",
-        "explanation": "Hosea 3:4 records: 'In the same way, the Israelites will have to live for many days without a king or any other leader. They will not be able to make sacrifices. They will not have their pillars, their ephods or their idols to help them.'."
+        "explanation": "Hosea 3:4 notes: in the same way, the Israelites will have to live for many days without a king or any other."
       },
       {
         "id": "hos-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hosea 3:5?",
+        "question": "During \"Hosea rescues his wife\" (Hosea 3:5), what takes place?",
         "options": [
-          "“After that time, the Israelites will turn back to the Lord...”",
-          "“Then I told her, ‘You must stay at home...”",
-          "“So I paid 15 pieces of silver and 50...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“After that time, the Israelites will turn back to the Lord...”",
-        "reference": "Hosea 3:5",
-        "explanation": "Hosea 3:5 records: 'After that time, the Israelites will turn back to the Lord their God. They will serve their king, a descendant of King David. In the future, they will obey the Lord with fear, and they will receive his good gifts.'."
-      },
-      {
-        "id": "hos-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hosea 3:5?",
-        "options": [
-          "“Then I told her, ‘You must stay at home...”",
-          "“After that time, the Israelites will turn back to the Lord...”",
-          "“So I paid 15 pieces of silver and 50...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“After that time, the Israelites will turn back to the Lord...”",
-        "reference": "Hosea 3:5",
-        "explanation": "Hosea 3:5 records: 'After that time, the Israelites will turn back to the Lord their God. They will serve their king, a descendant of King David. In the future, they will obey the Lord with fear, and they will receive his good gifts.'."
-      },
-      {
-        "id": "hos-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hosea 3:5?",
-        "options": [
-          "“Then I told her, ‘You must stay at home...”",
-          "“So I paid 15 pieces of silver and 50...”",
-          "“After that time, the Israelites will turn back to the Lord...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“After that time, the Israelites will turn back to the Lord...”",
-        "reference": "Hosea 3:5",
-        "explanation": "Hosea 3:5 records: 'After that time, the Israelites will turn back to the Lord their God. They will serve their king, a descendant of King David. In the future, they will obey the Lord with fear, and they will receive his good gifts.'."
-      },
-      {
-        "id": "hos-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hosea 3:5?",
-        "options": [
-          "“Then I told her, ‘You must stay at home...”",
-          "“So I paid 15 pieces of silver and 50...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“After that time, the Israelites will turn back to the Lord...”"
+          "Do not go near them!",
+          "I called out to you, but you refused to listen",
+          "But Ruth would not leave Naomi",
+          "After that time, the Israelites will turn back to the Lord their God"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“After that time, the Israelites will turn back to the Lord...”",
+        "correctAnswer": "After that time, the Israelites will turn back to the Lord their God",
         "reference": "Hosea 3:5",
-        "explanation": "Hosea 3:5 records: 'After that time, the Israelites will turn back to the Lord their God. They will serve their king, a descendant of King David. In the future, they will obey the Lord with fear, and they will receive his good gifts.'."
-      },
-      {
-        "id": "hos-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hosea 3:5?",
-        "options": [
-          "“After that time, the Israelites will turn back to the Lord...”",
-          "“Then I told her, ‘You must stay at home...”",
-          "“So I paid 15 pieces of silver and 50...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“After that time, the Israelites will turn back to the Lord...”",
-        "reference": "Hosea 3:5",
-        "explanation": "Hosea 3:5 records: 'After that time, the Israelites will turn back to the Lord their God. They will serve their king, a descendant of King David. In the future, they will obey the Lord with fear, and they will receive his good gifts.'."
-      },
-      {
-        "id": "hos-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hosea 3:5?",
-        "options": [
-          "“Then I told her, ‘You must stay at home...”",
-          "“After that time, the Israelites will turn back to the Lord...”",
-          "“So I paid 15 pieces of silver and 50...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“After that time, the Israelites will turn back to the Lord...”",
-        "reference": "Hosea 3:5",
-        "explanation": "Hosea 3:5 records: 'After that time, the Israelites will turn back to the Lord their God. They will serve their king, a descendant of King David. In the future, they will obey the Lord with fear, and they will receive his good gifts.'."
+        "explanation": "Hosea 3:5 notes: after that time, the Israelites will turn back to the Lord their God."
       }
     ],
     "4": [
       {
         "id": "hos-4-q1",
         "questionNumber": 1,
-        "question": "According to Hosea 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hosea Chapter 4 begin?",
         "options": [
-          "It records: “Israelites, listen to the Lord's message! The Lord accuses the pe...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hosea",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Moab's people fight against the Israelites",
+          "Locusts eat all the plants in Israel",
+          "God always does what is right",
+          "God accuses Israel's people of sin"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Israelites, listen to the Lord's message! The Lord accuses the pe...”",
-        "reference": "Hosea 4:1",
-        "explanation": "The chapter begins directly with the statement: 'Israelites, listen to the Lord's message! The Lord accuses the people who live in Israel of these bad things: ‘Nobody in the land of Israel is faithful. They have no true love. They do not want to know God.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God accuses Israel's people of sin",
+        "reference": "Hosea 4:1–14",
+        "explanation": "Hosea Chapter 4 opens with \"God accuses Israel's people of sin\"."
       },
       {
         "id": "hos-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hosea 4:2?",
+        "question": "During \"God accuses Israel's people of sin\" (Hosea 4:3), what takes place?",
         "options": [
-          "“You are always falling over. In the day and...”",
-          "“They curse people, they tell lies, they murder people, they rob...”",
-          "“The people do whatever the priests do. I will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Because of this, the land will become like a desert",
+          "You must use the best flour",
+          "Japheth's sons were: Gomer, Magog, Madai, Javan, Tubal, Meshech and Tiras",
+          "Then you have no money left"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They curse people, they tell lies, they murder people, they rob...”",
-        "reference": "Hosea 4:2",
-        "explanation": "Hosea 4:2 records: 'They curse people, they tell lies, they murder people, they rob people. They are guilty of adultery. They continue to kill more and more people.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Because of this, the land will become like a desert",
+        "reference": "Hosea 4:3",
+        "explanation": "Hosea 4:3 notes: because of this, the land will become like a desert."
       },
       {
         "id": "hos-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hosea 4:3?",
+        "question": "During \"God accuses Israel's people of sin\" (Hosea 4:4), what takes place?",
         "options": [
-          "“The people do not know me. Because of that,...”",
-          "“They will eat, but they will still be hungry....”",
-          "“Because of this, the land will become like a desert. Everyone...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So Hosea married a woman called Gomer, the daughter of Diblaim",
+          "Do not argue among yourselves or accuse one another",
+          "The Lord is good!",
+          "So why do you let these wicked people live?"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Because of this, the land will become like a desert. Everyone...”",
-        "reference": "Hosea 4:3",
-        "explanation": "Hosea 4:3 records: 'Because of this, the land will become like a desert. Everyone who lives there will become weak. Everything will die: the wild animals, the birds, and even the fish in the sea.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Do not argue among yourselves or accuse one another",
+        "reference": "Hosea 4:4",
+        "explanation": "Hosea 4:4 notes: do not argue among yourselves or accuse one another."
       },
       {
         "id": "hos-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hosea 4:4?",
+        "question": "In Hosea 4:14, why will but I not punish them for those sins,?",
         "options": [
-          "“The more priests that there are among you, the...”",
-          "“Instead, they worship other gods. My people cannot think...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Do not argue among yourselves or accuse one another. It is...”"
+          "There were so many Israelites",
+          "I am angry with you, I will send strong winds to destroy your wall",
+          "The Levites need to live in the houses that belong to them in their cities",
+          "The men are just as guilty"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Do not argue among yourselves or accuse one another. It is...”",
-        "reference": "Hosea 4:4",
-        "explanation": "Hosea 4:4 records: 'Do not argue among yourselves or accuse one another. It is you priests who are guilty.'."
+        "correctAnswer": "The men are just as guilty",
+        "reference": "Hosea 4:14",
+        "explanation": "Hosea 4:14 explains that but I will not punish them for those sins, because the men are just as guilty."
       },
       {
         "id": "hos-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hosea 4:5?",
+        "question": "In Hosea Chapter 4, what happens after \"God accuses Israel's people of sin\"?",
         "options": [
-          "“You are always falling over. In the day and in the...”",
-          "“They get food to eat when the people bring...”",
-          "“They ask wooden idols to tell them what to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The people of Judah must not copy Israel's sins",
+          "Samuel anoints David to be king of Israel",
+          "The death of people who have turned away from God",
+          "Saul looks for his father's donkeys"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“You are always falling over. In the day and in the...”",
-        "reference": "Hosea 4:5",
-        "explanation": "Hosea 4:5 records: 'You are always falling over. In the day and in the night, you trip and you fall. The false prophets are the same as you. So I will destroy Israel, your mother.'."
-      },
-      {
-        "id": "hos-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hosea 4:6?",
-        "options": [
-          "“The people do whatever the priests do. I will...”",
-          "“The people do not know me. Because of that, they will...”",
-          "“They offer sacrifices on the tops of the mountains....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The people do not know me. Because of that, they will...”",
-        "reference": "Hosea 4:6",
-        "explanation": "Hosea 4:6 records: 'The people do not know me. Because of that, they will come to an end. You refuse to respect my authority, so I will remove you as my priests. You refuse to obey the Law of your God, so I will refuse to accept your children as my priests.'."
-      },
-      {
-        "id": "hos-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hosea 4:7?",
-        "options": [
-          "“They will eat, but they will still be hungry....”",
-          "“But I will not punish them for those sins,...”",
-          "“The more priests that there are among you, the more sins...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The more priests that there are among you, the more sins...”",
-        "reference": "Hosea 4:7",
-        "explanation": "Hosea 4:7 records: 'The more priests that there are among you, the more sins they do against me. They should have received honour as priests, but I will make them ashamed.'."
-      },
-      {
-        "id": "hos-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hosea 4:8?",
-        "options": [
-          "“Instead, they worship other gods. My people cannot think...”",
-          "“You people of Israel are not faithful to the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“They get food to eat when the people bring their sin...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“They get food to eat when the people bring their sin...”",
-        "reference": "Hosea 4:8",
-        "explanation": "Hosea 4:8 records: 'They get food to eat when the people bring their sin offerings to them. So the priests are happy when the people do bad things, because they get more food to eat.'."
-      },
-      {
-        "id": "hos-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hosea 4:9?",
-        "options": [
-          "“The people do whatever the priests do. I will punish them...”",
-          "“They ask wooden idols to tell them what to...”",
-          "“Israel's people have turned against the Lord. They are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The people do whatever the priests do. I will punish them...”",
-        "reference": "Hosea 4:9",
-        "explanation": "Hosea 4:9 records: 'The people do whatever the priests do. I will punish them all for the bad things that they do. I will give them what their sins deserve.'."
-      },
-      {
-        "id": "hos-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hosea 4:10?",
-        "options": [
-          "“They offer sacrifices on the tops of the mountains....”",
-          "“They will eat, but they will still be hungry. They will...”",
-          "“The people of Israel enjoy their idols. Do not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They will eat, but they will still be hungry. They will...”",
-        "reference": "Hosea 4:10",
-        "explanation": "Hosea 4:10 records: 'They will eat, but they will still be hungry. They will have sex with prostitutes, but they will still have no children. This will happen because they have turned away from the Lord.'."
+        "correctAnswer": "The people of Judah must not copy Israel's sins",
+        "reference": "Hosea 4:15–19",
+        "explanation": "Following God accuses Israel's people of sin, the chapter moves to the people of Judah must not copy Israel's sins."
       }
     ],
     "5": [
       {
         "id": "hos-5-q1",
         "questionNumber": 1,
-        "question": "According to Hosea 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hosea Chapter 5 begin?",
         "options": [
-          "It records: “‘Listen to this, you priests! Listen carefully, you Israelites! L...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hosea",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "A list of Solomon's officers",
+          "God will keep his people safe",
+          "Elisha causes an axe to come up from the water",
+          "God will punish the people of Israel and Judah"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “‘Listen to this, you priests! Listen carefully, you Israelites! L...”",
-        "reference": "Hosea 5:1",
-        "explanation": "The chapter begins directly with the statement: '‘Listen to this, you priests! Listen carefully, you Israelites! Listen, you people of the royal family! You are guilty and you deserve punishment. You have caused trouble for people with your trap at Mizpah. You have caught people in your net at Tabor.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God will punish the people of Israel and Judah",
+        "reference": "Hosea 5:1–7",
+        "explanation": "Hosea Chapter 5 opens with \"God will punish the people of Israel and Judah\"."
       },
       {
         "id": "hos-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hosea 5:2?",
+        "question": "During \"God will punish the people of Israel and Judah\" (Hosea 5:1), what takes place?",
         "options": [
-          "“The Israelites are proud of what they do, and...”",
-          "“People have turned against me and they have murdered many people....”",
-          "“The day for Ephraim's punishment will soon come. That...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Listen carefully, you Israelites!",
+          "After David had won the fight against the Amalekites, he returned to Ziklag",
+          "Naphtali: 53,400 men",
+          "The Lord spoke to Buzi's son, Ezekiel the priest"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“People have turned against me and they have murdered many people....”",
-        "reference": "Hosea 5:2",
-        "explanation": "Hosea 5:2 records: 'People have turned against me and they have murdered many people. So I will warn them all and I will punish them.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Listen carefully, you Israelites!",
+        "reference": "Hosea 5:1",
+        "explanation": "Hosea 5:1 notes: listen carefully, you Israelites!."
       },
       {
         "id": "hos-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hosea 5:3?",
+        "question": "During \"God will punish the people of Israel and Judah\" (Hosea 5:2), what takes place?",
         "options": [
-          "“They take their sheep and cows to offer as...”",
-          "“The leaders of Judah are not honest. They are...”",
-          "“I know what the people of Ephraim are like. The Israelites...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I thought about all the things that people do on the earth",
+          "People have turned against me and they have murdered many people",
+          "I, the Lord, promise that I will make you as strong as a city with strong walls around it",
+          "Even after all these things had happened, Job still did not do anything bad"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I know what the people of Ephraim are like. The Israelites...”",
-        "reference": "Hosea 5:3",
-        "explanation": "Hosea 5:3 records: 'I know what the people of Ephraim are like. The Israelites cannot hide their sins from me. You are no better than prostitutes! You can no longer serve me as my people.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "People have turned against me and they have murdered many people",
+        "reference": "Hosea 5:2",
+        "explanation": "Hosea 5:2 notes: people have turned against me and they have murdered many people."
       },
       {
         "id": "hos-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hosea 5:4?",
+        "question": "During \"God will punish the people of Israel and Judah\" (Hosea 5:3), what takes place?",
         "options": [
-          "“They have turned against the Lord. Their children do...”",
-          "“Terrible trouble will come to Ephraim's people. They will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Yes, the sins of the Israelites do not allow them to...”"
+          "I will destroy the birds in the sky",
+          "I know what the people of Ephraim are like",
+          "But you people in Beth-Leaphrah, roll in the dirt to show that you are upset",
+          "Nobody will be able to rescue her from my power"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Yes, the sins of the Israelites do not allow them to...”",
-        "reference": "Hosea 5:4",
-        "explanation": "Hosea 5:4 records: 'Yes, the sins of the Israelites do not allow them to return to me, the Lord their God. They are not faithful to me and they love to worship idols. They do not want to know me.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "I know what the people of Ephraim are like",
+        "reference": "Hosea 5:3",
+        "explanation": "Hosea 5:3 notes: I know what the people of Ephraim are like."
       },
       {
         "id": "hos-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hosea 5:5?",
+        "question": "In Hosea Chapter 5, what happens after \"God will punish the people of Israel and Judah\"?",
         "options": [
-          "“The Israelites are proud of what they do, and that shows...”",
-          "“‘Make a noise with your horns in Gibeah! Make...”",
-          "“I will destroy the people of Ephraim, as a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Israelites are proud of what they do, and that shows...”",
-        "reference": "Hosea 5:5",
-        "explanation": "Hosea 5:5 records: 'The Israelites are proud of what they do, and that shows that they are guilty. Their sins cause them to fall into great trouble. That will happen to the people of Israel and Ephraim. And the people of Judah will fall with them.'."
-      },
-      {
-        "id": "hos-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hosea 5:6?",
-        "options": [
-          "“The day for Ephraim's punishment will soon come. That...”",
-          "“They take their sheep and cows to offer as sacrifices to...”",
-          "“Ephraim's people knew that they were ill. Judah's people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Elisha does some more miracles",
+          "There will be war between Judah and Israel",
+          "Moses explains why God will helps the Israelites",
+          "Work has no purpose"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“They take their sheep and cows to offer as sacrifices to...”",
-        "reference": "Hosea 5:6",
-        "explanation": "Hosea 5:6 records: 'They take their sheep and cows to offer as sacrifices to the Lord. They want the Lord to help them, but he does not answer them. They cannot find him because he has gone away from them.'."
-      },
-      {
-        "id": "hos-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hosea 5:7?",
-        "options": [
-          "“The leaders of Judah are not honest. They are...”",
-          "“I will attack Ephraim's people like a lion. I...”",
-          "“They have turned against the Lord. Their children do not belong...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“They have turned against the Lord. Their children do not belong...”",
-        "reference": "Hosea 5:7",
-        "explanation": "Hosea 5:7 records: 'They have turned against the Lord. Their children do not belong to him. They enjoy the new moon feast. But that will soon destroy them and the crops in their fields.’'."
-      },
-      {
-        "id": "hos-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hosea 5:8?",
-        "options": [
-          "“Terrible trouble will come to Ephraim's people. They will...”",
-          "“‘Listen to this, you priests! Listen carefully, you Israelites!...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“‘Make a noise with your horns in Gibeah! Make a noise...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“‘Make a noise with your horns in Gibeah! Make a noise...”",
-        "reference": "Hosea 5:8",
-        "explanation": "Hosea 5:8 records: '‘Make a noise with your horns in Gibeah! Make a noise with your trumpets in Ramah! Warn the people in Beth Aven of danger! Men of Benjamin's tribe, prepare to fight!'."
-      },
-      {
-        "id": "hos-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hosea 5:9?",
-        "options": [
-          "“The day for Ephraim's punishment will soon come. That will be...”",
-          "“I will destroy the people of Ephraim, as a...”",
-          "“‘Listen to this, you priests! Listen carefully, you Israelites!...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The day for Ephraim's punishment will soon come. That will be...”",
-        "reference": "Hosea 5:9",
-        "explanation": "Hosea 5:9 records: 'The day for Ephraim's punishment will soon come. That will be the end of them! I make this promise to all the tribes of Israel. It will certainly happen!'."
-      },
-      {
-        "id": "hos-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hosea 5:10?",
-        "options": [
-          "“Ephraim's people knew that they were ill. Judah's people...”",
-          "“The leaders of Judah are not honest. They are like people...”",
-          "“People have turned against me and they have murdered...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The leaders of Judah are not honest. They are like people...”",
-        "reference": "Hosea 5:10",
-        "explanation": "Hosea 5:10 records: 'The leaders of Judah are not honest. They are like people who move stones which show the border of their land. So I will punish them with my great anger.'."
+        "correctAnswer": "There will be war between Judah and Israel",
+        "reference": "Hosea 5:8–15",
+        "explanation": "Following God will punish the people of Israel and Judah, the chapter moves to there will be war between Judah and Israel."
       }
     ],
     "6": [
       {
         "id": "hos-6-q1",
         "questionNumber": 1,
-        "question": "According to Hosea 6:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hosea Chapter 6 begin?",
         "options": [
-          "It records: “‘Listen! We should return to serve the Lord. He has torn us to pi...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hosea",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Ish-Bosheth becomes king of Israel",
+          "Daniel's friends refuse to worship the king's statue",
+          "The people say that they are sorry",
+          "God's people can trust him to help them"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “‘Listen! We should return to serve the Lord. He has torn us to pi...”",
-        "reference": "Hosea 6:1",
-        "explanation": "The chapter begins directly with the statement: '‘Listen! We should return to serve the Lord. He has torn us to pieces, but now he will make us well again. He has hurt us, but now he will make our wounds better.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The people say that they are sorry",
+        "reference": "Hosea 6:1–3",
+        "explanation": "Hosea Chapter 6 opens with \"The people say that they are sorry\"."
       },
       {
         "id": "hos-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hosea 6:2?",
+        "question": "According to Hosea 6:2, how many days are involved in this account?",
         "options": [
-          "“I sent my prophets to warn you. They gave...”",
-          "“He will soon make us strong again. After three days, we...”",
-          "“The priests join together like robbers. They hide themselves...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "30 days",
+          "12 days",
+          "Three days",
+          "7 days"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“He will soon make us strong again. After three days, we...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Three days",
         "reference": "Hosea 6:2",
-        "explanation": "Hosea 6:2 records: 'He will soon make us strong again. After three days, we will have new lives. Then we can live together with him.'."
+        "explanation": "Hosea 6:2 notes three days in this passage."
       },
       {
         "id": "hos-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hosea 6:3?",
+        "question": "During \"The people say that they are sorry\" (Hosea 6:3), what takes place?",
         "options": [
-          "“It is faithful love that makes me happy. That...”",
-          "“I have seen people do disgusting things in Israel....”",
-          "“We should respect the Lord's authority. We must try to know...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Things that are happening now will continue to happen in the future",
+          "The person who brings the offering must use water to wash the legs and the inside parts of",
+          "So the sailors called aloud to the Lord",
+          "We should respect the Lord's authority"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We should respect the Lord's authority. We must try to know...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "We should respect the Lord's authority",
         "reference": "Hosea 6:3",
-        "explanation": "Hosea 6:3 records: 'We should respect the Lord's authority. We must try to know him better. Then he will certainly come to rescue us. He will come to us as surely as the sun appears each morning. He will help us as surely as the rain comes in spring and it makes the ground wet for plants to grow.’'."
+        "explanation": "Hosea 6:3 notes: we should respect the Lord's authority."
       },
       {
         "id": "hos-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hosea 6:4?",
+        "question": "In Hosea Chapter 6, what happens after \"The people say that they are sorry\"?",
         "options": [
-          "“Like Adam, my people did not obey the covenant...”",
-          "“‘Listen! We should return to serve the Lord. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“‘People of Ephraim and Judah, can I forgive you so easily?...”"
+          "3: Dirt on the ground becomes gnats",
+          "Abner leaves Ish-Bosheth to join David's men",
+          "God will bless his people if they obey him",
+          "God replies to his people"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“‘People of Ephraim and Judah, can I forgive you so easily?...”",
-        "reference": "Hosea 6:4",
-        "explanation": "Hosea 6:4 records: '‘People of Ephraim and Judah, can I forgive you so easily? Your love for me soon disappears. It goes away as quickly as mist or dew in the morning.'."
+        "correctAnswer": "God replies to his people",
+        "reference": "Hosea 6:4–11",
+        "explanation": "Following the people say that they are sorry, the chapter moves to God replies to his people."
       },
       {
         "id": "hos-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hosea 6:5?",
+        "question": "During \"God replies to his people\" (Hosea 6:5), what takes place?",
         "options": [
-          "“I sent my prophets to warn you. They gave you my...”",
-          "“All the people of Gilead do evil things. The...”",
-          "“‘Listen! We should return to serve the Lord. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I sent my prophets to warn you. They gave you my...”",
-        "reference": "Hosea 6:5",
-        "explanation": "Hosea 6:5 records: 'I sent my prophets to warn you. They gave you my messages that I would punish you. Now that punishment will certainly happen to you! I will suddenly come to judge you, like the sun that rises at dawn.'."
-      },
-      {
-        "id": "hos-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hosea 6:6?",
-        "options": [
-          "“The priests join together like robbers. They hide themselves...”",
-          "“It is faithful love that makes me happy. That would be...”",
-          "“He will soon make us strong again. After three...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“It is faithful love that makes me happy. That would be...”",
-        "reference": "Hosea 6:6",
-        "explanation": "Hosea 6:6 records: 'It is faithful love that makes me happy. That would be better than your sacrifices to me. You should know me as your God. That would be better than your burnt offerings.'."
-      },
-      {
-        "id": "hos-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hosea 6:7?",
-        "options": [
-          "“I have seen people do disgusting things in Israel....”",
-          "“We should respect the Lord's authority. We must try...”",
-          "“Like Adam, my people did not obey the covenant that I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Like Adam, my people did not obey the covenant that I...”",
-        "reference": "Hosea 6:7",
-        "explanation": "Hosea 6:7 records: 'Like Adam, my people did not obey the covenant that I had made with them. They did not serve me faithfully.'."
-      },
-      {
-        "id": "hos-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hosea 6:8?",
-        "options": [
-          "“‘Listen! We should return to serve the Lord. He...”",
-          "“‘People of Ephraim and Judah, can I forgive you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“All the people of Gilead do evil things. The blood from...”"
+          "There will be the loud noise of trumpets",
+          "When they have suffered enough, they will turn back to me",
+          "Gomer became pregnant again",
+          "I sent my prophets to warn you"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“All the people of Gilead do evil things. The blood from...”",
-        "reference": "Hosea 6:8",
-        "explanation": "Hosea 6:8 records: 'All the people of Gilead do evil things. The blood from their murders lies on the streets.'."
-      },
-      {
-        "id": "hos-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hosea 6:9?",
-        "options": [
-          "“The priests join together like robbers. They hide themselves and they...”",
-          "“‘Listen! We should return to serve the Lord. He...”",
-          "“I sent my prophets to warn you. They gave...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The priests join together like robbers. They hide themselves and they...”",
-        "reference": "Hosea 6:9",
-        "explanation": "Hosea 6:9 records: 'The priests join together like robbers. They hide themselves and they are ready to attack. They wait on the road to Shechem, ready to murder people who pass that way. They have done wicked things.'."
-      },
-      {
-        "id": "hos-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hosea 6:10?",
-        "options": [
-          "“He will soon make us strong again. After three...”",
-          "“I have seen people do disgusting things in Israel. Like a...”",
-          "“It is faithful love that makes me happy. That...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I have seen people do disgusting things in Israel. Like a...”",
-        "reference": "Hosea 6:10",
-        "explanation": "Hosea 6:10 records: 'I have seen people do disgusting things in Israel. Like a prostitute, Ephraim's people serve false gods. Yes, the Israelites have made themselves unclean.'."
+        "correctAnswer": "I sent my prophets to warn you",
+        "reference": "Hosea 6:5",
+        "explanation": "Hosea 6:5 notes: I sent my prophets to warn you."
       }
     ],
     "7": [
       {
         "id": "hos-7-q1",
         "questionNumber": 1,
-        "question": "According to Hosea 7:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hosea Chapter 7 begin?",
         "options": [
-          "It records: “‘Yes, I want to make the people of Israel healthy again, but I se...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hosea",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Joshua attacks other cities and he takes them",
+          "The king causes people to be angry",
+          "God makes a covenant with Noah",
+          "God will destroy the city of Samaria"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “‘Yes, I want to make the people of Israel healthy again, but I se...”",
-        "reference": "Hosea 7:1",
-        "explanation": "The chapter begins directly with the statement: '‘Yes, I want to make the people of Israel healthy again, but I see how great their sins are. Samaria's people do many evil things. They deceive one another, they take things from other people's homes, and they attack people in the streets to rob them.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The king causes people to be angry",
+        "reference": "Hosea 7:1–2",
+        "explanation": "Hosea Chapter 7 opens with \"The king causes people to be angry\"."
       },
       {
         "id": "hos-7-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hosea 7:2?",
+        "question": "During \"Hosea Chapter 7\" (Hosea 7:1), what takes place?",
         "options": [
-          "“On a day when the king has a feast,...”",
-          "“They do not understand that I remember all their sins. The...”",
-          "“Foreign people have taken away Israel's strength. But the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "After King Ahab's death, the country of Moab turned against Israel",
+          "Samaria's people do many evil things",
+          "Then the sailors said to each other, So they threw dice",
+          "So I will warn them all and I will punish them"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“They do not understand that I remember all their sins. The...”",
-        "reference": "Hosea 7:2",
-        "explanation": "Hosea 7:2 records: 'They do not understand that I remember all their sins. The wicked things that they do are everywhere. Wherever they go, I see their sins very clearly.'."
+        "correctAnswer": "Samaria's people do many evil things",
+        "reference": "Hosea 7:1",
+        "explanation": "Hosea 7:1 notes: samaria's people do many evil things."
       },
       {
         "id": "hos-7-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hosea 7:3?",
+        "question": "During \"Hosea Chapter 7\" (Hosea 7:2), what takes place?",
         "options": [
-          "“But the leaders are planning to murder the king....”",
-          "“Israel's people are too proud to change. This shows...”",
-          "“The king is happy to see the evil things that his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Israelites fought against him at Edrei",
+          "There is no justice in the courts",
+          "Aram's sons were: Uz, Hul, Gether and Meshech",
+          "The wicked things that they do are everywhere"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The king is happy to see the evil things that his...”",
-        "reference": "Hosea 7:3",
-        "explanation": "Hosea 7:3 records: 'The king is happy to see the evil things that his people do. The leaders are also happy when the people cheat and tell lies.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The wicked things that they do are everywhere",
+        "reference": "Hosea 7:2",
+        "explanation": "Hosea 7:2 notes: the wicked things that they do are everywhere."
       },
       {
         "id": "hos-7-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hosea 7:4?",
+        "question": "In Hosea Chapter 7, what happens after \"The king causes people to be angry\"?",
         "options": [
-          "“The leaders are so angry that they kill their...”",
-          "“Ephraim has become like a silly dove. He cannot...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“None of them serves me faithfully. They are always ready to...”"
+          "Job prays to God",
+          "God took care of his people in the desert",
+          "God commands his people to build the temple",
+          "Israel's people refuse to change"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“None of them serves me faithfully. They are always ready to...”",
-        "reference": "Hosea 7:4",
-        "explanation": "Hosea 7:4 records: 'None of them serves me faithfully. They are always ready to do bad things, like an oven that has a hot fire inside it. When the baker is ready to bake his bread, he makes the fire even hotter.'."
+        "correctAnswer": "Israel's people refuse to change",
+        "reference": "Hosea 7:3–7",
+        "explanation": "Following the king causes people to be angry, the chapter moves to Israel's people refuse to change."
       },
       {
         "id": "hos-7-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hosea 7:5?",
+        "question": "During \"The king causes people to be angry\" (Hosea 7:4), what takes place?",
         "options": [
-          "“On a day when the king has a feast, the leaders...”",
-          "“‘Ephraim's people have mixed themselves with people of other...”",
-          "“When they fly around like that, I will throw...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "None of them serves me faithfully",
+          "I even gave her lots of silver and gold",
+          "People do cruel things and there is violence everywhere",
+          "King David answered Nathan, So Bathsheba came and she stood in front of the king"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“On a day when the king has a feast, the leaders...”",
-        "reference": "Hosea 7:5",
-        "explanation": "Hosea 7:5 records: 'On a day when the king has a feast, the leaders drink too much wine. The king and the leaders join with other people to do foolish things.'."
-      },
-      {
-        "id": "hos-7-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hosea 7:6?",
-        "options": [
-          "“Foreign people have taken away Israel's strength. But the...”",
-          "“But the leaders are planning to murder the king. Their anger...”",
-          "“Terrible trouble will happen to them, because they have...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But the leaders are planning to murder the king. Their anger...”",
-        "reference": "Hosea 7:6",
-        "explanation": "Hosea 7:6 records: 'But the leaders are planning to murder the king. Their anger is like the fire of an oven. It burns slowly inside them all through the night. But in the morning the fire is too strong to stop.'."
-      },
-      {
-        "id": "hos-7-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hosea 7:7?",
-        "options": [
-          "“Israel's people are too proud to change. This shows...”",
-          "“They do not pray and trust me to help...”",
-          "“The leaders are so angry that they kill their rulers. Now...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The leaders are so angry that they kill their rulers. Now...”",
-        "reference": "Hosea 7:7",
-        "explanation": "Hosea 7:7 records: 'The leaders are so angry that they kill their rulers. Now all their kings are dead. None of them calls out to me for help.’'."
-      },
-      {
-        "id": "hos-7-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hosea 7:8?",
-        "options": [
-          "“Ephraim has become like a silly dove. He cannot...”",
-          "“I taught them what was right. I made them...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“‘Ephraim's people have mixed themselves with people of other nations. So...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“‘Ephraim's people have mixed themselves with people of other nations. So...”",
-        "reference": "Hosea 7:8",
-        "explanation": "Hosea 7:8 records: '‘Ephraim's people have mixed themselves with people of other nations. So they have become useless, like bread that is not properly cooked.'."
-      },
-      {
-        "id": "hos-7-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hosea 7:9?",
-        "options": [
-          "“Foreign people have taken away Israel's strength. But the Israelites do...”",
-          "“When they fly around like that, I will throw...”",
-          "“‘Yes, I want to make the people of Israel...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Foreign people have taken away Israel's strength. But the Israelites do...”",
-        "reference": "Hosea 7:9",
-        "explanation": "Hosea 7:9 records: 'Foreign people have taken away Israel's strength. But the Israelites do not realize what is happening! They have become like an old man with grey hair. But they do not realize how weak they are.'."
-      },
-      {
-        "id": "hos-7-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hosea 7:10?",
-        "options": [
-          "“Terrible trouble will happen to them, because they have...”",
-          "“Israel's people are too proud to change. This shows that they...”",
-          "“‘Yes, I want to make the people of Israel...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Israel's people are too proud to change. This shows that they...”",
-        "reference": "Hosea 7:10",
-        "explanation": "Hosea 7:10 records: 'Israel's people are too proud to change. This shows that they are guilty. They still refuse to turn back to me, the Lord their God. In all their troubles, they do not look for my help.'."
+        "correctAnswer": "None of them serves me faithfully",
+        "reference": "Hosea 7:4",
+        "explanation": "Hosea 7:4 notes: none of them serves me faithfully."
       }
     ],
     "8": [
       {
         "id": "hos-8-q1",
         "questionNumber": 1,
-        "question": "According to Hosea 8:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Hosea Chapter 8?",
         "options": [
-          "It records: “The Lord says, ‘ Warn the people of danger! My people have not ob...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hosea",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Israelites worship idols so God will punish them",
+          "God's people can trust him to help them",
+          "10: All Egypt's firstborn sons will die",
+          "Saul saves Jabesh town from the Ammonites"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The Lord says, ‘ Warn the people of danger! My people have not ob...”",
-        "reference": "Hosea 8:1",
-        "explanation": "The chapter begins directly with the statement: 'The Lord says, ‘ Warn the people of danger! My people have not obeyed the covenant that I made with them. They have refused to obey my laws. So an enemy army will come to attack their land, like an eagle that is ready to fly down and catch them.'."
+        "correctAnswer": "The Israelites worship idols so God will punish them",
+        "reference": "Hosea 8:1–14",
+        "explanation": "Hosea Chapter 8 centers on the Israelites worship idols so God will punish them."
       },
       {
         "id": "hos-8-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hosea 8:2?",
+        "question": "During \"The Israelites worship idols so God will punish them\" (Hosea 8:1), what takes place?",
         "options": [
-          "“People of Samaria, you have made an image of...”",
-          "“Israel's people call out to me for help. They say, “We...”",
-          "“Israel's rulers have gone to Assyria for help. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I held their hand and I led them",
+          "Those are the same false gods that their ancestors served",
+          "Return home, because the Lord Almighty has sent me, Zechariah, with a message",
+          "So an enemy army will come to attack their land"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Israel's people call out to me for help. They say, “We...”",
-        "reference": "Hosea 8:2",
-        "explanation": "Hosea 8:2 records: 'Israel's people call out to me for help. They say, “We know you as our God.”'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "So an enemy army will come to attack their land",
+        "reference": "Hosea 8:1",
+        "explanation": "Hosea 8:1 notes: so an enemy army will come to attack their land."
       },
       {
         "id": "hos-8-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hosea 8:3?",
+        "question": "During \"The Israelites worship idols so God will punish them\" (Hosea 8:2), what takes place?",
         "options": [
-          "“That idol is not a true god! An Israelite...”",
-          "“Yes, they have paid money to get friends who...”",
-          "“But they have refused to do what is good and right....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Abraham's sons were: Isaac and Ishmael",
+          "Israel's people call out to me for help",
+          "In those fields, the shields of brave soldiers became useless",
+          "If not, I will punish you"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But they have refused to do what is good and right....”",
-        "reference": "Hosea 8:3",
-        "explanation": "Hosea 8:3 records: 'But they have refused to do what is good and right. So their enemies will chase after them.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Israel's people call out to me for help",
+        "reference": "Hosea 8:2",
+        "explanation": "Hosea 8:2 notes: Israel's people call out to me for help."
       },
       {
         "id": "hos-8-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hosea 8:4?",
+        "question": "During \"The Israelites worship idols so God will punish them\" (Hosea 8:3), what takes place?",
         "options": [
-          "“Like a farmer, Israel's people have planted the wind....”",
-          "“Ephraim's people have built many altars to make sin...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“My people chose kings to rule them, but they did not...”"
+          "I will punish my people for the wicked things that they have done",
+          "There will be nobody to help you",
+          "But they have refused to do what is good and right",
+          "Zechariah was the son of Berekiah and the grandson of Iddo"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“My people chose kings to rule them, but they did not...”",
-        "reference": "Hosea 8:4",
-        "explanation": "Hosea 8:4 records: 'My people chose kings to rule them, but they did not ask me about it. They chose people to lead them, but I did not agree. They used their silver and their gold to make idols for themselves. But that will destroy them in the end.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "But they have refused to do what is good and right",
+        "reference": "Hosea 8:3",
+        "explanation": "Hosea 8:3 notes: but they have refused to do what is good and right."
       },
       {
         "id": "hos-8-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hosea 8:5?",
+        "question": "During \"The Israelites worship idols so God will punish them\" (Hosea 8:4), what takes place?",
         "options": [
-          "“People of Samaria, you have made an image of a calf...”",
-          "“Israel will become lost among the other nations. It...”",
-          "“I carefully explained my laws to my people. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But that will destroy them in the end",
+          "The sound of your name causes pleasure everywhere, like sweet perfume",
+          "The priests are sad",
+          "So the king of Jericho sent a message to Rahab"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“People of Samaria, you have made an image of a calf...”",
-        "reference": "Hosea 8:5",
-        "explanation": "Hosea 8:5 records: 'People of Samaria, you have made an image of a calf as your idol. But I hate that idol! I am very angry with the Israelites. How much longer will it be before I have to punish them?'."
-      },
-      {
-        "id": "hos-8-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hosea 8:6?",
-        "options": [
-          "“Israel's rulers have gone to Assyria for help. They...”",
-          "“That idol is not a true god! An Israelite worker with...”",
-          "“Israel's people offer sacrifices to me, and they eat...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“That idol is not a true god! An Israelite worker with...”",
-        "reference": "Hosea 8:6",
-        "explanation": "Hosea 8:6 records: 'That idol is not a true god! An Israelite worker with special skills made it. Samaria's idol of a calf will break into pieces!'."
-      },
-      {
-        "id": "hos-8-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hosea 8:7?",
-        "options": [
-          "“Yes, they have paid money to get friends who...”",
-          "“The Lord says, ‘ Warn the people of danger!...”",
-          "“Like a farmer, Israel's people have planted the wind. So their...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Like a farmer, Israel's people have planted the wind. So their...”",
-        "reference": "Hosea 8:7",
-        "explanation": "Hosea 8:7 records: 'Like a farmer, Israel's people have planted the wind. So their harvest will be a strong storm! The crops that grow in their fields will not have any grain. So they will not be able to make flour for bread. Even if the crops do make some grain, foreign people will take it for themselves.'."
-      },
-      {
-        "id": "hos-8-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hosea 8:8?",
-        "options": [
-          "“Ephraim's people have built many altars to make sin...”",
-          "“The Lord says, ‘ Warn the people of danger!...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Israel will become lost among the other nations. It will be...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Israel will become lost among the other nations. It will be...”",
-        "reference": "Hosea 8:8",
-        "explanation": "Hosea 8:8 records: 'Israel will become lost among the other nations. It will be like a useless pot that nobody needs.'."
-      },
-      {
-        "id": "hos-8-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hosea 8:9?",
-        "options": [
-          "“Israel's rulers have gone to Assyria for help. They are like...”",
-          "“I carefully explained my laws to my people. But...”",
-          "“Israel's people call out to me for help. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Israel's rulers have gone to Assyria for help. They are like...”",
-        "reference": "Hosea 8:9",
-        "explanation": "Hosea 8:9 records: 'Israel's rulers have gone to Assyria for help. They are like a wild donkey that goes here and there. Ephraim's people have paid money to get help from other nations. as if they are paying for lovers.'."
-      },
-      {
-        "id": "hos-8-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hosea 8:10?",
-        "options": [
-          "“Israel's people offer sacrifices to me, and they eat...”",
-          "“Yes, they have paid money to get friends who will help...”",
-          "“But they have refused to do what is good...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Yes, they have paid money to get friends who will help...”",
-        "reference": "Hosea 8:10",
-        "explanation": "Hosea 8:10 records: 'Yes, they have paid money to get friends who will help them. But I will soon bring them together to punish them. A great king will be cruel to them and they will suffer very much.'."
+        "correctAnswer": "But that will destroy them in the end",
+        "reference": "Hosea 8:4",
+        "explanation": "Hosea 8:4 notes: but that will destroy them in the end."
       }
     ],
     "9": [
       {
         "id": "hos-9-q1",
         "questionNumber": 1,
-        "question": "According to Hosea 9:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hosea Chapter 9 begin?",
         "options": [
-          "It records: “People of Israel, do not shout with joy, as the people of other n...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hosea",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Solomon becomes very rich",
+          "Rules about animals that people may eat",
+          "Zechariah's vision of the leader of the priests",
+          "God will punish the Israelites as they deserve"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “People of Israel, do not shout with joy, as the people of other n...”",
-        "reference": "Hosea 9:1",
-        "explanation": "The chapter begins directly with the statement: 'People of Israel, do not shout with joy, as the people of other nations do at their festivals. You have not been faithful to me, your God. Like a prostitute, you sell yourselves to foreign gods that you worship on the threshing floors.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God will punish the Israelites as they deserve",
+        "reference": "Hosea 9:1–9",
+        "explanation": "Hosea Chapter 9 opens with \"God will punish the Israelites as they deserve\"."
       },
       {
         "id": "hos-9-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hosea 9:2?",
+        "question": "During \"God will punish the Israelites as they deserve\" (Hosea 9:1), what takes place?",
         "options": [
-          "“So what will you do on your festival days?...”",
-          "“But the threshing floors will not provide enough grain to feed...”",
-          "“The Israelites do very wicked things, like the terrible...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "People of Israel, do not shout with joy, as the people of other nations do at their festivals",
+          "All kinds of plants and trees began to grow in the ground",
+          "And it never happened when your ancestors were alive",
+          "Elimelech's wife was called Naomi, and his sons were called Mahlon and Kilion"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But the threshing floors will not provide enough grain to feed...”",
-        "reference": "Hosea 9:2",
-        "explanation": "Hosea 9:2 records: 'But the threshing floors will not provide enough grain to feed the people. The winepresses will not give them enough new wine.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "People of Israel, do not shout with joy, as the people of other nations do at their festivals",
+        "reference": "Hosea 9:1",
+        "explanation": "Hosea 9:1 notes: people of Israel, do not shout with joy, as the people of other nations do at their festivals."
       },
       {
         "id": "hos-9-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hosea 9:3?",
+        "question": "During \"God will punish the Israelites as they deserve\" (Hosea 9:2), what takes place?",
         "options": [
-          "“Listen! Perhaps some Israelites will escape when Assyria's army...”",
-          "“The Lord says, ‘When I first found Israel, they...”",
-          "“The Israelites will not remain in the Lord's land. They will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But the threshing floors will not provide enough grain to feed the people",
+          "You will lead these people to take the land",
+          "Gomer became pregnant again",
+          "Sheshbazzar took them all with him when he left Babylon to return to Jerusalem with the other"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The Israelites will not remain in the Lord's land. They will...”",
-        "reference": "Hosea 9:3",
-        "explanation": "Hosea 9:3 records: 'The Israelites will not remain in the Lord's land. They will have to return to Egypt. In Assyria, they will have to eat food that is unclean.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "But the threshing floors will not provide enough grain to feed the people",
+        "reference": "Hosea 9:2",
+        "explanation": "Hosea 9:2 notes: but the threshing floors will not provide enough grain to feed the people."
       },
       {
         "id": "hos-9-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hosea 9:4?",
+        "question": "During \"God will punish the Israelites as they deserve\" (Hosea 9:3), what takes place?",
         "options": [
-          "“The time for Israel's punishment has arrived! The Lord...”",
-          "“The great things that Israel enjoys will soon disappear....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“They will not pour out wine as an offering to the...”"
+          "I cannot carry it any longer!",
+          "I have a record of Ephraim's sin",
+          "Benjamin: 35,400 men",
+          "The Israelites will not remain in the Lord's land"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“They will not pour out wine as an offering to the...”",
-        "reference": "Hosea 9:4",
-        "explanation": "Hosea 9:4 records: 'They will not pour out wine as an offering to the Lord. Their sacrifices will not please him. Instead, their offerings will be like food that people eat at a funeral. Anyone who eats it will become unclean. They may eat the food to feed themselves, but they cannot offer it to the Lord in his temple.'."
+        "correctAnswer": "The Israelites will not remain in the Lord's land",
+        "reference": "Hosea 9:3",
+        "explanation": "Hosea 9:3 notes: the Israelites will not remain in the Lord's land."
       },
       {
         "id": "hos-9-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hosea 9:5?",
+        "question": "In Hosea Chapter 9, what happens after \"God will punish the Israelites as they deserve\"?",
         "options": [
-          "“So what will you do on your festival days? You will...”",
-          "“God has sent his prophet to warn the people...”",
-          "“But even if they do have children, I will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God warns his people",
+          "Israel's people have turned against the true God",
+          "God chose Jacob's descendants as his people",
+          "A list of the Jews who returned to Jerusalem from Babylon"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“So what will you do on your festival days? You will...”",
-        "reference": "Hosea 9:5",
-        "explanation": "Hosea 9:5 records: 'So what will you do on your festival days? You will no longer be able to worship the Lord properly.'."
-      },
-      {
-        "id": "hos-9-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hosea 9:6?",
-        "options": [
-          "“The Israelites do very wicked things, like the terrible...”",
-          "“Listen! Perhaps some Israelites will escape when Assyria's army attacks. But...”",
-          "“At one time, I saw that Ephraim's land was...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Listen! Perhaps some Israelites will escape when Assyria's army attacks. But...”",
-        "reference": "Hosea 9:6",
-        "explanation": "Hosea 9:6 records: 'Listen! Perhaps some Israelites will escape when Assyria's army attacks. But then Egypt's army will take hold of them. They will die in Memphis and people will bury them there. Weeds will grow all over their valuable silver things. Thorn bushes will grow in their homes.'."
-      },
-      {
-        "id": "hos-9-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hosea 9:7?",
-        "options": [
-          "“The Lord says, ‘When I first found Israel, they...”",
-          "“Lord, what should I ask you to give these...”",
-          "“The time for Israel's punishment has arrived! The Lord must now...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The time for Israel's punishment has arrived! The Lord must now...”",
-        "reference": "Hosea 9:7",
-        "explanation": "Hosea 9:7 records: 'The time for Israel's punishment has arrived! The Lord must now pay them back for their sins. The Israelites will soon know about it! You do many sins and you hate the Lord. Because of that, you say that his prophets are fools. You think that his messengers are crazy.'."
-      },
-      {
-        "id": "hos-9-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hosea 9:8?",
-        "options": [
-          "“The great things that Israel enjoys will soon disappear....”",
-          "“The Lord says, ‘They started to do evil things...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God has sent his prophet to warn the people of Ephraim....”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“God has sent his prophet to warn the people of Ephraim....”",
-        "reference": "Hosea 9:8",
-        "explanation": "Hosea 9:8 records: 'God has sent his prophet to warn the people of Ephraim. But wherever he goes, people try to stop him. They speak angry words against him, even in the temple of his God.'."
-      },
-      {
-        "id": "hos-9-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hosea 9:9?",
-        "options": [
-          "“The Israelites do very wicked things, like the terrible sins that...”",
-          "“But even if they do have children, I will...”",
-          "“Ephraim's people are very sick. They are like a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Israelites do very wicked things, like the terrible sins that...”",
-        "reference": "Hosea 9:9",
-        "explanation": "Hosea 9:9 records: 'The Israelites do very wicked things, like the terrible sins that they did at Gibeah. God will not forget the wicked things that they have done. He will surely punish them for their sins.'."
-      },
-      {
-        "id": "hos-9-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hosea 9:10?",
-        "options": [
-          "“At one time, I saw that Ephraim's land was...”",
-          "“The Lord says, ‘When I first found Israel, they gave me...”",
-          "“People of Israel, do not shout with joy, as...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord says, ‘When I first found Israel, they gave me...”",
-        "reference": "Hosea 9:10",
-        "explanation": "Hosea 9:10 records: 'The Lord says, ‘When I first found Israel, they gave me pleasure. It was as if I had found grapes in the wilderness. Your ancestors made me happy, like the first fruit on a young fig tree. But then they came to the god, Baal-Peor. They began to worship that disgusting idol. They became as disgusting as the idol that they loved so much.'."
+        "correctAnswer": "God warns his people",
+        "reference": "Hosea 9:10–17",
+        "explanation": "Following God will punish the Israelites as they deserve, the chapter moves to God warns his people."
       }
     ],
     "10": [
       {
         "id": "hos-10-q1",
         "questionNumber": 1,
-        "question": "According to Hosea 10:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hosea Chapter 10 begin?",
         "options": [
-          "It records: “Israel was like a healthy vine that had lots of grapes. But as th...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hosea",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jehu kills the prophets and priests of Baal",
+          "The people do not want to hear God's true message",
+          "Work on the temple starts again",
+          "God says that Israel is guilty"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Israel was like a healthy vine that had lots of grapes. But as th...”",
-        "reference": "Hosea 10:1",
-        "explanation": "The chapter begins directly with the statement: 'Israel was like a healthy vine that had lots of grapes. But as the Israelites became more and more rich, they built more and more altars. As their land gave more crops, they made the pillars that they worshipped more beautiful.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God says that Israel is guilty",
+        "reference": "Hosea 10:1–8",
+        "explanation": "Hosea Chapter 10 opens with \"God says that Israel is guilty\"."
       },
       {
         "id": "hos-10-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hosea 10:2?",
+        "question": "During \"God says that Israel is guilty\" (Hosea 10:2), what takes place?",
         "options": [
-          "“The people who live in Samaria will be afraid....”",
-          "“They do not truly trust God. They are guilty and they...”",
-          "“The Lord says, ‘People of Israel, you have continued...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Israel, you are a nation of people who do not obey me",
+          "The next day, a man arrived from the camp of Saul's army",
+          "I cannot carry it any longer!",
+          "The Lord will break their altars"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They do not truly trust God. They are guilty and they...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The Lord will break their altars",
         "reference": "Hosea 10:2",
-        "explanation": "Hosea 10:2 records: 'They do not truly trust God. They are guilty and they must receive their punishment. The Lord will break their altars. He will destroy their special pillars.'."
+        "explanation": "Hosea 10:2 notes: the Lord will break their altars."
       },
       {
         "id": "hos-10-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hosea 10:3?",
+        "question": "During \"God says that Israel is guilty\" (Hosea 10:3), what takes place?",
         "options": [
-          "“Assyria's army will carry the idol away. It will...”",
-          "“When I decide that the time is right, I...”",
-          "“Soon these people will say, ‘We did not respect the Lord's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I will punish her because she burned incense to the idols of Baal",
+          "Elijah went up to heaven in a storm of wind",
+          "The Lord God will speak against you",
+          "Soon these people will say"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Soon these people will say, ‘We did not respect the Lord's...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Soon these people will say",
         "reference": "Hosea 10:3",
-        "explanation": "Hosea 10:3 records: 'Soon these people will say, ‘We did not respect the Lord's authority. Because of that we have no king. But even if we had a king now, he could not do anything to help us.’'."
+        "explanation": "Hosea 10:3 notes: soon these people will say."
       },
       {
         "id": "hos-10-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hosea 10:4?",
+        "question": "In Hosea Chapter 10, what happens after \"God says that Israel is guilty\"?",
         "options": [
-          "“The people of Samaria and their king will come...”",
-          "“Ephraim was like a young cow that I had...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“They promise to do many things, but they never do what...”"
+          "Joab tells David that Uriah has died in the battle",
+          "God promises to punish the Israelites",
+          "God wants people to obey him",
+          "Jerusalem's people agree that they are wrong"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“They promise to do many things, but they never do what...”",
-        "reference": "Hosea 10:4",
-        "explanation": "Hosea 10:4 records: 'They promise to do many things, but they never do what they promise. They make useless agreements. So people accuse each other in the courts. They are like weeds that grow in a farmer's field.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God promises to punish the Israelites",
+        "reference": "Hosea 10:9–15",
+        "explanation": "Following God says that Israel is guilty, the chapter moves to God promises to punish the Israelites."
       },
       {
         "id": "hos-10-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hosea 10:5?",
+        "question": "In Hosea 10:15, why will the same thing happen to you, people of Bethel,?",
         "options": [
-          "“The people who live in Samaria will be afraid. They will...”",
-          "“The wicked altars on the hills will break into...”",
-          "“Be like a farmer who plants good seed. Plant...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The people who live in Samaria will be afraid. They will...”",
-        "reference": "Hosea 10:5",
-        "explanation": "Hosea 10:5 records: 'The people who live in Samaria will be afraid. They will worry about their image of a calf at Beth Aven. They will weep because it will go away from them. The priests who serve the idol will cry too. They know that an enemy will take away their great and beautiful idol.'."
-      },
-      {
-        "id": "hos-10-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hosea 10:6?",
-        "options": [
-          "“The Lord says, ‘People of Israel, you have continued...”",
-          "“Assyria's army will carry the idol away. It will be a...”",
-          "“But instead, you have planted evil things. So your...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Because of the sore on his head",
+          "Because of the wicked things that you have done",
+          "I am very kind to people",
+          "Darkness hides us from him"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Assyria's army will carry the idol away. It will be a...”",
-        "reference": "Hosea 10:6",
-        "explanation": "Hosea 10:6 records: 'Assyria's army will carry the idol away. It will be a gift to give honour to Assyria's great king. Ephraim's people will feel ashamed. They will be sorry that they trusted in their wooden idol.'."
-      },
-      {
-        "id": "hos-10-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hosea 10:7?",
-        "options": [
-          "“When I decide that the time is right, I...”",
-          "“So you will soon hear the noise of war....”",
-          "“The people of Samaria and their king will come to an...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The people of Samaria and their king will come to an...”",
-        "reference": "Hosea 10:7",
-        "explanation": "Hosea 10:7 records: 'The people of Samaria and their king will come to an end. They will be like a small stick that water carries away.'."
-      },
-      {
-        "id": "hos-10-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hosea 10:8?",
-        "options": [
-          "“Ephraim was like a young cow that I had...”",
-          "“Israel was like a healthy vine that had lots...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The wicked altars on the hills will break into pieces. These...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The wicked altars on the hills will break into pieces. These...”",
-        "reference": "Hosea 10:8",
-        "explanation": "Hosea 10:8 records: 'The wicked altars on the hills will break into pieces. These are places where Israel's people have done bad things. Thorn bushes and weeds will grow all over their altars. Then the people will say to the mountains, ‘Hide us!’ They will say to the hills, ‘Fall on us!’'."
-      },
-      {
-        "id": "hos-10-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hosea 10:9?",
-        "options": [
-          "“The Lord says, ‘People of Israel, you have continued to do...”",
-          "“Be like a farmer who plants good seed. Plant...”",
-          "“Israel was like a healthy vine that had lots...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord says, ‘People of Israel, you have continued to do...”",
-        "reference": "Hosea 10:9",
-        "explanation": "Hosea 10:9 records: 'The Lord says, ‘People of Israel, you have continued to do bad things, since the time that you were at Gibeah. When the people did evil things at Gibeah, war destroyed them as a result.'."
-      },
-      {
-        "id": "hos-10-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hosea 10:10?",
-        "options": [
-          "“But instead, you have planted evil things. So your...”",
-          "“When I decide that the time is right, I will punish...”",
-          "“They do not truly trust God. They are guilty...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“When I decide that the time is right, I will punish...”",
-        "reference": "Hosea 10:10",
-        "explanation": "Hosea 10:10 records: 'When I decide that the time is right, I will punish the Israelites. Because of their many sins, I will bring other nations to attack them. Their enemies will tie them up with chains.'."
+        "correctAnswer": "Because of the wicked things that you have done",
+        "reference": "Hosea 10:15",
+        "explanation": "Hosea 10:15 explains that this happened because of the wicked things that you have done."
       }
     ],
     "11": [
       {
         "id": "hos-11-q1",
         "questionNumber": 1,
-        "question": "According to Hosea 11:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hosea Chapter 11 begin?",
         "options": [
-          "It records: “The Lord says, ‘When Israel was a child, I loved him as my son. I...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hosea",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God still loves his people",
+          "Jerusalem's people agree that they are wrong",
+          "God's most important command to his people",
+          "A prayer for God's help in a time of trouble!"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The Lord says, ‘When Israel was a child, I loved him as my son. I...”",
-        "reference": "Hosea 11:1",
-        "explanation": "The chapter begins directly with the statement: 'The Lord says, ‘When Israel was a child, I loved him as my son. I called my son to come out of Egypt.'."
+        "correctAnswer": "God still loves his people",
+        "reference": "Hosea 11:1–11",
+        "explanation": "Hosea Chapter 11 opens with \"God still loves his people\"."
       },
       {
         "id": "hos-11-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hosea 11:2?",
+        "question": "During \"God still loves his people\" (Hosea 11:1), what takes place?",
         "options": [
-          "“But they refuse to turn back to me. So...”",
-          "“But the more I spoke to Israel's people, the more they...”",
-          "“I am very angry with you, but I will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So the priests who serve the Lord are weeping",
+          "Adonijah has killed many cows, fat calves and sheep as sacrifices",
+          "Everyone can see that Jerusalem has become an unclean place",
+          "I called my son to come out of Egypt"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But the more I spoke to Israel's people, the more they...”",
-        "reference": "Hosea 11:2",
-        "explanation": "Hosea 11:2 records: 'But the more I spoke to Israel's people, the more they turned away from me. They offered sacrifices to the images of Baal. They burned incense to give honour to their idols.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "I called my son to come out of Egypt",
+        "reference": "Hosea 11:1",
+        "explanation": "Hosea 11:1 notes: I called my son to come out of Egypt."
       },
       {
         "id": "hos-11-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hosea 11:3?",
+        "question": "During \"God still loves his people\" (Hosea 11:2), what takes place?",
         "options": [
-          "“War will come to their cities. Enemies will break...”",
-          "“I will roar loudly like a lion, so that...”",
-          "“I was the one who taught this child, Ephraim, to walk!...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Will they make their nets full of fish as many times as they want to?",
+          "But the more I spoke to Israel's people, the more they turned away from me",
+          "So they looked through all the land of Israel for a beautiful young woman",
+          "When the Israelites had a strong army, they made the Canaanites do hard work for them"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I was the one who taught this child, Ephraim, to walk!...”",
-        "reference": "Hosea 11:3",
-        "explanation": "Hosea 11:3 records: 'I was the one who taught this child, Ephraim, to walk! I held their hand and I led them. I took care of them, but they did not understand this.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "But the more I spoke to Israel's people, the more they turned away from me",
+        "reference": "Hosea 11:2",
+        "explanation": "Hosea 11:2 notes: but the more I spoke to Israel's people, the more they turned away from me."
       },
       {
         "id": "hos-11-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hosea 11:4?",
+        "question": "During \"God still loves his people\" (Hosea 11:3), what takes place?",
         "options": [
-          "“My people have decided to turn away from me....”",
-          "“They will return to me, like birds that fly...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I loved them and I was kind to them. I led...”"
+          "I was angry, but I agreed to give you a king",
+          "There was a human face at the front",
+          "Joshua said to the tribes of Reuben, Gad and half the tribe of Manasseh",
+          "I was the one who taught this child, Ephraim, to walk!"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“I loved them and I was kind to them. I led...”",
-        "reference": "Hosea 11:4",
-        "explanation": "Hosea 11:4 records: 'I loved them and I was kind to them. I led them as their guide. I gave them rest from their hard work. I bent down to feed them.'."
+        "correctAnswer": "I was the one who taught this child, Ephraim, to walk!",
+        "reference": "Hosea 11:3",
+        "explanation": "Hosea 11:3 notes: I was the one who taught this child, Ephraim, to walk!."
       },
       {
         "id": "hos-11-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hosea 11:5?",
+        "question": "In Hosea Chapter 11, what happens after \"God still loves his people\"?",
         "options": [
-          "“But they refuse to turn back to me. So they must...”",
-          "“Israel, I cannot leave you alone. I cannot let...”",
-          "“The Lord says, ‘When Israel was a child, I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God accuses the Israelites",
+          "Moses had given land to some of Israel's tribes",
+          "God speaks to Moses from a burning bush",
+          "Abraham's sons and their descendants"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“But they refuse to turn back to me. So they must...”",
-        "reference": "Hosea 11:5",
-        "explanation": "Hosea 11:5 records: 'But they refuse to turn back to me. So they must return to Egypt. Assyria will rule over them.'."
-      },
-      {
-        "id": "hos-11-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hosea 11:6?",
-        "options": [
-          "“I am very angry with you, but I will...”",
-          "“War will come to their cities. Enemies will break down the...”",
-          "“The Lord says, ‘When Israel was a child, I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“War will come to their cities. Enemies will break down the...”",
-        "reference": "Hosea 11:6",
-        "explanation": "Hosea 11:6 records: 'War will come to their cities. Enemies will break down the strong city gates. War will destroy my people and all their wicked ideas.'."
-      },
-      {
-        "id": "hos-11-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hosea 11:7?",
-        "options": [
-          "“I will roar loudly like a lion, so that...”",
-          "“But the more I spoke to Israel's people, the...”",
-          "“My people have decided to turn away from me. That is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“My people have decided to turn away from me. That is...”",
-        "reference": "Hosea 11:7",
-        "explanation": "Hosea 11:7 records: 'My people have decided to turn away from me. That is all that they can think about. They call up to a God who rules above, but he will not help them.'."
-      },
-      {
-        "id": "hos-11-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hosea 11:8?",
-        "options": [
-          "“They will return to me, like birds that fly...”",
-          "“I was the one who taught this child, Ephraim,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Israel, I cannot leave you alone. I cannot let you belong...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Israel, I cannot leave you alone. I cannot let you belong...”",
-        "reference": "Hosea 11:8",
-        "explanation": "Hosea 11:8 records: 'Israel, I cannot leave you alone. I cannot let you belong to someone else. I cannot destroy you, as I did to Admah and Zeboiim. I now realize that I love you too much. I could never destroy you completely.'."
-      },
-      {
-        "id": "hos-11-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hosea 11:9?",
-        "options": [
-          "“I am very angry with you, but I will not punish...”",
-          "“The Lord says, ‘When Israel was a child, I...”",
-          "“I loved them and I was kind to them....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I am very angry with you, but I will not punish...”",
-        "reference": "Hosea 11:9",
-        "explanation": "Hosea 11:9 records: 'I am very angry with you, but I will not punish you so much. I will never destroy my people, Ephraim. This is because I am God. I am not a human. I am the Holy God who is with you. I will not come to destroy you in my anger.'."
-      },
-      {
-        "id": "hos-11-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hosea 11:10?",
-        "options": [
-          "“The Lord says, ‘When Israel was a child, I...”",
-          "“I will roar loudly like a lion, so that my children...”",
-          "“But they refuse to turn back to me. So...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I will roar loudly like a lion, so that my children...”",
-        "reference": "Hosea 11:10",
-        "explanation": "Hosea 11:10 records: 'I will roar loudly like a lion, so that my children come to follow me. When I roar, my children will shake with fear, as they come from the west.'."
+        "correctAnswer": "God accuses the Israelites",
+        "reference": "Hosea 11:12–12",
+        "explanation": "Following God still loves his people, the chapter moves to God accuses the Israelites."
       }
     ],
     "12": [
       {
         "id": "hos-12-q1",
         "questionNumber": 1,
-        "question": "According to Hosea 12:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Hosea Chapter 12?",
         "options": [
-          "It records: “Ephraim's people chase after useless things all the time. They th...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hosea",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Moses prayed that God would not destroy his people",
+          "The people of Judah and Israel are guilty",
+          "The tribe of Naphtali",
+          "Hagar gives birth to Ishmael for Abram"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Ephraim's people chase after useless things all the time. They th...”",
-        "reference": "Hosea 12:1",
-        "explanation": "The chapter begins directly with the statement: 'Ephraim's people chase after useless things all the time. They think that they can catch the wind that comes from the east! But the result is more violence and lies. They make an agreement with Assyria to get their help. They also send their olive oil to Egypt to ask for their help.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The people of Judah and Israel are guilty",
+        "reference": "Hosea 12:1–14",
+        "explanation": "Hosea Chapter 12 centers on the people of Judah and Israel are guilty."
       },
       {
         "id": "hos-12-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hosea 12:2?",
+        "question": "During \"Hosea Chapter 12\" (Hosea 12:1), what takes place?",
         "options": [
-          "“This was the Lord God Almighty! We know him...”",
-          "“The Lord is ready to accuse Judah's people in a court...”",
-          "“God says, ‘Remember that I am the Lord your...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "And anything that the second army left, the next army has eaten",
+          "The Israelites cannot hide their sins from me",
+          "Ephraim's people chase after useless things all the time",
+          "So they will not be able to make flour for bread"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord is ready to accuse Judah's people in a court...”",
-        "reference": "Hosea 12:2",
-        "explanation": "Hosea 12:2 records: 'The Lord is ready to accuse Judah's people in a court of law. He will punish Jacob's descendants for the bad way that they live. He will punish them as their sins deserve.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Ephraim's people chase after useless things all the time",
+        "reference": "Hosea 12:1",
+        "explanation": "Hosea 12:1 notes: ephraim's people chase after useless things all the time."
       },
       {
         "id": "hos-12-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hosea 12:3?",
+        "question": "During \"The people of Judah and Israel are guilty\" (Hosea 12:2), what takes place?",
         "options": [
-          "“So now, you must return to your God. You...”",
-          "“I gave my messages to the prophets. I showed...”",
-          "“Before Jacob was born, he cheated his brother. He did that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You like to have feasts at new moons, or on Sabbath days",
+          "If you put a trap where the birds can see it, you will never catch anything",
+          "At that time the skies opened and I saw visions from God",
+          "The Lord is ready to accuse Judah's people in a court of law"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Before Jacob was born, he cheated his brother. He did that...”",
-        "reference": "Hosea 12:3",
-        "explanation": "Hosea 12:3 records: 'Before Jacob was born, he cheated his brother. He did that when they were both inside their mother's body. When Jacob became a man, he fought against God.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The Lord is ready to accuse Judah's people in a court of law",
+        "reference": "Hosea 12:2",
+        "explanation": "Hosea 12:2 notes: the Lord is ready to accuse Judah's people in a court of law."
       },
       {
         "id": "hos-12-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hosea 12:4?",
+        "question": "During \"The people of Judah and Israel are guilty\" (Hosea 12:3), what takes place?",
         "options": [
-          "“Your traders love to cheat people. They use false...”",
-          "“The people in Gilead do wicked things. They will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“He fought against an angel and he won. He wept and...”"
+          "Kenan, Mahalalel, Jared",
+          "The Lord your God is giving you a place as your home to live safely",
+          "Before Jacob was born, he cheated his brother",
+          "These are the words that Moses spoke to all the Israelites"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“He fought against an angel and he won. He wept and...”",
-        "reference": "Hosea 12:4",
-        "explanation": "Hosea 12:4 records: 'He fought against an angel and he won. He wept and he asked God to bless him. There at Bethel, Jacob met with God. God spoke to him there.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Before Jacob was born, he cheated his brother",
+        "reference": "Hosea 12:3",
+        "explanation": "Hosea 12:3 notes: before Jacob was born, he cheated his brother."
       },
       {
         "id": "hos-12-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hosea 12:5?",
+        "question": "In Hosea 12:12, who ran away to the land of Aram?",
         "options": [
-          "“This was the Lord God Almighty! We know him as the...”",
-          "“Ephraim's people proudly say, ‘We are rich! We have...”",
-          "“Jacob ran away to the land of Aram. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“This was the Lord God Almighty! We know him as the...”",
-        "reference": "Hosea 12:5",
-        "explanation": "Hosea 12:5 records: 'This was the Lord God Almighty! We know him as the Lord, his special name.'."
-      },
-      {
-        "id": "hos-12-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hosea 12:6?",
-        "options": [
-          "“God says, ‘Remember that I am the Lord your...”",
-          "“So now, you must return to your God. You must show...”",
-          "“The Lord used a prophet to bring the Israelites...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So now, you must return to your God. You must show...”",
-        "reference": "Hosea 12:6",
-        "explanation": "Hosea 12:6 records: 'So now, you must return to your God. You must show faithful love for each other. You must judge people in a fair way. You must be patient. Trust God to come and help you.'."
-      },
-      {
-        "id": "hos-12-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hosea 12:7?",
-        "options": [
-          "“I gave my messages to the prophets. I showed...”",
-          "“Ephraim's people chase after useless things all the time....”",
-          "“Your traders love to cheat people. They use false weights and measures.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jezebel",
+          "Daniel",
+          "Jacob",
+          "Job"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Your traders love to cheat people. They use false weights and measures.”",
-        "reference": "Hosea 12:7",
-        "explanation": "Hosea 12:7 records: 'Your traders love to cheat people. They use false weights and measures.'."
-      },
-      {
-        "id": "hos-12-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hosea 12:8?",
-        "options": [
-          "“The people in Gilead do wicked things. They will...”",
-          "“Ephraim's people chase after useless things all the time....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Ephraim's people proudly say, ‘We are rich! We have become very...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Ephraim's people proudly say, ‘We are rich! We have become very...”",
-        "reference": "Hosea 12:8",
-        "explanation": "Hosea 12:8 records: 'Ephraim's people proudly say, ‘We are rich! We have become very rich! In all the ways that we have found riches, nobody can accuse us. We have not really done anything that is a sin!’'."
-      },
-      {
-        "id": "hos-12-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hosea 12:9?",
-        "options": [
-          "“God says, ‘Remember that I am the Lord your God! I...”",
-          "“Jacob ran away to the land of Aram. He...”",
-          "“The Lord is ready to accuse Judah's people in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“God says, ‘Remember that I am the Lord your God! I...”",
-        "reference": "Hosea 12:9",
-        "explanation": "Hosea 12:9 records: 'God says, ‘Remember that I am the Lord your God! I brought you out of Egypt, where you were slaves. Now I will make you live in tents again, as you did before, in the wilderness.'."
-      },
-      {
-        "id": "hos-12-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hosea 12:10?",
-        "options": [
-          "“The Lord used a prophet to bring the Israelites...”",
-          "“I gave my messages to the prophets. I showed them many...”",
-          "“Before Jacob was born, he cheated his brother. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I gave my messages to the prophets. I showed them many...”",
-        "reference": "Hosea 12:10",
-        "explanation": "Hosea 12:10 records: 'I gave my messages to the prophets. I showed them many visions. I used stories for the prophets to teach the people about me.'."
+        "correctAnswer": "Jacob",
+        "reference": "Hosea 12:12",
+        "explanation": "Hosea 12:12 records that Jacob ran away to the land of Aram."
       }
     ],
     "13": [
       {
         "id": "hos-13-q1",
         "questionNumber": 1,
-        "question": "According to Hosea 13:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Hosea Chapter 13?",
         "options": [
-          "It records: “In past times, when the leaders of Israel spoke, the people were ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hosea",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "How proverbs help us",
+          "God will punish the Israelites for their sins",
+          "The new temple will be very beautiful",
+          "A servant of God warns Jeroboam about his sins"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “In past times, when the leaders of Israel spoke, the people were ...”",
-        "reference": "Hosea 13:1",
-        "explanation": "The chapter begins directly with the statement: 'In past times, when the leaders of Israel spoke, the people were afraid. The people respected their leaders. But the people became guilty when they worshipped Baal. Because of that, they died.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God will punish the Israelites for their sins",
+        "reference": "Hosea 13:1–16",
+        "explanation": "Hosea Chapter 13 centers on God will punish the Israelites for their sins."
       },
       {
         "id": "hos-13-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hosea 13:2?",
+        "question": "During \"God will punish the Israelites for their sins\" (Hosea 13:1), what takes place?",
         "options": [
-          "“I took care of you in the wilderness, where...”",
-          "“Now the Israelites continue to do more and more sins. They...”",
-          "“I will destroy you, Israel. There will be nobody...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The king was sitting with the queen next to him",
+          "The people respected their leaders",
+          "But I will laugh at you",
+          "So, my daughters, you must not return to Judah with me"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Now the Israelites continue to do more and more sins. They...”",
-        "reference": "Hosea 13:2",
-        "explanation": "Hosea 13:2 records: 'Now the Israelites continue to do more and more sins. They use metal to make idols for themselves. They use clever skills to make idols from silver. All their idols are only things that people have made themselves. People offer sacrifices to the image of a calf. They say, ‘Kiss the calf!’'."
+        "correctAnswer": "The people respected their leaders",
+        "reference": "Hosea 13:1",
+        "explanation": "Hosea 13:1 notes: the people respected their leaders."
       },
       {
         "id": "hos-13-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hosea 13:3?",
+        "question": "During \"God will punish the Israelites for their sins\" (Hosea 13:2), what takes place?",
         "options": [
-          "“I gave food to my people, so that they...”",
-          "“What has happened to your king? He cannot save...”",
-          "“So those people will soon disappear! They will quickly disappear like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Then we can live together with him",
+          "Now the Israelites continue to do more and more sins",
+          "I have seen people do disgusting things in Israel",
+          "You may choose to cook a cake on a flat plate"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So those people will soon disappear! They will quickly disappear like...”",
-        "reference": "Hosea 13:3",
-        "explanation": "Hosea 13:3 records: 'So those people will soon disappear! They will quickly disappear like mist or dew in the morning. They will be like chaff that the wind blows away from a threshing floor. They will be like smoke that disappears out of an open window.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Now the Israelites continue to do more and more sins",
+        "reference": "Hosea 13:2",
+        "explanation": "Hosea 13:2 notes: now the Israelites continue to do more and more sins."
       },
       {
         "id": "hos-13-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hosea 13:4?",
+        "question": "During \"God will punish the Israelites for their sins\" (Hosea 13:3), what takes place?",
         "options": [
-          "“So I will attack them like a lion. I...”",
-          "“I was angry, but I agreed to give you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord says, ‘I am the Lord your God. I brought...”"
+          "When I warned them, they turned away",
+          "So those people will soon disappear!",
+          "Enemy armies have attacked them",
+          "Soldiers will shout as they go to fight"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord says, ‘I am the Lord your God. I brought...”",
-        "reference": "Hosea 13:4",
-        "explanation": "Hosea 13:4 records: 'The Lord says, ‘I am the Lord your God. I brought you out from Egypt. You must not serve any other God. No one else can save you except me.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "So those people will soon disappear!",
+        "reference": "Hosea 13:3",
+        "explanation": "Hosea 13:3 notes: so those people will soon disappear!."
       },
       {
         "id": "hos-13-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hosea 13:5?",
+        "question": "During \"God will punish the Israelites for their sins\" (Hosea 13:4), what takes place?",
         "options": [
-          "“I took care of you in the wilderness, where it was...”",
-          "“I will attack them like an angry bear that...”",
-          "“I have a record of Ephraim's sin. Ephraim's people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I took care of you in the wilderness, where it was...”",
-        "reference": "Hosea 13:5",
-        "explanation": "Hosea 13:5 records: 'I took care of you in the wilderness, where it was very hot and dry.'."
-      },
-      {
-        "id": "hos-13-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hosea 13:6?",
-        "options": [
-          "“I will destroy you, Israel. There will be nobody...”",
-          "“I gave food to my people, so that they were not...”",
-          "“They will be in pain like a woman who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Nineveh is like a pool of water",
+          "I brought you out from Egypt",
+          "Like a prostitute, you sell yourselves to foreign gods that you worship on the threshing floors",
+          "The leaders are also happy when the people cheat and tell lies"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“I gave food to my people, so that they were not...”",
-        "reference": "Hosea 13:6",
-        "explanation": "Hosea 13:6 records: 'I gave food to my people, so that they were not hungry. But when they had enough to eat, they became proud. As a result, they forgot about me.'."
-      },
-      {
-        "id": "hos-13-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hosea 13:7?",
-        "options": [
-          "“What has happened to your king? He cannot save...”",
-          "“Will I save these people from the power of...”",
-          "“So I will attack them like a lion. I will be...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So I will attack them like a lion. I will be...”",
-        "reference": "Hosea 13:7",
-        "explanation": "Hosea 13:7 records: 'So I will attack them like a lion. I will be like a leopard that waits beside the road. It is ready to catch anything that goes that way.'."
-      },
-      {
-        "id": "hos-13-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hosea 13:8?",
-        "options": [
-          "“I was angry, but I agreed to give you...”",
-          "“Among the other nations, Israel has been successful. It...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I will attack them like an angry bear that has lost...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I will attack them like an angry bear that has lost...”",
-        "reference": "Hosea 13:8",
-        "explanation": "Hosea 13:8 records: 'I will attack them like an angry bear that has lost her children. I will tear them into pieces. I will eat them like a hungry lion. I will attack them and kill them, like a wild animal.'."
-      },
-      {
-        "id": "hos-13-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hosea 13:9?",
-        "options": [
-          "“I will destroy you, Israel. There will be nobody to help you.”",
-          "“I have a record of Ephraim's sin. Ephraim's people...”",
-          "“In past times, when the leaders of Israel spoke,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I will destroy you, Israel. There will be nobody to help you.”",
-        "reference": "Hosea 13:9",
-        "explanation": "Hosea 13:9 records: 'I will destroy you, Israel. There will be nobody to help you.'."
-      },
-      {
-        "id": "hos-13-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hosea 13:10?",
-        "options": [
-          "“They will be in pain like a woman who...”",
-          "“What has happened to your king? He cannot save you! Where...”",
-          "“In past times, when the leaders of Israel spoke,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“What has happened to your king? He cannot save you! Where...”",
-        "reference": "Hosea 13:10",
-        "explanation": "Hosea 13:10 records: 'What has happened to your king? He cannot save you! Where are your rulers? You asked me to give you rulers like the other nations have. You said, “Give us a king and rulers.”'."
+        "correctAnswer": "I brought you out from Egypt",
+        "reference": "Hosea 13:4",
+        "explanation": "Hosea 13:4 notes: I brought you out from Egypt."
       }
     ],
     "14": [
       {
         "id": "hos-14-q1",
         "questionNumber": 1,
-        "question": "According to Hosea 14:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Hosea Chapter 14 begin?",
         "options": [
-          "It records: “Israel's people, return to the Lord your God! Your sins have caus...”",
-          "It begins with a prayer of thanksgiving for deliverance in Hosea",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God makes the heavens and the earth",
+          "Return to theLord!",
+          "Mordecai refuses to give honour to Haman",
+          "Jeremiah complains to God about wicked people"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Israel's people, return to the Lord your God! Your sins have caus...”",
-        "reference": "Hosea 14:1",
-        "explanation": "The chapter begins directly with the statement: 'Israel's people, return to the Lord your God! Your sins have caused you to fall down.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Return to theLord!",
+        "reference": "Hosea 14:1–3",
+        "explanation": "Hosea Chapter 14 opens with \"Return to theLord!\"."
       },
       {
         "id": "hos-14-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Hosea 14:2?",
+        "question": "During \"Return to theLord!\" (Hosea 14:1), what takes place?",
         "options": [
-          "“I will bless Israel's people, like rain that falls...”",
-          "“Return to the Lord and pray to him! Say to him,...”",
-          "“Israel's people, return to the Lord your God! Your...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Yes, you are like the rulers of Sodom, so listen to the Lord's message!",
+          "But it will be terrible for you!",
+          "Instead, they lie down on their beds and they weep loudly",
+          "Israel's people, return to the Lord your God!"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Return to the Lord and pray to him! Say to him,...”",
-        "reference": "Hosea 14:2",
-        "explanation": "Hosea 14:2 records: 'Return to the Lord and pray to him! Say to him, ‘Please forgive us for all our sins. Be kind to us as we come to you. We will praise you with our mouths, as our sacrifice to you.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Israel's people, return to the Lord your God!",
+        "reference": "Hosea 14:1",
+        "explanation": "Hosea 14:1 notes: Israel's people, return to the Lord your God!."
       },
       {
         "id": "hos-14-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Hosea 14:3?",
+        "question": "During \"Return to theLord!\" (Hosea 14:2), what takes place?",
         "options": [
-          "“They will grow like a tree that makes new...”",
-          "“Israel's people, return to the Lord your God! Your...”",
-          "“Assyria cannot save us. The horses that we ride into war...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I even gave her lots of silver and gold",
+          "But if they return to me and they obey my commands, I will be kind to them",
+          "I used wisdom to try to understand these things",
+          "Return to the Lord and pray to him!"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Assyria cannot save us. The horses that we ride into war...”",
-        "reference": "Hosea 14:3",
-        "explanation": "Hosea 14:3 records: 'Assyria cannot save us. The horses that we ride into war will not keep us safe. We will never again say to the idols that we have made, “You are our gods.” You are kind to children who have no family. So please be kind to us.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Return to the Lord and pray to him!",
+        "reference": "Hosea 14:2",
+        "explanation": "Hosea 14:2 notes: return to the Lord and pray to him!."
       },
       {
         "id": "hos-14-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Hosea 14:4?",
+        "question": "During \"Return to theLord!\" (Hosea 14:3), what takes place?",
         "options": [
-          "“I will give my people shade to live in...”",
-          "“Return to the Lord and pray to him! Say...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord says, ‘My people turned away from me, but I...”"
+          "Assyria cannot save us",
+          "Elimelech died while they were living in Moab",
+          "Moses and Aaron counted the numbers of the men in each tribe",
+          "God is the one who decides what is right"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord says, ‘My people turned away from me, but I...”",
-        "reference": "Hosea 14:4",
-        "explanation": "Hosea 14:4 records: 'The Lord says, ‘My people turned away from me, but I will forgive them. I will love them very much. I will not be angry with them any more.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Assyria cannot save us",
+        "reference": "Hosea 14:3",
+        "explanation": "Hosea 14:3 notes: assyria cannot save us."
       },
       {
         "id": "hos-14-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Hosea 14:5?",
+        "question": "In Hosea Chapter 14, what happens after \"Return to theLord!\"?",
         "options": [
-          "“I will bless Israel's people, like rain that falls on dry...”",
-          "“People of Ephraim, do not let me see your...”",
-          "“Assyria cannot save us. The horses that we ride...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I will bless Israel's people, like rain that falls on dry...”",
-        "reference": "Hosea 14:5",
-        "explanation": "Hosea 14:5 records: 'I will bless Israel's people, like rain that falls on dry ground. They will grow like beautiful flowers. They will have strong roots, like the great trees in Lebanon.'."
-      },
-      {
-        "id": "hos-14-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Hosea 14:6?",
-        "options": [
-          "“Israel's people, return to the Lord your God! Your...”",
-          "“They will grow like a tree that makes new branches. They...”",
-          "“The Lord says, ‘My people turned away from me,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They will grow like a tree that makes new branches. They...”",
-        "reference": "Hosea 14:6",
-        "explanation": "Hosea 14:6 records: 'They will grow like a tree that makes new branches. They will be beautiful, like olive trees. They will have a sweet smell, like the forests in Lebanon.'."
-      },
-      {
-        "id": "hos-14-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Hosea 14:7?",
-        "options": [
-          "“Israel's people, return to the Lord your God! Your...”",
-          "“I will bless Israel's people, like rain that falls...”",
-          "“I will give my people shade to live in safely. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Israel's enemies will be ashamed",
+          "Trouble for the Jews in the time of King Artaxerxes",
+          "God promises to give new life to his people",
+          "Amos has a vision of locusts"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“I will give my people shade to live in safely. They...”",
-        "reference": "Hosea 14:7",
-        "explanation": "Hosea 14:7 records: 'I will give my people shade to live in safely. They will plant crops that give them plenty of food. They will be successful, like a vine that gives many grapes. They will be famous, like the wine from Lebanon.'."
-      },
-      {
-        "id": "hos-14-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Hosea 14:8?",
-        "options": [
-          "“Return to the Lord and pray to him! Say...”",
-          "“They will grow like a tree that makes new...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“People of Ephraim, do not let me see your idols any...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“People of Ephraim, do not let me see your idols any...”",
-        "reference": "Hosea 14:8",
-        "explanation": "Hosea 14:8 records: 'People of Ephraim, do not let me see your idols any more! I will answer your prayers. I will take care of you. I am like a strong, green tree. All the good things that you have come from me.’'."
-      },
-      {
-        "id": "hos-14-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Hosea 14:9?",
-        "options": [
-          "“If you are wise, you should understand these things. If you...”",
-          "“Assyria cannot save us. The horses that we ride...”",
-          "“I will give my people shade to live in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“If you are wise, you should understand these things. If you...”",
-        "reference": "Hosea 14:9",
-        "explanation": "Hosea 14:9 records: 'If you are wise, you should understand these things. If you understand, think carefully about them. The Lord teaches you to live in ways that are right. Righteous people live in those good ways. But people who turn against the Lord fall down and they lose their way.'."
-      },
-      {
-        "id": "hos-14-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Hosea 14:9?",
-        "options": [
-          "“Assyria cannot save us. The horses that we ride...”",
-          "“If you are wise, you should understand these things. If you...”",
-          "“I will give my people shade to live in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If you are wise, you should understand these things. If you...”",
-        "reference": "Hosea 14:9",
-        "explanation": "Hosea 14:9 records: 'If you are wise, you should understand these things. If you understand, think carefully about them. The Lord teaches you to live in ways that are right. Righteous people live in those good ways. But people who turn against the Lord fall down and they lose their way.'."
+        "correctAnswer": "God promises to give new life to his people",
+        "reference": "Hosea 14:4–9",
+        "explanation": "Following return to theLord!, the chapter moves to God promises to give new life to his people."
       }
     ]
   }

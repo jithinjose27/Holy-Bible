@@ -1,1981 +1,1009 @@
 {
+  "book": "2 Corinthians",
   "bookId": "2CO",
-  "bookName": "2 Corinthians",
+  "totalChapters": 13,
+  "totalQuestions": 65,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "2co-1-q1",
         "questionNumber": 1,
-        "question": "According to 2 Corinthians 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Corinthians Chapter 1 begin?",
         "options": [
-          "It records: “This letter is from me, Paul. God chose me to be an apostle of Ch...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jews and Gentiles are like branches on an olive tree",
+          "An angel speaks about the birth of John the Baptist",
+          "Paul writes to Christians in Corinth a second time",
+          "Teaching about leaders in the church"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This letter is from me, Paul. God chose me to be an apostle of Ch...”",
-        "reference": "2 Corinthians 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This letter is from me, Paul. God chose me to be an apostle of Christ Jesus. Our Christian friend Timothy is here with me as I write. I am sending this letter to you, the people of the church in Corinth city. I am sending it also to all of God's people who live in other places in Achaia.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Paul writes to Christians in Corinth a second time",
+        "reference": "2 Corinthians 1:1–2",
+        "explanation": "2 Corinthians Chapter 1 opens with \"Paul writes to Christians in Corinth a second time\"."
       },
       {
         "id": "2co-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Corinthians 1:2?",
+        "question": "In 2 Corinthians 1:2 (Paul writes to Christians in Corinth a second time), what teaching or encouragement is given?",
         "options": [
-          "“Christ himself received much pain, and God comforted him....”",
-          "“I pray that God, our Father, and the Lord Jesus Christ...”",
-          "“We ourselves thought that we would certainly die. We...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Please show him that you really do love him",
+          "Then all the churches will be sure about you",
+          "I pray that God, our Father, and the Lord Jesus Christ will continue to help you",
+          "We need to teach people to love one another with pure thoughts"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I pray that God, our Father, and the Lord Jesus Christ...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "I pray that God, our Father, and the Lord Jesus Christ will continue to help you",
         "reference": "2 Corinthians 1:2",
-        "explanation": "2 Corinthians 1:2 records: 'I pray that God, our Father, and the Lord Jesus Christ will continue to help you. I pray that they will give you peace in your minds.'."
+        "explanation": "2 Corinthians 1:2 notes: I pray that God, our Father, and the Lord Jesus Christ will continue to help you."
       },
       {
         "id": "2co-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Corinthians 1:4?",
+        "question": "In 2 Corinthians Chapter 1, what happens right after \"Paul writes to Christians in Corinth a second time\"?",
         "options": [
-          "“So we continue to be sure that you will...”",
-          "“We also know that you continue to help us...”",
-          "“Whenever we have trouble, he comforts us. Because of that, we...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Timothy should be a good leader in the church",
+          "The Christians should prepare to send their gift to Jerusalem",
+          "Christians fight against sin in their lives",
+          "Paul thanks God who comforts his people"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Whenever we have trouble, he comforts us. Because of that, we...”",
-        "reference": "2 Corinthians 1:4",
-        "explanation": "2 Corinthians 1:4 records: 'Whenever we have trouble, he comforts us. Because of that, we ourselves can comfort other people. When they have any kind of trouble, we can comfort them, in the same way that God has comforted us.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Paul thanks God who comforts his people",
+        "reference": "2 Corinthians 1:3–11",
+        "explanation": "After Paul writes to Christians in Corinth a second time, the narrative moves to Paul thanks God who comforts his people."
       },
       {
         "id": "2co-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Corinthians 1:6?",
+        "question": "Which event brings 2 Corinthians Chapter 1 to a close?",
         "options": [
-          "“We ourselves thought that we would certainly die. We...”",
-          "“We are writing to you only about things that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So, when we receive trouble, the result is that we can...”"
+          "Jesus' message to the Christians in Ephesus",
+          "Paul explains why he did not visit Corinth earlier",
+          "Luke explains about his report",
+          "Paul serves God in prison"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So, when we receive trouble, the result is that we can...”",
-        "reference": "2 Corinthians 1:6",
-        "explanation": "2 Corinthians 1:6 records: 'So, when we receive trouble, the result is that we can comfort you. And then also, God saves you. When God comforts us, that helps us to comfort you too. As a result, when you receive the same kinds of trouble that we receive, you learn to be patient and strong.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Paul explains why he did not visit Corinth earlier",
+        "reference": "2 Corinthians 1:12–24",
+        "explanation": "The final section of 2 Corinthians Chapter 1 covers Paul explains why he did not visit Corinth earlier."
       },
       {
         "id": "2co-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Corinthians 1:8?",
+        "question": "Where did why I decide not to come back in 2 Corinthians 1:23?",
         "options": [
-          "“Our Christian friends, we want you to know about the trouble...”",
-          "“We also know that you continue to help us...”",
-          "“So, because I was sure that you trusted me,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Our Christian friends, we want you to know about the trouble...”",
-        "reference": "2 Corinthians 1:8",
-        "explanation": "2 Corinthians 1:8 records: 'Our Christian friends, we want you to know about the trouble that we had in Asia. Those troubles were very painful. We ourselves were not strong enough to continue. We even thought that we would die.'."
-      },
-      {
-        "id": "2co-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Corinthians 1:10?",
-        "options": [
-          "“We are writing to you only about things that...”",
-          "“We nearly died, but God saved us from that great danger....”",
-          "“I did not decide this in a careless way....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Patmos",
+          "Corinth",
+          "Judea",
+          "Galilee"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“We nearly died, but God saved us from that great danger....”",
-        "reference": "2 Corinthians 1:10",
-        "explanation": "2 Corinthians 1:10 records: 'We nearly died, but God saved us from that great danger. We know that we can continue to trust him. He will save us from any future danger.'."
-      },
-      {
-        "id": "2co-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Corinthians 1:12?",
-        "options": [
-          "“So, because I was sure that you trusted me,...”",
-          "“Silas, Timothy and I told you the message about...”",
-          "“We can be proud of how we have lived in this...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We can be proud of how we have lived in this...”",
-        "reference": "2 Corinthians 1:12",
-        "explanation": "2 Corinthians 1:12 records: 'We can be proud of how we have lived in this world. We have been careful to be honest and good with everyone. And we have been like that with you even more. We are sure in our own minds that this is true. We have not tried to be clever in a human way. But we have lived in the way that God has helped us to live.'."
-      },
-      {
-        "id": "2co-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Corinthians 1:14?",
-        "options": [
-          "“I did not decide this in a careless way....”",
-          "“It is God that causes us to continue to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You do not understand us completely yet. But I hope that...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“You do not understand us completely yet. But I hope that...”",
-        "reference": "2 Corinthians 1:14",
-        "explanation": "2 Corinthians 1:14 records: 'You do not understand us completely yet. But I hope that you will understand completely on the day when our Lord Jesus returns. Then you can be proud of us in the same way that we will be proud of you.'."
-      },
-      {
-        "id": "2co-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Corinthians 1:16?",
-        "options": [
-          "“I did not decide this in a careless way. I really...”",
-          "“Silas, Timothy and I told you the message about...”",
-          "“This letter is from me, Paul. God chose me...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I did not decide this in a careless way. I really...”",
-        "reference": "2 Corinthians 1:16",
-        "explanation": "2 Corinthians 1:16 records: 'I did not decide this in a careless way. I really wanted to do it. I do not decide to do things only to please myself, like someone who does not know God. I do not say ‘Yes,’ and then I immediately say ‘No.’'."
-      },
-      {
-        "id": "2co-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Corinthians 1:18?",
-        "options": [
-          "“It is God that causes us to continue to...”",
-          "“God always does what he says he will do. In the...”",
-          "“I pray that God, our Father, and the Lord...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God always does what he says he will do. In the...”",
-        "reference": "2 Corinthians 1:18",
-        "explanation": "2 Corinthians 1:18 records: 'God always does what he says he will do. In the same way, my promise to you was not both ‘Yes’ and ‘No’.'."
+        "correctAnswer": "Corinth",
+        "reference": "2 Corinthians 1:23",
+        "explanation": "2 Corinthians 1:23 places this event in/at Corinth."
       }
     ],
     "2": [
       {
         "id": "2co-2-q1",
         "questionNumber": 1,
-        "question": "According to 2 Corinthians 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Corinthians Chapter 2 begin?",
         "options": [
-          "It records: “Because of that, I decided not to visit you again at that time. I...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus tells a story about seeds that a farmer planted",
+          "Copy what good people like Demetrius do",
+          "Forgive and comfort the wicked person",
+          "The ancestors of Jesus Christ"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Because of that, I decided not to visit you again at that time. I...”",
-        "reference": "2 Corinthians 2:1",
-        "explanation": "The chapter begins directly with the statement: 'Because of that, I decided not to visit you again at that time. I did not want to make you sad.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Forgive and comfort the wicked person",
+        "reference": "2 Corinthians 2:1–4",
+        "explanation": "2 Corinthians Chapter 2 opens with \"Forgive and comfort the wicked person\"."
       },
       {
         "id": "2co-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Corinthians 2:2?",
+        "question": "In 2 Corinthians 2:2 (2 Corinthians Chapter 2), what teaching or encouragement is given?",
         "options": [
-          "“Someone among you has done things that have made...”",
-          "“You are the only people who can make me happy. So,...”",
-          "“When I wrote that letter to you, I wanted...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God in heaven shows that he is angry",
+          "All the people who lived in Jerusalem heard about his death",
+          "You are the only people who can make me happy",
+          "So do not be ashamed of the message about our Lord that we tell people"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You are the only people who can make me happy. So,...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "You are the only people who can make me happy",
         "reference": "2 Corinthians 2:2",
-        "explanation": "2 Corinthians 2:2 records: 'You are the only people who can make me happy. So, if I make you sad, there will be nobody to make me happy.'."
+        "explanation": "2 Corinthians 2:2 notes: you are the only people who can make me happy."
       },
       {
         "id": "2co-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Corinthians 2:3?",
+        "question": "In 2 Corinthians 2:3 (2 Corinthians Chapter 2), what teaching or encouragement is given?",
         "options": [
-          "“Most of you have agreed to punish him. That...”",
-          "“When you forgive anyone, I also forgive that person....”",
-          "“That is why I did not visit you. I wrote that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We become right, because he is right",
+          "We are the people who brought God's message to you",
+          "I wrote that letter to you instead",
+          "For a short time, you made them less important than the angels"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“That is why I did not visit you. I wrote that...”",
+        "correctAnswer": "I wrote that letter to you instead",
         "reference": "2 Corinthians 2:3",
-        "explanation": "2 Corinthians 2:3 records: 'That is why I did not visit you. I wrote that letter to you instead. You are the people who should make me happy. I did not want you to make me sad when I visited you. I felt sure about all of you. I knew that, if I was happy, then all of you would be happy too.'."
+        "explanation": "2 Corinthians 2:3 notes: I wrote that letter to you instead."
       },
       {
         "id": "2co-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Corinthians 2:4?",
+        "question": "In 2 Corinthians Chapter 2, what happens after \"Forgive and comfort the wicked person\"?",
         "options": [
-          "“Now, you should forgive him. You should comfort him....”",
-          "“We do not want Satan to win against us....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“When I wrote that letter, I was very sad and upset....”"
+          "The good news about Christ brings new life to people",
+          "Jairus asks Jesus to make his daughter well",
+          "The day when the Lord Jesus will return",
+          "Christians are free from the authority of God's Law"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“When I wrote that letter, I was very sad and upset....”",
-        "reference": "2 Corinthians 2:4",
-        "explanation": "2 Corinthians 2:4 records: 'When I wrote that letter, I was very sad and upset. I cried a lot. I did not want to make you sad. Instead, I wanted you to know that I love you very much.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "The good news about Christ brings new life to people",
+        "reference": "2 Corinthians 2:5–11",
+        "explanation": "Following forgive and comfort the wicked person, the chapter moves to the good news about Christ brings new life to people."
       },
       {
         "id": "2co-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Corinthians 2:5?",
+        "question": "In 2 Corinthians 2:13, why was but I not happy in my thoughts?",
         "options": [
-          "“Someone among you has done things that have made other people...”",
-          "“So I tell you this. Please show him that...”",
-          "“I went to Troas city to tell people the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I could not find my friend Titus there",
+          "Because of a law about which family he came from",
+          "You have already begun to know how kind the Lord is to you",
+          "Because of what Christ Jesus has done for them"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Someone among you has done things that have made other people...”",
-        "reference": "2 Corinthians 2:5",
-        "explanation": "2 Corinthians 2:5 records: 'Someone among you has done things that have made other people sad. That person has made me sad. But really he has made all of you much more sad than I am. I do not want to say more about this than is necessary.'."
-      },
-      {
-        "id": "2co-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Corinthians 2:6?",
-        "options": [
-          "“When I wrote that letter to you, I wanted...”",
-          "“Most of you have agreed to punish him. That should be enough.”",
-          "“But I was not happy in my thoughts because...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Most of you have agreed to punish him. That should be enough.”",
-        "reference": "2 Corinthians 2:6",
-        "explanation": "2 Corinthians 2:6 records: 'Most of you have agreed to punish him. That should be enough.'."
-      },
-      {
-        "id": "2co-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Corinthians 2:7?",
-        "options": [
-          "“When you forgive anyone, I also forgive that person....”",
-          "“But I thank God! He has won against sin,...”",
-          "“Now, you should forgive him. You should comfort him. If you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Now, you should forgive him. You should comfort him. If you...”",
-        "reference": "2 Corinthians 2:7",
-        "explanation": "2 Corinthians 2:7 records: 'Now, you should forgive him. You should comfort him. If you do not do that, he may become too sad. He may not be able to think properly.'."
-      },
-      {
-        "id": "2co-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Corinthians 2:8?",
-        "options": [
-          "“We do not want Satan to win against us....”",
-          "“When we tell people about Christ, we are like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So I tell you this. Please show him that you really...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So I tell you this. Please show him that you really...”",
-        "reference": "2 Corinthians 2:8",
-        "explanation": "2 Corinthians 2:8 records: 'So I tell you this. Please show him that you really do love him.'."
-      },
-      {
-        "id": "2co-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Corinthians 2:9?",
-        "options": [
-          "“When I wrote that letter to you, I wanted to know...”",
-          "“I went to Troas city to tell people the...”",
-          "“For the people who are dying, we are like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“When I wrote that letter to you, I wanted to know...”",
-        "reference": "2 Corinthians 2:9",
-        "explanation": "2 Corinthians 2:9 records: 'When I wrote that letter to you, I wanted to know what you would do. I wanted to see if you would do everything that I told you.'."
-      },
-      {
-        "id": "2co-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Corinthians 2:10?",
-        "options": [
-          "“But I was not happy in my thoughts because...”",
-          "“When you forgive anyone, I also forgive that person. Whatever bad...”",
-          "“Because of that, I decided not to visit you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“When you forgive anyone, I also forgive that person. Whatever bad...”",
-        "reference": "2 Corinthians 2:10",
-        "explanation": "2 Corinthians 2:10 records: 'When you forgive anyone, I also forgive that person. Whatever bad thing somebody has done, I have Christ's authority to forgive them. And I do it to help you.'."
+        "correctAnswer": "I could not find my friend Titus there",
+        "reference": "2 Corinthians 2:13",
+        "explanation": "2 Corinthians 2:13 explains that but I was not happy in my thoughts because I could not find my friend Titus there."
       }
     ],
     "3": [
       {
         "id": "2co-3-q1",
         "questionNumber": 1,
-        "question": "According to 2 Corinthians 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Corinthians Chapter 3 begin?",
         "options": [
-          "It records: “We do not need any more to show that our work is good. Some peopl...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul talks about wives and husbands",
+          "Jesus speaks to Saul on the way to Damascus",
+          "God's Holy Spirit gives new life",
+          "Paul warns Christians to be careful how they live"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “We do not need any more to show that our work is good. Some peopl...”",
-        "reference": "2 Corinthians 3:1",
-        "explanation": "The chapter begins directly with the statement: 'We do not need any more to show that our work is good. Some people need to have letters from other people to say that they do good work. We do not need to show you letters like that. Nor do we need you to write a letter like that for us.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God's Holy Spirit gives new life",
+        "reference": "2 Corinthians 3:1–6",
+        "explanation": "2 Corinthians Chapter 3 opens with \"God's Holy Spirit gives new life\"."
       },
       {
         "id": "2co-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Corinthians 3:2?",
+        "question": "In 2 Corinthians 3:1 (God's Holy Spirit gives new life), what teaching or encouragement is given?",
         "options": [
-          "“We know that we cannot do this work by...”",
-          "“You yourselves show that we have done good work. You are...”",
-          "“The old covenant showed people that they were guilty....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God the Father already decided that you should be his people",
+          "I thank God that I myself did not baptize any of you except Crispus and Gaius",
+          "We do not need any more to show that our work is good",
+          "When you eat special meals together as believers, those false teachers meet with you"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You yourselves show that we have done good work. You are...”",
-        "reference": "2 Corinthians 3:2",
-        "explanation": "2 Corinthians 3:2 records: 'You yourselves show that we have done good work. You are like a letter that is written on our lives. Everybody can read that letter and they can understand it.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "We do not need any more to show that our work is good",
+        "reference": "2 Corinthians 3:1",
+        "explanation": "2 Corinthians 3:1 notes: we do not need any more to show that our work is good."
       },
       {
         "id": "2co-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Corinthians 3:3?",
+        "question": "In 2 Corinthians 3:2 (God's Holy Spirit gives new life), what teaching or encouragement is given?",
         "options": [
-          "“God has made us his servants. So we are...”",
-          "“The old covenant was great and powerful at one...”",
-          "“It is clear that you are like a letter that Christ...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You yourselves show that we have done good work",
+          "So, my friends, try very much to live in a way that pleases God",
+          "I caused the people of God's church to suffer very much",
+          "Then you will become stronger as a believer"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“It is clear that you are like a letter that Christ...”",
-        "reference": "2 Corinthians 3:3",
-        "explanation": "2 Corinthians 3:3 records: 'It is clear that you are like a letter that Christ himself has written. We are the people who brought God's message to you. Now people see what God has done in your lives. That is like a letter that they read. But it is not a letter that is written on paper with ink. It is the Spirit of the living God who wrote it. God did not write it on pieces of stone. Instead, he wrote it deep inside you.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "You yourselves show that we have done good work",
+        "reference": "2 Corinthians 3:2",
+        "explanation": "2 Corinthians 3:2 notes: you yourselves show that we have done good work."
       },
       {
         "id": "2co-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Corinthians 3:4?",
+        "question": "In 2 Corinthians 3:3 (God's Holy Spirit gives new life), what teaching or encouragement is given?",
         "options": [
-          "“Moses wrote the words of the old covenant on...”",
-          "“The old covenant was powerful, but it came to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We know that these things are true. Because of what Christ...”"
+          "But even if I made you sad by my letter, I am not sorry about that",
+          "But our spirits are becoming stronger every day!",
+          "I did not give you trouble",
+          "We are the people who brought God's message to you"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“We know that these things are true. Because of what Christ...”",
-        "reference": "2 Corinthians 3:4",
-        "explanation": "2 Corinthians 3:4 records: 'We know that these things are true. Because of what Christ has done, we trust God to help us.'."
+        "correctAnswer": "We are the people who brought God's message to you",
+        "reference": "2 Corinthians 3:3",
+        "explanation": "2 Corinthians 3:3 notes: we are the people who brought God's message to you."
       },
       {
         "id": "2co-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Corinthians 3:5?",
+        "question": "In 2 Corinthians Chapter 3, what happens after \"God's Holy Spirit gives new life\"?",
         "options": [
-          "“We know that we cannot do this work by ourselves. We...”",
-          "“So the new covenant, which comes from God's Spirit,...”",
-          "“So, because we know all this, we speak God's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God's new covenant shows his great power",
+          "The Lamb opens the seals on the scroll",
+          "Many people believe Peter's message",
+          "The tabernacle was necessary for the old covenant"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“We know that we cannot do this work by ourselves. We...”",
-        "reference": "2 Corinthians 3:5",
-        "explanation": "2 Corinthians 3:5 records: 'We know that we cannot do this work by ourselves. We never think that. But God makes us able to do it.'."
-      },
-      {
-        "id": "2co-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Corinthians 3:6?",
-        "options": [
-          "“The old covenant showed people that they were guilty....”",
-          "“God has made us his servants. So we are able to...”",
-          "“We are not like Moses. His face did not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God has made us his servants. So we are able to...”",
-        "reference": "2 Corinthians 3:6",
-        "explanation": "2 Corinthians 3:6 records: 'God has made us his servants. So we are able to tell people the message of his new covenant. This new covenant is not about rules that someone has written down. Instead, it comes from God's Spirit. Rules bring death as a punishment. But God's Spirit brings new life to us, not death.'."
-      },
-      {
-        "id": "2co-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Corinthians 3:7?",
-        "options": [
-          "“The old covenant was great and powerful at one...”",
-          "“But those Israelite people could not think properly. Even...”",
-          "“Moses wrote the words of the old covenant on pieces of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Moses wrote the words of the old covenant on pieces of...”",
-        "reference": "2 Corinthians 3:7",
-        "explanation": "2 Corinthians 3:7 records: 'Moses wrote the words of the old covenant on pieces of stone. It showed how great and powerful God was. Moses' face shone brightly after God spoke to him. It did not stay bright, but the Israelite people still could not look at Moses' face.'."
-      },
-      {
-        "id": "2co-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Corinthians 3:8?",
-        "options": [
-          "“The old covenant was powerful, but it came to...”",
-          "“Even today, when the Israelite people read Moses' books,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So the new covenant, which comes from God's Spirit, will show...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So the new covenant, which comes from God's Spirit, will show...”",
-        "reference": "2 Corinthians 3:8",
-        "explanation": "2 Corinthians 3:8 records: 'So the new covenant, which comes from God's Spirit, will show the power of God even more.'."
-      },
-      {
-        "id": "2co-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Corinthians 3:9?",
-        "options": [
-          "“The old covenant showed people that they were guilty. But God's...”",
-          "“So, because we know all this, we speak God's...”",
-          "“But when a person turns to trust the Lord,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The old covenant showed people that they were guilty. But God's...”",
-        "reference": "2 Corinthians 3:9",
-        "explanation": "2 Corinthians 3:9 records: 'The old covenant showed people that they were guilty. But God's new covenant makes people right with him. So the new covenant shows God's power even more than the old one did!'."
-      },
-      {
-        "id": "2co-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Corinthians 3:10?",
-        "options": [
-          "“We are not like Moses. His face did not...”",
-          "“The old covenant was great and powerful at one time. But...”",
-          "“The Lord is the same as the Spirit. And...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The old covenant was great and powerful at one time. But...”",
-        "reference": "2 Corinthians 3:10",
-        "explanation": "2 Corinthians 3:10 records: 'The old covenant was great and powerful at one time. But now we have God's new covenant instead of the old one. The great power of the new covenant shows that the old covenant is no longer powerful.'."
+        "correctAnswer": "God's new covenant shows his great power",
+        "reference": "2 Corinthians 3:7–18",
+        "explanation": "Following God's Holy Spirit gives new life, the chapter moves to God's new covenant shows his great power."
       }
     ],
     "4": [
       {
         "id": "2co-4-q1",
         "questionNumber": 1,
-        "question": "According to 2 Corinthians 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Corinthians Chapter 4 begin?",
         "options": [
-          "It records: “God has given us this work to speak his message. Because he has b...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "John the Baptist tells God's message to people",
+          "Peter tells a man to walk again",
+          "God's good news brings light",
+          "The Jewish leaders kill Stephen"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “God has given us this work to speak his message. Because he has b...”",
-        "reference": "2 Corinthians 4:1",
-        "explanation": "The chapter begins directly with the statement: 'God has given us this work to speak his message. Because he has been so kind to us, we are not afraid to continue.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God's good news brings light",
+        "reference": "2 Corinthians 4:1–6",
+        "explanation": "2 Corinthians Chapter 4 opens with \"God's good news brings light\"."
       },
       {
         "id": "2co-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Corinthians 4:2?",
+        "question": "In 2 Corinthians 4:1 (God's good news brings light), what teaching or encouragement is given?",
         "options": [
-          "“We do not speak a message about ourselves. We...”",
-          "“We refuse to do anything secretly that we might be ashamed...”",
-          "“We have many enemies, but we always have friends....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Give them the things that they need to continue on their journey",
+          "I have travelled on many journeys",
+          "God has given us this work to speak his message",
+          "A leader must not be proud"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“We refuse to do anything secretly that we might be ashamed...”",
-        "reference": "2 Corinthians 4:2",
-        "explanation": "2 Corinthians 4:2 records: 'We refuse to do anything secretly that we might be ashamed of. We do not tell lies. We do not change God's message to deceive people. No. We tell God's true message clearly. God himself sees that we teach people in an honest way. Everyone should understand that we only do what is right.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God has given us this work to speak his message",
+        "reference": "2 Corinthians 4:1",
+        "explanation": "2 Corinthians 4:1 notes: God has given us this work to speak his message."
       },
       {
         "id": "2co-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Corinthians 4:3?",
+        "question": "In 2 Corinthians 4:2 (God's good news brings light), what teaching or encouragement is given?",
         "options": [
-          "“God is the one who said, ‘Let light shine...”",
-          "“As we serve Jesus, we know that we may...”",
-          "“Some people may not understand the good news that we speak....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But anyone who obeys God's message shows that he really loves God completely",
+          "I did not give you trouble",
+          "We refuse to do anything secretly that we might be ashamed of",
+          "We tell his message to people from all countries, to bring Jesus honour"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Some people may not understand the good news that we speak....”",
-        "reference": "2 Corinthians 4:3",
-        "explanation": "2 Corinthians 4:3 records: 'Some people may not understand the good news that we speak. They are only the people who are losing their lives with God.'."
+        "correctAnswer": "We refuse to do anything secretly that we might be ashamed of",
+        "reference": "2 Corinthians 4:2",
+        "explanation": "2 Corinthians 4:2 notes: we refuse to do anything secretly that we might be ashamed of."
       },
       {
         "id": "2co-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Corinthians 4:4?",
+        "question": "In 2 Corinthians 4:3 (God's good news brings light), what teaching or encouragement is given?",
         "options": [
-          "“God has given us the gift to speak his...”",
-          "“Yes, as we live our lives, death is always...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Those people do not accept God's good news. The god of...”"
+          "You have troubles now",
+          "Some people may not understand the good news that we speak",
+          "God had made the world through him",
+          "All these apostles often met together to pray"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Those people do not accept God's good news. The god of...”",
-        "reference": "2 Corinthians 4:4",
-        "explanation": "2 Corinthians 4:4 records: 'Those people do not accept God's good news. The god of this world has confused their minds. They cannot see the light that the good news brings. That message teaches about the great power of Christ, who shows us exactly what God is like.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Some people may not understand the good news that we speak",
+        "reference": "2 Corinthians 4:3",
+        "explanation": "2 Corinthians 4:3 notes: some people may not understand the good news that we speak."
       },
       {
         "id": "2co-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Corinthians 4:5?",
+        "question": "In 2 Corinthians Chapter 4, what happens after \"God's good news brings light\"?",
         "options": [
-          "“We do not speak a message about ourselves. We tell people...”",
-          "“We receive trouble all the time, but that does...”",
-          "“So death is near to us, even as we...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We do not speak a message about ourselves. We tell people...”",
-        "reference": "2 Corinthians 4:5",
-        "explanation": "2 Corinthians 4:5 records: 'We do not speak a message about ourselves. We tell people that Jesus Christ is our Lord. Because we belong to Jesus, we have become your servants, not your masters.'."
-      },
-      {
-        "id": "2co-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Corinthians 4:6?",
-        "options": [
-          "“We have many enemies, but we always have friends....”",
-          "“God is the one who said, ‘Let light shine in the...”",
-          "“This is written in the Bible: ‘I believed in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God is the one who said, ‘Let light shine in the...”",
-        "reference": "2 Corinthians 4:6",
-        "explanation": "2 Corinthians 4:6 records: 'God is the one who said, ‘Let light shine in the dark.’ And he is the one who has caused his light to shine deep inside us. Because of that, we know how great and powerful God is. We see that his power shines brightly in Christ's face.'."
-      },
-      {
-        "id": "2co-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Corinthians 4:7?",
-        "options": [
-          "“As we serve Jesus, we know that we may...”",
-          "“God raised up the Lord Jesus, to become alive...”",
-          "“God has given us the gift to speak his message. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God has given us the gift to speak his message. But...”",
-        "reference": "2 Corinthians 4:7",
-        "explanation": "2 Corinthians 4:7 records: 'God has given us the gift to speak his message. But we ourselves are very weak. It is like we are keeping his valuable gift in clay pots. So it is clear that the great power of God's message comes from God himself. It does not come from us.'."
-      },
-      {
-        "id": "2co-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Corinthians 4:8?",
-        "options": [
-          "“Yes, as we live our lives, death is always...”",
-          "“In everything that we do, we want to help...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We receive trouble all the time, but that does not stop...”"
+          "Paul tells Timothy to teach God's message faithfully",
+          "Christians are God's children",
+          "Jesus teaches how to help poor people",
+          "God has prepared good things for his servants"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“We receive trouble all the time, but that does not stop...”",
-        "reference": "2 Corinthians 4:8",
-        "explanation": "2 Corinthians 4:8 records: 'We receive trouble all the time, but that does not stop us. We do not always know what to do, but we are not afraid to continue.'."
-      },
-      {
-        "id": "2co-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Corinthians 4:9?",
-        "options": [
-          "“We have many enemies, but we always have friends. People hurt...”",
-          "“So death is near to us, even as we...”",
-          "“That is why we are not afraid to continue...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We have many enemies, but we always have friends. People hurt...”",
-        "reference": "2 Corinthians 4:9",
-        "explanation": "2 Corinthians 4:9 records: 'We have many enemies, but we always have friends. People hurt us, but they never destroy us.'."
-      },
-      {
-        "id": "2co-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Corinthians 4:10?",
-        "options": [
-          "“This is written in the Bible: ‘I believed in...”",
-          "“As we serve Jesus, we know that we may die as...”",
-          "“We have these little troubles that continue for a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“As we serve Jesus, we know that we may die as...”",
-        "reference": "2 Corinthians 4:10",
-        "explanation": "2 Corinthians 4:10 records: 'As we serve Jesus, we know that we may die as he died. Because of that, our lives show that we live because he is alive.'."
+        "correctAnswer": "God has prepared good things for his servants",
+        "reference": "2 Corinthians 4:7–18",
+        "explanation": "Following God's good news brings light, the chapter moves to God has prepared good things for his servants."
       }
     ],
     "5": [
       {
         "id": "2co-5-q1",
         "questionNumber": 1,
-        "question": "According to 2 Corinthians 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Corinthians Chapter 5 begin?",
         "options": [
-          "It records: “Our bodies are like a tent that we live in here on earth. One day...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul speaks against Peter",
+          "A picture of two mountains",
+          "God is great and we should praise him",
+          "Christians will have new bodies in heaven"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Our bodies are like a tent that we live in here on earth. One day...”",
-        "reference": "2 Corinthians 5:1",
-        "explanation": "The chapter begins directly with the statement: 'Our bodies are like a tent that we live in here on earth. One day, that home will come to an end. But we know that God will give us a new home. It is not a house that a human builder has built. God has built it for us in heaven and we will live there for ever.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Christians will have new bodies in heaven",
+        "reference": "2 Corinthians 5:1–10",
+        "explanation": "2 Corinthians Chapter 5 opens with \"Christians will have new bodies in heaven\"."
       },
       {
         "id": "2co-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Corinthians 5:2?",
+        "question": "In 2 Corinthians 5:1 (Christians will have new bodies in heaven), what teaching or encouragement is given?",
         "options": [
-          "“God is the one who has prepared us to...”",
-          "“While we are in our bodies here on earth, we cry...”",
-          "“But all the time we want to please the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But these false teachers speak bad things against anything that they do not understand",
+          "Show that you really do belong to him!",
+          "One day, that home will come to an end",
+          "God has made you right with himself"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“While we are in our bodies here on earth, we cry...”",
-        "reference": "2 Corinthians 5:2",
-        "explanation": "2 Corinthians 5:2 records: 'While we are in our bodies here on earth, we cry inside ourselves. We want to go and live in our house that is in heaven.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "One day, that home will come to an end",
+        "reference": "2 Corinthians 5:1",
+        "explanation": "2 Corinthians 5:1 notes: one day, that home will come to an end."
       },
       {
         "id": "2co-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Corinthians 5:4?",
+        "question": "In 2 Corinthians 5:2 (Christians will have new bodies in heaven), what teaching or encouragement is given?",
         "options": [
-          "“As we live here, we have to trust God....”",
-          "“We know that the Lord will judge us, so...”",
-          "“While we still live in our bodies here on earth, we...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We have not hurt anyone",
+          "While we are in our bodies here on earth, we cry inside ourselves",
+          "On behalf of Christ, we say to you",
+          "Instead, they need to understand God's purpose for us"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“While we still live in our bodies here on earth, we...”",
-        "reference": "2 Corinthians 5:4",
-        "explanation": "2 Corinthians 5:4 records: 'While we still live in our bodies here on earth, we cry inside ourselves. Many difficult things happen to us. We do not really want to take off our old body. But we do want to put on our new body, like new clothes. When that happens, we will no longer need our old body which had to die. Instead, we will have a new body that will live for ever.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "While we are in our bodies here on earth, we cry inside ourselves",
+        "reference": "2 Corinthians 5:2",
+        "explanation": "2 Corinthians 5:2 notes: while we are in our bodies here on earth, we cry inside ourselves."
       },
       {
         "id": "2co-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Corinthians 5:6?",
+        "question": "In 2 Corinthians 5:3 (Christians will have new bodies in heaven), what teaching or encouragement is given?",
         "options": [
-          "“But all the time we want to please the...”",
-          "“To some people, we may seem to be crazy....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Because God's Spirit is with us, we continue to be brave....”"
+          "When we go to live there, we will not be without clothes and ashamed",
+          "The church is like Christ's body and he is its head",
+          "We have heard the good news that he brought to us",
+          "We thank God that he has made Titus ready to do that"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Because God's Spirit is with us, we continue to be brave....”",
-        "reference": "2 Corinthians 5:6",
-        "explanation": "2 Corinthians 5:6 records: 'Because God's Spirit is with us, we continue to be brave. While we still live here on earth, we know that we are not yet at home with the Lord.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "When we go to live there, we will not be without clothes and ashamed",
+        "reference": "2 Corinthians 5:3",
+        "explanation": "2 Corinthians 5:3 notes: when we go to live there, we will not be without clothes and ashamed."
       },
       {
         "id": "2co-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Corinthians 5:8?",
+        "question": "In 2 Corinthians Chapter 5, what happens after \"Christians will have new bodies in heaven\"?",
         "options": [
-          "“We are brave because we trust God. We would like to...”",
-          "“We know that the Lord will judge us, so...”",
-          "“He died on behalf of all people. So, while...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We are brave because we trust God. We would like to...”",
-        "reference": "2 Corinthians 5:8",
-        "explanation": "2 Corinthians 5:8 records: 'We are brave because we trust God. We would like to go away from our body here on earth. Then we would go to be at home with the Lord. And that would be better!'."
-      },
-      {
-        "id": "2co-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Corinthians 5:10?",
-        "options": [
-          "“To some people, we may seem to be crazy....”",
-          "“Because all of us must go and stand in front of...”",
-          "“When anyone belongs to Christ, they become a new...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Because all of us must go and stand in front of...”",
-        "reference": "2 Corinthians 5:10",
-        "explanation": "2 Corinthians 5:10 records: 'Because all of us must go and stand in front of Christ as our judge. He will decide about the things that we have done during our lives here on earth. Whether we have done good things or bad things, we will receive what is right for us.'."
-      },
-      {
-        "id": "2co-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Corinthians 5:12?",
-        "options": [
-          "“He died on behalf of all people. So, while...”",
-          "“God's message is this: By Christ's death, God was...”",
-          "“We are not trying again to make you think that our...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We are not trying again to make you think that our...”",
-        "reference": "2 Corinthians 5:12",
-        "explanation": "2 Corinthians 5:12 records: 'We are not trying again to make you think that our work is good. But we do want to give you the chance to be proud of us. Then you will be able to show the false teachers that they are wrong. They are proud about what they look like on the outside. They do not think about what they are really like inside themselves.'."
-      },
-      {
-        "id": "2co-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Corinthians 5:14?",
-        "options": [
-          "“When anyone belongs to Christ, they become a new...”",
-          "“Our bodies are like a tent that we live...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Whatever we do, we do it because Christ loves us. We...”"
+          "Jesus asks Levi to come with him",
+          "Herod's soldiers kill the young boys in Bethlehem",
+          "Luke explains about his report",
+          "Those who belong to Christ become new people"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Whatever we do, we do it because Christ loves us. We...”",
-        "reference": "2 Corinthians 5:14",
-        "explanation": "2 Corinthians 5:14 records: 'Whatever we do, we do it because Christ loves us. We know that one man, Christ, died on behalf of all people. So we also know that all of us died with him.'."
-      },
-      {
-        "id": "2co-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Corinthians 5:16?",
-        "options": [
-          "“So that changes how we think about people. We no longer...”",
-          "“God's message is this: By Christ's death, God was...”",
-          "“While we are in our bodies here on earth,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So that changes how we think about people. We no longer...”",
-        "reference": "2 Corinthians 5:16",
-        "explanation": "2 Corinthians 5:16 records: 'So that changes how we think about people. We no longer use human ideas to think what they are like. At one time, we thought about Christ as humans think. But now we think about him very differently!'."
-      },
-      {
-        "id": "2co-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Corinthians 5:18?",
-        "options": [
-          "“Our bodies are like a tent that we live...”",
-          "“All this is what God does for us. Because of what...”",
-          "“While we still live in our bodies here on...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“All this is what God does for us. Because of what...”",
-        "reference": "2 Corinthians 5:18",
-        "explanation": "2 Corinthians 5:18 records: 'All this is what God does for us. Because of what Christ has done, God has brought us back to himself, as his friends. Now he wants us to bring other people to be his friends too. That is the job that he has given to us.'."
+        "correctAnswer": "Those who belong to Christ become new people",
+        "reference": "2 Corinthians 5:11–21",
+        "explanation": "Following Christians will have new bodies in heaven, the chapter moves to those who belong to Christ become new people."
       }
     ],
     "6": [
       {
         "id": "2co-6-q1",
         "questionNumber": 1,
-        "question": "According to 2 Corinthians 6:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Corinthians Chapter 6 begin?",
         "options": [
-          "It records: “So, as we work together with God, we tell you to be careful. Reme...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "A wild animal comes up from the sea",
+          "There is only one true message of good news",
+          "Paul has continued to serve God through many troubles",
+          "Christ's sacrifice is necessary for the new covenant"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “So, as we work together with God, we tell you to be careful. Reme...”",
-        "reference": "2 Corinthians 6:1",
-        "explanation": "The chapter begins directly with the statement: 'So, as we work together with God, we tell you to be careful. Remember that God has been very kind and he has forgiven you. Do not waste that!'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Paul has continued to serve God through many troubles",
+        "reference": "2 Corinthians 6:1–2",
+        "explanation": "2 Corinthians Chapter 6 opens with \"Paul has continued to serve God through many troubles\"."
       },
       {
         "id": "2co-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Corinthians 6:2?",
+        "question": "In 2 Corinthians 6:1 (2 Corinthians Chapter 6), what teaching or encouragement is given?",
         "options": [
-          "“Sometimes people hit us. They put us in prison....”",
-          "“In the Bible God says: ‘I answered your prayer at the...”",
-          "“Some people do not want to know us. Other...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "And God told me",
+          "So, as we work together with God, we tell you to be careful",
+          "The Lord is the same as the Spirit",
+          "And God does not try to make anyone do a wrong thing"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“In the Bible God says: ‘I answered your prayer at the...”",
-        "reference": "2 Corinthians 6:2",
-        "explanation": "2 Corinthians 6:2 records: 'In the Bible God says: ‘I answered your prayer at the right time for me to help you. I helped you on the right day for me to save you.’ Listen! The right time is now! The day for God to save you is now!'."
+        "correctAnswer": "So, as we work together with God, we tell you to be careful",
+        "reference": "2 Corinthians 6:1",
+        "explanation": "2 Corinthians 6:1 notes: so, as we work together with God, we tell you to be careful."
       },
       {
         "id": "2co-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Corinthians 6:3?",
+        "question": "In 2 Corinthians 6:2 (2 Corinthians Chapter 6), what teaching or encouragement is given?",
         "options": [
-          "“We serve God honestly and with pure thoughts. We...”",
-          "“We seem to be sad, but really we are...”",
-          "“We do not want anyone to think bad things about our...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "If anyone does that, I pray that God would curse them",
+          "In the Bible God says: Listen!",
+          "Because of that, our lives show that we live because he is alive",
+          "I am afraid that the same thing might happen to you"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We do not want anyone to think bad things about our...”",
-        "reference": "2 Corinthians 6:3",
-        "explanation": "2 Corinthians 6:3 records: 'We do not want anyone to think bad things about our work. So we do nothing that might cause trouble for anyone.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "In the Bible God says: Listen!",
+        "reference": "2 Corinthians 6:2",
+        "explanation": "2 Corinthians 6:2 notes: in the Bible God says: Listen!."
       },
       {
         "id": "2co-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Corinthians 6:4?",
+        "question": "In 2 Corinthians Chapter 6, what happens after \"Paul has continued to serve God through many troubles\"?",
         "options": [
-          "“We speak a true message. God's power gives us...”",
-          "“Our friends at Corinth, we have spoken to you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Instead, in everything that we do, we want to show that...”"
+          "We must not turn away from God's message",
+          "The Christians in Corinth have made Paul happy",
+          "The Holy Spirit teaches Christians God's true message",
+          "God makes his home with believers"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Instead, in everything that we do, we want to show that...”",
-        "reference": "2 Corinthians 6:4",
-        "explanation": "2 Corinthians 6:4 records: 'Instead, in everything that we do, we want to show that we are God's servants. When people want to hurt us, we are patient and brave. We have many troubles. We become sad and upset.'."
+        "correctAnswer": "God makes his home with believers",
+        "reference": "2 Corinthians 6:3–13",
+        "explanation": "Following Paul has continued to serve God through many troubles, the chapter moves to God makes his home with believers."
       },
       {
         "id": "2co-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Corinthians 6:5?",
+        "question": "In 2 Corinthians 6:4 (Paul has continued to serve God through many troubles), what teaching or encouragement is given?",
         "options": [
-          "“Sometimes people hit us. They put us in prison. They attack...”",
-          "“Sometimes people respect us as important. Sometimes they think...”",
-          "“We have done nothing to stop you from being...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Sometimes people hit us. They put us in prison. They attack...”",
-        "reference": "2 Corinthians 6:5",
-        "explanation": "2 Corinthians 6:5 records: 'Sometimes people hit us. They put us in prison. They attack us. But we work hard. We cannot always sleep at night. We are often hungry.'."
-      },
-      {
-        "id": "2co-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Corinthians 6:6?",
-        "options": [
-          "“Some people do not want to know us. Other...”",
-          "“We serve God honestly and with pure thoughts. We know what...”",
-          "“I am speaking to you as I would speak...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“We serve God honestly and with pure thoughts. We know what...”",
-        "reference": "2 Corinthians 6:6",
-        "explanation": "2 Corinthians 6:6 records: 'We serve God honestly and with pure thoughts. We know what is true. We are patient and kind. God's Holy Spirit helps us. We love people in an honest way.'."
-      },
-      {
-        "id": "2co-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Corinthians 6:7?",
-        "options": [
-          "“We seem to be sad, but really we are...”",
-          "“Do not become united with people who do not...”",
-          "“We speak a true message. God's power gives us strength. We...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We speak a true message. God's power gives us strength. We...”",
-        "reference": "2 Corinthians 6:7",
-        "explanation": "2 Corinthians 6:7 records: 'We speak a true message. God's power gives us strength. We do what is right, so we fight like soldiers on God's behalf. It is like we have God's weapons in both hands!'."
-      },
-      {
-        "id": "2co-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Corinthians 6:8?",
-        "options": [
-          "“Our friends at Corinth, we have spoken to you...”",
-          "“Christ will never agree with the devil. People who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Sometimes people respect us as important. Sometimes they think that we...”"
+          "While this was happening, the people outside were waiting for Zechariah",
+          "So they asked us many times to help them to do this",
+          "First, because of what Jesus Christ has done for us, I thank my God for all of you",
+          "Instead, in everything that we do, we want to show that we are God's servants"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Sometimes people respect us as important. Sometimes they think that we...”",
-        "reference": "2 Corinthians 6:8",
-        "explanation": "2 Corinthians 6:8 records: 'Sometimes people respect us as important. Sometimes they think that we are worth nothing. People may insult us, or they may praise us. We only say true things, but some people still think that we deceive others.'."
-      },
-      {
-        "id": "2co-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Corinthians 6:9?",
-        "options": [
-          "“Some people do not want to know us. Other people accept...”",
-          "“We have done nothing to stop you from being...”",
-          "“Idols do not belong in God's house. Remember that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Some people do not want to know us. Other people accept...”",
-        "reference": "2 Corinthians 6:9",
-        "explanation": "2 Corinthians 6:9 records: 'Some people do not want to know us. Other people accept us as God's servants. It seems like we are dying, but look! We are still alive! People punish us, but they do not kill us.'."
-      },
-      {
-        "id": "2co-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Corinthians 6:10?",
-        "options": [
-          "“I am speaking to you as I would speak...”",
-          "“We seem to be sad, but really we are always happy....”",
-          "“And so, the Lord God says: ‘Come out from...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“We seem to be sad, but really we are always happy....”",
-        "reference": "2 Corinthians 6:10",
-        "explanation": "2 Corinthians 6:10 records: 'We seem to be sad, but really we are always happy. We seem to be poor, but we make many people rich. We seem to have nothing, but really we have everything.'."
+        "correctAnswer": "Instead, in everything that we do, we want to show that we are God's servants",
+        "reference": "2 Corinthians 6:4",
+        "explanation": "2 Corinthians 6:4 notes: instead, in everything that we do, we want to show that we are God's servants."
       }
     ],
     "7": [
       {
         "id": "2co-7-q1",
         "questionNumber": 1,
-        "question": "According to 2 Corinthians 7:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of 2 Corinthians Chapter 7?",
         "options": [
-          "It records: “So, my friends, God has promised these things to us. So we must k...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Holy Spirit helps Christians to do what is right",
+          "God is angry with people who do not respect him",
+          "The Christians in Corinth have made Paul happy",
+          "God has given us the Bible to show us what is right"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “So, my friends, God has promised these things to us. So we must k...”",
-        "reference": "2 Corinthians 7:1",
-        "explanation": "The chapter begins directly with the statement: 'So, my friends, God has promised these things to us. So we must keep ourselves clean from everything that makes our bodies or our spirits unclean. We must respect and obey God. Then we will become more and more like him.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The Christians in Corinth have made Paul happy",
+        "reference": "2 Corinthians 7:1–16",
+        "explanation": "2 Corinthians Chapter 7 centers on the Christians in Corinth have made Paul happy."
       },
       {
         "id": "2co-7-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Corinthians 7:2?",
+        "question": "In 2 Corinthians 7:1 (The Christians in Corinth have made Paul happy), what teaching or encouragement is given?",
         "options": [
-          "“When we arrived in Macedonia, our bodies did not...”",
-          "“Be friends with us. We have done nothing wrong to any...”",
-          "“So now I am happy, but not because my...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God has chosen us to serve him",
+          "So, my friends, God has promised these things to us",
+          "No, I am happy because it made you turn away from wrong things",
+          "So the wise people in this world are not important"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Be friends with us. We have done nothing wrong to any...”",
-        "reference": "2 Corinthians 7:2",
-        "explanation": "2 Corinthians 7:2 records: 'Be friends with us. We have done nothing wrong to any of you. We have not hurt anyone. We have not cheated anyone.'."
+        "correctAnswer": "So, my friends, God has promised these things to us",
+        "reference": "2 Corinthians 7:1",
+        "explanation": "2 Corinthians 7:1 notes: so, my friends, God has promised these things to us."
       },
       {
         "id": "2co-7-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Corinthians 7:3?",
+        "question": "In 2 Corinthians 7:2 (The Christians in Corinth have made Paul happy), what teaching or encouragement is given?",
         "options": [
-          "“But when people feel upset, God helps them to...”",
-          "“People need to become sad in the way that...”",
-          "“I am not saying this to make you feel ashamed. As...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You do not see him now, but you believe in him",
+          "Be friends with us",
+          "Even before God made anything, Jesus was already there as God's Son who rules everything",
+          "We thank God because people have told us good things about you"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I am not saying this to make you feel ashamed. As...”",
-        "reference": "2 Corinthians 7:3",
-        "explanation": "2 Corinthians 7:3 records: 'I am not saying this to make you feel ashamed. As I have told you before, you are our special friends. We will continue to love you, whether we live together or we die together.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Be friends with us",
+        "reference": "2 Corinthians 7:2",
+        "explanation": "2 Corinthians 7:2 notes: be friends with us."
       },
       {
         "id": "2co-7-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Corinthians 7:4?",
+        "question": "In 2 Corinthians 7:3 (The Christians in Corinth have made Paul happy), what teaching or encouragement is given?",
         "options": [
-          "“God comforted us not only because Titus came to...”",
-          "“You became sad in the way that God wanted....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I know you and I trust you. I am proud of...”"
+          "I am not saying this to make you feel ashamed",
+          "God sent him to tell people about the light",
+          "But it is not a letter that is written on paper with ink",
+          "So God will punish them in the end"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I know you and I trust you. I am proud of...”",
-        "reference": "2 Corinthians 7:4",
-        "explanation": "2 Corinthians 7:4 records: 'I know you and I trust you. I am proud of you. You have helped me to be strong. So, even when we have many troubles, I am still very happy.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "I am not saying this to make you feel ashamed",
+        "reference": "2 Corinthians 7:3",
+        "explanation": "2 Corinthians 7:3 notes: I am not saying this to make you feel ashamed."
       },
       {
         "id": "2co-7-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Corinthians 7:5?",
+        "question": "In 2 Corinthians 7:7, why did God comfort us not only?",
         "options": [
-          "“When we arrived in Macedonia, our bodies did not rest at...”",
-          "“But even if I made you sad by my...”",
-          "“So why did I write that letter to you?...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“When we arrived in Macedonia, our bodies did not rest at...”",
-        "reference": "2 Corinthians 7:5",
-        "explanation": "2 Corinthians 7:5 records: 'When we arrived in Macedonia, our bodies did not rest at all. We had many kinds of trouble. All around us, people argued with us. Inside us, we were afraid.'."
-      },
-      {
-        "id": "2co-7-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Corinthians 7:6?",
-        "options": [
-          "“So now I am happy, but not because my...”",
-          "“But when people feel upset, God helps them to be strong....”",
-          "“That is how God has comforted us. It was...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But when people feel upset, God helps them to be strong....”",
-        "reference": "2 Corinthians 7:6",
-        "explanation": "2 Corinthians 7:6 records: 'But when people feel upset, God helps them to be strong. And God made us happy when Titus arrived.'."
-      },
-      {
-        "id": "2co-7-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Corinthians 7:7?",
-        "options": [
-          "“People need to become sad in the way that...”",
-          "“I had told Titus that I was very proud...”",
-          "“God comforted us not only because Titus came to us. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Because of my faith",
+          "Because of what he says, I judge people",
+          "Titus came to us",
+          "You are united with Christ, you truly belong to God's people"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“God comforted us not only because Titus came to us. He...”",
+        "correctAnswer": "Titus came to us",
         "reference": "2 Corinthians 7:7",
-        "explanation": "2 Corinthians 7:7 records: 'God comforted us not only because Titus came to us. He comforted us also by what Titus told us about you. He said that you had helped him to be strong. He told us that you want to see me. He told us that you are very sad about what happened. He told us also that you are ready to help me. Because of what Titus told us about you, I was very happy.'."
-      },
-      {
-        "id": "2co-7-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Corinthians 7:8?",
-        "options": [
-          "“You became sad in the way that God wanted....”",
-          "“Now, when Titus thinks about you, he loves you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But even if I made you sad by my letter, I...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But even if I made you sad by my letter, I...”",
-        "reference": "2 Corinthians 7:8",
-        "explanation": "2 Corinthians 7:8 records: 'But even if I made you sad by my letter, I am not sorry about that. At one time, I was sorry that I had written it. I saw that my letter had made you sad. But you were sad only for a short time.'."
-      },
-      {
-        "id": "2co-7-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Corinthians 7:9?",
-        "options": [
-          "“So now I am happy, but not because my letter made...”",
-          "“So why did I write that letter to you?...”",
-          "“So, my friends, God has promised these things to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So now I am happy, but not because my letter made...”",
-        "reference": "2 Corinthians 7:9",
-        "explanation": "2 Corinthians 7:9 records: 'So now I am happy, but not because my letter made you sad. No, I am happy because it made you turn away from wrong things. You became sad as God wanted you to be sad. So, when the letter made you sad, we did not really hurt you.'."
-      },
-      {
-        "id": "2co-7-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Corinthians 7:10?",
-        "options": [
-          "“That is how God has comforted us. It was...”",
-          "“People need to become sad in the way that God wants....”",
-          "“So, my friends, God has promised these things to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“People need to become sad in the way that God wants....”",
-        "reference": "2 Corinthians 7:10",
-        "explanation": "2 Corinthians 7:10 records: 'People need to become sad in the way that God wants. When they are sad like that, it causes them to turn away from wrong things. Then God saves them from their sins. They will never be sorry about that! But when people become sad in the way that the world wants, it does not help them. They do not turn to God and they die in their spirits.'."
+        "explanation": "2 Corinthians 7:7 explains that God comforted us not only because titus came to us."
       }
     ],
     "8": [
       {
         "id": "2co-8-q1",
         "questionNumber": 1,
-        "question": "According to 2 Corinthians 8:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Corinthians Chapter 8 begin?",
         "options": [
-          "It records: “My Christian friends, let me tell you about the believers in the ...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul warns Timothy about false teachers",
+          "Christians in Corinth should be ready to help other believers",
+          "God will save Israel's people",
+          "Jesus teaches about marriage"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “My Christian friends, let me tell you about the believers in the ...”",
-        "reference": "2 Corinthians 8:1",
-        "explanation": "The chapter begins directly with the statement: 'My Christian friends, let me tell you about the believers in the churches in Macedonia. God has been very kind to them.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Christians in Corinth should be ready to help other believers",
+        "reference": "2 Corinthians 8:1–15",
+        "explanation": "2 Corinthians Chapter 8 opens with \"Christians in Corinth should be ready to help other believers\"."
       },
       {
         "id": "2co-8-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Corinthians 8:2?",
+        "question": "In 2 Corinthians 8:1 (Christians in Corinth should be ready to help other believers), what teaching or encouragement is given?",
         "options": [
-          "“They did more than we had even hoped for!...”",
-          "“They have had bad troubles, but they continued to be very...”",
-          "“You know that our Lord Jesus Christ is very...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We were the first people to come as far as Corinth and tell you the good news about Christ",
+          "Now you are suffering because you belong to God's kingdom",
+          "God has been very kind to them",
+          "Because they continue to do those bad things, they refuse to accept God's true message"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They have had bad troubles, but they continued to be very...”",
-        "reference": "2 Corinthians 8:2",
-        "explanation": "2 Corinthians 8:2 records: 'They have had bad troubles, but they continued to be very happy. As a result, they gave a lot of money to other people. They themselves are very poor, but they still helped other people a lot.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God has been very kind to them",
+        "reference": "2 Corinthians 8:1",
+        "explanation": "2 Corinthians 8:1 notes: God has been very kind to them."
       },
       {
         "id": "2co-8-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Corinthians 8:4?",
+        "question": "In 2 Corinthians 8:2 (Christians in Corinth should be ready to help other believers), what teaching or encouragement is given?",
         "options": [
-          "“You have so much of everything! You trust God...”",
-          "“Now finish the work. When you started, you wanted...”",
-          "“They wanted the chance to help God's people. That would make...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "As a result, they gave a lot of money to other people",
+          "I do not want to spoil that power with clever words",
+          "God gave his Son the authority to create everything, so that his Son would receive honour",
+          "But I am still happy because I am serving Christ"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“They wanted the chance to help God's people. That would make...”",
-        "reference": "2 Corinthians 8:4",
-        "explanation": "2 Corinthians 8:4 records: 'They wanted the chance to help God's people. That would make them happy. So they asked us many times to help them to do this.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "As a result, they gave a lot of money to other people",
+        "reference": "2 Corinthians 8:2",
+        "explanation": "2 Corinthians 8:2 notes: as a result, they gave a lot of money to other people."
       },
       {
         "id": "2co-8-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Corinthians 8:6?",
+        "question": "In 2 Corinthians 8:3 (Christians in Corinth should be ready to help other believers), what teaching or encouragement is given?",
         "options": [
-          "“You know that our Lord Jesus Christ is very...”",
-          "“My purpose is not to bring trouble to you....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Because of that, we asked Titus to continue to help you....”"
+          "In the beginning, the Word was already there",
+          "When Christ died as a sacrifice on the cross, he paid the price to make us free",
+          "The next day, John saw Jesus, who was coming towards him",
+          "Let me tell you this"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Because of that, we asked Titus to continue to help you....”",
-        "reference": "2 Corinthians 8:6",
-        "explanation": "2 Corinthians 8:6 records: 'Because of that, we asked Titus to continue to help you. He is the person who helped you to start giving money. So he will help you to finish this good work.'."
+        "correctAnswer": "Let me tell you this",
+        "reference": "2 Corinthians 8:3",
+        "explanation": "2 Corinthians 8:3 notes: let me tell you this."
       },
       {
         "id": "2co-8-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Corinthians 8:8?",
+        "question": "In 2 Corinthians Chapter 8, what happens after \"Christians in Corinth should be ready to help other believers\"?",
         "options": [
-          "“I am not telling you that you must do this. I...”",
-          "“Now finish the work. When you started, you wanted...”",
-          "“It says this in the Bible: ‘The person who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I am not telling you that you must do this. I...”",
-        "reference": "2 Corinthians 8:8",
-        "explanation": "2 Corinthians 8:8 records: 'I am not telling you that you must do this. I have told you how much other believers want to give their money. In that way, I want to see if you really love other people who need your help.'."
-      },
-      {
-        "id": "2co-8-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Corinthians 8:10?",
-        "options": [
-          "“My purpose is not to bring trouble to you....”",
-          "“This is what I think you should do. Last year, you...”",
-          "“He was very happy when we asked him to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“This is what I think you should do. Last year, you...”",
-        "reference": "2 Corinthians 8:10",
-        "explanation": "2 Corinthians 8:10 records: 'This is what I think you should do. Last year, you were the first people to give money. You really wanted to do that. So the best thing for you is to finish what you started to do.'."
-      },
-      {
-        "id": "2co-8-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Corinthians 8:12?",
-        "options": [
-          "“It says this in the Bible: ‘The person who...”",
-          "“Those Christians in the other churches have also chosen...”",
-          "“If you really want to give, then God will accept your...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God will punish false teachers",
+          "God has chosen Paul to help the Gentiles",
+          "Paul will send Titus to Corinth",
+          "A great crowd of people from every nation"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“If you really want to give, then God will accept your...”",
-        "reference": "2 Corinthians 8:12",
-        "explanation": "2 Corinthians 8:12 records: 'If you really want to give, then God will accept your gift. God does not want you to give more than you are able to give. He will be happy about what you can give.'."
-      },
-      {
-        "id": "2co-8-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Corinthians 8:14?",
-        "options": [
-          "“He was very happy when we asked him to...”",
-          "“Our purpose is to do only what is right....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“At this time, you yourselves have plenty. So you are able...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“At this time, you yourselves have plenty. So you are able...”",
-        "reference": "2 Corinthians 8:14",
-        "explanation": "2 Corinthians 8:14 records: 'At this time, you yourselves have plenty. So you are able to help those people who do not have enough. One day, things may change. They may have plenty, and you may not have enough. Then they can give money to help you. In that way, you will all have enough when you need it.'."
-      },
-      {
-        "id": "2co-8-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Corinthians 8:16?",
-        "options": [
-          "“Titus wants to help you just as much as we do....”",
-          "“Those Christians in the other churches have also chosen...”",
-          "“As for Titus himself, he works along with me,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Titus wants to help you just as much as we do....”",
-        "reference": "2 Corinthians 8:16",
-        "explanation": "2 Corinthians 8:16 records: 'Titus wants to help you just as much as we do. We thank God that he has made Titus ready to do that.'."
-      },
-      {
-        "id": "2co-8-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Corinthians 8:18?",
-        "options": [
-          "“Our purpose is to do only what is right....”",
-          "“We are sending another man with Titus. He is also a...”",
-          "“My Christian friends, let me tell you about the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“We are sending another man with Titus. He is also a...”",
-        "reference": "2 Corinthians 8:18",
-        "explanation": "2 Corinthians 8:18 records: 'We are sending another man with Titus. He is also a believer. The Christians in all the other churches praise this man. They say that he works hard to tell people the good news about Christ.'."
+        "correctAnswer": "Paul will send Titus to Corinth",
+        "reference": "2 Corinthians 8:16–24",
+        "explanation": "Following Christians in Corinth should be ready to help other believers, the chapter moves to Paul will send Titus to Corinth."
       }
     ],
     "9": [
       {
         "id": "2co-9-q1",
         "questionNumber": 1,
-        "question": "According to 2 Corinthians 9:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Corinthians Chapter 9 begin?",
         "options": [
-          "It records: “I do not need to write to you about the money that you want to se...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Joseph takes Mary and Jesus back to Israel",
+          "The Christians should prepare to send their gift to Jerusalem",
+          "Jesus teaches about where he belongs",
+          "Joseph takes Mary and Jesus to Egypt"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I do not need to write to you about the money that you want to se...”",
-        "reference": "2 Corinthians 9:1",
-        "explanation": "The chapter begins directly with the statement: 'I do not need to write to you about the money that you want to send to God's people in Jerusalem.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The Christians should prepare to send their gift to Jerusalem",
+        "reference": "2 Corinthians 9:1–5",
+        "explanation": "2 Corinthians Chapter 9 opens with \"The Christians should prepare to send their gift to Jerusalem\"."
       },
       {
         "id": "2co-9-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Corinthians 9:2?",
+        "question": "In 2 Corinthians 9:2 (The Christians should prepare to send their gift to Jerusalem), what teaching or encouragement is given?",
         "options": [
-          "“So I decided to tell these men to visit...”",
-          "“I know that you want to help very much. I have...”",
-          "“The Bible says this about someone who helps other...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "When we come to you, we will do what we have written in our letters",
+          "I know that you want to help very much",
+          "God has given us this work to speak his message",
+          "The people agreed that they had done wrong things"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“I know that you want to help very much. I have...”",
+        "correctAnswer": "I know that you want to help very much",
         "reference": "2 Corinthians 9:2",
-        "explanation": "2 Corinthians 9:2 records: 'I know that you want to help very much. I have told the believers in Macedonia how good you are. I tell them that you believers in Achaia have been ready to give your money since last year. Because you are so ready to help, most of them now also want to help.'."
+        "explanation": "2 Corinthians 9:2 notes: I know that you want to help very much."
       },
       {
         "id": "2co-9-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Corinthians 9:3?",
+        "question": "In 2 Corinthians 9:3 (The Christians should prepare to send their gift to Jerusalem), what teaching or encouragement is given?",
         "options": [
-          "“Remember this: If a farmer plants only a few...”",
-          "“It is God who supplies seeds for the farmer...”",
-          "“But I do not want the way that I have praised...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "And you should choose leaders of the believers in every town, as I told you",
+          "But I do not want the way that I have praised you not to be true",
+          "Together, we have known how kind God is",
+          "The good news explains how God accepts people as right with himself"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But I do not want the way that I have praised...”",
+        "correctAnswerIndex": 1,
+        "correctAnswer": "But I do not want the way that I have praised you not to be true",
         "reference": "2 Corinthians 9:3",
-        "explanation": "2 Corinthians 9:3 records: 'But I do not want the way that I have praised you not to be true. So I am sending these men, our Christian friends, to come to you. I want to be sure that you will be ready to give your money. That is what I have told people about you.'."
+        "explanation": "2 Corinthians 9:3 notes: but I do not want the way that I have praised you not to be true."
       },
       {
         "id": "2co-9-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Corinthians 9:4?",
+        "question": "In 2 Corinthians Chapter 9, what happens after \"The Christians should prepare to send their gift to Jerusalem\"?",
         "options": [
-          "“Each of you should think carefully and then decide...”",
-          "“God will make you rich with many good things....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Perhaps some believers from Macedonia might come with me. If you...”"
+          "Sin has no authority in the lives of Christians",
+          "The seventh angel with a trumpet brings a vision of heaven",
+          "Be happy to share what God has given to you",
+          "John writes to his friend Gaius"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Perhaps some believers from Macedonia might come with me. If you...”",
-        "reference": "2 Corinthians 9:4",
-        "explanation": "2 Corinthians 9:4 records: 'Perhaps some believers from Macedonia might come with me. If you are not ready when we come, we would be ashamed. We would be ashamed because we trusted you. And I think that you would be ashamed as well!'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Be happy to share what God has given to you",
+        "reference": "2 Corinthians 9:6–15",
+        "explanation": "Following the Christians should prepare to send their gift to Jerusalem, the chapter moves to be happy to share what God has given to you."
       },
       {
         "id": "2co-9-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Corinthians 9:5?",
+        "question": "In 2 Corinthians 9:11, why will many people thank God?",
         "options": [
-          "“So I decided to tell these men to visit you before...”",
-          "“Since God loves you, he is able to give...”",
-          "“This good work that you are doing is helping...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So I decided to tell these men to visit you before...”",
-        "reference": "2 Corinthians 9:5",
-        "explanation": "2 Corinthians 9:5 records: 'So I decided to tell these men to visit you before I come myself. They will help you to prepare the gift that you promised. Then it will be ready when I arrive. Everyone will know that you really wanted to give this gift. Nobody has made you give it.'."
-      },
-      {
-        "id": "2co-9-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Corinthians 9:6?",
-        "options": [
-          "“The Bible says this about someone who helps other...”",
-          "“Remember this: If a farmer plants only a few seeds, he...”",
-          "“Your gift of money will show people that you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We believe that God will help us",
+          "Because of your gifts that we take to them",
+          "We have lived in this world in the way that Jesus lived",
+          "We are united with Christ Jesus"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Remember this: If a farmer plants only a few seeds, he...”",
-        "reference": "2 Corinthians 9:6",
-        "explanation": "2 Corinthians 9:6 records: 'Remember this: If a farmer plants only a few seeds, he will not get much as a result. But if he plants plenty of seeds, he will get a big harvest.'."
-      },
-      {
-        "id": "2co-9-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Corinthians 9:7?",
-        "options": [
-          "“It is God who supplies seeds for the farmer...”",
-          "“They will want to thank you. They will pray...”",
-          "“Each of you should think carefully and then decide how much...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Each of you should think carefully and then decide how much...”",
-        "reference": "2 Corinthians 9:7",
-        "explanation": "2 Corinthians 9:7 records: 'Each of you should think carefully and then decide how much you can give. Then you will not be sad to give that money. Nobody has made you give it. God loves someone who is happy to give help to other people.'."
-      },
-      {
-        "id": "2co-9-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Corinthians 9:8?",
-        "options": [
-          "“God will make you rich with many good things....”",
-          "“I do not need to write to you about...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Since God loves you, he is able to give you more...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Since God loves you, he is able to give you more...”",
-        "reference": "2 Corinthians 9:8",
-        "explanation": "2 Corinthians 9:8 records: 'Since God loves you, he is able to give you more than you need. You will always have every good thing that you need for yourselves. And you will have enough to do many good things to help other people.'."
-      },
-      {
-        "id": "2co-9-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Corinthians 9:9?",
-        "options": [
-          "“The Bible says this about someone who helps other people: ‘He...”",
-          "“This good work that you are doing is helping...”",
-          "“I do not need to write to you about...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Bible says this about someone who helps other people: ‘He...”",
-        "reference": "2 Corinthians 9:9",
-        "explanation": "2 Corinthians 9:9 records: 'The Bible says this about someone who helps other people: ‘He has shared his things with many poor people. People will always remember the good things that he has done.’'."
-      },
-      {
-        "id": "2co-9-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Corinthians 9:10?",
-        "options": [
-          "“Your gift of money will show people that you...”",
-          "“It is God who supplies seeds for the farmer to plant....”",
-          "“I know that you want to help very much....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“It is God who supplies seeds for the farmer to plant....”",
-        "reference": "2 Corinthians 9:10",
-        "explanation": "2 Corinthians 9:10 records: 'It is God who supplies seeds for the farmer to plant. It is God who supplies bread for food. God will help you in the same way. He will give you plenty of things so that you can help other people. You will be like a farmer who plants many seeds. And God will cause those seeds to grow. There will be many good results from the help that you give to other people. That will be like a great harvest.'."
+        "correctAnswer": "Because of your gifts that we take to them",
+        "reference": "2 Corinthians 9:11",
+        "explanation": "2 Corinthians 9:11 explains that this happened because of your gifts that we take to them."
       }
     ],
     "10": [
       {
         "id": "2co-10-q1",
         "questionNumber": 1,
-        "question": "According to 2 Corinthians 10:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Corinthians Chapter 10 begin?",
         "options": [
-          "It records: “I, Paul, need to ask you something. Perhaps you think that I am o...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God himself decides who will be his people",
+          "Seven angels bring the final troubles",
+          "The good news about Christ brings new life to people",
+          "God has given authority to Paul as an apostle"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I, Paul, need to ask you something. Perhaps you think that I am o...”",
-        "reference": "2 Corinthians 10:1",
-        "explanation": "The chapter begins directly with the statement: 'I, Paul, need to ask you something. Perhaps you think that I am only humble when I am present there with you. You think that I only speak strongly to you when I am far away! Now I am away from you. But I am still humble and kind, like Christ is.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God has given authority to Paul as an apostle",
+        "reference": "2 Corinthians 10:1–11",
+        "explanation": "2 Corinthians Chapter 10 opens with \"God has given authority to Paul as an apostle\"."
       },
       {
         "id": "2co-10-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Corinthians 10:2?",
+        "question": "In 2 Corinthians 10:1 (God has given authority to Paul as an apostle), what teaching or encouragement is given?",
         "options": [
-          "“People may speak proud ideas that stop other people...”",
-          "“So please listen to what I am asking you. Some people...”",
-          "“When I write letters to you, I am not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I am the one who is the first and also the last",
+          "I, Paul, need to ask you something",
+          "When we arrived in Macedonia, our bodies did not rest at all",
+          "But Jesus Christ shows us completely who God is"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“So please listen to what I am asking you. Some people...”",
-        "reference": "2 Corinthians 10:2",
-        "explanation": "2 Corinthians 10:2 records: 'So please listen to what I am asking you. Some people among you think that we live like people who belong to this world. When I come to visit you, I am sure that I will be brave enough to speak against those people. But I do not want to have to speak strongly like that against all of you.'."
+        "correctAnswer": "I, Paul, need to ask you something",
+        "reference": "2 Corinthians 10:1",
+        "explanation": "2 Corinthians 10:1 notes: I, Paul, need to ask you something."
       },
       {
         "id": "2co-10-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Corinthians 10:3?",
+        "question": "In 2 Corinthians 10:2 (God has given authority to Paul as an apostle), what teaching or encouragement is given?",
         "options": [
-          "“You must show that you are ready to obey...”",
-          "“Some people say: ‘Paul's letters are powerful and they...”",
-          "“It is true that we live in this world as humans....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So please listen to what I am asking you",
+          "You do good things because you believe in Christ",
+          "So, if we say that we have not done any wrong thing, we are saying that God tells lies",
+          "The Lord has shown me special things, like in a dream"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“It is true that we live in this world as humans....”",
-        "reference": "2 Corinthians 10:3",
-        "explanation": "2 Corinthians 10:3 records: 'It is true that we live in this world as humans. But we do not use our human ideas to fight against what is wrong.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "So please listen to what I am asking you",
+        "reference": "2 Corinthians 10:2",
+        "explanation": "2 Corinthians 10:2 notes: so please listen to what I am asking you."
       },
       {
         "id": "2co-10-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Corinthians 10:4?",
+        "question": "In 2 Corinthians 10:3 (God has given authority to Paul as an apostle), what teaching or encouragement is given?",
         "options": [
-          "“Take a careful look at what is happening among...”",
-          "“Anyone who says things like that should understand this:...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“It is like we are fighting in a war, but we...”"
+          "As a result, you are very happy",
+          "You do not need to know the day or the time when this will happen",
+          "We could not even try to be like those people",
+          "But we do not use our human ideas to fight against what is wrong"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“It is like we are fighting in a war, but we...”",
-        "reference": "2 Corinthians 10:4",
-        "explanation": "2 Corinthians 10:4 records: 'It is like we are fighting in a war, but we do not use human weapons. Instead, we use God's weapons. Those weapons are powerful enough to destroy the enemy's strong places. We use those weapons to destroy people's wrong ideas.'."
+        "correctAnswer": "But we do not use our human ideas to fight against what is wrong",
+        "reference": "2 Corinthians 10:3",
+        "explanation": "2 Corinthians 10:3 notes: but we do not use our human ideas to fight against what is wrong."
       },
       {
         "id": "2co-10-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Corinthians 10:5?",
+        "question": "In 2 Corinthians Chapter 10, what happens after \"God has given authority to Paul as an apostle\"?",
         "options": [
-          "“People may speak proud ideas that stop other people from knowing...”",
-          "“You may think that I am too proud of...”",
-          "“Some people praise themselves. They say how clever they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“People may speak proud ideas that stop other people from knowing...”",
-        "reference": "2 Corinthians 10:5",
-        "explanation": "2 Corinthians 10:5 records: 'People may speak proud ideas that stop other people from knowing God. We show that those ideas are completely wrong. We change the way that people think, so that they want to obey Christ.'."
-      },
-      {
-        "id": "2co-10-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Corinthians 10:6?",
-        "options": [
-          "“When I write letters to you, I am not...”",
-          "“You must show that you are ready to obey completely. Then...”",
-          "“As for us, we will only be proud of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You must show that you are ready to obey completely. Then...”",
-        "reference": "2 Corinthians 10:6",
-        "explanation": "2 Corinthians 10:6 records: 'You must show that you are ready to obey completely. Then we will be ready to punish anyone who refuses to obey in any way.'."
-      },
-      {
-        "id": "2co-10-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Corinthians 10:7?",
-        "options": [
-          "“Some people say: ‘Paul's letters are powerful and they...”",
-          "“We were the first people to come as far...”",
-          "“Take a careful look at what is happening among you. If...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Take a careful look at what is happening among you. If...”",
-        "reference": "2 Corinthians 10:7",
-        "explanation": "2 Corinthians 10:7 records: 'Take a careful look at what is happening among you. If anyone is sure that he belongs to Christ, he should remember this: We also belong to Christ, just as he does.'."
-      },
-      {
-        "id": "2co-10-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Corinthians 10:8?",
-        "options": [
-          "“Anyone who says things like that should understand this:...”",
-          "“We do not praise ourselves for the work that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You may think that I am too proud of my authority....”"
+          "Jesus teaches his disciples",
+          "Jude writes to God's people",
+          "People talk about whether Jesus is the Messiah",
+          "Paul is proud of the work that God has given him to do"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“You may think that I am too proud of my authority....”",
-        "reference": "2 Corinthians 10:8",
-        "explanation": "2 Corinthians 10:8 records: 'You may think that I am too proud of my authority. But it is the Lord who has given that authority to us apostles. We have that authority so that we can help you become stronger as believers. We do not have it so that we can destroy you! So I am not ashamed to be proud of this.'."
-      },
-      {
-        "id": "2co-10-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Corinthians 10:9?",
-        "options": [
-          "“When I write letters to you, I am not trying to...”",
-          "“Some people praise themselves. They say how clever they...”",
-          "“Then we want to tell God's good news to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“When I write letters to you, I am not trying to...”",
-        "reference": "2 Corinthians 10:9",
-        "explanation": "2 Corinthians 10:9 records: 'When I write letters to you, I am not trying to frighten you. Please do not think that.'."
-      },
-      {
-        "id": "2co-10-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Corinthians 10:10?",
-        "options": [
-          "“As for us, we will only be proud of...”",
-          "“Some people say: ‘Paul's letters are powerful and they say strong...”",
-          "“The Bible says this: ‘If you want to be...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Some people say: ‘Paul's letters are powerful and they say strong...”",
-        "reference": "2 Corinthians 10:10",
-        "explanation": "2 Corinthians 10:10 records: 'Some people say: ‘Paul's letters are powerful and they say strong things. But when he himself is here with us, he seems to be weak. And the words that he speaks have no value.’'."
+        "correctAnswer": "Paul is proud of the work that God has given him to do",
+        "reference": "2 Corinthians 10:12–18",
+        "explanation": "Following God has given authority to Paul as an apostle, the chapter moves to Paul is proud of the work that God has given him to do."
       }
     ],
     "11": [
       {
         "id": "2co-11-q1",
         "questionNumber": 1,
-        "question": "According to 2 Corinthians 11:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Corinthians Chapter 11 begin?",
         "options": [
-          "It records: “Please be patient with me! I am speaking like a fool. I know that...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul warns about false teachers",
+          "Do not boast about what you will do",
+          "False teachers do not understand the truth",
+          "Jesus chooses 12 men to be his apostles"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Please be patient with me! I am speaking like a fool. I know that...”",
-        "reference": "2 Corinthians 11:1",
-        "explanation": "The chapter begins directly with the statement: 'Please be patient with me! I am speaking like a fool. I know that you are being patient with me already!'."
+        "correctAnswer": "Paul warns about false teachers",
+        "reference": "2 Corinthians 11:1–15",
+        "explanation": "2 Corinthians Chapter 11 opens with \"Paul warns about false teachers\"."
       },
       {
         "id": "2co-11-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Corinthians 11:3?",
+        "question": "In 2 Corinthians 11:1 (Paul warns about false teachers), what teaching or encouragement is given?",
         "options": [
-          "“Perhaps I do not speak as well as they...”",
-          "“Remember how the snake deceived Eve. Because he was clever, she...”",
-          "“The message that I speak about Christ is true....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Judas belonged to our group of disciples",
+          "Yes, whenever I am weak, then I am strong",
+          "14 years ago, God quickly took this man up to the third heaven",
+          "Please be patient with me!"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Remember how the snake deceived Eve. Because he was clever, she...”",
-        "reference": "2 Corinthians 11:3",
-        "explanation": "2 Corinthians 11:3 records: 'Remember how the snake deceived Eve. Because he was clever, she believed his lies. I am afraid that the same thing might happen to you. False teachers may make you believe wrong things. Then you will no longer love Christ in a pure and honest way.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Please be patient with me!",
+        "reference": "2 Corinthians 11:1",
+        "explanation": "2 Corinthians 11:1 notes: please be patient with me!."
       },
       {
         "id": "2co-11-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Corinthians 11:6?",
+        "question": "In 2 Corinthians 11:2 (Paul warns about false teachers), what teaching or encouragement is given?",
         "options": [
-          "“When I was there with you, I never made...”",
-          "“Those people are false apostles. They do not work...”",
-          "“Perhaps I do not speak as well as they speak. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God wants to keep you for himself",
+          "God, our Saviour, is the one who commanded that I should be an apostle",
+          "Then you will be able to live in a way that the Lord wants you to live",
+          "I am happy because they are living in a good way"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Perhaps I do not speak as well as they speak. But...”",
-        "reference": "2 Corinthians 11:6",
-        "explanation": "2 Corinthians 11:6 records: 'Perhaps I do not speak as well as they speak. But I do know what I am speaking about. We have always made this very clear to you in everything that we do.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "God wants to keep you for himself",
+        "reference": "2 Corinthians 11:2",
+        "explanation": "2 Corinthians 11:2 notes: God wants to keep you for himself."
       },
       {
         "id": "2co-11-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Corinthians 11:9?",
+        "question": "In 2 Corinthians 11:3 (Paul warns about false teachers), what teaching or encouragement is given?",
         "options": [
-          "“Yes, I will continue to work among you in...”",
-          "“I say this again: nobody should think that I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“When I was there with you, I never made you help...”"
+          "Because I have heard these good things about you",
+          "Do this because you belong to Christ Jesus",
+          "I pray that God will bring light into your minds",
+          "Remember how the snake deceived Eve"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“When I was there with you, I never made you help...”",
-        "reference": "2 Corinthians 11:9",
-        "explanation": "2 Corinthians 11:9 records: 'When I was there with you, I never made you help me. Even when I needed something, I did not cause trouble to anyone. Instead, the believers who came from Macedonia gave me everything that I needed. I was very careful never to cause you to have trouble. And I will continue to be careful like that.'."
+        "correctAnswer": "Remember how the snake deceived Eve",
+        "reference": "2 Corinthians 11:3",
+        "explanation": "2 Corinthians 11:3 notes: remember how the snake deceived Eve."
       },
       {
         "id": "2co-11-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Corinthians 11:12?",
+        "question": "In 2 Corinthians Chapter 11, what happens after \"Paul warns about false teachers\"?",
         "options": [
-          "“Yes, I will continue to work among you in the way...”",
-          "“So do not be surprised when Satan's servants do...”",
-          "“You think that you are very wise! So you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Yes, I will continue to work among you in the way...”",
-        "reference": "2 Corinthians 11:12",
-        "explanation": "2 Corinthians 11:12 records: 'Yes, I will continue to work among you in the way that I am already doing. I will not take any pay from you. Then there will be no chance for those other teachers to be proud about themselves. They will not be able to say that they work in the same way that we do.'."
-      },
-      {
-        "id": "2co-11-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Corinthians 11:15?",
-        "options": [
-          "“But many other people are using human ideas to...”",
-          "“So do not be surprised when Satan's servants do the same...”",
-          "“Are they proud that they are Hebrew people? So...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So do not be surprised when Satan's servants do the same...”",
-        "reference": "2 Corinthians 11:15",
-        "explanation": "2 Corinthians 11:15 records: 'So do not be surprised when Satan's servants do the same thing. They can also seem to be serving God. They may seem to be doing good things, but really what they do is bad. So God will punish them in the end.'."
-      },
-      {
-        "id": "2co-11-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Corinthians 11:18?",
-        "options": [
-          "“But we were not brave enough to do things...”",
-          "“Three times the Romans punished me with sticks. People...”",
-          "“But many other people are using human ideas to praise themselves....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul writes to Christians in Galatia",
+          "Paul teaches about Christian families",
+          "Paul has suffered as a servant of God",
+          "Wise men come to worship Jesus"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“But many other people are using human ideas to praise themselves....”",
-        "reference": "2 Corinthians 11:18",
-        "explanation": "2 Corinthians 11:18 records: 'But many other people are using human ideas to praise themselves. So I will also do that.'."
-      },
-      {
-        "id": "2co-11-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Corinthians 11:21?",
-        "options": [
-          "“At five different times, the Jewish leaders punished me...”",
-          "“All these troubles have caused me to suffer. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But we were not brave enough to do things like that...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But we were not brave enough to do things like that...”",
-        "reference": "2 Corinthians 11:21",
-        "explanation": "2 Corinthians 11:21 records: 'But we were not brave enough to do things like that to you. Should I be ashamed of that? But other people are brave enough to praise themselves. So I will also be proud of the same things. (Now I am talking like a fool!)'."
-      },
-      {
-        "id": "2co-11-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Corinthians 11:24?",
-        "options": [
-          "“At five different times, the Jewish leaders punished me with whips....”",
-          "“I have worked very hard, and I have been...”",
-          "“I am not telling lies. God, the Father of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“At five different times, the Jewish leaders punished me with whips....”",
-        "reference": "2 Corinthians 11:24",
-        "explanation": "2 Corinthians 11:24 records: 'At five different times, the Jewish leaders punished me with whips. Each time they hit me 39 times.'."
-      },
-      {
-        "id": "2co-11-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Corinthians 11:27?",
-        "options": [
-          "“If I must be proud about myself, I will...”",
-          "“I have worked very hard, and I have been in pain....”",
-          "“Please be patient with me! I am speaking like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I have worked very hard, and I have been in pain....”",
-        "reference": "2 Corinthians 11:27",
-        "explanation": "2 Corinthians 11:27 records: 'I have worked very hard, and I have been in pain. Many times I have not slept. I have often been hungry and thirsty. Many times I have had no food. I have often been cold and without enough clothes.'."
+        "correctAnswer": "Paul has suffered as a servant of God",
+        "reference": "2 Corinthians 11:16–33",
+        "explanation": "Following Paul warns about false teachers, the chapter moves to Paul has suffered as a servant of God."
       }
     ],
     "12": [
       {
         "id": "2co-12-q1",
         "questionNumber": 1,
-        "question": "According to 2 Corinthians 12:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Corinthians Chapter 12 begin?",
         "options": [
-          "It records: “I must continue to praise myself. It will not really help you, bu...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Holy Spirit comes to believers in Samaria",
+          "Christians fight against sin in their lives",
+          "Titus must teach God's true message well",
+          "God has shown Paul special things"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I must continue to praise myself. It will not really help you, bu...”",
-        "reference": "2 Corinthians 12:1",
-        "explanation": "The chapter begins directly with the statement: 'I must continue to praise myself. It will not really help you, but I will tell you anyway. The Lord has shown me special things, like in a dream.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God has shown Paul special things",
+        "reference": "2 Corinthians 12:1–10",
+        "explanation": "2 Corinthians Chapter 12 opens with \"God has shown Paul special things\"."
       },
       {
         "id": "2co-12-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Corinthians 12:2?",
+        "question": "According to 2 Corinthians 12:2, how many years are involved in this account?",
         "options": [
-          "“I will say proud things about a man like...”",
-          "“I know a certain man who belongs to Christ. 14 years...”",
-          "“But he said to me, ‘I will be kind...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "2 years",
+          "14 years",
+          "12 years",
+          "20 years"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“I know a certain man who belongs to Christ. 14 years...”",
+        "correctAnswer": "14 years",
         "reference": "2 Corinthians 12:2",
-        "explanation": "2 Corinthians 12:2 records: 'I know a certain man who belongs to Christ. 14 years ago, God quickly took this man up to the third heaven. Perhaps this man was still in his body. Perhaps he had gone away from his body. I do not know. Only God knows.'."
+        "explanation": "2 Corinthians 12:2 notes 14 years in this passage."
       },
       {
         "id": "2co-12-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Corinthians 12:4?",
+        "question": "In 2 Corinthians 12:3 (God has shown Paul special things), what teaching or encouragement is given?",
         "options": [
-          "“Yes, God did show me many things that were...”",
-          "“I am speaking like a proud fool, but you...”",
-          "“I will say proud things about a man like that. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The good news that I tell people did not come from human ideas",
+          "I know that God took this man up to paradise",
+          "Then there will be no chance for those other teachers to be proud about themselves",
+          "Once I was in the sea for a night and a day"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I will say proud things about a man like that. But...”",
-        "reference": "2 Corinthians 12:4",
-        "explanation": "2 Corinthians 12:4 records: 'I will say proud things about a man like that. But I will not be proud of anything good about myself. I will only be proud of things that show my weakness.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "I know that God took this man up to paradise",
+        "reference": "2 Corinthians 12:3",
+        "explanation": "2 Corinthians 12:3 notes: I know that God took this man up to paradise."
       },
       {
         "id": "2co-12-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Corinthians 12:6?",
+        "question": "In 2 Corinthians 12:5 (God has shown Paul special things), what teaching or encouragement is given?",
         "options": [
-          "“But he said to me, ‘I will be kind...”",
-          "“I worked among you in the same way as...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“If I did want to praise myself, that would not make...”"
+          "God's Holy Spirit helps us",
+          "I will say proud things about a man like that",
+          "As for Titus himself, he works along with me, to help you",
+          "You are already strong in your spirits because you trust God"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“If I did want to praise myself, that would not make...”",
-        "reference": "2 Corinthians 12:6",
-        "explanation": "2 Corinthians 12:6 records: 'If I did want to praise myself, that would not make me a fool. No, because I would be saying true things. But I will not say good things about myself. I want everyone to think properly about me. People should look at how I live. They should think about what I say. That is enough for them to decide about me.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "I will say proud things about a man like that",
+        "reference": "2 Corinthians 12:5",
+        "explanation": "2 Corinthians 12:5 notes: I will say proud things about a man like that."
       },
       {
         "id": "2co-12-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Corinthians 12:8?",
+        "question": "In 2 Corinthians Chapter 12, what happens after \"God has shown Paul special things\"?",
         "options": [
-          "“I asked the Lord three times to take this pain away...”",
-          "“I am speaking like a proud fool, but you...”",
-          "“So I will be happy to give everything that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I asked the Lord three times to take this pain away...”",
-        "reference": "2 Corinthians 12:8",
-        "explanation": "2 Corinthians 12:8 records: 'I asked the Lord three times to take this pain away from me.'."
-      },
-      {
-        "id": "2co-12-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Corinthians 12:10?",
-        "options": [
-          "“I worked among you in the same way as...”",
-          "“That is why I am happy even when I am weak....”",
-          "“That is not true! When I sent people to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“That is why I am happy even when I am weak....”",
-        "reference": "2 Corinthians 12:10",
-        "explanation": "2 Corinthians 12:10 records: 'That is why I am happy even when I am weak. People may insult me. They may bring me trouble. They may want to hurt me. I may have many kinds of trouble. But I am still happy because I am serving Christ. Yes, whenever I am weak, then I am strong.'."
-      },
-      {
-        "id": "2co-12-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Corinthians 12:12?",
-        "options": [
-          "“So I will be happy to give everything that...”",
-          "“What are you thinking when you read all this?...”",
-          "“When I was there with you, I showed that I was...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“When I was there with you, I showed that I was...”",
-        "reference": "2 Corinthians 12:12",
-        "explanation": "2 Corinthians 12:12 records: 'When I was there with you, I showed that I was a true apostle. I worked patiently among you. I did many miracles and great things that showed God's power.'."
-      },
-      {
-        "id": "2co-12-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Corinthians 12:14?",
-        "options": [
-          "“That is not true! When I sent people to...”",
-          "“I must continue to praise myself. It will not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Listen to me! This is the third time that I am...”"
+          "Jesus is the best example of someone who trusted God",
+          "Melchizedek served God as a king and a priest",
+          "Peter tells a man to walk again",
+          "Paul is a true apostle who wants to help the church"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Listen to me! This is the third time that I am...”",
-        "reference": "2 Corinthians 12:14",
-        "explanation": "2 Corinthians 12:14 records: 'Listen to me! This is the third time that I am ready to visit you. I will not ask you to give anything to me. I do not want any of your things. Instead, I want you yourselves. You are like my children. Children should not have to supply what their parents need. It is parents who should supply what their children need.'."
-      },
-      {
-        "id": "2co-12-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Corinthians 12:16?",
-        "options": [
-          "“I did not give you trouble. You surely know that. But...”",
-          "“What are you thinking when you read all this?...”",
-          "“I know that God took this man up to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I did not give you trouble. You surely know that. But...”",
-        "reference": "2 Corinthians 12:16",
-        "explanation": "2 Corinthians 12:16 records: 'I did not give you trouble. You surely know that. But some of you say that I deceived you. You think that I was clever and I got money from you.'."
-      },
-      {
-        "id": "2co-12-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Corinthians 12:18?",
-        "options": [
-          "“I must continue to praise myself. It will not...”",
-          "“I asked Titus to come and visit you, and I sent...”",
-          "“I will say proud things about a man like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I asked Titus to come and visit you, and I sent...”",
-        "reference": "2 Corinthians 12:18",
-        "explanation": "2 Corinthians 12:18 records: 'I asked Titus to come and visit you, and I sent another Christian friend with him. But Titus certainly did not deceive you to get anything from you. Both he and I have always been completely honest with you. We both think in the same way.'."
+        "correctAnswer": "Paul is a true apostle who wants to help the church",
+        "reference": "2 Corinthians 12:11–21",
+        "explanation": "Following God has shown Paul special things, the chapter moves to Paul is a true apostle who wants to help the church."
       }
     ],
     "13": [
       {
         "id": "2co-13-q1",
         "questionNumber": 1,
-        "question": "According to 2 Corinthians 13:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Corinthians Chapter 13 begin?",
         "options": [
-          "It records: “This is the third time that I will be coming to visit you. Rememb...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Lamb opens the last seal on the scroll",
+          "Paul warns Christians to be careful how they live",
+          "Peter tells a man to walk again",
+          "Jesus explains that his authority comes from God the Father"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is the third time that I will be coming to visit you. Rememb...”",
-        "reference": "2 Corinthians 13:1",
-        "explanation": "The chapter begins directly with the statement: 'This is the third time that I will be coming to visit you. Remember this: ‘There must be two or three people to say certainly that another person has done something wrong. Two or three people must agree what has happened.’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Paul warns Christians to be careful how they live",
+        "reference": "2 Corinthians 13:1–10",
+        "explanation": "2 Corinthians Chapter 13 opens with \"Paul warns Christians to be careful how they live\"."
       },
       {
         "id": "2co-13-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Corinthians 13:2?",
+        "question": "In 2 Corinthians 13:2 (Paul warns Christians to be careful how they live), what teaching or encouragement is given?",
         "options": [
-          "“Think carefully about how you are living. Are you...”",
-          "“I have already warned those people who did wrong things before....”",
-          "“We are happy when we seem to be weak,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "And when the Lord's Spirit is with anyone, that person is free",
+          "Because of that, we ourselves can comfort other people",
+          "Children should not have to supply what their parents need",
+          "I have already warned those people who did wrong things before"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I have already warned those people who did wrong things before....”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "I have already warned those people who did wrong things before",
         "reference": "2 Corinthians 13:2",
-        "explanation": "2 Corinthians 13:2 records: 'I have already warned those people who did wrong things before. I did that when I was with you on my second visit. Now I am warning them again, while I am away from you. So, when I come to you the next time, nobody will go free. I will punish those people and all the others who have done wrong things.'."
+        "explanation": "2 Corinthians 13:2 notes: I have already warned those people who did wrong things before."
       },
       {
         "id": "2co-13-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Corinthians 13:3?",
+        "question": "In 2 Corinthians 13:3 (Paul warns Christians to be careful how they live), what teaching or encouragement is given?",
         "options": [
-          "“I hope that you will know that we ourselves...”",
-          "“That is why I am writing these things to...”",
-          "“That will tell you what you want to know about me....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You will surely know that I speak with the authority of Christ himself",
+          "On the Lord's day, God's Spirit caused me to see and to hear things",
+          "The Jewish leaders sent priests and Levites from Jerusalem to ask John",
+          "Instead, both you and they should have enough"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“That will tell you what you want to know about me....”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "You will surely know that I speak with the authority of Christ himself",
         "reference": "2 Corinthians 13:3",
-        "explanation": "2 Corinthians 13:3 records: 'That will tell you what you want to know about me. You will surely know that I speak with the authority of Christ himself. Christ is not weak when he works in you. He shows his power among you.'."
+        "explanation": "2 Corinthians 13:3 notes: you will surely know that I speak with the authority of Christ himself."
       },
       {
         "id": "2co-13-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Corinthians 13:4?",
+        "question": "In 2 Corinthians 13:4 (Paul warns Christians to be careful how they live), what teaching or encouragement is given?",
         "options": [
-          "“Now we pray to God that you will not...”",
-          "“Now I say ‘goodbye’ to you, my Christian friends....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“People killed Christ on the cross as a weak person. But...”"
+          "Yes, as we live our lives, death is always very near, because we serve Jesus",
+          "People killed Christ on the cross as a weak person",
+          "Everyone should understand that we only do what is right",
+          "We always thank God for all of you"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“People killed Christ on the cross as a weak person. But...”",
+        "correctAnswerIndex": 1,
+        "correctAnswer": "People killed Christ on the cross as a weak person",
         "reference": "2 Corinthians 13:4",
-        "explanation": "2 Corinthians 13:4 records: 'People killed Christ on the cross as a weak person. But he now lives by God's power. We are also weak as we serve Christ, like he was weak. But we live, because he now lives. So, when we come to you, we will show God's power among you.'."
+        "explanation": "2 Corinthians 13:4 notes: people killed Christ on the cross as a weak person."
       },
       {
         "id": "2co-13-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Corinthians 13:5?",
+        "question": "In 2 Corinthians Chapter 13, what happens after \"Paul warns Christians to be careful how they live\"?",
         "options": [
-          "“Think carefully about how you are living. Are you really believing...”",
-          "“We can only work to show what is true....”",
-          "“When you meet, kiss each other as Christian brothers...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul finishes his letter",
+          "Continue to love each other",
+          "Paul talks about slaves and masters",
+          "Paul is a true apostle who wants to help the church"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Think carefully about how you are living. Are you really believing...”",
-        "reference": "2 Corinthians 13:5",
-        "explanation": "2 Corinthians 13:5 records: 'Think carefully about how you are living. Are you really believing the message about Christ? I hope you know that Jesus Christ is in you. You ought to know that, unless you have completely failed.'."
-      },
-      {
-        "id": "2co-13-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Corinthians 13:6?",
-        "options": [
-          "“We are happy when we seem to be weak,...”",
-          "“I hope that you will know that we ourselves have not...”",
-          "“All God's people here say ‘hello’ to you.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I hope that you will know that we ourselves have not...”",
-        "reference": "2 Corinthians 13:6",
-        "explanation": "2 Corinthians 13:6 records: 'I hope that you will know that we ourselves have not failed. We do belong to Christ, as you do.'."
-      },
-      {
-        "id": "2co-13-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Corinthians 13:7?",
-        "options": [
-          "“That is why I am writing these things to...”",
-          "“This is the third time that I will be...”",
-          "“Now we pray to God that you will not do any...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Now we pray to God that you will not do any...”",
-        "reference": "2 Corinthians 13:7",
-        "explanation": "2 Corinthians 13:7 records: 'Now we pray to God that you will not do any wrong things. We do not pray this to show that God has accepted us as good. We pray like that because we want you to do what is right. We want that, even if we ourselves seem to have failed.'."
-      },
-      {
-        "id": "2co-13-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Corinthians 13:8?",
-        "options": [
-          "“Now I say ‘goodbye’ to you, my Christian friends....”",
-          "“This is the third time that I will be...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We can only work to show what is true. We cannot...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“We can only work to show what is true. We cannot...”",
-        "reference": "2 Corinthians 13:8",
-        "explanation": "2 Corinthians 13:8 records: 'We can only work to show what is true. We cannot do anything against what is true.'."
-      },
-      {
-        "id": "2co-13-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Corinthians 13:9?",
-        "options": [
-          "“We are happy when we seem to be weak, if you...”",
-          "“When you meet, kiss each other as Christian brothers...”",
-          "“I have already warned those people who did wrong...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We are happy when we seem to be weak, if you...”",
-        "reference": "2 Corinthians 13:9",
-        "explanation": "2 Corinthians 13:9 records: 'We are happy when we seem to be weak, if you become strong as a result. We pray that you will become completely as you should be.'."
-      },
-      {
-        "id": "2co-13-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Corinthians 13:10?",
-        "options": [
-          "“All God's people here say ‘hello’ to you.”",
-          "“That is why I am writing these things to you now,...”",
-          "“That will tell you what you want to know...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“That is why I am writing these things to you now,...”",
-        "reference": "2 Corinthians 13:10",
-        "explanation": "2 Corinthians 13:10 records: 'That is why I am writing these things to you now, while I am away from you. Then, when I arrive, I will not need to be angry with you. I will not have to use my authority to punish you. The Lord gave that authority to me to help you to become stronger as believers. He did not give it to me so that I could destroy you.'."
+        "correctAnswer": "Paul finishes his letter",
+        "reference": "2 Corinthians 13:11–14",
+        "explanation": "Following Paul warns Christians to be careful how they live, the chapter moves to Paul finishes his letter."
       }
     ]
   }

@@ -1,1829 +1,932 @@
 {
+  "book": "Ecclesiastes",
   "bookId": "ECC",
-  "bookName": "Ecclesiastes",
+  "totalChapters": 12,
+  "totalQuestions": 60,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "ecc-1-q1",
         "questionNumber": 1,
-        "question": "According to Ecclesiastes 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ecclesiastes Chapter 1 begin?",
         "options": [
-          "It records: “These are the words of the Teacher, David's son, who ruled as kin...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ecclesiastes",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Land for Caleb",
+          "Ezekiel shows that the people will go away as prisoners",
+          "God's most important command to his people",
+          "Nothing has a purpose"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “These are the words of the Teacher, David's son, who ruled as kin...”",
-        "reference": "Ecclesiastes 1:1",
-        "explanation": "The chapter begins directly with the statement: 'These are the words of the Teacher, David's son, who ruled as king in Jerusalem.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Nothing has a purpose",
+        "reference": "Ecclesiastes 1:1–2",
+        "explanation": "Ecclesiastes Chapter 1 opens with \"Nothing has a purpose\"."
       },
       {
         "id": "ecc-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ecclesiastes 1:2?",
+        "question": "In Ecclesiastes 1:2 (Nothing has a purpose), what truth or reflection is expressed?",
         "options": [
-          "“The sun rises in the morning and it disappears...”",
-          "“The Teacher says, ‘Nothing has a purpose. Nothing that ever happens...”",
-          "“Things that are happening now will continue to happen...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Hear the Lord, those who live in heaven!",
+          "The Teacher says",
+          "So they said to Jonah",
+          "Dan: 62,700 men"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“The Teacher says, ‘Nothing has a purpose. Nothing that ever happens...”",
+        "correctAnswer": "The Teacher says",
         "reference": "Ecclesiastes 1:2",
-        "explanation": "Ecclesiastes 1:2 records: 'The Teacher says, ‘Nothing has a purpose. Nothing that ever happens seems to have a purpose.’'."
+        "explanation": "Ecclesiastes 1:2 notes: the Teacher says."
       },
       {
         "id": "ecc-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ecclesiastes 1:3?",
+        "question": "In Ecclesiastes Chapter 1, what happens right after \"Nothing has a purpose\"?",
         "options": [
-          "“The wind blows to the south. Then it turns...”",
-          "“People may say, ‘Look! Here is something new!’ But...”",
-          "“People work very hard while they live on the earth. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "A prayer for God's help against enemies",
+          "Everything continues in the same way",
+          "Micah warns Israel's wicked leaders",
+          "Samuel anoints Saul as Israel's ruler"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“People work very hard while they live on the earth. But...”",
-        "reference": "Ecclesiastes 1:3",
-        "explanation": "Ecclesiastes 1:3 records: 'People work very hard while they live on the earth. But in the end, what do they receive in return for their work?'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Everything continues in the same way",
+        "reference": "Ecclesiastes 1:3–11",
+        "explanation": "After nothing has a purpose, the narrative moves to everything continues in the same way."
       },
       {
         "id": "ecc-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ecclesiastes 1:4?",
+        "question": "In Ecclesiastes 1:4 (Everything continues in the same way), what truth or reflection is expressed?",
         "options": [
-          "“All rivers pour water into the sea, but the...”",
-          "“People do not remember things that happened in the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Old people die and then their children live after them. But...”"
+          "But the Lord will make Israel and Judah great again",
+          "Old people die and then their children live after them",
+          "I knew that he would soon fall down",
+          "When the living things moved, the wheels moved with them"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Old people die and then their children live after them. But...”",
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Old people die and then their children live after them",
         "reference": "Ecclesiastes 1:4",
-        "explanation": "Ecclesiastes 1:4 records: 'Old people die and then their children live after them. But the earth continues and it never changes.'."
+        "explanation": "Ecclesiastes 1:4 notes: old people die and then their children live after them."
       },
       {
         "id": "ecc-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ecclesiastes 1:5?",
+        "question": "Which event brings Ecclesiastes Chapter 1 to a close?",
         "options": [
-          "“The sun rises in the morning and it disappears in the...”",
-          "“Everything continues in the same way. There is nothing...”",
-          "“I, the Teacher, ruled Israel as king in Jerusalem.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The sun rises in the morning and it disappears in the...”",
-        "reference": "Ecclesiastes 1:5",
-        "explanation": "Ecclesiastes 1:5 records: 'The sun rises in the morning and it disappears in the evening. Then it quickly moves to rise again the next morning.'."
-      },
-      {
-        "id": "ecc-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ecclesiastes 1:6?",
-        "options": [
-          "“Things that are happening now will continue to happen...”",
-          "“The wind blows to the south. Then it turns to the...”",
-          "“I decided to study everything that happens on the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The wind blows to the south. Then it turns to the...”",
-        "reference": "Ecclesiastes 1:6",
-        "explanation": "Ecclesiastes 1:6 records: 'The wind blows to the south. Then it turns to the north. It blows in every direction. Then it starts again.'."
-      },
-      {
-        "id": "ecc-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ecclesiastes 1:7?",
-        "options": [
-          "“People may say, ‘Look! Here is something new!’ But...”",
-          "“I thought about all the things that people do...”",
-          "“All rivers pour water into the sea, but the sea does...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Rules for the people's gifts to God",
+          "Joab tells David that Uriah has died in the battle",
+          "Wisdom has no purpose",
+          "Elkanah and his family go to Shiloh"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“All rivers pour water into the sea, but the sea does...”",
-        "reference": "Ecclesiastes 1:7",
-        "explanation": "Ecclesiastes 1:7 records: 'All rivers pour water into the sea, but the sea does not become full. The water returns to the rivers and it all happens again.'."
-      },
-      {
-        "id": "ecc-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ecclesiastes 1:8?",
-        "options": [
-          "“People do not remember things that happened in the...”",
-          "“If someone has bent something, you cannot always make...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Everything continues in the same way. There is nothing important to...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Everything continues in the same way. There is nothing important to...”",
-        "reference": "Ecclesiastes 1:8",
-        "explanation": "Ecclesiastes 1:8 records: 'Everything continues in the same way. There is nothing important to talk about. Nothing that we see is enough to make us happy. There are always more things that we want to hear.'."
-      },
-      {
-        "id": "ecc-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ecclesiastes 1:9?",
-        "options": [
-          "“Things that are happening now will continue to happen in the...”",
-          "“I, the Teacher, ruled Israel as king in Jerusalem.”",
-          "“I said to myself, ‘Listen! I have become very...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Things that are happening now will continue to happen in the...”",
-        "reference": "Ecclesiastes 1:9",
-        "explanation": "Ecclesiastes 1:9 records: 'Things that are happening now will continue to happen in the future. What people have done before other people will do again. There is nothing truly new anywhere on the earth.'."
-      },
-      {
-        "id": "ecc-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ecclesiastes 1:10?",
-        "options": [
-          "“I decided to study everything that happens on the...”",
-          "“People may say, ‘Look! Here is something new!’ But really it...”",
-          "“So I decided to study how much wisdom and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“People may say, ‘Look! Here is something new!’ But really it...”",
-        "reference": "Ecclesiastes 1:10",
-        "explanation": "Ecclesiastes 1:10 records: 'People may say, ‘Look! Here is something new!’ But really it happened long ago, before we were born.'."
+        "correctAnswer": "Wisdom has no purpose",
+        "reference": "Ecclesiastes 1:12–18",
+        "explanation": "The final section of Ecclesiastes Chapter 1 covers wisdom has no purpose."
       }
     ],
     "2": [
       {
         "id": "ecc-2-q1",
         "questionNumber": 1,
-        "question": "According to Ecclesiastes 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ecclesiastes Chapter 2 begin?",
         "options": [
-          "It records: “I said to myself, ‘I will enjoy the good things of life. I will s...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ecclesiastes",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "2: Frogs appear everywhere",
+          "The Israelites escape from Egypt",
+          "The people enjoy the Festival of Huts",
+          "Pleasure has no purpose"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I said to myself, ‘I will enjoy the good things of life. I will s...”",
-        "reference": "Ecclesiastes 2:1",
-        "explanation": "The chapter begins directly with the statement: 'I said to myself, ‘I will enjoy the good things of life. I will see if that helps me to be happy.’ But I realized that this too had no purpose.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Pleasure has no purpose",
+        "reference": "Ecclesiastes 2:1–11",
+        "explanation": "Ecclesiastes Chapter 2 opens with \"Pleasure has no purpose\"."
       },
       {
         "id": "ecc-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ecclesiastes 2:2?",
+        "question": "In Ecclesiastes 2:3 (Pleasure has no purpose), what truth or reflection is expressed?",
         "options": [
-          "“I made gardens and fields of trees. I planted...”",
-          "“I said, ‘It is foolish to laugh all the time. If...”",
-          "“As a result, I was greater than anyone who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The men who were with him did the same thing",
+          "But Israel's people do not know me",
+          "I thought about wine",
+          "Do not offer sacrifices in the way that foolish people do"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I said, ‘It is foolish to laugh all the time. If...”",
-        "reference": "Ecclesiastes 2:2",
-        "explanation": "Ecclesiastes 2:2 records: 'I said, ‘It is foolish to laugh all the time. If I only try to please myself, it does not really help me.’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "I thought about wine",
+        "reference": "Ecclesiastes 2:3",
+        "explanation": "Ecclesiastes 2:3 notes: I thought about wine."
       },
       {
         "id": "ecc-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ecclesiastes 2:4?",
+        "question": "In Ecclesiastes 2:4 (Pleasure has no purpose), what truth or reflection is expressed?",
         "options": [
-          "“I bought male slaves and female slaves. Their children...”",
-          "“Then I thought about everything that I had done,...”",
-          "“I also did a lot of great things for myself. I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I also did a lot of great things for myself",
+          "I, the Almighty Lord, am telling you this!",
+          "One day you will die and you will go into your grave",
+          "I continued to try to learn more and more"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I also did a lot of great things for myself. I...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "I also did a lot of great things for myself",
         "reference": "Ecclesiastes 2:4",
-        "explanation": "Ecclesiastes 2:4 records: 'I also did a lot of great things for myself. I built houses. I planted vineyards.'."
+        "explanation": "Ecclesiastes 2:4 notes: I also did a lot of great things for myself."
       },
       {
         "id": "ecc-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ecclesiastes 2:6?",
+        "question": "In Ecclesiastes Chapter 2, what happens right after \"Pleasure has no purpose\"?",
         "options": [
-          "“As a result, I was greater than anyone who...”",
-          "“I realized that it is better to be wise...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I made large pools of water. I used the water to...”"
+          "David's song to remember Saul and Jonathan",
+          "God warns his people",
+          "It is better to be wise than to be foolish",
+          "Joab tells David that Uriah has died in the battle"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I made large pools of water. I used the water to...”",
-        "reference": "Ecclesiastes 2:6",
-        "explanation": "Ecclesiastes 2:6 records: 'I made large pools of water. I used the water to help my trees to grow well.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "It is better to be wise than to be foolish",
+        "reference": "Ecclesiastes 2:12–17",
+        "explanation": "After pleasure has no purpose, the narrative moves to it is better to be wise than to be foolish."
       },
       {
         "id": "ecc-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ecclesiastes 2:8?",
+        "question": "Which event brings Ecclesiastes Chapter 2 to a close?",
         "options": [
-          "“I stored a lot of silver and gold for myself. Other...”",
-          "“Then I thought about everything that I had done,...”",
-          "“Then I thought, ‘I will also die, as foolish...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Work has no purpose",
+          "God warns the Israelites",
+          "God promises to bless his people",
+          "God punishes Abimelech"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“I stored a lot of silver and gold for myself. Other...”",
-        "reference": "Ecclesiastes 2:8",
-        "explanation": "Ecclesiastes 2:8 records: 'I stored a lot of silver and gold for myself. Other kings and rulers paid me with many valuable things. I had men and women who would sing for me. I had many beautiful slave wives to give me as much pleasure as any man could want.'."
-      },
-      {
-        "id": "ecc-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ecclesiastes 2:10?",
-        "options": [
-          "“I realized that it is better to be wise...”",
-          "“If I saw something that I wanted I took it for...”",
-          "“So I hated life. Everything that happens on the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If I saw something that I wanted I took it for...”",
-        "reference": "Ecclesiastes 2:10",
-        "explanation": "Ecclesiastes 2:10 records: 'If I saw something that I wanted I took it for myself. If something would give me pleasure, I did it. So all my work made me very happy. My hard work gave me things to enjoy.'."
-      },
-      {
-        "id": "ecc-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ecclesiastes 2:12?",
-        "options": [
-          "“Then I thought, ‘I will also die, as foolish...”",
-          "“The next king may be a wise man, or...”",
-          "“Then I decided to think about wisdom. I also thought about...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Then I decided to think about wisdom. I also thought about...”",
-        "reference": "Ecclesiastes 2:12",
-        "explanation": "Ecclesiastes 2:12 records: 'Then I decided to think about wisdom. I also thought about foolish ways to live. I thought, ‘The next king will not do any more than I have already done.’'."
-      },
-      {
-        "id": "ecc-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ecclesiastes 2:14?",
-        "options": [
-          "“So I hated life. Everything that happens on the...”",
-          "“Some people are very wise and clever. They use...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Wise people can see where they are going. Foolish people walk...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Wise people can see where they are going. Foolish people walk...”",
-        "reference": "Ecclesiastes 2:14",
-        "explanation": "Ecclesiastes 2:14 records: 'Wise people can see where they are going. Foolish people walk in the dark. But at the end of their lives, there is no difference. They both die.'."
-      },
-      {
-        "id": "ecc-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ecclesiastes 2:16?",
-        "options": [
-          "“People forget about wise people as quickly as they forget about...”",
-          "“The next king may be a wise man, or...”",
-          "“Every day, their work causes their bodies to suffer....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“People forget about wise people as quickly as they forget about...”",
-        "reference": "Ecclesiastes 2:16",
-        "explanation": "Ecclesiastes 2:16 records: 'People forget about wise people as quickly as they forget about fools. One day, nobody will remember any of them. It is true! As fools all have to die, wise people will also die.'."
-      },
-      {
-        "id": "ecc-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ecclesiastes 2:18?",
-        "options": [
-          "“Some people are very wise and clever. They use...”",
-          "“I thought about all the hard work that I have done...”",
-          "“Without God's help, nobody can eat anything or enjoy...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I thought about all the hard work that I have done...”",
-        "reference": "Ecclesiastes 2:18",
-        "explanation": "Ecclesiastes 2:18 records: 'I thought about all the hard work that I have done here on the earth. When I die, all the things that I worked so hard to get will belong to the next king. So I hated all my hard work.'."
+        "correctAnswer": "Work has no purpose",
+        "reference": "Ecclesiastes 2:18–26",
+        "explanation": "The final section of Ecclesiastes Chapter 2 covers work has no purpose."
       }
     ],
     "3": [
       {
         "id": "ecc-3-q1",
         "questionNumber": 1,
-        "question": "According to Ecclesiastes 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ecclesiastes Chapter 3 begin?",
         "options": [
-          "It records: “There is a right time for everything. Everything that we do on th...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ecclesiastes",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "A message to tell God's people to return",
+          "There is a right time for everything",
+          "The Israelites killed Sihon, king of Heshbon",
+          "Moses tells the Israelites how to be safe"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “There is a right time for everything. Everything that we do on th...”",
-        "reference": "Ecclesiastes 3:1",
-        "explanation": "The chapter begins directly with the statement: 'There is a right time for everything. Everything that we do on the earth has a proper time.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "There is a right time for everything",
+        "reference": "Ecclesiastes 3:1–15",
+        "explanation": "Ecclesiastes Chapter 3 opens with \"There is a right time for everything\"."
       },
       {
         "id": "ecc-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ecclesiastes 3:2?",
+        "question": "In Ecclesiastes 3:2 (There is a right time for everything), what truth or reflection is expressed?",
         "options": [
-          "“There is a time to throw stones away. There...”",
-          "“There is a time to be born, and there is a...”",
-          "“People work very hard, but what do they receive...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Then the covenant that I made with Levi and his descendants, the priests, can continue",
+          "Tell them all to come to the house of the Lord your God They must call to the Lord for help",
+          "The enemies will take away their king and their leaders",
+          "There is a time to be born, and there is a time to die"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“There is a time to be born, and there is a...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "There is a time to be born, and there is a time to die",
         "reference": "Ecclesiastes 3:2",
-        "explanation": "Ecclesiastes 3:2 records: 'There is a time to be born, and there is a time to die. There is a time to plant seeds. There is a time to pull the plants out of the ground.'."
+        "explanation": "Ecclesiastes 3:2 notes: there is a time to be born, and there is a time to die."
       },
       {
         "id": "ecc-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ecclesiastes 3:4?",
+        "question": "In Ecclesiastes 3:3 (There is a right time for everything), what truth or reflection is expressed?",
         "options": [
-          "“There is a time to tear our clothes. There...”",
-          "“God has chosen a good time for all things...”",
-          "“There is a time to weep. There is a time to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "There is a time to kill people",
+          "While they studied, he helped them to learn from many different books",
+          "I also wanted to know why it is stupid to be wicked, and why it is crazy to do foolish things",
+          "Each of them stood with its wings held out towards the living things on each side of it"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“There is a time to weep. There is a time to...”",
-        "reference": "Ecclesiastes 3:4",
-        "explanation": "Ecclesiastes 3:4 records: 'There is a time to weep. There is a time to laugh. There is a time to be sad. There is a time to dance.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "There is a time to kill people",
+        "reference": "Ecclesiastes 3:3",
+        "explanation": "Ecclesiastes 3:3 notes: there is a time to kill people."
       },
       {
         "id": "ecc-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ecclesiastes 3:6?",
+        "question": "In Ecclesiastes Chapter 3, what happens after \"There is a right time for everything\"?",
         "options": [
-          "“People work very hard, but what do they receive...”",
-          "“People should be happy to eat and to drink....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“There is a time to look for things that you have...”"
+          "Only God knows what will happen in the future",
+          "God will destroy Babylon",
+          "God shows Daniel the meaning of the king's dream",
+          "Solomon asks King Huram for help"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“There is a time to look for things that you have...”",
-        "reference": "Ecclesiastes 3:6",
-        "explanation": "Ecclesiastes 3:6 records: 'There is a time to look for things that you have lost. There is a time to accept that you have lost them. There is a time to keep things. There is a time to throw things away.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Only God knows what will happen in the future",
+        "reference": "Ecclesiastes 3:16–22",
+        "explanation": "Following there is a right time for everything, the chapter moves to only God knows what will happen in the future."
       },
       {
         "id": "ecc-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ecclesiastes 3:8?",
+        "question": "In Ecclesiastes 3:22, why is I think that best,?",
         "options": [
-          "“There is a time to love. There is a time to...”",
-          "“God has chosen a good time for all things...”",
-          "“Whatever is happening now has happened before. Everything that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“There is a time to love. There is a time to...”",
-        "reference": "Ecclesiastes 3:8",
-        "explanation": "Ecclesiastes 3:8 records: 'There is a time to love. There is a time to hate. There is a time for war. There is a time for peace.'."
-      },
-      {
-        "id": "ecc-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ecclesiastes 3:10?",
-        "options": [
-          "“People should be happy to eat and to drink....”",
-          "“I have seen the difficult work that God has given people...”",
-          "“I said to myself, ‘One day, God will judge...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I am very angry with them, I will punish them very much",
+          "Nobody can show us what will finally happen to us",
+          "Because of all the people that you killed from Saul's family",
+          "You have turned against the Lord"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“I have seen the difficult work that God has given people...”",
-        "reference": "Ecclesiastes 3:10",
-        "explanation": "Ecclesiastes 3:10 records: 'I have seen the difficult work that God has given people to do. He has caused them to be very busy.'."
-      },
-      {
-        "id": "ecc-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ecclesiastes 3:12?",
-        "options": [
-          "“Whatever is happening now has happened before. Everything that...”",
-          "“The same thing happens to humans as happens to...”",
-          "“So I realized that people should be happy. They should enjoy...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So I realized that people should be happy. They should enjoy...”",
-        "reference": "Ecclesiastes 3:12",
-        "explanation": "Ecclesiastes 3:12 records: 'So I realized that people should be happy. They should enjoy good things as long as they live. There is nothing better for people to do than that.'."
-      },
-      {
-        "id": "ecc-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ecclesiastes 3:14?",
-        "options": [
-          "“I said to myself, ‘One day, God will judge...”",
-          "“Do the spirits of humans go up into the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I know that everything that God does continues for ever. Nobody...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I know that everything that God does continues for ever. Nobody...”",
-        "reference": "Ecclesiastes 3:14",
-        "explanation": "Ecclesiastes 3:14 records: 'I know that everything that God does continues for ever. Nobody can add anything to it. Nobody can take anything away from it. God does these things so that people will respect his authority.'."
-      },
-      {
-        "id": "ecc-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ecclesiastes 3:16?",
-        "options": [
-          "“I saw something else that happens on the earth. Judges should...”",
-          "“The same thing happens to humans as happens to...”",
-          "“There is a right time for everything. Everything that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I saw something else that happens on the earth. Judges should...”",
-        "reference": "Ecclesiastes 3:16",
-        "explanation": "Ecclesiastes 3:16 records: 'I saw something else that happens on the earth. Judges should choose what is right, but instead they choose what is wicked. They should decide what is fair, but they do evil things.'."
-      },
-      {
-        "id": "ecc-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ecclesiastes 3:18?",
-        "options": [
-          "“Do the spirits of humans go up into the...”",
-          "“I also thought, ‘God wants people to know that they are...”",
-          "“There is a time to kill people. There is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I also thought, ‘God wants people to know that they are...”",
-        "reference": "Ecclesiastes 3:18",
-        "explanation": "Ecclesiastes 3:18 records: 'I also thought, ‘God wants people to know that they are like animals. That is why he tests us.'."
+        "correctAnswer": "Nobody can show us what will finally happen to us",
+        "reference": "Ecclesiastes 3:22",
+        "explanation": "Ecclesiastes 3:22 explains that I think that is best, because nobody can show us what will finally happen to us."
       }
     ],
     "4": [
       {
         "id": "ecc-4-q1",
         "questionNumber": 1,
-        "question": "According to Ecclesiastes 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ecclesiastes Chapter 4 begin?",
         "options": [
-          "It records: “I saw again all the ways that people are cruel on the earth. I sa...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ecclesiastes",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "King Artaxerxes' letter to Ezra",
+          "God punishes Achan for his sin",
+          "Other things that have no purpose",
+          "The prophet speaks about Jerusalem"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I saw again all the ways that people are cruel on the earth. I sa...”",
-        "reference": "Ecclesiastes 4:1",
-        "explanation": "The chapter begins directly with the statement: 'I saw again all the ways that people are cruel on the earth. I saw some people who were crying because cruel people were hurting them. There was nobody who could help them. Nobody could rescue them from those cruel people.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Other things that have no purpose",
+        "reference": "Ecclesiastes 4:1–8",
+        "explanation": "Ecclesiastes Chapter 4 opens with \"Other things that have no purpose\"."
       },
       {
         "id": "ecc-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ecclesiastes 4:2?",
+        "question": "In Ecclesiastes 4:2 (Other things that have no purpose), what truth or reflection is expressed?",
         "options": [
-          "“Foolish people refuse to work. They sit and they...”",
-          "“I thought about people who are already dead. I decided that...”",
-          "“Two people who work together are better than one...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I will tell you what the Lord has promised to me, his king",
+          "Control your angry thoughts",
+          "I thought about people who are already dead",
+          "So David sent men to them with a message"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I thought about people who are already dead. I decided that...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "I thought about people who are already dead",
         "reference": "Ecclesiastes 4:2",
-        "explanation": "Ecclesiastes 4:2 records: 'I thought about people who are already dead. I decided that they are happier than the people who are still alive.'."
+        "explanation": "Ecclesiastes 4:2 notes: I thought about people who are already dead."
       },
       {
         "id": "ecc-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ecclesiastes 4:3?",
+        "question": "In Ecclesiastes Chapter 4, what happens after \"Other things that have no purpose\"?",
         "options": [
-          "“It is good to have only a little food...”",
-          "“If one of them falls down, his friend can...”",
-          "“But people who have not yet been born are even happier!...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jehu kills King Joram of Israel and King Ahaziah of Judah",
+          "Friends can help each other",
+          "We can never know everything",
+          "Nehemiah tells the Israelites to obey God's Law"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But people who have not yet been born are even happier!...”",
-        "reference": "Ecclesiastes 4:3",
-        "explanation": "Ecclesiastes 4:3 records: 'But people who have not yet been born are even happier! They have not seen the evil things that happen on the earth.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Friends can help each other",
+        "reference": "Ecclesiastes 4:9–16",
+        "explanation": "Following other things that have no purpose, the chapter moves to friends can help each other."
       },
       {
         "id": "ecc-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ecclesiastes 4:4?",
+        "question": "In Ecclesiastes 4:11, also, if how many people sleep together, they help each other to be warm?",
         "options": [
-          "“I thought about something else on the earth that...”",
-          "“Also, if two people sleep together, they help each...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I also thought about the clever work that people do. I...”"
+          "70 people",
+          "40 people",
+          "Two people",
+          "5 people"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I also thought about the clever work that people do. I...”",
-        "reference": "Ecclesiastes 4:4",
-        "explanation": "Ecclesiastes 4:4 records: 'I also thought about the clever work that people do. I saw that people work hard because they are jealous of each other. They want to do better than other people. I realized that this has no purpose. It is like somebody who tries to catch the wind.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Two people",
+        "reference": "Ecclesiastes 4:11",
+        "explanation": "Ecclesiastes 4:11 notes two people in this passage."
       },
       {
         "id": "ecc-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ecclesiastes 4:5?",
+        "question": "According to Ecclesiastes 4:12, how many people are involved in this account?",
         "options": [
-          "“Foolish people refuse to work. They sit and they do nothing....”",
-          "“There are people who live alone. They have no...”",
-          "“If you are alone, one person might attack you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Foolish people refuse to work. They sit and they do nothing....”",
-        "reference": "Ecclesiastes 4:5",
-        "explanation": "Ecclesiastes 4:5 records: 'Foolish people refuse to work. They sit and they do nothing. So they become hungry and they die.'."
-      },
-      {
-        "id": "ecc-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ecclesiastes 4:6?",
-        "options": [
-          "“Two people who work together are better than one...”",
-          "“It is good to have only a little food and be...”",
-          "“A young man may be very poor. But if...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“It is good to have only a little food and be...”",
-        "reference": "Ecclesiastes 4:6",
-        "explanation": "Ecclesiastes 4:6 records: 'It is good to have only a little food and be happy. It is better than too much hard work that gives you a lot of food. That is as useless as somebody who tries to catch the wind.'."
-      },
-      {
-        "id": "ecc-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ecclesiastes 4:7?",
-        "options": [
-          "“If one of them falls down, his friend can...”",
-          "“A young man who is wise may even become...”",
-          "“I thought about something else on the earth that seems to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "14 people",
+          "40 people",
+          "Two people",
+          "5 people"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“I thought about something else on the earth that seems to...”",
-        "reference": "Ecclesiastes 4:7",
-        "explanation": "Ecclesiastes 4:7 records: 'I thought about something else on the earth that seems to have no purpose.'."
-      },
-      {
-        "id": "ecc-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ecclesiastes 4:8?",
-        "options": [
-          "“Also, if two people sleep together, they help each...”",
-          "“I thought about all the people who live on...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“There are people who live alone. They have no friends, children...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“There are people who live alone. They have no friends, children...”",
-        "reference": "Ecclesiastes 4:8",
-        "explanation": "Ecclesiastes 4:8 records: 'There are people who live alone. They have no friends, children or brothers. They work hard every day. They want to get more riches for themselves. But they are never happy with the things that they have. They should ask themselves, ‘Why am I working so hard? Am I helping anybody? I am not doing things that make me happy.’ Their work seems to have no purpose. It only brings trouble to their lives.'."
-      },
-      {
-        "id": "ecc-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ecclesiastes 4:9?",
-        "options": [
-          "“Two people who work together are better than one person who...”",
-          "“If you are alone, one person might attack you...”",
-          "“I saw again all the ways that people are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Two people who work together are better than one person who...”",
-        "reference": "Ecclesiastes 4:9",
-        "explanation": "Ecclesiastes 4:9 records: 'Two people who work together are better than one person who works alone. They can help each other to work well.'."
-      },
-      {
-        "id": "ecc-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ecclesiastes 4:10?",
-        "options": [
-          "“A young man may be very poor. But if...”",
-          "“If one of them falls down, his friend can help him...”",
-          "“I saw again all the ways that people are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If one of them falls down, his friend can help him...”",
-        "reference": "Ecclesiastes 4:10",
-        "explanation": "Ecclesiastes 4:10 records: 'If one of them falls down, his friend can help him to get up. But it is terrible if you fall down when you are alone. There is nobody who can help you to stand up again.'."
+        "correctAnswer": "Two people",
+        "reference": "Ecclesiastes 4:12",
+        "explanation": "Ecclesiastes 4:12 notes two people in this passage."
       }
     ],
     "5": [
       {
         "id": "ecc-5-q1",
         "questionNumber": 1,
-        "question": "According to Ecclesiastes 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ecclesiastes Chapter 5 begin?",
         "options": [
-          "It records: “When you go to God's temple, be careful what you do. Listen caref...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ecclesiastes",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Think before you make a promise to God",
+          "Where the tribes must put up their tents",
+          "Abner leaves Ish-Bosheth to join David's men",
+          "Haman prepares to kill Mordecai"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “When you go to God's temple, be careful what you do. Listen caref...”",
-        "reference": "Ecclesiastes 5:1",
-        "explanation": "The chapter begins directly with the statement: 'When you go to God's temple, be careful what you do. Listen carefully when you come near to God. Do not offer sacrifices in the way that foolish people do. They do not even know that they are doing something bad.'."
+        "correctAnswer": "Think before you make a promise to God",
+        "reference": "Ecclesiastes 5:1–7",
+        "explanation": "Ecclesiastes Chapter 5 opens with \"Think before you make a promise to God\"."
       },
       {
         "id": "ecc-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ecclesiastes 5:2?",
+        "question": "In Ecclesiastes 5:2 (Think before you make a promise to God), what truth or reflection is expressed?",
         "options": [
-          "“It is better not to promise anything than to...”",
-          "“You should not speak too soon. Think carefully before you make...”",
-          "“All of them take something for themselves from the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "At the same time, you all work hard to build your own houses",
+          "Listen to me as I warn you of danger!",
+          "As fools all have to die, wise people will also die",
+          "You should not speak too soon"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You should not speak too soon. Think carefully before you make...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "You should not speak too soon",
         "reference": "Ecclesiastes 5:2",
-        "explanation": "Ecclesiastes 5:2 records: 'You should not speak too soon. Think carefully before you make a promise to God. God is in heaven and you are here on the earth. So do not say too much.'."
+        "explanation": "Ecclesiastes 5:2 notes: you should not speak too soon."
       },
       {
         "id": "ecc-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ecclesiastes 5:4?",
+        "question": "In Ecclesiastes 5:3 (Think before you make a promise to God), what truth or reflection is expressed?",
         "options": [
-          "“If you dream all the time or if you...”",
-          "“As a person's money becomes more, there are more...”",
-          "“If you make a promise to God, quickly do what you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Foolish people walk in the dark",
+          "When Job heard this news he was very upset",
+          "If you worry about many things, you will have many dreams",
+          "All of this is a gift from God"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“If you make a promise to God, quickly do what you...”",
-        "reference": "Ecclesiastes 5:4",
-        "explanation": "Ecclesiastes 5:4 records: 'If you make a promise to God, quickly do what you have promised. God is not pleased with foolish people. So give what you have promised to give.'."
+        "correctAnswer": "If you worry about many things, you will have many dreams",
+        "reference": "Ecclesiastes 5:3",
+        "explanation": "Ecclesiastes 5:3 notes: if you worry about many things, you will have many dreams."
       },
       {
         "id": "ecc-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ecclesiastes 5:6?",
+        "question": "In Ecclesiastes Chapter 5, what happens right after \"Think before you make a promise to God\"?",
         "options": [
-          "“All of them take something for themselves from the...”",
-          "“I have seen another terrible thing that happens on...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Do not say things that cause you to do something wrong....”"
+          "God is punishing Jerusalem's people",
+          "God will soon punish the people of Judah",
+          "Money does not make people happy",
+          "God warns his people"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Do not say things that cause you to do something wrong....”",
-        "reference": "Ecclesiastes 5:6",
-        "explanation": "Ecclesiastes 5:6 records: 'Do not say things that cause you to do something wrong. Do not say to the priest, ‘My promise was a mistake.’ That would make God angry with you. He might destroy everything that you have worked to get for yourself.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Money does not make people happy",
+        "reference": "Ecclesiastes 5:8–17",
+        "explanation": "After think before you make a promise to God, the narrative moves to money does not make people happy."
       },
       {
         "id": "ecc-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ecclesiastes 5:8?",
+        "question": "Which event brings Ecclesiastes Chapter 5 to a close?",
         "options": [
-          "“You may see a place where poor people are suffering. Powerful...”",
-          "“As a person's money becomes more, there are more...”",
-          "“When people are born, they bring nothing with them....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Enjoy the good things that God gives to you",
+          "God always does what is right",
+          "God sends birds for the Israelites to eat",
+          "Job complains to God"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“You may see a place where poor people are suffering. Powerful...”",
-        "reference": "Ecclesiastes 5:8",
-        "explanation": "Ecclesiastes 5:8 records: 'You may see a place where poor people are suffering. Powerful people may be hurting them. Do not be surprised if you see that. The judges may not be doing what is right and fair. That happens because the government's officers have to obey people who are more important than them.'."
-      },
-      {
-        "id": "ecc-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ecclesiastes 5:10?",
-        "options": [
-          "“I have seen another terrible thing that happens on...”",
-          "“People who love money never have enough. They may get more...”",
-          "“Even if people are rich, they do not enjoy...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“People who love money never have enough. They may get more...”",
-        "reference": "Ecclesiastes 5:10",
-        "explanation": "Ecclesiastes 5:10 records: 'People who love money never have enough. They may get more and more valuable things, but they are never happy. This also seems to have no purpose.'."
-      },
-      {
-        "id": "ecc-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ecclesiastes 5:12?",
-        "options": [
-          "“When people are born, they bring nothing with them....”",
-          "“God gives some people a lot of money and...”",
-          "“Someone who has worked hard all day will sleep well at...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Someone who has worked hard all day will sleep well at...”",
-        "reference": "Ecclesiastes 5:12",
-        "explanation": "Ecclesiastes 5:12 records: 'Someone who has worked hard all day will sleep well at night. That is true even if they have not had much food to eat. But the rich man worries about his riches. So he does not sleep well.'."
-      },
-      {
-        "id": "ecc-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ecclesiastes 5:14?",
-        "options": [
-          "“Even if people are rich, they do not enjoy...”",
-          "“When you go to God's temple, be careful what...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Something may happen in the future that causes their money to...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Something may happen in the future that causes their money to...”",
-        "reference": "Ecclesiastes 5:14",
-        "explanation": "Ecclesiastes 5:14 records: 'Something may happen in the future that causes their money to disappear. After they die, no money remains for their children.'."
-      },
-      {
-        "id": "ecc-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ecclesiastes 5:16?",
-        "options": [
-          "“This is also a terrible thing to happen. People leave this...”",
-          "“God gives some people a lot of money and...”",
-          "“If you worry about many things, you will have...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“This is also a terrible thing to happen. People leave this...”",
-        "reference": "Ecclesiastes 5:16",
-        "explanation": "Ecclesiastes 5:16 records: 'This is also a terrible thing to happen. People leave this earth with nothing, as they came into it with nothing. All their hard work has been useless, like someone who tries to catch the wind.'."
-      },
-      {
-        "id": "ecc-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ecclesiastes 5:18?",
-        "options": [
-          "“When you go to God's temple, be careful what...”",
-          "“But I realized that there is one good thing for people...”",
-          "“It is better not to promise anything than to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But I realized that there is one good thing for people...”",
-        "reference": "Ecclesiastes 5:18",
-        "explanation": "Ecclesiastes 5:18 records: 'But I realized that there is one good thing for people to do. We should be happy to eat and to drink. And we should enjoy the hard work that we do on the earth. That is what God wants us to do during the short time that he has given us on this earth.'."
+        "correctAnswer": "Enjoy the good things that God gives to you",
+        "reference": "Ecclesiastes 5:18–20",
+        "explanation": "The final section of Ecclesiastes Chapter 5 covers enjoy the good things that God gives to you."
       }
     ],
     "6": [
       {
         "id": "ecc-6-q1",
         "questionNumber": 1,
-        "question": "According to Ecclesiastes 6:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Ecclesiastes Chapter 6?",
         "options": [
-          "It records: “I have seen another terrible thing that happens on the earth. It ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ecclesiastes",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God's blessings for his people",
+          "Some people do not enjoy a good life",
+          "God makes his people clean from their sins",
+          "God makes the heavens and the earth"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I have seen another terrible thing that happens on the earth. It ...”",
-        "reference": "Ecclesiastes 6:1",
-        "explanation": "The chapter begins directly with the statement: 'I have seen another terrible thing that happens on the earth. It causes people to have a lot of trouble.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Some people do not enjoy a good life",
+        "reference": "Ecclesiastes 6:1–12",
+        "explanation": "Ecclesiastes Chapter 6 centers on some people do not enjoy a good life."
       },
       {
         "id": "ecc-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ecclesiastes 6:2?",
+        "question": "In Ecclesiastes 6:1 (Some people do not enjoy a good life), what truth or reflection is expressed?",
         "options": [
-          "“He never sees the light of day. He never...”",
-          "“God may give someone lots of money and valuable things. People...”",
-          "“It is good to enjoy the things that we...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "There is a time to turn away from people",
+          "Now go up to the hills to get wood to build my temple again",
+          "Orpah kissed Naomi and she said",
+          "I have seen another terrible thing that happens on the earth"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God may give someone lots of money and valuable things. People...”",
-        "reference": "Ecclesiastes 6:2",
-        "explanation": "Ecclesiastes 6:2 records: 'God may give someone lots of money and valuable things. People also respect that person. He has everything that he wants. He has worked hard to get them. But God does not allow him to enjoy those things. Instead, a stranger enjoys all that person's things. This seems to have no purpose. It is a terrible thing to happen to someone.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "I have seen another terrible thing that happens on the earth",
+        "reference": "Ecclesiastes 6:1",
+        "explanation": "Ecclesiastes 6:1 notes: I have seen another terrible thing that happens on the earth."
       },
       {
         "id": "ecc-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ecclesiastes 6:3?",
+        "question": "In Ecclesiastes 6:2 (Some people do not enjoy a good life), what truth or reflection is expressed?",
         "options": [
-          "“A rich person might live for 2,000 years. But...”",
-          "“Everything that is here today already has its name....”",
-          "“Someone may have many children and he may live for a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The men of Joseph's tribes killed all the people in the city",
+          "God may give someone lots of money and valuable things",
+          "When the living things moved, the wheels also moved",
+          "Moses spoke to the Israelites on the first day of the 11th month in the 40th year of their"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Someone may have many children and he may live for a...”",
-        "reference": "Ecclesiastes 6:3",
-        "explanation": "Ecclesiastes 6:3 records: 'Someone may have many children and he may live for a long time. But even if he lives until he is very old, he may not enjoy a good life. After he dies, people may not bury him with honour. His life would be useless. Even a child that is dead at birth is happier than that person. That is what I think.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God may give someone lots of money and valuable things",
+        "reference": "Ecclesiastes 6:2",
+        "explanation": "Ecclesiastes 6:2 notes: God may give someone lots of money and valuable things."
       },
       {
         "id": "ecc-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ecclesiastes 6:4?",
+        "question": "In Ecclesiastes 6:3 (Some people do not enjoy a good life), what truth or reflection is expressed?",
         "options": [
-          "“The reason people work so hard is to get...”",
-          "“If we talk too much, we will say silly...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The child's birth has no purpose. He immediately goes to a...”"
+          "Someone may have many children and he may live for a long time",
+          "The king asked them",
+          "But they are never happy with the things that they have",
+          "A wise person may say that he understands all these things"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The child's birth has no purpose. He immediately goes to a...”",
-        "reference": "Ecclesiastes 6:4",
-        "explanation": "Ecclesiastes 6:4 records: 'The child's birth has no purpose. He immediately goes to a dark place. Nobody ever speaks his name.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Someone may have many children and he may live for a long time",
+        "reference": "Ecclesiastes 6:3",
+        "explanation": "Ecclesiastes 6:3 notes: someone may have many children and he may live for a long time."
       },
       {
         "id": "ecc-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ecclesiastes 6:5?",
+        "question": "In Ecclesiastes 6:6, a rich person might live for 2, how many years?",
         "options": [
-          "“He never sees the light of day. He never knows anything....”",
-          "“Does a wise person have a better life than...”",
-          "“I have seen another terrible thing that happens on...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“He never sees the light of day. He never knows anything....”",
-        "reference": "Ecclesiastes 6:5",
-        "explanation": "Ecclesiastes 6:5 records: 'He never sees the light of day. He never knows anything. But he enjoys more rest than that rich person.'."
-      },
-      {
-        "id": "ecc-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ecclesiastes 6:6?",
-        "options": [
-          "“It is good to enjoy the things that we...”",
-          "“A rich person might live for 2,000 years. But if he...”",
-          "“I have seen another terrible thing that happens on...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“A rich person might live for 2,000 years. But if he...”",
-        "reference": "Ecclesiastes 6:6",
-        "explanation": "Ecclesiastes 6:6 records: 'A rich person might live for 2,000 years. But if he never enjoys his riches, it would be better if he died at birth. Remember that, after death, we all go into our graves.'."
-      },
-      {
-        "id": "ecc-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ecclesiastes 6:7?",
-        "options": [
-          "“Everything that is here today already has its name....”",
-          "“God may give someone lots of money and valuable...”",
-          "“The reason people work so hard is to get food. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "100 years",
+          "7 years",
+          "000 years",
+          "50 years"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The reason people work so hard is to get food. But...”",
-        "reference": "Ecclesiastes 6:7",
-        "explanation": "Ecclesiastes 6:7 records: 'The reason people work so hard is to get food. But they never have enough to eat.'."
-      },
-      {
-        "id": "ecc-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ecclesiastes 6:8?",
-        "options": [
-          "“If we talk too much, we will say silly...”",
-          "“Someone may have many children and he may live...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Does a wise person have a better life than a foolish...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Does a wise person have a better life than a foolish...”",
-        "reference": "Ecclesiastes 6:8",
-        "explanation": "Ecclesiastes 6:8 records: 'Does a wise person have a better life than a foolish person? No, he does not! Does it help a poor person if he knows how to live well? No!'."
-      },
-      {
-        "id": "ecc-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ecclesiastes 6:9?",
-        "options": [
-          "“It is good to enjoy the things that we have. That...”",
-          "“I have seen another terrible thing that happens on...”",
-          "“The child's birth has no purpose. He immediately goes...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“It is good to enjoy the things that we have. That...”",
-        "reference": "Ecclesiastes 6:9",
-        "explanation": "Ecclesiastes 6:9 records: 'It is good to enjoy the things that we have. That is better than to want more things all the time. If you always try to get more things, that has no purpose. It is like somebody who tries to catch the wind.'."
-      },
-      {
-        "id": "ecc-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ecclesiastes 6:10?",
-        "options": [
-          "“I have seen another terrible thing that happens on...”",
-          "“Everything that is here today already has its name. Everyone knows...”",
-          "“He never sees the light of day. He never...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Everything that is here today already has its name. Everyone knows...”",
-        "reference": "Ecclesiastes 6:10",
-        "explanation": "Ecclesiastes 6:10 records: 'Everything that is here today already has its name. Everyone knows what we humans are like. It is useless to argue with someone who is more powerful than we are.'."
+        "correctAnswer": "000 years",
+        "reference": "Ecclesiastes 6:6",
+        "explanation": "Ecclesiastes 6:6 notes 000 years in this passage."
       }
     ],
     "7": [
       {
         "id": "ecc-7-q1",
         "questionNumber": 1,
-        "question": "According to Ecclesiastes 7:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ecclesiastes Chapter 7 begin?",
         "options": [
-          "It records: “If people respect you as a good person, that is better than expen...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ecclesiastes",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Learn about life and death",
+          "God's Covenant Box causes trouble for the Philistines",
+          "The great day when God will judge everyone",
+          "The Israelites refused to obey God"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “If people respect you as a good person, that is better than expen...”",
-        "reference": "Ecclesiastes 7:1",
-        "explanation": "The chapter begins directly with the statement: 'If people respect you as a good person, that is better than expensive perfume. The day of your death is better than the day of your birth.'."
+        "correctAnswer": "Learn about life and death",
+        "reference": "Ecclesiastes 7:1–14",
+        "explanation": "Ecclesiastes Chapter 7 opens with \"Learn about life and death\"."
       },
       {
         "id": "ecc-7-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ecclesiastes 7:2?",
+        "question": "In Ecclesiastes 7:1 (Learn about life and death), what truth or reflection is expressed?",
         "options": [
-          "“If a wise person warns you, listen to him....”",
-          "“If you go to a house where there is a funeral,...”",
-          "“Control your angry thoughts. Only fools allow their anger...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "If people respect you as a good person, that is better than expensive perfume",
+          "Please bless your people",
+          "The Lord God will speak against you",
+          "You make us happy"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If you go to a house where there is a funeral,...”",
-        "reference": "Ecclesiastes 7:2",
-        "explanation": "Ecclesiastes 7:2 records: 'If you go to a house where there is a funeral, that is better for you than to go to a party. Everyone will die one day. People should think about death while they are still alive.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "If people respect you as a good person, that is better than expensive perfume",
+        "reference": "Ecclesiastes 7:1",
+        "explanation": "Ecclesiastes 7:1 notes: if people respect you as a good person, that is better than expensive perfume."
       },
       {
         "id": "ecc-7-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ecclesiastes 7:4?",
+        "question": "In Ecclesiastes 7:2 (Learn about life and death), what truth or reflection is expressed?",
         "options": [
-          "“If a wise person cheats people, he becomes a...”",
-          "“It is good to have wisdom, like money that...”",
-          "“A wise person thinks about funerals and what they mean. A...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But you priests do not serve me in the right way",
+          "If you go to a house where there is a funeral, that is better for you than to go to a party",
+          "Unless the Lord Almighty had left some of us alive, we would have become like Sodom",
+          "After Joshua had died, the Israelites asked the Lord"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“A wise person thinks about funerals and what they mean. A...”",
-        "reference": "Ecclesiastes 7:4",
-        "explanation": "Ecclesiastes 7:4 records: 'A wise person thinks about funerals and what they mean. A foolish person thinks about how to enjoy a party.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "If you go to a house where there is a funeral, that is better for you than to go to a party",
+        "reference": "Ecclesiastes 7:2",
+        "explanation": "Ecclesiastes 7:2 notes: if you go to a house where there is a funeral, that is better for you than to go to a party."
       },
       {
         "id": "ecc-7-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ecclesiastes 7:6?",
+        "question": "In Ecclesiastes 7:3 (Learn about life and death), what truth or reflection is expressed?",
         "options": [
-          "“Control your angry thoughts. Only fools allow their anger...”",
-          "“Think about the things that God has done. If...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“If you use thorn bushes to make a fire, they make...”"
+          "If you are sad, that is better for you than to laugh all the time",
+          "The house that I will build for our God will be a great temple",
+          "You have not asked for a long life",
+          "You might try to fly high in the sky like an eagle"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“If you use thorn bushes to make a fire, they make...”",
-        "reference": "Ecclesiastes 7:6",
-        "explanation": "Ecclesiastes 7:6 records: 'If you use thorn bushes to make a fire, they make a lot of noise but they burn too quickly. When a foolish person laughs, their noise also has no purpose.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "If you are sad, that is better for you than to laugh all the time",
+        "reference": "Ecclesiastes 7:3",
+        "explanation": "Ecclesiastes 7:3 notes: if you are sad, that is better for you than to laugh all the time."
       },
       {
         "id": "ecc-7-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ecclesiastes 7:8?",
+        "question": "In Ecclesiastes Chapter 7, what happens after \"Learn about life and death\"?",
         "options": [
-          "“If you finish some work, that is better than to start...”",
-          "“It is good to have wisdom, like money that...”",
-          "“In my short life on the earth, I have...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“If you finish some work, that is better than to start...”",
-        "reference": "Ecclesiastes 7:8",
-        "explanation": "Ecclesiastes 7:8 records: 'If you finish some work, that is better than to start something new. It is better to be patient than to be proud.'."
-      },
-      {
-        "id": "ecc-7-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ecclesiastes 7:10?",
-        "options": [
-          "“Think about the things that God has done. If...”",
-          "“Do not say, ‘Everything was a lot better in the past.’...”",
-          "“But do not be too wicked. Do not be...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Do not say, ‘Everything was a lot better in the past.’...”",
-        "reference": "Ecclesiastes 7:10",
-        "explanation": "Ecclesiastes 7:10 records: 'Do not say, ‘Everything was a lot better in the past.’ Those are not wise thoughts.'."
-      },
-      {
-        "id": "ecc-7-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ecclesiastes 7:12?",
-        "options": [
-          "“In my short life on the earth, I have...”",
-          "“Wisdom makes a wise person more powerful than ten...”",
-          "“Both wisdom and money can keep you safe. But wisdom is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Rules about animals that people may eat",
+          "A few Israelites will return to their land",
+          "We can never know everything",
+          "Solomon builds a house for his wife, Pharaoh's daughter"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Both wisdom and money can keep you safe. But wisdom is...”",
-        "reference": "Ecclesiastes 7:12",
-        "explanation": "Ecclesiastes 7:12 records: 'Both wisdom and money can keep you safe. But wisdom is better. If you are wise, your knowledge can save your life.'."
-      },
-      {
-        "id": "ecc-7-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ecclesiastes 7:14?",
-        "options": [
-          "“But do not be too wicked. Do not be...”",
-          "“Do not listen to all the things that people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“If your life is good, you should be happy. But if...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“If your life is good, you should be happy. But if...”",
-        "reference": "Ecclesiastes 7:14",
-        "explanation": "Ecclesiastes 7:14 records: 'If your life is good, you should be happy. But if you have trouble, think about this: God causes both joy and trouble in our lives. We do not know what will happen next.'."
-      },
-      {
-        "id": "ecc-7-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ecclesiastes 7:16?",
-        "options": [
-          "“So do not try to be too good or too wise....”",
-          "“Wisdom makes a wise person more powerful than ten...”",
-          "“I have used wisdom to study all these things....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So do not try to be too good or too wise....”",
-        "reference": "Ecclesiastes 7:16",
-        "explanation": "Ecclesiastes 7:16 records: 'So do not try to be too good or too wise. That might cause you to have trouble.'."
-      },
-      {
-        "id": "ecc-7-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ecclesiastes 7:18?",
-        "options": [
-          "“Do not listen to all the things that people...”",
-          "“Remember both these things. Do not forget either of them. You...”",
-          "“I decided to study many things so that I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Remember both these things. Do not forget either of them. You...”",
-        "reference": "Ecclesiastes 7:18",
-        "explanation": "Ecclesiastes 7:18 records: 'Remember both these things. Do not forget either of them. You can do that if you respect God and you obey him.'."
+        "correctAnswer": "We can never know everything",
+        "reference": "Ecclesiastes 7:15–29",
+        "explanation": "Following learn about life and death, the chapter moves to we can never know everything."
       }
     ],
     "8": [
       {
         "id": "ecc-8-q1",
         "questionNumber": 1,
-        "question": "According to Ecclesiastes 8:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ecclesiastes Chapter 8 begin?",
         "options": [
-          "It records: “This is what I know about people who are truly wise. They know ho...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ecclesiastes",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "King Solomon dies",
+          "Hosea's wife and their children",
+          "Obey the king",
+          "A message to tell God's people to return"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is what I know about people who are truly wise. They know ho...”",
-        "reference": "Ecclesiastes 8:1",
-        "explanation": "The chapter begins directly with the statement: 'This is what I know about people who are truly wise. They know how to explain things. Wisdom helps a person to be happy. It causes them to smile even when they have trouble.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Obey the king",
+        "reference": "Ecclesiastes 8:1–1",
+        "explanation": "Ecclesiastes Chapter 8 opens with \"Obey the king\"."
       },
       {
         "id": "ecc-8-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ecclesiastes 8:2?",
+        "question": "In Ecclesiastes 8:1 (Ecclesiastes Chapter 8), what truth or reflection is expressed?",
         "options": [
-          "“Trouble will not come to anyone who obeys the...”",
-          "“You promised God that you would serve the king faithfully. So...”",
-          "“I saw all these things that happen on the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Wisdom helps a person to be happy",
+          "But people who have not yet been born are even happier!",
+          "What people have done before other people will do again",
+          "God looked at everything that he had made"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You promised God that you would serve the king faithfully. So...”",
-        "reference": "Ecclesiastes 8:2",
-        "explanation": "Ecclesiastes 8:2 records: 'You promised God that you would serve the king faithfully. So obey the king's commands.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Wisdom helps a person to be happy",
+        "reference": "Ecclesiastes 8:1",
+        "explanation": "Ecclesiastes 8:1 notes: wisdom helps a person to be happy."
       },
       {
         "id": "ecc-8-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ecclesiastes 8:3?",
+        "question": "In Ecclesiastes 8:2 (Obey the king), what truth or reflection is expressed?",
         "options": [
-          "“There is a right time for things to happen....”",
-          "“I also saw that some wicked people receive honour...”",
-          "“If you are with the king, do not leave in a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "An enemy is coming to attack you, people of Nineveh",
+          "You promised God that you would serve the king faithfully",
+          "But that will not help him if the snake bites him first",
+          "But God takes away their valuable things and he gives them to someone who pleases him"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“If you are with the king, do not leave in a...”",
-        "reference": "Ecclesiastes 8:3",
-        "explanation": "Ecclesiastes 8:3 records: 'If you are with the king, do not leave in a hurry. Do not join with people who plan to hurt him. Remember that the king can do anything that he wants to do.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "You promised God that you would serve the king faithfully",
+        "reference": "Ecclesiastes 8:2",
+        "explanation": "Ecclesiastes 8:2 notes: you promised God that you would serve the king faithfully."
       },
       {
         "id": "ecc-8-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ecclesiastes 8:4?",
+        "question": "In Ecclesiastes 8:3 (Obey the king), what truth or reflection is expressed?",
         "options": [
-          "“Nobody knows what will happen in the future. Nobody...”",
-          "“People who are guilty should receive their punishment quickly....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The king's command has complete power. Nobody can tell him that...”"
+          "So I will send a fire to burn the walls of Gaza",
+          "I realized that all these things are gifts from God",
+          "Now I will make you free from Assyria's power",
+          "If you are with the king, do not leave in a hurry"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“The king's command has complete power. Nobody can tell him that...”",
-        "reference": "Ecclesiastes 8:4",
-        "explanation": "Ecclesiastes 8:4 records: 'The king's command has complete power. Nobody can tell him that he is wrong.'."
+        "correctAnswer": "If you are with the king, do not leave in a hurry",
+        "reference": "Ecclesiastes 8:3",
+        "explanation": "Ecclesiastes 8:3 notes: if you are with the king, do not leave in a hurry."
       },
       {
         "id": "ecc-8-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ecclesiastes 8:5?",
+        "question": "Which event brings Ecclesiastes Chapter 8 to a close?",
         "options": [
-          "“Trouble will not come to anyone who obeys the king's command....”",
-          "“Nobody has the power to control the wind. Also,...”",
-          "“People who do lots of wicked things may live...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Trouble will not come to anyone who obeys the king's command....”",
-        "reference": "Ecclesiastes 8:5",
-        "explanation": "Ecclesiastes 8:5 records: 'Trouble will not come to anyone who obeys the king's command. A wise person knows the right time to do things. He also knows the right way to do them.'."
-      },
-      {
-        "id": "ecc-8-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ecclesiastes 8:6?",
-        "options": [
-          "“I saw all these things that happen on the...”",
-          "“There is a right time for things to happen. There is...”",
-          "“Wicked people will surely not enjoy a good life....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Eliphaz tells Job to ask God for help",
+          "Enjoy life",
+          "A big fish swallows Jonah",
+          "God will punish the people of Moab"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“There is a right time for things to happen. There is...”",
-        "reference": "Ecclesiastes 8:6",
-        "explanation": "Ecclesiastes 8:6 records: 'There is a right time for things to happen. There is a right way to do things. But trouble comes to people anyway.'."
-      },
-      {
-        "id": "ecc-8-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ecclesiastes 8:7?",
-        "options": [
-          "“I also saw that some wicked people receive honour...”",
-          "“But this is something else that is difficult to...”",
-          "“Nobody knows what will happen in the future. Nobody can tell...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Nobody knows what will happen in the future. Nobody can tell...”",
-        "reference": "Ecclesiastes 8:7",
-        "explanation": "Ecclesiastes 8:7 records: 'Nobody knows what will happen in the future. Nobody can tell us about it.'."
-      },
-      {
-        "id": "ecc-8-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ecclesiastes 8:8?",
-        "options": [
-          "“People who are guilty should receive their punishment quickly....”",
-          "“So I think that we should enjoy our lives....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Nobody has the power to control the wind. Also, nobody has...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Nobody has the power to control the wind. Also, nobody has...”",
-        "reference": "Ecclesiastes 8:8",
-        "explanation": "Ecclesiastes 8:8 records: 'Nobody has the power to control the wind. Also, nobody has the power to decide the day of their death. Soldiers are not allowed to leave a battle. Also, if people do wicked things, that will not rescue them.'."
-      },
-      {
-        "id": "ecc-8-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ecclesiastes 8:9?",
-        "options": [
-          "“I saw all these things that happen on the earth. I...”",
-          "“People who do lots of wicked things may live...”",
-          "“I tried very much to become wise. I wanted...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I saw all these things that happen on the earth. I...”",
-        "reference": "Ecclesiastes 8:9",
-        "explanation": "Ecclesiastes 8:9 records: 'I saw all these things that happen on the earth. I thought about them a lot. I thought about the things that happen on the earth. I saw that people sometimes use their power to hurt other people.'."
-      },
-      {
-        "id": "ecc-8-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ecclesiastes 8:10?",
-        "options": [
-          "“Wicked people will surely not enjoy a good life....”",
-          "“I also saw that some wicked people receive honour after their...”",
-          "“This is what I know about people who are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I also saw that some wicked people receive honour after their...”",
-        "reference": "Ecclesiastes 8:10",
-        "explanation": "Ecclesiastes 8:10 records: 'I also saw that some wicked people receive honour after their death. Those wicked people had gone in and out of the holy place. People praised them in the city where they had done evil things. This also is difficult to understand.'."
+        "correctAnswer": "Enjoy life",
+        "reference": "Ecclesiastes 8:15–17",
+        "explanation": "The final section of Ecclesiastes Chapter 8 covers enjoy life."
       }
     ],
     "9": [
       {
         "id": "ecc-9-q1",
         "questionNumber": 1,
-        "question": "According to Ecclesiastes 9:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ecclesiastes Chapter 9 begin?",
         "options": [
-          "It records: “I thought about all these things so that I could understand them....”",
-          "It begins with a prayer of thanksgiving for deliverance in Ecclesiastes",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Everyone will die",
+          "God promises to help Joshua",
+          "The descendants of Japheth",
+          "King Jehu of Israel dies"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I thought about all these things so that I could understand them....”",
-        "reference": "Ecclesiastes 9:1",
-        "explanation": "The chapter begins directly with the statement: 'I thought about all these things so that I could understand them. I realized that God controls what happens to people. That includes righteous people and wise people. God decides the things that they do. Nobody knows what will happen in their lives. Other people may love them, or they may hate them.'."
+        "correctAnswer": "Everyone will die",
+        "reference": "Ecclesiastes 9:1–6",
+        "explanation": "Ecclesiastes Chapter 9 opens with \"Everyone will die\"."
       },
       {
         "id": "ecc-9-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ecclesiastes 9:2?",
+        "question": "In Ecclesiastes 9:2 (Everyone will die), what truth or reflection is expressed?",
         "options": [
-          "“People who are alive know that they will die...”",
-          "“But there is something which happens to everyone. It happens to...”",
-          "“Love your wife and enjoy your life together with...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But there is something which happens to everyone",
+          "Someone may have many children and he may live for a long time",
+          "There is a right way to do things",
+          "But he may later rule there as king"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But there is something which happens to everyone. It happens to...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "But there is something which happens to everyone",
         "reference": "Ecclesiastes 9:2",
-        "explanation": "Ecclesiastes 9:2 records: 'But there is something which happens to everyone. It happens to righteous people and it happens to wicked people. It happens to good people and it happens to bad people. It happens to people who are clean in front of God and it happens to people who are unclean. It happens to people who offer sacrifices to God and it happens to people who do not do that. It happens to good people and to people who turn away from God. It happens to people who make promises to God. It also happens to people who are afraid to do that.'."
+        "explanation": "Ecclesiastes 9:2 notes: but there is something which happens to everyone."
       },
       {
         "id": "ecc-9-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ecclesiastes 9:3?",
+        "question": "In Ecclesiastes 9:3 (Everyone will die), what truth or reflection is expressed?",
         "options": [
-          "“Everything that they did in the world has finished....”",
-          "“Use all your strength to do the work that...”",
-          "“Finally, the same thing happens to everyone on the earth. That...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lord your God is giving you a place as your home to live safely",
+          "At one time, people gave her honour",
+          "642 descendants of Bani",
+          "Finally, the same thing happens to everyone on the earth"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Finally, the same thing happens to everyone on the earth. That...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Finally, the same thing happens to everyone on the earth",
         "reference": "Ecclesiastes 9:3",
-        "explanation": "Ecclesiastes 9:3 records: 'Finally, the same thing happens to everyone on the earth. That seems to be a terrible thing. People choose to do evil things. While they are alive, they choose to live like fools. And after that, they die.'."
+        "explanation": "Ecclesiastes 9:3 notes: finally, the same thing happens to everyone on the earth."
       },
       {
         "id": "ecc-9-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ecclesiastes 9:4?",
+        "question": "In Ecclesiastes Chapter 9, what happens right after \"Everyone will die\"?",
         "options": [
-          "“So be happy as you eat your food. Be...”",
-          "“I have seen another thing that happens here on...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Anyone who is alive in the world still hopes for good...”"
+          "Life is short so enjoy it",
+          "The Syrian army attacks Samaria",
+          "God is punishing Jerusalem's people",
+          "Solomon's men bring gold from Ophir"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Anyone who is alive in the world still hopes for good...”",
-        "reference": "Ecclesiastes 9:4",
-        "explanation": "Ecclesiastes 9:4 records: 'Anyone who is alive in the world still hopes for good things in the future. It is better to be a dog that is alive than to be a lion that is dead.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Life is short so enjoy it",
+        "reference": "Ecclesiastes 9:7–12",
+        "explanation": "After everyone will die, the narrative moves to life is short so enjoy it."
       },
       {
         "id": "ecc-9-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ecclesiastes 9:5?",
+        "question": "Which event brings Ecclesiastes Chapter 9 to a close?",
         "options": [
-          "“People who are alive know that they will die one day....”",
-          "“Always dress yourself well in good clothes. Use as...”",
-          "“Nobody knows the time when trouble may come to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“People who are alive know that they will die one day....”",
-        "reference": "Ecclesiastes 9:5",
-        "explanation": "Ecclesiastes 9:5 records: 'People who are alive know that they will die one day. But dead people do not know anything. No more good things can happen to them. Nobody remembers them.'."
-      },
-      {
-        "id": "ecc-9-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ecclesiastes 9:6?",
-        "options": [
-          "“Love your wife and enjoy your life together with...”",
-          "“Everything that they did in the world has finished. If they...”",
-          "“I saw something else that happens on the earth....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Everything that they did in the world has finished. If they...”",
-        "reference": "Ecclesiastes 9:6",
-        "explanation": "Ecclesiastes 9:6 records: 'Everything that they did in the world has finished. If they loved people, if they hated people, if they were jealous of people, all that has finished. They no longer have anything to do with the things that happen on the earth.'."
-      },
-      {
-        "id": "ecc-9-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ecclesiastes 9:7?",
-        "options": [
-          "“Use all your strength to do the work that...”",
-          "“There was a small city and only a few...”",
-          "“So be happy as you eat your food. Be happy as...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God wants people to be fair and kind",
+          "Jeremiah is sad about his people",
+          "It is better to be wise than to be a fool",
+          "Queen Athaliah rules Judah"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“So be happy as you eat your food. Be happy as...”",
-        "reference": "Ecclesiastes 9:7",
-        "explanation": "Ecclesiastes 9:7 records: 'So be happy as you eat your food. Be happy as you drink your wine. God is pleased with you as you do these things.'."
-      },
-      {
-        "id": "ecc-9-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ecclesiastes 9:8?",
-        "options": [
-          "“I have seen another thing that happens here on...”",
-          "“There was a man who lived in the city....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Always dress yourself well in good clothes. Use as much sweet...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Always dress yourself well in good clothes. Use as much sweet...”",
-        "reference": "Ecclesiastes 9:8",
-        "explanation": "Ecclesiastes 9:8 records: 'Always dress yourself well in good clothes. Use as much sweet oil as you need on your head.'."
-      },
-      {
-        "id": "ecc-9-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ecclesiastes 9:9?",
-        "options": [
-          "“Love your wife and enjoy your life together with her. God...”",
-          "“Nobody knows the time when trouble may come to...”",
-          "“So I realized that wisdom is better than power....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Love your wife and enjoy your life together with her. God...”",
-        "reference": "Ecclesiastes 9:9",
-        "explanation": "Ecclesiastes 9:9 records: 'Love your wife and enjoy your life together with her. God has given you your life. It is a short life and it is difficult to understand everything that happens. God wants you to enjoy these things as you do hard work during your life on the earth.'."
-      },
-      {
-        "id": "ecc-9-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ecclesiastes 9:10?",
-        "options": [
-          "“I saw something else that happens on the earth....”",
-          "“Use all your strength to do the work that you are...”",
-          "“A wise person speaks quietly. But it is good...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Use all your strength to do the work that you are...”",
-        "reference": "Ecclesiastes 9:10",
-        "explanation": "Ecclesiastes 9:10 records: 'Use all your strength to do the work that you are doing. One day you will die and you will go into your grave. Then you will not have any work, or ideas, or knowledge or wisdom. So do your work well while you are alive.'."
+        "correctAnswer": "It is better to be wise than to be a fool",
+        "reference": "Ecclesiastes 9:13–18",
+        "explanation": "The final section of Ecclesiastes Chapter 9 covers it is better to be wise than to be a fool."
       }
     ],
     "10": [
       {
         "id": "ecc-10-q1",
         "questionNumber": 1,
-        "question": "According to Ecclesiastes 10:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Ecclesiastes Chapter 10?",
         "options": [
-          "It records: “A few dead flies in a bottle of perfume cause it to have a bad sm...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ecclesiastes",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The prophet remembers that God is always faithful",
+          "King Nebuchadnezzar tells people to worship his statue",
+          "Wise people know what is right",
+          "A story about two wicked sisters"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “A few dead flies in a bottle of perfume cause it to have a bad sm...”",
-        "reference": "Ecclesiastes 10:1",
-        "explanation": "The chapter begins directly with the statement: 'A few dead flies in a bottle of perfume cause it to have a bad smell. In the same way, one foolish thing can destroy a lot of wisdom.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Wise people know what is right",
+        "reference": "Ecclesiastes 10:1–20",
+        "explanation": "Ecclesiastes Chapter 10 centers on wise people know what is right."
       },
       {
         "id": "ecc-10-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ecclesiastes 10:2?",
+        "question": "In Ecclesiastes 10:1 (Wise people know what is right), what truth or reflection is expressed?",
         "options": [
-          "“I have seen another terrible thing that happens on...”",
-          "“If you are wise, you know the right way to go....”",
-          "“If you cut stones out of the ground, a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "A few dead flies in a bottle of perfume cause it to have a bad smell",
+          "I will scream like an owl",
+          "The meaning of life is too difficult for anyone to understand",
+          "So the Lord said to Satan, After that, Satan went away"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If you are wise, you know the right way to go....”",
-        "reference": "Ecclesiastes 10:2",
-        "explanation": "Ecclesiastes 10:2 records: 'If you are wise, you know the right way to go. But a fool is stupid and he goes the wrong way.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "A few dead flies in a bottle of perfume cause it to have a bad smell",
+        "reference": "Ecclesiastes 10:1",
+        "explanation": "Ecclesiastes 10:1 notes: a few dead flies in a bottle of perfume cause it to have a bad smell."
       },
       {
         "id": "ecc-10-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ecclesiastes 10:4?",
+        "question": "In Ecclesiastes 10:2 (Wise people know what is right), what truth or reflection is expressed?",
         "options": [
-          "“Slaves ride on horses, as important people do. At...”",
-          "“Someone may have power over dangerous snakes. But that...”",
-          "“If your master becomes angry with you, do not leave your...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God called the wide space",
+          "But they kept the man and his family safe",
+          "Ruth and Orpah began to weep loudly",
+          "If you are wise, you know the right way to go"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“If your master becomes angry with you, do not leave your...”",
-        "reference": "Ecclesiastes 10:4",
-        "explanation": "Ecclesiastes 10:4 records: 'If your master becomes angry with you, do not leave your place. Be patient and answer him quietly. Then he will forgive your mistakes.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "If you are wise, you know the right way to go",
+        "reference": "Ecclesiastes 10:2",
+        "explanation": "Ecclesiastes 10:2 notes: if you are wise, you know the right way to go."
       },
       {
         "id": "ecc-10-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ecclesiastes 10:6?",
+        "question": "In Ecclesiastes 10:3 (Wise people know what is right), what truth or reflection is expressed?",
         "options": [
-          "“If you cut stones out of the ground, a...”",
-          "“When a fool starts to speak, he says silly...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“A ruler may give fools too much authority. At the same...”"
+          "Even when fools walk along the road, they show that they are stupid",
+          "When he was alive, people began to live in different places on the earth",
+          "When they die, they take nothing away with them",
+          "Then he must cut the meat into pieces"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“A ruler may give fools too much authority. At the same...”",
-        "reference": "Ecclesiastes 10:6",
-        "explanation": "Ecclesiastes 10:6 records: 'A ruler may give fools too much authority. At the same time, rich people have no authority.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Even when fools walk along the road, they show that they are stupid",
+        "reference": "Ecclesiastes 10:3",
+        "explanation": "Ecclesiastes 10:3 notes: even when fools walk along the road, they show that they are stupid."
       },
       {
         "id": "ecc-10-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ecclesiastes 10:8?",
+        "question": "In Ecclesiastes 10:4 (Wise people know what is right), what truth or reflection is expressed?",
         "options": [
-          "“If you dig a deep hole, you might fall into it....”",
-          "“Someone may have power over dangerous snakes. But that...”",
-          "“When a fool does any work, he quickly becomes...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "If your master becomes angry with you, do not leave your place",
+          "So I decided to study how much wisdom and knowledge really help a person",
+          "No, he does not!",
+          "All those men were Joktan's sons"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“If you dig a deep hole, you might fall into it....”",
-        "reference": "Ecclesiastes 10:8",
-        "explanation": "Ecclesiastes 10:8 records: 'If you dig a deep hole, you might fall into it. If you knock down a wall, a snake might bite you.'."
-      },
-      {
-        "id": "ecc-10-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ecclesiastes 10:10?",
-        "options": [
-          "“When a fool starts to speak, he says silly...”",
-          "“If your axe is not sharp, you will need to be...”",
-          "“But if a country's ruler belongs to a good...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If your axe is not sharp, you will need to be...”",
-        "reference": "Ecclesiastes 10:10",
-        "explanation": "Ecclesiastes 10:10 records: 'If your axe is not sharp, you will need to be very strong to use it. If you are wise, you will make the axe's edge sharp again. That is how wisdom helps you to do things well.'."
-      },
-      {
-        "id": "ecc-10-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ecclesiastes 10:12?",
-        "options": [
-          "“When a fool does any work, he quickly becomes...”",
-          "“Good food and wine help us to laugh and...”",
-          "“People respect a wise person, because of the things that he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“People respect a wise person, because of the things that he...”",
-        "reference": "Ecclesiastes 10:12",
-        "explanation": "Ecclesiastes 10:12 records: 'People respect a wise person, because of the things that he says. But the words of a fool will destroy him.'."
-      },
-      {
-        "id": "ecc-10-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ecclesiastes 10:14?",
-        "options": [
-          "“But if a country's ruler belongs to a good...”",
-          "“A few dead flies in a bottle of perfume...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But he never stops talking. Nobody knows what will happen in...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But he never stops talking. Nobody knows what will happen in...”",
-        "reference": "Ecclesiastes 10:14",
-        "explanation": "Ecclesiastes 10:14 records: 'But he never stops talking. Nobody knows what will happen in the future. Nobody can tell us what will happen after we die.'."
-      },
-      {
-        "id": "ecc-10-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ecclesiastes 10:16?",
-        "options": [
-          "“A country is in terrible trouble if its ruler is young...”",
-          "“Good food and wine help us to laugh and...”",
-          "“Even when fools walk along the road, they show...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“A country is in terrible trouble if its ruler is young...”",
-        "reference": "Ecclesiastes 10:16",
-        "explanation": "Ecclesiastes 10:16 records: 'A country is in terrible trouble if its ruler is young and foolish. If its leaders go to parties all day, a country is in trouble.'."
-      },
-      {
-        "id": "ecc-10-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ecclesiastes 10:18?",
-        "options": [
-          "“A few dead flies in a bottle of perfume...”",
-          "“If a man is too lazy to work on his house,...”",
-          "“I have seen another terrible thing that happens on...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If a man is too lazy to work on his house,...”",
-        "reference": "Ecclesiastes 10:18",
-        "explanation": "Ecclesiastes 10:18 records: 'If a man is too lazy to work on his house, its roof will fall down. Rain will make his rooms wet.'."
+        "correctAnswer": "If your master becomes angry with you, do not leave your place",
+        "reference": "Ecclesiastes 10:4",
+        "explanation": "Ecclesiastes 10:4 notes: if your master becomes angry with you, do not leave your place."
       }
     ],
     "11": [
       {
         "id": "ecc-11-q1",
         "questionNumber": 1,
-        "question": "According to Ecclesiastes 11:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ecclesiastes Chapter 11 begin?",
         "options": [
-          "It records: “Freely give your things to other people. If you do that, one day ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ecclesiastes",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Be careful how you live",
+          "The half tribe of Manasseh in the east",
+          "King Jehoahaz rules Israel",
+          "God will bring people together to worship him"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Freely give your things to other people. If you do that, one day ...”",
-        "reference": "Ecclesiastes 11:1",
-        "explanation": "The chapter begins directly with the statement: 'Freely give your things to other people. If you do that, one day you will receive your things back again.'."
+        "correctAnswer": "Be careful how you live",
+        "reference": "Ecclesiastes 11:1–6",
+        "explanation": "Ecclesiastes Chapter 11 opens with \"Be careful how you live\"."
       },
       {
         "id": "ecc-11-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ecclesiastes 11:2?",
+        "question": "In Ecclesiastes 11:1 (Be careful how you live), what truth or reflection is expressed?",
         "options": [
-          "“We do not know the path that the wind...”",
-          "“Share your things with several other people. You do not know...”",
-          "“Young people, enjoy your life while you are young....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "People will be crying loudly in the new part of Jerusalem",
+          "Freely give your things to other people",
+          "Speak to the leaders and all the people who live in this country",
+          "But they did not find him"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Share your things with several other people. You do not know...”",
-        "reference": "Ecclesiastes 11:2",
-        "explanation": "Ecclesiastes 11:2 records: 'Share your things with several other people. You do not know when trouble will come. Then those people can help you.'."
+        "correctAnswer": "Freely give your things to other people",
+        "reference": "Ecclesiastes 11:1",
+        "explanation": "Ecclesiastes 11:1 notes: freely give your things to other people."
       },
       {
         "id": "ecc-11-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ecclesiastes 11:3?",
+        "question": "In Ecclesiastes 11:2 (Be careful how you live), what truth or reflection is expressed?",
         "options": [
-          "“Plant your seeds in the morning, and continue to...”",
-          "“Freely give your things to other people. If you...”",
-          "“When clouds are full of water, rain will fall on the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Why do you let that happen?",
+          "People loved Saul and Jonathan as great people while they lived",
+          "Share your things with several other people",
+          "Then it quickly moves to rise again the next morning"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“When clouds are full of water, rain will fall on the...”",
-        "reference": "Ecclesiastes 11:3",
-        "explanation": "Ecclesiastes 11:3 records: 'When clouds are full of water, rain will fall on the earth. If a tree falls to the ground, it will stay there, in the same place.'."
+        "correctAnswer": "Share your things with several other people",
+        "reference": "Ecclesiastes 11:2",
+        "explanation": "Ecclesiastes 11:2 notes: share your things with several other people."
       },
       {
         "id": "ecc-11-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ecclesiastes 11:4?",
+        "question": "In Ecclesiastes 11:3 (Be careful how you live), what truth or reflection is expressed?",
         "options": [
-          "“Light makes people happy. It is good to see...”",
-          "“Freely give your things to other people. If you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“A farmer who waits for the right wind will never plant...”"
+          "The cedar trees above us are the beams of our bedroom",
+          "At that time, I will also punish everyone who worships foreign gods",
+          "Any leaves that first army of locusts left, the second army has eaten",
+          "When clouds are full of water, rain will fall on the earth"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“A farmer who waits for the right wind will never plant...”",
-        "reference": "Ecclesiastes 11:4",
-        "explanation": "Ecclesiastes 11:4 records: 'A farmer who waits for the right wind will never plant any seeds. If he is always looking at the clouds, he will never bring in his crops.'."
+        "correctAnswer": "When clouds are full of water, rain will fall on the earth",
+        "reference": "Ecclesiastes 11:3",
+        "explanation": "Ecclesiastes 11:3 notes: when clouds are full of water, rain will fall on the earth."
       },
       {
         "id": "ecc-11-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ecclesiastes 11:5?",
+        "question": "In Ecclesiastes Chapter 11, what happens after \"Be careful how you live\"?",
         "options": [
-          "“We do not know the path that the wind blows along....”",
-          "“People may live for many years, and they should...”",
-          "“Share your things with several other people. You do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We do not know the path that the wind blows along....”",
-        "reference": "Ecclesiastes 11:5",
-        "explanation": "Ecclesiastes 11:5 records: 'We do not know the path that the wind blows along. Nor do we know how a baby's body grows inside a pregnant woman. So nobody can explain the things that God does. He is the one who has made everything.'."
-      },
-      {
-        "id": "ecc-11-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ecclesiastes 11:6?",
-        "options": [
-          "“Young people, enjoy your life while you are young....”",
-          "“Plant your seeds in the morning, and continue to work until...”",
-          "“When clouds are full of water, rain will fall...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God punishes Abimelech",
+          "Remember God while you are young",
+          "Jehoiada says that Joash should be king",
+          "King Artaxerxes' letter to Ezra"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Plant your seeds in the morning, and continue to work until...”",
-        "reference": "Ecclesiastes 11:6",
-        "explanation": "Ecclesiastes 11:6 records: 'Plant your seeds in the morning, and continue to work until the evening. You do not know which seeds will become strong plants. Perhaps only some of them will grow. Perhaps they will all grow well.'."
-      },
-      {
-        "id": "ecc-11-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ecclesiastes 11:7?",
-        "options": [
-          "“Freely give your things to other people. If you...”",
-          "“A farmer who waits for the right wind will...”",
-          "“Light makes people happy. It is good to see the sun...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Light makes people happy. It is good to see the sun...”",
-        "reference": "Ecclesiastes 11:7",
-        "explanation": "Ecclesiastes 11:7 records: 'Light makes people happy. It is good to see the sun rise in the morning.'."
-      },
-      {
-        "id": "ecc-11-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ecclesiastes 11:8?",
-        "options": [
-          "“Freely give your things to other people. If you...”",
-          "“We do not know the path that the wind...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“People may live for many years, and they should happily enjoy...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“People may live for many years, and they should happily enjoy...”",
-        "reference": "Ecclesiastes 11:8",
-        "explanation": "Ecclesiastes 11:8 records: 'People may live for many years, and they should happily enjoy every day. But they should remember that their lives will end in death. There will be many days of trouble ahead. We cannot understand everything that will happen to us in the future.'."
-      },
-      {
-        "id": "ecc-11-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ecclesiastes 11:9?",
-        "options": [
-          "“Young people, enjoy your life while you are young. Do the...”",
-          "“Share your things with several other people. You do...”",
-          "“Plant your seeds in the morning, and continue to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Young people, enjoy your life while you are young. Do the...”",
-        "reference": "Ecclesiastes 11:9",
-        "explanation": "Ecclesiastes 11:9 records: 'Young people, enjoy your life while you are young. Do the things that you think are good. Enjoy the things that you see. But remember that God will judge you for all the things that you do.'."
-      },
-      {
-        "id": "ecc-11-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ecclesiastes 11:10?",
-        "options": [
-          "“When clouds are full of water, rain will fall...”",
-          "“Do not worry about things. Do not let your body cause...”",
-          "“Light makes people happy. It is good to see...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Do not worry about things. Do not let your body cause...”",
-        "reference": "Ecclesiastes 11:10",
-        "explanation": "Ecclesiastes 11:10 records: 'Do not worry about things. Do not let your body cause you to have pain. You will not be young and strong for very long. We all become old too quickly.'."
+        "correctAnswer": "Remember God while you are young",
+        "reference": "Ecclesiastes 11:7–10",
+        "explanation": "Following be careful how you live, the chapter moves to remember God while you are young."
       }
     ],
     "12": [
       {
         "id": "ecc-12-q1",
         "questionNumber": 1,
-        "question": "According to Ecclesiastes 12:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ecclesiastes Chapter 12 begin?",
         "options": [
-          "It records: “Remember to serve God while you are young. He is the one who made...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ecclesiastes",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "How the priests will bless the people",
+          "Elisha shows that he has God's authority",
+          "About the Teacher",
+          "God gives Jericho city to the Israelites"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Remember to serve God while you are young. He is the one who made...”",
-        "reference": "Ecclesiastes 12:1",
-        "explanation": "The chapter begins directly with the statement: 'Remember to serve God while you are young. He is the one who made you. Your life will have many troubles in the future. During those years, you will say, ‘I do not enjoy my life any more.’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "About the Teacher",
+        "reference": "Ecclesiastes 12:1–8",
+        "explanation": "Ecclesiastes Chapter 12 opens with \"About the Teacher\"."
       },
       {
         "id": "ecc-12-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ecclesiastes 12:2?",
+        "question": "In Ecclesiastes 12:2 (Ecclesiastes Chapter 12), what truth or reflection is expressed?",
         "options": [
-          "“You will be afraid to stand on high places....”",
-          "“When you are old, the light from the sun will not...”",
-          "“The Teacher was a wise man. He also taught...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "People at the feast drank from gold cups",
+          "When you are old, the light from the sun will not seem to be bright",
+          "So I will send fire",
+          "Then Aaron's sons will put the pieces of meat onto the wood that is burning"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“When you are old, the light from the sun will not...”",
+        "correctAnswer": "When you are old, the light from the sun will not seem to be bright",
         "reference": "Ecclesiastes 12:2",
-        "explanation": "Ecclesiastes 12:2 records: 'When you are old, the light from the sun will not seem to be bright. You will not see the moon or the stars. There will always be dark clouds after the rain.'."
+        "explanation": "Ecclesiastes 12:2 notes: when you are old, the light from the sun will not seem to be bright."
       },
       {
         "id": "ecc-12-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ecclesiastes 12:3?",
+        "question": "In Ecclesiastes 12:3 (Ecclesiastes Chapter 12), what truth or reflection is expressed?",
         "options": [
-          "“Remember to serve God while you are young, because...”",
-          "“The Teacher tried to find the right words, so...”",
-          "“Your arms that have kept you safe will shake. Your legs...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Esau was Jacob's brother",
+          "Then Adonijah went to the Stone of Zoheleth that was near En Rogel",
+          "You will have only a few teeth to eat with",
+          "You will be as strong as an iron pillar, or a wall that is made of bronze"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Your arms that have kept you safe will shake. Your legs...”",
+        "correctAnswer": "You will have only a few teeth to eat with",
         "reference": "Ecclesiastes 12:3",
-        "explanation": "Ecclesiastes 12:3 records: 'Your arms that have kept you safe will shake. Your legs will become weak. You will have only a few teeth to eat with. Your eyes will no longer see very well.'."
+        "explanation": "Ecclesiastes 12:3 notes: you will have only a few teeth to eat with."
       },
       {
         "id": "ecc-12-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ecclesiastes 12:4?",
+        "question": "In Ecclesiastes 12:6, why are remember to serve God while you young,?",
         "options": [
-          "“Our bodies go back into the ground as dust....”",
-          "“The words of wise people are like sharp sticks...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Your ears will not hear noises outside in the streets. You...”"
+          "Because of our sins you have caused foreign kings to rule over us",
+          "Because of your strong weapons, but because of me",
+          "The Lord was with him",
+          "One day your life will finish"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Your ears will not hear noises outside in the streets. You...”",
-        "reference": "Ecclesiastes 12:4",
-        "explanation": "Ecclesiastes 12:4 records: 'Your ears will not hear noises outside in the streets. You will not hear the sound of people as they work. You will not hear the sound of people as they sing songs. But a bird's song will wake you when you want to sleep.'."
+        "correctAnswer": "One day your life will finish",
+        "reference": "Ecclesiastes 12:6",
+        "explanation": "Ecclesiastes 12:6 explains that remember to serve God while you are young, because one day your life will finish."
       },
       {
         "id": "ecc-12-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ecclesiastes 12:5?",
+        "question": "In Ecclesiastes Chapter 12, what happens after \"About the Teacher\"?",
         "options": [
-          "“You will be afraid to stand on high places. You will...”",
-          "“So I, the Teacher, say, ‘All these things seem...”",
-          "“My son, I warn you to be careful about...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Worship God and obey him",
+          "God warns the Israelites",
+          "God will take care of his people",
+          "The descendants of Aaron"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“You will be afraid to stand on high places. You will...”",
-        "reference": "Ecclesiastes 12:5",
-        "explanation": "Ecclesiastes 12:5 records: 'You will be afraid to stand on high places. You will worry about danger in the streets. When you are old, your hair will become white, like the flowers on an almond tree. You will feel too tired to move yourself, like an old grasshopper. You will not want to have sex. Finally, we will all die and go to our home in the ground. Many people will weep at our funeral.'."
-      },
-      {
-        "id": "ecc-12-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ecclesiastes 12:6?",
-        "options": [
-          "“The Teacher was a wise man. He also taught...”",
-          "“Remember to serve God while you are young, because one day...”",
-          "“Now I have heard everything and this is what...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Remember to serve God while you are young, because one day...”",
-        "reference": "Ecclesiastes 12:6",
-        "explanation": "Ecclesiastes 12:6 records: 'Remember to serve God while you are young, because one day your life will finish. It will be like a silver chain that breaks; like a gold bowl that breaks; like a water pot at the well that breaks into pieces; like a rope at the well that breaks apart.'."
-      },
-      {
-        "id": "ecc-12-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ecclesiastes 12:7?",
-        "options": [
-          "“The Teacher tried to find the right words, so...”",
-          "“Remember to serve God while you are young. He...”",
-          "“Our bodies go back into the ground as dust. The breath...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Our bodies go back into the ground as dust. The breath...”",
-        "reference": "Ecclesiastes 12:7",
-        "explanation": "Ecclesiastes 12:7 records: 'Our bodies go back into the ground as dust. The breath of our life goes back to God, who gave it to us.'."
-      },
-      {
-        "id": "ecc-12-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ecclesiastes 12:8?",
-        "options": [
-          "“The words of wise people are like sharp sticks...”",
-          "“Remember to serve God while you are young. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So I, the Teacher, say, ‘All these things seem to have...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So I, the Teacher, say, ‘All these things seem to have...”",
-        "reference": "Ecclesiastes 12:8",
-        "explanation": "Ecclesiastes 12:8 records: 'So I, the Teacher, say, ‘All these things seem to have no purpose. We cannot understand why they happen.’'."
-      },
-      {
-        "id": "ecc-12-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ecclesiastes 12:9?",
-        "options": [
-          "“The Teacher was a wise man. He also taught the people...”",
-          "“My son, I warn you to be careful about...”",
-          "“When you are old, the light from the sun...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Teacher was a wise man. He also taught the people...”",
-        "reference": "Ecclesiastes 12:9",
-        "explanation": "Ecclesiastes 12:9 records: 'The Teacher was a wise man. He also taught the people to understand things. He studied many proverbs and he wrote them down carefully.'."
-      },
-      {
-        "id": "ecc-12-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ecclesiastes 12:10?",
-        "options": [
-          "“Now I have heard everything and this is what...”",
-          "“The Teacher tried to find the right words, so that he...”",
-          "“Your arms that have kept you safe will shake....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Teacher tried to find the right words, so that he...”",
-        "reference": "Ecclesiastes 12:10",
-        "explanation": "Ecclesiastes 12:10 records: 'The Teacher tried to find the right words, so that he could show the true meaning of what he wrote.'."
+        "correctAnswer": "Worship God and obey him",
+        "reference": "Ecclesiastes 12:9–11",
+        "explanation": "Following about the Teacher, the chapter moves to worship God and obey him."
       }
     ]
   }

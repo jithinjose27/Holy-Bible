@@ -33,7 +33,14 @@ export default function BibleReader({
   chapterQA = null,
   onOpenBookReview = null,
   onNextBook = null,
-  nextBookMeta = null
+  nextBookMeta = null,
+  onReadingPositionChange = null,
+  continueReadingSpot = null,
+  onContinueReading = null,
+  showContinueBanner = false,
+  onDismissContinueBanner = null,
+  pendingRestoreSpot = null,
+  onClearPendingRestore = null
 }) {
   const verseRefs = useRef({});
   const [copiedVerse, setCopiedVerse] = useState(null);
@@ -44,10 +51,72 @@ export default function BibleReader({
   const bookName = bookMeta?.name || 'Genesis';
   const totalChapters = bookMeta?.chapters || 50;
 
-  // Reset expanded verses when changing chapter
+  // Reset expanded verses and stale verse refs when changing book or chapter
   useEffect(() => {
     setExpandedVerses({});
-  }, [chapterData?.chapter]);
+    verseRefs.current = {};
+  }, [bookId, chapterData?.chapter]);
+
+  // Track the currently visible verse and scroll offset for "Continue Reading"
+  useEffect(() => {
+    if (!chapterData?.chapter || !onReadingPositionChange) return;
+
+    let timeoutId = null;
+    const detectVisibleVerse = () => {
+      const scrollY = Math.round(window.scrollY || 0);
+      const headerOffset = 120;
+      let visibleVerse = 1;
+      const entries = Object.entries(verseRefs.current)
+        .map(([num, el]) => [Number(num), el])
+        .filter(([, el]) => Boolean(el))
+        .sort((a, b) => a[0] - b[0]);
+
+      for (const [vNum, el] of entries) {
+        const rect = el.getBoundingClientRect();
+        if (rect.bottom >= headerOffset) {
+          visibleVerse = vNum;
+          break;
+        }
+      }
+
+      onReadingPositionChange({
+        bookId,
+        bookName,
+        chapter: chapterData.chapter,
+        verse: visibleVerse,
+        scrollY
+      });
+    };
+
+    const handleScroll = () => {
+      if (timeoutId) clearTimeout(timeoutId);
+      timeoutId = setTimeout(detectVisibleVerse, 200);
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      if (timeoutId) clearTimeout(timeoutId);
+    };
+  }, [bookId, bookName, chapterData?.chapter, onReadingPositionChange]);
+
+  // Restore exact reading spot when user clicks "Continue Reading"
+  useEffect(() => {
+    if (!pendingRestoreSpot || !chapterData?.chapter) return;
+    if (pendingRestoreSpot.bookId !== bookId || pendingRestoreSpot.chapter !== chapterData.chapter) return;
+
+    const timer = setTimeout(() => {
+      const targetEl = pendingRestoreSpot.verse ? verseRefs.current[pendingRestoreSpot.verse] : null;
+      if (targetEl) {
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else if (typeof pendingRestoreSpot.scrollY === 'number' && pendingRestoreSpot.scrollY > 0) {
+        window.scrollTo({ top: pendingRestoreSpot.scrollY, behavior: 'smooth' });
+      }
+      if (onClearPendingRestore) onClearPendingRestore();
+    }, 120);
+
+    return () => clearTimeout(timer);
+  }, [pendingRestoreSpot, bookId, chapterData?.chapter, onClearPendingRestore]);
 
   // Auto scroll to target verse when jumped from search or bookmarks
   useEffect(() => {
@@ -108,6 +177,45 @@ export default function BibleReader({
 
   return (
     <article className="max-w-3xl mx-auto px-4 sm:px-6 py-5 sm:py-8 md:py-12 transition-colors">
+      {/* Continue Reading Banner */}
+      {showContinueBanner && continueReadingSpot && onContinueReading && (
+        <div className="mb-6 p-3.5 sm:p-4 rounded-2xl bg-amber-100/80 dark:bg-amber-950/50 border border-amber-300/80 dark:border-amber-800/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-xs animate-fade-in">
+          <div className="flex items-center gap-3 min-w-0">
+            <div className="w-9 h-9 rounded-xl bg-amber-700 text-amber-50 flex items-center justify-center shrink-0 shadow-xs">
+              <BookOpen className="w-4 h-4" />
+            </div>
+            <div className="min-w-0">
+              <div className="text-xs font-bold uppercase tracking-wider text-amber-900 dark:text-amber-300">
+                Pick up where you left off
+              </div>
+              <div className="text-xs sm:text-sm text-stone-700 dark:text-stone-300 truncate">
+                Last read: <strong className="font-semibold text-stone-900 dark:text-stone-100">
+                  {continueReadingSpot.bookName} {continueReadingSpot.chapter}{continueReadingSpot.verse ? `:${continueReadingSpot.verse}` : ''}
+                </strong>
+              </div>
+            </div>
+          </div>
+          <div className="flex items-center gap-2 shrink-0 self-end sm:self-auto">
+            <button
+              onClick={onContinueReading}
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-amber-700 hover:bg-amber-800 text-white shadow-xs transition cursor-pointer"
+            >
+              <span>Continue Reading</span>
+              <ChevronRight className="w-4 h-4" />
+            </button>
+            {onDismissContinueBanner && (
+              <button
+                onClick={onDismissContinueBanner}
+                className="px-2.5 py-2 rounded-xl text-xs font-medium text-stone-600 dark:text-stone-400 hover:bg-amber-200/60 dark:hover:bg-stone-800 transition cursor-pointer"
+                aria-label="Dismiss continue reading banner"
+              >
+                Dismiss
+              </button>
+            )}
+          </div>
+        </div>
+      )}
+
       {/* Chapter Header Banner */}
       <div className="pb-6 sm:pb-8 mb-6 sm:mb-8 border-b border-stone-200 dark:border-stone-800">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -274,7 +382,7 @@ export default function BibleReader({
                           <div className="flex items-center gap-2">
                             <BookOpen className="w-4 h-4 text-amber-700 dark:text-amber-400 shrink-0" />
                             <span className="font-bold text-amber-950 dark:text-amber-300">
-                              King James Version (KJV) • Genesis {chapterData.chapter}:{vNum}
+                              King James Version (KJV) • {bookName} {chapterData.chapter}:{vNum}
                             </span>
                           </div>
                           <div className="flex items-center gap-2 self-end sm:self-auto">
@@ -290,7 +398,7 @@ export default function BibleReader({
                             <button
                               onClick={() => toggleVerseExpand(vNum)}
                               className="text-xs text-stone-500 hover:text-stone-800 dark:hover:text-stone-200 ml-2"
-                              aria-label={`Collapse Genesis ${chapterData.chapter}:${vNum}`}
+                              aria-label={`Collapse ${bookName} ${chapterData.chapter}:${vNum}`}
                             >
                               Collapse
                             </button>
@@ -305,7 +413,7 @@ export default function BibleReader({
                             </p>
                           ) : (
                             <p className="text-xs text-rose-500 italic">
-                              KJV verse text is currently unavailable for Genesis {chapterData.chapter}:{vNum}.
+                              KJV verse text is currently unavailable for {bookName} {chapterData.chapter}:{vNum}.
                             </p>
                           )}
                         </div>

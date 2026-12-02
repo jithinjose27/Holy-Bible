@@ -1,917 +1,470 @@
 {
+  "book": "1 Timothy",
   "bookId": "1TI",
-  "bookName": "1 Timothy",
+  "totalChapters": 6,
+  "totalQuestions": 30,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "1ti-1-q1",
         "questionNumber": 1,
-        "question": "According to 1 Timothy 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Timothy Chapter 1 begin?",
         "options": [
-          "It records: “This letter is from me, Paul. I am an apostle of Christ Jesus. Go...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Timothy",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Mary visits her cousin Elizabeth",
+          "John talks about the enemies of Christ",
+          "Paul writes to Timothy",
+          "The Pharisees argue with the man who had been blind"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This letter is from me, Paul. I am an apostle of Christ Jesus. Go...”",
-        "reference": "1 Timothy 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This letter is from me, Paul. I am an apostle of Christ Jesus. God, our Saviour, is the one who commanded that I should be an apostle. So did Christ Jesus, the one that we know will save us.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Paul writes to Timothy",
+        "reference": "1 Timothy 1:1–2",
+        "explanation": "1 Timothy Chapter 1 opens with \"Paul writes to Timothy\"."
       },
       {
         "id": "1ti-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Timothy 1:2?",
+        "question": "In 1 Timothy 1:2 (Paul writes to Timothy), what teaching or encouragement is given?",
         "options": [
-          "“We need to teach people to love one another...”",
-          "“I am writing to you, Timothy. I told you the message...”",
-          "“We also know that God did not make those...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You are patient and brave, even when people cause you to suffer",
+          "I am writing to you, Timothy",
+          "Certainly, he saves those who are believers",
+          "The next day, John saw Jesus, who was coming towards him"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“I am writing to you, Timothy. I told you the message...”",
+        "correctAnswer": "I am writing to you, Timothy",
         "reference": "1 Timothy 1:2",
-        "explanation": "1 Timothy 1:2 records: 'I am writing to you, Timothy. I told you the message about Jesus and you believed in him. So you are like my own child. I pray that God the Father and Christ Jesus our Lord will continue to help you and be kind to you. I pray that they will give you peace in your mind.'."
+        "explanation": "1 Timothy 1:2 notes: I am writing to you, Timothy."
       },
       {
         "id": "1ti-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Timothy 1:4?",
+        "question": "In 1 Timothy Chapter 1, what happens right after \"Paul writes to Timothy\"?",
         "options": [
-          "“They want to be teachers of God's Law. They...”",
-          "“That true message is the good news that comes...”",
-          "“Tell people not to listen to false stories. They should not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul warns Timothy about false teachers",
+          "Jesus sends his 12 apostles to tell God's message",
+          "Christ's sacrifice is necessary for the new covenant",
+          "Love God instead of other things"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Tell people not to listen to false stories. They should not...”",
-        "reference": "1 Timothy 1:4",
-        "explanation": "1 Timothy 1:4 records: 'Tell people not to listen to false stories. They should not always be studying long lists of their families' names from years ago. Those things do not help people. They only cause them to argue. Instead, they need to understand God's purpose for us. To do that, people must trust him.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Paul warns Timothy about false teachers",
+        "reference": "1 Timothy 1:3–7",
+        "explanation": "After Paul writes to Timothy, the narrative moves to Paul warns Timothy about false teachers."
       },
       {
         "id": "1ti-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Timothy 1:6?",
+        "question": "In 1 Timothy Chapter 1, what happens right after \"Paul warns Timothy about false teachers\"?",
         "options": [
-          "“We also know that God did not make those...”",
-          "“Before he chose me, I said bad things about...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But certain people have failed to live in that way. They...”"
+          "The Holy Spirit helps Christians to do what is right",
+          "John the Baptist prepares people to meet Jesus",
+          "Love God instead of other things",
+          "Paul explains the purpose of God's Law"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“But certain people have failed to live in that way. They...”",
-        "reference": "1 Timothy 1:6",
-        "explanation": "1 Timothy 1:6 records: 'But certain people have failed to live in that way. They would rather talk about things that do not help anyone.'."
+        "correctAnswer": "Paul explains the purpose of God's Law",
+        "reference": "1 Timothy 1:8–11",
+        "explanation": "After Paul warns Timothy about false teachers, the narrative moves to Paul explains the purpose of God's Law."
       },
       {
         "id": "1ti-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Timothy 1:8?",
+        "question": "Which event brings 1 Timothy Chapter 1 to a close?",
         "options": [
-          "“We know that God's laws are good, if people use them properly.”",
-          "“That true message is the good news that comes...”",
-          "“Here is a true message that everyone should believe:...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We know that God's laws are good, if people use them properly.”",
-        "reference": "1 Timothy 1:8",
-        "explanation": "1 Timothy 1:8 records: 'We know that God's laws are good, if people use them properly.'."
-      },
-      {
-        "id": "1ti-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Timothy 1:10?",
-        "options": [
-          "“Before he chose me, I said bad things about...”",
-          "“people who have sex in a wrong way; men who have...”",
-          "“Praise God, the King who rules for ever! He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“people who have sex in a wrong way; men who have...”",
-        "reference": "1 Timothy 1:10",
-        "explanation": "1 Timothy 1:10 records: 'people who have sex in a wrong way; men who have sex with other men; people who catch other people to sell them; people who tell lies; people who do not speak the truth in court; people who do any wrong things that are against God's true message.'."
-      },
-      {
-        "id": "1ti-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Timothy 1:12?",
-        "options": [
-          "“Here is a true message that everyone should believe:...”",
-          "“You must continue to trust God. Always do what...”",
-          "“I thank Christ Jesus our Lord, who has made me strong...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I thank Christ Jesus our Lord, who has made me strong...”",
-        "reference": "1 Timothy 1:12",
-        "explanation": "1 Timothy 1:12 records: 'I thank Christ Jesus our Lord, who has made me strong to serve him. He decided to trust me and he chose me to work on his behalf.'."
-      },
-      {
-        "id": "1ti-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Timothy 1:14?",
-        "options": [
-          "“Praise God, the King who rules for ever! He...”",
-          "“This letter is from me, Paul. I am an...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Our Lord continued to be very good and kind to me....”"
+          "Jesus makes many people well",
+          "Simeon speaks about Jesus",
+          "Jesus' message to the Christians in Philadelphia",
+          "Timothy should be a good leader in the church"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Our Lord continued to be very good and kind to me....”",
-        "reference": "1 Timothy 1:14",
-        "explanation": "1 Timothy 1:14 records: 'Our Lord continued to be very good and kind to me. He caused me to believe in Christ Jesus and to love him.'."
-      },
-      {
-        "id": "1ti-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Timothy 1:16?",
-        "options": [
-          "“But God was kind to me. Christ Jesus showed that he...”",
-          "“You must continue to trust God. Always do what...”",
-          "“When I was going to Macedonia, I asked you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But God was kind to me. Christ Jesus showed that he...”",
-        "reference": "1 Timothy 1:16",
-        "explanation": "1 Timothy 1:16 records: 'But God was kind to me. Christ Jesus showed that he was completely patient with me, the worst person. That was an example to those people who would later believe in him. They would believe and receive life for ever with God.'."
-      },
-      {
-        "id": "1ti-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Timothy 1:18?",
-        "options": [
-          "“This letter is from me, Paul. I am an...”",
-          "“Timothy, you are like my own child. So now I am...”",
-          "“We need to teach people to love one another...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Timothy, you are like my own child. So now I am...”",
-        "reference": "1 Timothy 1:18",
-        "explanation": "1 Timothy 1:18 records: 'Timothy, you are like my own child. So now I am telling you to serve God well. Remember the words from God that people spoke about you, when you became a servant of God. Those words will help you to be strong, like a soldier who fights well.'."
+        "correctAnswer": "Timothy should be a good leader in the church",
+        "reference": "1 Timothy 1:18–20",
+        "explanation": "The final section of 1 Timothy Chapter 1 covers timothy should be a good leader in the church."
       }
     ],
     "2": [
       {
         "id": "1ti-2-q1",
         "questionNumber": 1,
-        "question": "According to 1 Timothy 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Timothy Chapter 2 begin?",
         "options": [
-          "It records: “So then, this is what I want to ask you first. Please pray for al...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Timothy",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Christians should pray for all people",
+          "Melchizedek served God as a king and a priest",
+          "Jesus makes a blind man able to see",
+          "Paul is a true apostle who wants to help the church"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “So then, this is what I want to ask you first. Please pray for al...”",
-        "reference": "1 Timothy 2:1",
-        "explanation": "The chapter begins directly with the statement: 'So then, this is what I want to ask you first. Please pray for all people. Ask God to supply what they need. Ask God to help them. Thank God for what he does for everyone.'."
+        "correctAnswer": "Christians should pray for all people",
+        "reference": "1 Timothy 2:1–8",
+        "explanation": "1 Timothy Chapter 2 opens with \"Christians should pray for all people\"."
       },
       {
         "id": "1ti-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Timothy 2:2?",
+        "question": "In 1 Timothy 2:1 (Christians should pray for all people), what teaching or encouragement is given?",
         "options": [
-          "“There is only one God. There is also only...”",
-          "“Pray in that way for kings and for all rulers and...”",
-          "“I also want the women to dress themselves properly...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So then, this is what I want to ask you first",
+          "God, our Saviour, is the one who commanded that I should be an apostle",
+          "When he taught them, he showed his authority",
+          "At that time, Jesus went to Galilee"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Pray in that way for kings and for all rulers and...”",
-        "reference": "1 Timothy 2:2",
-        "explanation": "1 Timothy 2:2 records: 'Pray in that way for kings and for all rulers and people who have authority. Pray for God to help them, so that we may live our lives without trouble or danger. Then we can live in a good way that respects God and other people.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "So then, this is what I want to ask you first",
+        "reference": "1 Timothy 2:1",
+        "explanation": "1 Timothy 2:1 notes: so then, this is what I want to ask you first."
       },
       {
         "id": "1ti-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Timothy 2:3?",
+        "question": "In 1 Timothy 2:2 (Christians should pray for all people), what teaching or encouragement is given?",
         "options": [
-          "“He died as a sacrifice on behalf of all...”",
-          "“Christian women should not dress themselves like that. Instead,...”",
-          "“It is good that we should pray like that. It makes...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So we praise him!",
+          "Jesus said to them",
+          "Pray in that way for kings and for all rulers and people who have authority",
+          "Jesus has brought us into his family, so that we belong to God's kingdom"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“It is good that we should pray like that. It makes...”",
-        "reference": "1 Timothy 2:3",
-        "explanation": "1 Timothy 2:3 records: 'It is good that we should pray like that. It makes God, our Saviour, happy.'."
+        "correctAnswer": "Pray in that way for kings and for all rulers and people who have authority",
+        "reference": "1 Timothy 2:2",
+        "explanation": "1 Timothy 2:2 notes: pray in that way for kings and for all rulers and people who have authority."
       },
       {
         "id": "1ti-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Timothy 2:4?",
+        "question": "In 1 Timothy 2:5 (Christians should pray for all people), what teaching or encouragement is given?",
         "options": [
-          "“God chose me as his apostle, to tell this...”",
-          "“When you meet together, a woman should learn quietly....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“He wants to save all people. He wants everyone to know...”"
+          "So do not drink only water, but drink a little wine",
+          "Immediately, Jesus asked them to come with him",
+          "You will do the things that you want to do because you trust God",
+          "There is only one God"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“He wants to save all people. He wants everyone to know...”",
-        "reference": "1 Timothy 2:4",
-        "explanation": "1 Timothy 2:4 records: 'He wants to save all people. He wants everyone to know his message about what is true.'."
+        "correctAnswer": "There is only one God",
+        "reference": "1 Timothy 2:5",
+        "explanation": "1 Timothy 2:5 notes: there is only one God."
       },
       {
         "id": "1ti-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Timothy 2:5?",
+        "question": "In 1 Timothy Chapter 2, what happens after \"Christians should pray for all people\"?",
         "options": [
-          "“There is only one God. There is also only one person...”",
-          "“So then, in every place where you meet together,...”",
-          "“I do not let a woman teach men. I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christian women should live in a way that pleases God",
+          "Jesus offered himself as the complete sacrifice for sins",
+          "Paul will send Titus to Corinth",
+          "Jesus warns people not to judge others"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“There is only one God. There is also only one person...”",
-        "reference": "1 Timothy 2:5",
-        "explanation": "1 Timothy 2:5 records: 'There is only one God. There is also only one person who brings God and people together. That person is Christ Jesus, who became a man himself.'."
-      },
-      {
-        "id": "1ti-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Timothy 2:6?",
-        "options": [
-          "“I also want the women to dress themselves properly...”",
-          "“He died as a sacrifice on behalf of all people, to...”",
-          "“I say this because God made Adam first. Then...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“He died as a sacrifice on behalf of all people, to...”",
-        "reference": "1 Timothy 2:6",
-        "explanation": "1 Timothy 2:6 records: 'He died as a sacrifice on behalf of all people, to pay the debt of their sins. He died at the proper time for God to show his purpose clearly.'."
-      },
-      {
-        "id": "1ti-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Timothy 2:7?",
-        "options": [
-          "“Christian women should not dress themselves like that. Instead,...”",
-          "“It was Eve, not Adam, who believed the lies...”",
-          "“God chose me as his apostle, to tell this same message...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God chose me as his apostle, to tell this same message...”",
-        "reference": "1 Timothy 2:7",
-        "explanation": "1 Timothy 2:7 records: 'God chose me as his apostle, to tell this same message to people. I am telling you what is true. I am not telling lies! Yes, he sent me to teach his true message to the Gentiles, so that they would believe in him.'."
-      },
-      {
-        "id": "1ti-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Timothy 2:8?",
-        "options": [
-          "“When you meet together, a woman should learn quietly....”",
-          "“So then, this is what I want to ask...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So then, in every place where you meet together, I want...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So then, in every place where you meet together, I want...”",
-        "reference": "1 Timothy 2:8",
-        "explanation": "1 Timothy 2:8 records: 'So then, in every place where you meet together, I want the men to pray. The men who lift up their hands and pray must be those who live good lives. They must not be people who are angry or who argue with others.'."
-      },
-      {
-        "id": "1ti-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Timothy 2:9?",
-        "options": [
-          "“I also want the women to dress themselves properly in a...”",
-          "“I do not let a woman teach men. I...”",
-          "“So then, this is what I want to ask...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I also want the women to dress themselves properly in a...”",
-        "reference": "1 Timothy 2:9",
-        "explanation": "1 Timothy 2:9 records: 'I also want the women to dress themselves properly in a way that is right. They should not bring shame on themselves. What makes a woman beautiful? It is not the special way that she prepares her hair. It is not the gold things or jewels that she wears. It is not her expensive clothes.'."
-      },
-      {
-        "id": "1ti-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Timothy 2:10?",
-        "options": [
-          "“I say this because God made Adam first. Then...”",
-          "“Christian women should not dress themselves like that. Instead, their lives...”",
-          "“Pray in that way for kings and for all...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Christian women should not dress themselves like that. Instead, their lives...”",
-        "reference": "1 Timothy 2:10",
-        "explanation": "1 Timothy 2:10 records: 'Christian women should not dress themselves like that. Instead, their lives should show that they do good things. They say that they want to please God, so that is the proper way for them to live.'."
+        "correctAnswer": "Christian women should live in a way that pleases God",
+        "reference": "1 Timothy 2:9–15",
+        "explanation": "Following Christians should pray for all people, the chapter moves to Christian women should live in a way that pleases God."
       }
     ],
     "3": [
       {
         "id": "1ti-3-q1",
         "questionNumber": 1,
-        "question": "According to 1 Timothy 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Timothy Chapter 3 begin?",
         "options": [
-          "It records: “These words are true: ‘If you want to become a leader of God's pe...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Timothy",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Rules for leaders in the church",
+          "Christian women should live in a way that pleases God",
+          "Jesus makes a man's hand well on the day of rest",
+          "John the Baptist is not the Messiah"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “These words are true: ‘If you want to become a leader of God's pe...”",
-        "reference": "1 Timothy 3:1",
-        "explanation": "The chapter begins directly with the statement: 'These words are true: ‘If you want to become a leader of God's people, it is an important work that you want to do.’'."
+        "correctAnswer": "Rules for leaders in the church",
+        "reference": "1 Timothy 3:1–7",
+        "explanation": "1 Timothy Chapter 3 opens with \"Rules for leaders in the church\"."
       },
       {
         "id": "1ti-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Timothy 3:2?",
+        "question": "In 1 Timothy 3:2 (Rules for leaders in the church), what teaching or encouragement is given?",
         "options": [
-          "“A man must know how to take care of...”",
-          "“For that reason, a leader of the church must live a...”",
-          "“They must completely believe the true message that God...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "For that reason, a leader of the church must live a life that everyone knows is good",
+          "We do not have a wrong purpose",
+          "Many other people will also be very happy when he is born",
+          "Every time that I pray for you, I feel very happy"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“For that reason, a leader of the church must live a...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "For that reason, a leader of the church must live a life that everyone knows is good",
         "reference": "1 Timothy 3:2",
-        "explanation": "1 Timothy 3:2 records: 'For that reason, a leader of the church must live a life that everyone knows is good. He must be the husband of one wife. He must think seriously about how he lives and he must control himself well. He must be someone that people respect. He must be happy to have visitors in his home. He must be a good teacher.'."
+        "explanation": "1 Timothy 3:2 notes: for that reason, a leader of the church must live a life that everyone knows is good."
       },
       {
         "id": "1ti-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Timothy 3:3?",
+        "question": "In 1 Timothy Chapter 3, what happens right after \"Rules for leaders in the church\"?",
         "options": [
-          "“A leader of the church must not be someone...”",
-          "“Before anyone becomes a deacon, you must first test...”",
-          "“He should not drink too much wine. He must not get...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus helps a man who has a bad disease of his skin",
+          "Paul explains about true worship",
+          "Christians should use God's gifts to help others",
+          "Rules for helpers in the church"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“He should not drink too much wine. He must not get...”",
-        "reference": "1 Timothy 3:3",
-        "explanation": "1 Timothy 3:3 records: 'He should not drink too much wine. He must not get angry quickly or argue with people. Instead, he should be kind to people. He must not want lots of money.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Rules for helpers in the church",
+        "reference": "1 Timothy 3:8–13",
+        "explanation": "After rules for leaders in the church, the narrative moves to rules for helpers in the church."
       },
       {
         "id": "1ti-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Timothy 3:4?",
+        "question": "In 1 Timothy 3:11, why must deacons' wives live good lives,?",
         "options": [
-          "“Also, people outside the church should agree that the...”",
-          "“Deacons' wives must live good lives, so that people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“He must take care of his own family. His children must...”"
+          "People killed you",
+          "God loves us and because we believe his true message",
+          "Because of faith, we understand about how God made the universe",
+          "People respect them"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“He must take care of his own family. His children must...”",
-        "reference": "1 Timothy 3:4",
-        "explanation": "1 Timothy 3:4 records: 'He must take care of his own family. His children must obey him and respect him.'."
+        "correctAnswer": "People respect them",
+        "reference": "1 Timothy 3:11",
+        "explanation": "In 1 Timothy 3:11, this took place so that people respect them."
       },
       {
         "id": "1ti-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Timothy 3:5?",
+        "question": "Which event brings 1 Timothy Chapter 3 to a close?",
         "options": [
-          "“A man must know how to take care of his own...”",
-          "“In the same way, deacons must live good lives,...”",
-          "“A deacon must be the husband of one wife....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“A man must know how to take care of his own...”",
-        "reference": "1 Timothy 3:5",
-        "explanation": "1 Timothy 3:5 records: 'A man must know how to take care of his own family. If he cannot do that, he will not be able to take care of God's people in the church.'."
-      },
-      {
-        "id": "1ti-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Timothy 3:6?",
-        "options": [
-          "“They must completely believe the true message that God...”",
-          "“A leader of the church must not be someone who has...”",
-          "“If a deacon serves God's people well, then people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“A leader of the church must not be someone who has...”",
-        "reference": "1 Timothy 3:6",
-        "explanation": "1 Timothy 3:6 records: 'A leader of the church must not be someone who has believed in Christ for only a short time. Someone like that might boast that he is great and important. Then he would receive punishment, as the devil did.'."
-      },
-      {
-        "id": "1ti-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Timothy 3:7?",
-        "options": [
-          "“Before anyone becomes a deacon, you must first test...”",
-          "“I hope to come to visit you soon. But...”",
-          "“Also, people outside the church should agree that the leader is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "A picture of two mountains",
+          "The Jewish leaders warn Peter and John",
+          "The true message about Jesus Christ",
+          "Christians receive a prize that will never spoil"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Also, people outside the church should agree that the leader is...”",
-        "reference": "1 Timothy 3:7",
-        "explanation": "1 Timothy 3:7 records: 'Also, people outside the church should agree that the leader is a good person. Then nobody can say anything bad against him. He will not come under the devil's power.'."
-      },
-      {
-        "id": "1ti-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Timothy 3:8?",
-        "options": [
-          "“Deacons' wives must live good lives, so that people...”",
-          "“Then, even if I cannot come to you soon,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“In the same way, deacons must live good lives, so that...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“In the same way, deacons must live good lives, so that...”",
-        "reference": "1 Timothy 3:8",
-        "explanation": "1 Timothy 3:8 records: 'In the same way, deacons must live good lives, so that people respect them. They must not be hypocrites. They must not drink too much wine. They must not want to get a lot of money for themselves.'."
-      },
-      {
-        "id": "1ti-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Timothy 3:9?",
-        "options": [
-          "“They must completely believe the true message that God has shown...”",
-          "“A deacon must be the husband of one wife....”",
-          "“These words are true: ‘If you want to become...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“They must completely believe the true message that God has shown...”",
-        "reference": "1 Timothy 3:9",
-        "explanation": "1 Timothy 3:9 records: 'They must completely believe the true message that God has shown us about Christ. They must be sure in their minds about it.'."
-      },
-      {
-        "id": "1ti-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Timothy 3:10?",
-        "options": [
-          "“If a deacon serves God's people well, then people...”",
-          "“Before anyone becomes a deacon, you must first test their character....”",
-          "“These words are true: ‘If you want to become...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Before anyone becomes a deacon, you must first test their character....”",
-        "reference": "1 Timothy 3:10",
-        "explanation": "1 Timothy 3:10 records: 'Before anyone becomes a deacon, you must first test their character. If they are good enough, then let them serve God as deacons.'."
+        "correctAnswer": "The true message about Jesus Christ",
+        "reference": "1 Timothy 3:14–16",
+        "explanation": "The final section of 1 Timothy Chapter 3 covers the true message about Jesus Christ."
       }
     ],
     "4": [
       {
         "id": "1ti-4-q1",
         "questionNumber": 1,
-        "question": "According to 1 Timothy 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Timothy Chapter 4 begin?",
         "options": [
-          "It records: “God's Spirit tells us clearly that, in later times, some people w...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Timothy",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "A history of people who trusted God",
+          "False teachers do not understand the truth",
+          "Christians should choose to do what is right",
+          "God will punish false teachers"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “God's Spirit tells us clearly that, in later times, some people w...”",
-        "reference": "1 Timothy 4:1",
-        "explanation": "The chapter begins directly with the statement: 'God's Spirit tells us clearly that, in later times, some people will stop believing the message about Jesus Christ. Instead, they will listen to bad spirits who want people to believe wrong things. They will listen to the message that comes from demons.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "False teachers do not understand the truth",
+        "reference": "1 Timothy 4:1–5",
+        "explanation": "1 Timothy Chapter 4 opens with \"False teachers do not understand the truth\"."
       },
       {
         "id": "1ti-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Timothy 4:2?",
+        "question": "In 1 Timothy 4:1 (False teachers do not understand the truth), what teaching or encouragement is given?",
         "options": [
-          "“God has said that it is good. We should...”",
-          "“The people who teach those false things are hypocrites. They no...”",
-          "“We know that those words are true. Everyone should...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Because God has shown them that they are not so great",
+          "But some widows only want to enjoy themselves",
+          "God's Spirit tells us clearly that, in later times",
+          "We continue to work, even when we have trouble"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The people who teach those false things are hypocrites. They no...”",
-        "reference": "1 Timothy 4:2",
-        "explanation": "1 Timothy 4:2 records: 'The people who teach those false things are hypocrites. They no longer understand that what they teach is wrong.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God's Spirit tells us clearly that, in later times",
+        "reference": "1 Timothy 4:1",
+        "explanation": "1 Timothy 4:1 notes: God's Spirit tells us clearly that, in later times."
       },
       {
         "id": "1ti-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Timothy 4:3?",
+        "question": "In 1 Timothy 4:2 (False teachers do not understand the truth), what teaching or encouragement is given?",
         "options": [
-          "“You must explain these things to the believers and...”",
-          "“So that is why we work to serve God...”",
-          "“They say that it is wrong for anyone to marry. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We each have the same faith in Christ as we serve him",
+          "And he wants me to show people that the good news is true",
+          "You love everything that is right",
+          "The people who teach those false things are hypocrites"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“They say that it is wrong for anyone to marry. They...”",
-        "reference": "1 Timothy 4:3",
-        "explanation": "1 Timothy 4:3 records: 'They say that it is wrong for anyone to marry. They tell people not to eat certain kinds of food. But God made those foods for people to eat! We should understand God's true message and trust him. Then we will receive the food that he has given us and we will thank him for it.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The people who teach those false things are hypocrites",
+        "reference": "1 Timothy 4:2",
+        "explanation": "1 Timothy 4:2 notes: the people who teach those false things are hypocrites."
       },
       {
         "id": "1ti-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Timothy 4:4?",
+        "question": "In 1 Timothy 4:3 (False teachers do not understand the truth), what teaching or encouragement is given?",
         "options": [
-          "“But you must refuse to listen to false stories....”",
-          "“Teach people to do these things.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Everything that God has made is good. So we should not...”"
+          "Warn those people who are rich with many things that belong to this world",
+          "But God made those foods for people to eat!",
+          "Nobody taught it to me",
+          "God is great, and he alone rules with all authority"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Everything that God has made is good. So we should not...”",
-        "reference": "1 Timothy 4:4",
-        "explanation": "1 Timothy 4:4 records: 'Everything that God has made is good. So we should not refuse anything that he has made. Instead, we should receive it and thank God for it.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "But God made those foods for people to eat!",
+        "reference": "1 Timothy 4:3",
+        "explanation": "1 Timothy 4:3 notes: but God made those foods for people to eat!."
       },
       {
         "id": "1ti-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Timothy 4:5?",
+        "question": "In 1 Timothy Chapter 4, what happens after \"False teachers do not understand the truth\"?",
         "options": [
-          "“God has said that it is good. We should pray that...”",
-          "“People say this: ‘If a person works to make...”",
-          "“You are still a young man, but everyone should...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“God has said that it is good. We should pray that...”",
-        "reference": "1 Timothy 4:5",
-        "explanation": "1 Timothy 4:5 records: 'God has said that it is good. We should pray that he will bless it. Because of that, it becomes good and clean for us to eat.'."
-      },
-      {
-        "id": "1ti-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Timothy 4:6?",
-        "options": [
-          "“We know that those words are true. Everyone should...”",
-          "“You must explain these things to the believers and teach them...”",
-          "“Until I come, be careful to read the Bible...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You must explain these things to the believers and teach them...”",
-        "reference": "1 Timothy 4:6",
-        "explanation": "1 Timothy 4:6 records: 'You must explain these things to the believers and teach them God's true message. If you do that, you will be a good servant of Christ Jesus. Continue to study the message about Jesus that you have already learned. That will help you to be strong.'."
-      },
-      {
-        "id": "1ti-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Timothy 4:7?",
-        "options": [
-          "“So that is why we work to serve God...”",
-          "“Remember the spiritual gift that God has given to...”",
-          "“But you must refuse to listen to false stories. Stories like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "True disciples and false disciples",
+          "Christians have their home in heaven",
+          "Paul tells Timothy how to serve God well",
+          "Jesus makes a man able to walk at Bethesda pool"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“But you must refuse to listen to false stories. Stories like...”",
-        "reference": "1 Timothy 4:7",
-        "explanation": "1 Timothy 4:7 records: 'But you must refuse to listen to false stories. Stories like that are not from God and only silly people believe them. Instead, learn to live well in a way that makes God happy.'."
-      },
-      {
-        "id": "1ti-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Timothy 4:8?",
-        "options": [
-          "“Teach people to do these things.”",
-          "“Be careful to do all these things well. Then...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“People say this: ‘If a person works to make his body...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“People say this: ‘If a person works to make his body...”",
-        "reference": "1 Timothy 4:8",
-        "explanation": "1 Timothy 4:8 records: 'People say this: ‘If a person works to make his body strong and healthy, that will help him a little. But if a person works to live in a way that makes God happy, that will help him much more. It will help that person in his life now on earth. It will also help him in his future life with God in heaven.’'."
-      },
-      {
-        "id": "1ti-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Timothy 4:9?",
-        "options": [
-          "“We know that those words are true. Everyone should agree with them.”",
-          "“You are still a young man, but everyone should...”",
-          "“God's Spirit tells us clearly that, in later times,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We know that those words are true. Everyone should agree with them.”",
-        "reference": "1 Timothy 4:9",
-        "explanation": "1 Timothy 4:9 records: 'We know that those words are true. Everyone should agree with them.'."
-      },
-      {
-        "id": "1ti-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Timothy 4:10?",
-        "options": [
-          "“Until I come, be careful to read the Bible...”",
-          "“So that is why we work to serve God well. We...”",
-          "“God's Spirit tells us clearly that, in later times,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So that is why we work to serve God well. We...”",
-        "reference": "1 Timothy 4:10",
-        "explanation": "1 Timothy 4:10 records: 'So that is why we work to serve God well. We continue to work, even when we have trouble. We do this because we believe that God will help us. He is the one who lives for ever and who saves all people. Certainly, he saves those who are believers.'."
+        "correctAnswer": "Paul tells Timothy how to serve God well",
+        "reference": "1 Timothy 4:6–16",
+        "explanation": "Following false teachers do not understand the truth, the chapter moves to Paul tells Timothy how to serve God well."
       }
     ],
     "5": [
       {
         "id": "1ti-5-q1",
         "questionNumber": 1,
-        "question": "According to 1 Timothy 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Timothy Chapter 5 begin?",
         "options": [
-          "It records: “Do not speak strongly to an older man and tell him what he must d...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Timothy",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Timothy should respect people in the church",
+          "People who believe in Jesus have true life with God",
+          "Nobody should be proud of themselves",
+          "Philip baptizes a magician called Simon"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Do not speak strongly to an older man and tell him what he must d...”",
-        "reference": "1 Timothy 5:1",
-        "explanation": "The chapter begins directly with the statement: 'Do not speak strongly to an older man and tell him what he must do. Instead, ask him in a kind way, as you would speak to your father. Speak to younger men as you would speak to your brothers.'."
+        "correctAnswer": "Timothy should respect people in the church",
+        "reference": "1 Timothy 5:1–2",
+        "explanation": "1 Timothy Chapter 5 opens with \"Timothy should respect people in the church\"."
       },
       {
         "id": "1ti-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Timothy 5:2?",
+        "question": "In 1 Timothy 5:2 (Timothy should respect people in the church), what teaching or encouragement is given?",
         "options": [
-          "“Some widows are really alone and they have nobody...”",
-          "“Speak to older women as you would speak to your mother....”",
-          "“If you want to put a widow's name on...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Some people from Chloe's house have told me news about you",
+          "I also want the women to dress themselves properly in a way that is right",
+          "Those are the things that Jesus did before God took him up into heaven",
+          "Speak to older women as you would speak to your mother"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Speak to older women as you would speak to your mother....”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Speak to older women as you would speak to your mother",
         "reference": "1 Timothy 5:2",
-        "explanation": "1 Timothy 5:2 records: 'Speak to older women as you would speak to your mother. Speak to younger women as you would speak to your sisters. Always respect them properly.'."
+        "explanation": "1 Timothy 5:2 notes: speak to older women as you would speak to your mother."
       },
       {
         "id": "1ti-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Timothy 5:4?",
+        "question": "In 1 Timothy Chapter 5, what happens right after \"Timothy should respect people in the church\"?",
         "options": [
-          "“Teach everyone clearly to do these things. Then nobody...”",
-          "“But do not put the names of younger widows...”",
-          "“If a widow has children or grandchildren, then they should take...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "How to help widows in the church",
+          "Paul asks the Christians to pray for him",
+          "Paul warns the Christians as their spiritual father",
+          "Paul teaches about Christian marriage"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“If a widow has children or grandchildren, then they should take...”",
-        "reference": "1 Timothy 5:4",
-        "explanation": "1 Timothy 5:4 records: 'If a widow has children or grandchildren, then they should take care of her. The children must help their parents or grandparents because they belong to the same family. Their parents helped them, so they need to give them something in return. The children need to learn that important lesson. It is what God's message teaches them to do and it makes God happy.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "How to help widows in the church",
+        "reference": "1 Timothy 5:3–16",
+        "explanation": "After timothy should respect people in the church, the narrative moves to how to help widows in the church."
       },
       {
         "id": "1ti-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Timothy 5:6?",
+        "question": "Which event brings 1 Timothy Chapter 5 to a close?",
         "options": [
-          "“If you want to put a widow's name on...”",
-          "“Young widows may learn to be lazy. They may...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But some widows only want to enjoy themselves. For a widow...”"
+          "Paul's advice to Timothy about how to lead the church",
+          "Christians are free from the authority of God's Law",
+          "Jesus explains about the day of rest",
+          "John the Baptist prepares a way for Jesus"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But some widows only want to enjoy themselves. For a widow...”",
-        "reference": "1 Timothy 5:6",
-        "explanation": "1 Timothy 5:6 records: 'But some widows only want to enjoy themselves. For a widow like that, her spirit is already dead, even while she is still alive.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Paul's advice to Timothy about how to lead the church",
+        "reference": "1 Timothy 5:17–25",
+        "explanation": "The final section of 1 Timothy Chapter 5 covers Paul's advice to Timothy about how to lead the church."
       },
       {
         "id": "1ti-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Timothy 5:8?",
+        "question": "In 1 Timothy 5:19, but do not accept that as true, unless two or how many people say the same thing?",
         "options": [
-          "“Every believer must take care of his own family. Certainly, he...”",
-          "“But do not put the names of younger widows...”",
-          "“Some of the younger widows have already turned away...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Three people",
+          "2 people",
+          "50 people",
+          "120 people"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Every believer must take care of his own family. Certainly, he...”",
-        "reference": "1 Timothy 5:8",
-        "explanation": "1 Timothy 5:8 records: 'Every believer must take care of his own family. Certainly, he must do that for the people who live with him in his home. If anyone does not do that, it shows that he has refused God's true message. That person is worse than someone who does not believe in Christ.'."
-      },
-      {
-        "id": "1ti-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Timothy 5:10?",
-        "options": [
-          "“Young widows may learn to be lazy. They may...”",
-          "“People should know that she has done good things. For example,...”",
-          "“Everyone should respect leaders of the believers who lead...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“People should know that she has done good things. For example,...”",
-        "reference": "1 Timothy 5:10",
-        "explanation": "1 Timothy 5:10 records: 'People should know that she has done good things. For example, she must have been a good mother to her children. She must have received visitors into her home. She must have helped God's people as their servant. She must have taken care of people who had problems. She must have continued to do all kinds of good things like that.'."
-      },
-      {
-        "id": "1ti-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Timothy 5:12?",
-        "options": [
-          "“Some of the younger widows have already turned away...”",
-          "“Somebody may tell you that a leader of the...”",
-          "“As a result, they will stop doing what they had earlier...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“As a result, they will stop doing what they had earlier...”",
-        "reference": "1 Timothy 5:12",
-        "explanation": "1 Timothy 5:12 records: 'As a result, they will stop doing what they had earlier promised to do for the church. That will make them guilty.'."
-      },
-      {
-        "id": "1ti-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Timothy 5:14?",
-        "options": [
-          "“Everyone should respect leaders of the believers who lead...”",
-          "“I say this to you very strongly: Obey what...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So I think that widows who are still young women should...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So I think that widows who are still young women should...”",
-        "reference": "1 Timothy 5:14",
-        "explanation": "1 Timothy 5:14 records: 'So I think that widows who are still young women should marry again. Then they can have children and they can take care of their own homes. If they live well like that, the enemy of God's people will not have a chance to say bad things against us.'."
-      },
-      {
-        "id": "1ti-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Timothy 5:16?",
-        "options": [
-          "“A woman who believes in Christ should take care of any...”",
-          "“Somebody may tell you that a leader of the...”",
-          "“I know that you often become ill. So do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“A woman who believes in Christ should take care of any...”",
-        "reference": "1 Timothy 5:16",
-        "explanation": "1 Timothy 5:16 records: 'A woman who believes in Christ should take care of any widows in her own family. Then the church will not have to do that work. Instead, the church will be able to help those widows who are really alone.'."
-      },
-      {
-        "id": "1ti-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Timothy 5:18?",
-        "options": [
-          "“I say this to you very strongly: Obey what...”",
-          "“The Bible says: ‘Do not tie shut the mouth of an...”",
-          "“Do not speak strongly to an older man and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Bible says: ‘Do not tie shut the mouth of an...”",
-        "reference": "1 Timothy 5:18",
-        "explanation": "1 Timothy 5:18 records: 'The Bible says: ‘Do not tie shut the mouth of an ox while it walks on your wheat seeds.’ The Bible also says: ‘You must pay a worker what his work is worth.’'."
+        "correctAnswer": "Three people",
+        "reference": "1 Timothy 5:19",
+        "explanation": "1 Timothy 5:19 notes three people in this passage."
       }
     ],
     "6": [
       {
         "id": "1ti-6-q1",
         "questionNumber": 1,
-        "question": "According to 1 Timothy 6:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Timothy Chapter 6 begin?",
         "options": [
-          "It records: “All slaves should know that it is right to respect their masters....”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Timothy",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul's advice about Christian slaves",
+          "Jesus' mother and his brothers come to find him",
+          "Paul writes to Christians in Thessalonica a second time",
+          "The Jewish leaders warn the apostles again"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “All slaves should know that it is right to respect their masters....”",
-        "reference": "1 Timothy 6:1",
-        "explanation": "The chapter begins directly with the statement: 'All slaves should know that it is right to respect their masters. Then other people will not insult God's name or the message that we teach.'."
+        "correctAnswer": "Paul's advice about Christian slaves",
+        "reference": "1 Timothy 6:1–2",
+        "explanation": "1 Timothy Chapter 6 opens with \"Paul's advice about Christian slaves\"."
       },
       {
         "id": "1ti-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Timothy 6:2?",
+        "question": "In 1 Timothy 6:2 (Paul's advice about Christian slaves), what teaching or encouragement is given?",
         "options": [
-          "“Their minds have become confused and they argue all...”",
-          "“Slaves who have masters who are also believers must continue to...”",
-          "“But some people want to have lots of money....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The bad spirit caused the man to shake and to fall down",
+          "So did Christ Jesus, the one that we know will save us",
+          "Slaves who have masters who are also believers must continue to respect them",
+          "We always thank God for all of you"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Slaves who have masters who are also believers must continue to...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Slaves who have masters who are also believers must continue to respect them",
         "reference": "1 Timothy 6:2",
-        "explanation": "1 Timothy 6:2 records: 'Slaves who have masters who are also believers must continue to respect them. As believers, the slave and his master are like brothers together. But that slave must not refuse to obey his master because of that. Instead, he should work even better for his master. He should do that because he loves his master as a believer. Teach these things and tell people to obey them.'."
+        "explanation": "1 Timothy 6:2 notes: slaves who have masters who are also believers must continue to respect them."
       },
       {
         "id": "1ti-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Timothy 6:4?",
+        "question": "In 1 Timothy Chapter 6, what happens right after \"Paul's advice about Christian slaves\"?",
         "options": [
-          "“When we were born, we brought nothing with us...”",
-          "“But you, Timothy, are a servant of God. So...”",
-          "“People like that think that they are very clever. But they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Believers must be careful to do good things",
+          "Paul uses Israel's history to warn Christians",
+          "Timothy will be happy if he serves God faithfully",
+          "Christians should live in a way that pleases God"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“People like that think that they are very clever. But they...”",
-        "reference": "1 Timothy 6:4",
-        "explanation": "1 Timothy 6:4 records: 'People like that think that they are very clever. But they do not really understand anything. They like to argue about things which are not important. They like to argue about words. As a result, people become jealous of one another, and they become angry with each other. They insult other people and they think bad things about them.'."
+        "correctAnswer": "Timothy will be happy if he serves God faithfully",
+        "reference": "1 Timothy 6:3–10",
+        "explanation": "After Paul's advice about Christian slaves, the narrative moves to timothy will be happy if he serves God faithfully."
       },
       {
         "id": "1ti-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Timothy 6:6?",
+        "question": "In 1 Timothy Chapter 6, what happens right after \"Timothy will be happy if he serves God faithfully\"?",
         "options": [
-          "“But some people want to have lots of money....”",
-          "“Christ Jesus himself spoke God's true message clearly when...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“What makes our life really rich? We should serve God in...”"
+          "Timothy must keep God's true message safe",
+          "Jesus asks some fishermen to go with him",
+          "Jesus speaks to Saul on the way to Damascus",
+          "Jesus warns people not to judge others"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“What makes our life really rich? We should serve God in...”",
-        "reference": "1 Timothy 6:6",
-        "explanation": "1 Timothy 6:6 records: 'What makes our life really rich? We should serve God in a way that pleases him and be happy with the things that we have.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Timothy must keep God's true message safe",
+        "reference": "1 Timothy 6:11–16",
+        "explanation": "After timothy will be happy if he serves God faithfully, the narrative moves to timothy must keep God's true message safe."
       },
       {
         "id": "1ti-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Timothy 6:8?",
+        "question": "Which event brings 1 Timothy Chapter 6 to a close?",
         "options": [
-          "“So, if we have enough food and clothes, we should be...”",
-          "“But you, Timothy, are a servant of God. So...”",
-          "“God will cause Christ to appear at the proper...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So, if we have enough food and clothes, we should be...”",
-        "reference": "1 Timothy 6:8",
-        "explanation": "1 Timothy 6:8 records: 'So, if we have enough food and clothes, we should be happy with that.'."
-      },
-      {
-        "id": "1ti-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Timothy 6:10?",
-        "options": [
-          "“Christ Jesus himself spoke God's true message clearly when...”",
-          "“When people like to have lots of money, it causes all...”",
-          "“Warn those people who are rich with many things...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“When people like to have lots of money, it causes all...”",
-        "reference": "1 Timothy 6:10",
-        "explanation": "1 Timothy 6:10 records: 'When people like to have lots of money, it causes all kinds of bad things to happen. Some people have stopped believing the message about Christ because they want to get more money. As a result, they have caused themselves to become sad with many troubles.'."
-      },
-      {
-        "id": "1ti-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Timothy 6:12?",
-        "options": [
-          "“God will cause Christ to appear at the proper...”",
-          "“In that way they will store valuable things for...”",
-          "“Continue to believe God's true message. Be like someone who fights...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Continue to believe God's true message. Be like someone who fights...”",
-        "reference": "1 Timothy 6:12",
-        "explanation": "1 Timothy 6:12 records: 'Continue to believe God's true message. Be like someone who fights well to keep it safe. God has chosen you to live with him for ever. You stood in front of many people and said clearly that you believed in Jesus Christ. So live in a way that shows that you belong to him.'."
-      },
-      {
-        "id": "1ti-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Timothy 6:14?",
-        "options": [
-          "“Warn those people who are rich with many things...”",
-          "“All slaves should know that it is right to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You must obey the commands that you have received. Obey them...”"
+          "Jesus stops a storm on Lake Galilee",
+          "God has shown Paul special things",
+          "Abraham believed God and God accepted him",
+          "Paul finishes his letter to Timothy"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“You must obey the commands that you have received. Obey them...”",
-        "reference": "1 Timothy 6:14",
-        "explanation": "1 Timothy 6:14 records: 'You must obey the commands that you have received. Obey them completely without any mistake until our Lord Jesus Christ returns.'."
-      },
-      {
-        "id": "1ti-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Timothy 6:16?",
-        "options": [
-          "“God alone lives for ever. He lives in very bright light...”",
-          "“In that way they will store valuable things for...”",
-          "“Slaves who have masters who are also believers must...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“God alone lives for ever. He lives in very bright light...”",
-        "reference": "1 Timothy 6:16",
-        "explanation": "1 Timothy 6:16 records: 'God alone lives for ever. He lives in very bright light that nobody can come near. Nobody has ever seen God. Nobody is able to see him. So we praise him! He will rule for ever with great authority! Amen.'."
-      },
-      {
-        "id": "1ti-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Timothy 6:18?",
-        "options": [
-          "“All slaves should know that it is right to...”",
-          "“Tell those rich people to do many good things to help...”",
-          "“People like that think that they are very clever....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Tell those rich people to do many good things to help...”",
-        "reference": "1 Timothy 6:18",
-        "explanation": "1 Timothy 6:18 records: 'Tell those rich people to do many good things to help other people. They should be very kind to other people and share their things with them.'."
+        "correctAnswer": "Paul finishes his letter to Timothy",
+        "reference": "1 Timothy 6:20–21",
+        "explanation": "The final section of 1 Timothy Chapter 6 covers Paul finishes his letter to Timothy."
       }
     ]
   }

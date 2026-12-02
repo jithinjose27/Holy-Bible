@@ -1,2437 +1,1240 @@
 {
+  "book": "1 Corinthians",
   "bookId": "1CO",
-  "bookName": "1 Corinthians",
+  "totalChapters": 16,
+  "totalQuestions": 80,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "1co-1-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Corinthians Chapter 1 begin?",
         "options": [
-          "It records: “This letter is from me, Paul. God chose me to be an apostle of Ch...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus teaches about valuable things in heaven",
+          "Paul writes to Christians in Corinth",
+          "Not all Israelites are God's true people",
+          "Those who belong to Christ become new people"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This letter is from me, Paul. God chose me to be an apostle of Ch...”",
-        "reference": "1 Corinthians 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This letter is from me, Paul. God chose me to be an apostle of Christ Jesus. That is what he wanted. Sosthenes, our Christian friend, is with me here as I write to you.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Paul writes to Christians in Corinth",
+        "reference": "1 Corinthians 1:1–3",
+        "explanation": "1 Corinthians Chapter 1 opens with \"Paul writes to Christians in Corinth\"."
       },
       {
         "id": "1co-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 1:3?",
+        "question": "In 1 Corinthians 1:2 (Paul writes to Christians in Corinth), what teaching or encouragement is given?",
         "options": [
-          "“In this way, God has shown you that the...”",
-          "“I pray that God, our Father, and the Lord Jesus Christ...”",
-          "“My Christian friends, I tell you this with the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Perhaps there must be separate groups among you",
+          "The Word was now in the world",
+          "I am sending this letter to you, the people of God's church in Corinth",
+          "You will only be speaking words into the air"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I pray that God, our Father, and the Lord Jesus Christ...”",
-        "reference": "1 Corinthians 1:3",
-        "explanation": "1 Corinthians 1:3 records: 'I pray that God, our Father, and the Lord Jesus Christ will continue to help you. May they give you peace in your minds.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "I am sending this letter to you, the people of God's church in Corinth",
+        "reference": "1 Corinthians 1:2",
+        "explanation": "1 Corinthians 1:2 notes: I am sending this letter to you, the people of God's church in Corinth."
       },
       {
         "id": "1co-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 1:6?",
+        "question": "In 1 Corinthians Chapter 1, what happens right after \"Paul writes to Christians in Corinth\"?",
         "options": [
-          "“God always does what he has promised to do....”",
-          "“You should not speak like that! It seems that...”",
-          "“In this way, God has shown you that the message we...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christ's death has opened the way to come to God",
+          "Paul thanks God",
+          "Jesus causes a bad spirit to leave a man",
+          "Christians should live in a way that pleases God"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“In this way, God has shown you that the message we...”",
-        "reference": "1 Corinthians 1:6",
-        "explanation": "1 Corinthians 1:6 records: 'In this way, God has shown you that the message we told you about Christ is true.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Paul thanks God",
+        "reference": "1 Corinthians 1:4–9",
+        "explanation": "After Paul writes to Christians in Corinth, the narrative moves to Paul thanks God."
       },
       {
         "id": "1co-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 1:9?",
+        "question": "In 1 Corinthians Chapter 1, what happens right after \"Paul thanks God\"?",
         "options": [
-          "“It happens like this: One of you says, ‘I...”",
-          "“(Now I remember that I also baptized Stephanas and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God always does what he has promised to do. He has...”"
+          "Peter speaks about Jesus to people in the temple",
+          "Christians should not divide into separate groups",
+          "God is pure like light",
+          "Paul's advice to Timothy about how to lead the church"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“God always does what he has promised to do. He has...”",
-        "reference": "1 Corinthians 1:9",
-        "explanation": "1 Corinthians 1:9 records: 'God always does what he has promised to do. He has chosen you to be friends with his Son, Jesus Christ, who is our Lord.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Christians should not divide into separate groups",
+        "reference": "1 Corinthians 1:10–17",
+        "explanation": "After Paul thanks God, the narrative moves to Christians should not divide into separate groups."
       },
       {
         "id": "1co-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 1:12?",
+        "question": "Which event brings 1 Corinthians Chapter 1 to a close?",
         "options": [
-          "“It happens like this: One of you says, ‘I belong to...”",
-          "“So none of you can say, ‘I belong to...”",
-          "“It says in the Bible: ‘I, God, will destroy...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“It happens like this: One of you says, ‘I belong to...”",
-        "reference": "1 Corinthians 1:12",
-        "explanation": "1 Corinthians 1:12 records: 'It happens like this: One of you says, ‘I belong to Paul's group.’ Another person says, ‘I belong to Apollos's group.’ Another person says, ‘I belong to Peter's group.’ And another person says, ‘I belong to Christ's group.’'."
-      },
-      {
-        "id": "1co-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 1:15?",
-        "options": [
-          "“Some people think that the message about Christ's death...”",
-          "“So none of you can say, ‘I belong to Paul's group...”",
-          "“Jewish people want to see God do a miracle....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Pharisees bring a guilty woman to Jesus",
+          "Nobody should be proud of themselves",
+          "Paul explains about true worship",
+          "John writes to his friend Gaius"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“So none of you can say, ‘I belong to Paul's group...”",
-        "reference": "1 Corinthians 1:15",
-        "explanation": "1 Corinthians 1:15 records: 'So none of you can say, ‘I belong to Paul's group because he baptized me.’'."
-      },
-      {
-        "id": "1co-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 1:18?",
-        "options": [
-          "“God shows that he himself is wise. People cannot...”",
-          "“Christ's death on a cross may seem a silly...”",
-          "“Some people think that the message about Christ's death on the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Some people think that the message about Christ's death on the...”",
-        "reference": "1 Corinthians 1:18",
-        "explanation": "1 Corinthians 1:18 records: 'Some people think that the message about Christ's death on the cross is foolish. Those people are destroying themselves. But it is different for us, the people that God is saving. The message about the cross shows us God's power to save us.'."
-      },
-      {
-        "id": "1co-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 1:21?",
-        "options": [
-          "“But it is different for the people that God...”",
-          "“God chose to use things that people think are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God shows that he himself is wise. People cannot know him...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“God shows that he himself is wise. People cannot know him...”",
-        "reference": "1 Corinthians 1:21",
-        "explanation": "1 Corinthians 1:21 records: 'God shows that he himself is wise. People cannot know him as a result of their own human wisdom. Instead, God uses the message about Jesus to save people. That message may seem to be foolish to some people. But other people believe it and God is happy to save them.'."
-      },
-      {
-        "id": "1co-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 1:24?",
-        "options": [
-          "“But it is different for the people that God has called...”",
-          "“Instead, God chose to use things that people think...”",
-          "“This letter is from me, Paul. God chose me...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But it is different for the people that God has called...”",
-        "reference": "1 Corinthians 1:24",
-        "explanation": "1 Corinthians 1:24 records: 'But it is different for the people that God has called to come to him. Some of us are Jews, and some of us are Gentiles. For us, Christ shows God's great power. He shows how wise God is.'."
-      },
-      {
-        "id": "1co-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 1:27?",
-        "options": [
-          "“It is because of God's work that you now...”",
-          "“Instead, God chose to use things that people think are foolish....”",
-          "“I pray that God, our Father, and the Lord...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Instead, God chose to use things that people think are foolish....”",
-        "reference": "1 Corinthians 1:27",
-        "explanation": "1 Corinthians 1:27 records: 'Instead, God chose to use things that people think are foolish. He did this so that clever people would be ashamed. Yes, God chose to use things that people think are weak. He did this so that powerful people would be ashamed.'."
+        "correctAnswer": "Nobody should be proud of themselves",
+        "reference": "1 Corinthians 1:26–31",
+        "explanation": "The final section of 1 Corinthians Chapter 1 covers nobody should be proud of themselves."
       }
     ],
     "2": [
       {
         "id": "1co-2-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Corinthians Chapter 2 begin?",
         "options": [
-          "It records: “Christian friends, I came to tell you God's true message. I did n...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul explains how he taught God's message",
+          "Jesus' disciples are like salt and light",
+          "We must not turn away from God's message",
+          "We can trust God to do what he has promised"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Christian friends, I came to tell you God's true message. I did n...”",
-        "reference": "1 Corinthians 2:1",
-        "explanation": "The chapter begins directly with the statement: 'Christian friends, I came to tell you God's true message. I did not use clever words when I spoke to you. I did not try to make you think that I was very wise.'."
+        "correctAnswer": "Paul explains how he taught God's message",
+        "reference": "1 Corinthians 2:1–9",
+        "explanation": "1 Corinthians Chapter 2 opens with \"Paul explains how he taught God's message\"."
       },
       {
         "id": "1co-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 2:2?",
+        "question": "In 1 Corinthians 2:1 (Paul explains how he taught God's message), what teaching or encouragement is given?",
         "options": [
-          "“As a result, you now believe because of God's...”",
-          "“While I was with you, I decided to teach you only...”",
-          "“This is written in the Bible: ‘Nobody ever saw...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "At that time, Jesus went to Galilee",
+          "Christian friends, I came to tell you God's true message",
+          "You will become completely how you should be",
+          "In the middle of the lights, I saw someone like a son of man"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“While I was with you, I decided to teach you only...”",
-        "reference": "1 Corinthians 2:2",
-        "explanation": "1 Corinthians 2:2 records: 'While I was with you, I decided to teach you only about Jesus Christ. I taught you about his death on a cross. That was the most important thing.'."
+        "correctAnswer": "Christian friends, I came to tell you God's true message",
+        "reference": "1 Corinthians 2:1",
+        "explanation": "1 Corinthians 2:1 notes: Christian friends, I came to tell you God's true message."
       },
       {
         "id": "1co-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 2:3?",
+        "question": "In 1 Corinthians 2:2 (Paul explains how he taught God's message), what teaching or encouragement is given?",
         "options": [
-          "“We do speak a message of wisdom to those...”",
-          "“But God has sent his Spirit to show these...”",
-          "“I lived among you as someone who felt weak. I was...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God chose me to be an apostle of Christ Jesus",
+          "Some people from Chloe's house have told me news about you",
+          "While I was with you, I decided to teach you only about Jesus Christ",
+          "But that is worth nothing if I do not love other people"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“I lived among you as someone who felt weak. I was...”",
-        "reference": "1 Corinthians 2:3",
-        "explanation": "1 Corinthians 2:3 records: 'I lived among you as someone who felt weak. I was very afraid.'."
+        "correctAnswer": "While I was with you, I decided to teach you only about Jesus Christ",
+        "reference": "1 Corinthians 2:2",
+        "explanation": "1 Corinthians 2:2 notes: while I was with you, I decided to teach you only about Jesus Christ."
       },
       {
         "id": "1co-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 2:4?",
+        "question": "In 1 Corinthians 2:3 (Paul explains how he taught God's message), what teaching or encouragement is given?",
         "options": [
-          "“No, the wisdom that we speak about belongs to...”",
-          "“Only a person's own spirit can know everything that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I was careful when I spoke to you and when I...”"
+          "I lived among you as someone who felt weak",
+          "Rehoboam was the father of Abijah",
+          "Like those bad angels, the people who lived in those places were also doing evil things",
+          "Christ was that rock"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I was careful when I spoke to you and when I...”",
-        "reference": "1 Corinthians 2:4",
-        "explanation": "1 Corinthians 2:4 records: 'I was careful when I spoke to you and when I taught you God's message. I did not use clever words that seemed to be wise. Instead, the power of God's Holy Spirit showed you that my message was true.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "I lived among you as someone who felt weak",
+        "reference": "1 Corinthians 2:3",
+        "explanation": "1 Corinthians 2:3 notes: I lived among you as someone who felt weak."
       },
       {
         "id": "1co-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 2:5?",
+        "question": "In 1 Corinthians Chapter 2, what happens after \"Paul explains how he taught God's message\"?",
         "options": [
-          "“As a result, you now believe because of God's power. You...”",
-          "“None of the rulers of this world understood God's...”",
-          "“We have received God's own Spirit, not a spirit...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God's Holy Spirit shows us God's true message",
+          "Love God instead of other things",
+          "The group of believers pray to God for help",
+          "God himself decides who will be his people"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“As a result, you now believe because of God's power. You...”",
-        "reference": "1 Corinthians 2:5",
-        "explanation": "1 Corinthians 2:5 records: 'As a result, you now believe because of God's power. You do not believe because of human ideas.'."
-      },
-      {
-        "id": "1co-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 2:6?",
-        "options": [
-          "“This is written in the Bible: ‘Nobody ever saw...”",
-          "“We do speak a message of wisdom to those of you...”",
-          "“Those are the things that we speak about. We...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“We do speak a message of wisdom to those of you...”",
-        "reference": "1 Corinthians 2:6",
-        "explanation": "1 Corinthians 2:6 records: 'We do speak a message of wisdom to those of you who know Christ very well. But that wisdom does not belong to this world. It is not a message that the rulers of this world think is important. Those rulers will not be powerful for long.'."
-      },
-      {
-        "id": "1co-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 2:7?",
-        "options": [
-          "“But God has sent his Spirit to show these...”",
-          "“If someone does not believe in God, they cannot...”",
-          "“No, the wisdom that we speak about belongs to God. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“No, the wisdom that we speak about belongs to God. He...”",
-        "reference": "1 Corinthians 2:7",
-        "explanation": "1 Corinthians 2:7 records: 'No, the wisdom that we speak about belongs to God. He has hidden it from people until now. But before God made the world, he decided he would let us know it. He wanted us to enjoy his glory.'."
-      },
-      {
-        "id": "1co-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 2:8?",
-        "options": [
-          "“Only a person's own spirit can know everything that...”",
-          "“But we have God's Spirit with us. So we...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“None of the rulers of this world understood God's wise plan....”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“None of the rulers of this world understood God's wise plan....”",
-        "reference": "1 Corinthians 2:8",
-        "explanation": "1 Corinthians 2:8 records: 'None of the rulers of this world understood God's wise plan. If they had understood, they would not have killed our great Lord Jesus on a cross.'."
-      },
-      {
-        "id": "1co-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 2:9?",
-        "options": [
-          "“This is written in the Bible: ‘Nobody ever saw or heard...”",
-          "“We have received God's own Spirit, not a spirit...”",
-          "“Christian friends, I came to tell you God's true...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“This is written in the Bible: ‘Nobody ever saw or heard...”",
-        "reference": "1 Corinthians 2:9",
-        "explanation": "1 Corinthians 2:9 records: 'This is written in the Bible: ‘Nobody ever saw or heard anything about this. Nobody ever thought that it could happen. But these are the things that God has prepared for his people who love him.’'."
-      },
-      {
-        "id": "1co-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 2:10?",
-        "options": [
-          "“Those are the things that we speak about. We...”",
-          "“But God has sent his Spirit to show these secrets to...”",
-          "“Christian friends, I came to tell you God's true...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But God has sent his Spirit to show these secrets to...”",
-        "reference": "1 Corinthians 2:10",
-        "explanation": "1 Corinthians 2:10 records: 'But God has sent his Spirit to show these secrets to us. God's Spirit looks carefully into everything. He even knows God's secret thoughts.'."
+        "correctAnswer": "God's Holy Spirit shows us God's true message",
+        "reference": "1 Corinthians 2:10–16",
+        "explanation": "Following Paul explains how he taught God's message, the chapter moves to God's Holy Spirit shows us God's true message."
       }
     ],
     "3": [
       {
         "id": "1co-3-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Corinthians Chapter 3 begin?",
         "options": [
-          "It records: “My Christian friends, I could not teach you as I would teach peop...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God judges all people in a fair way",
+          "Christians will have new bodies in heaven",
+          "People in the church are like many parts in one body",
+          "Christians should work together as God's servants"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “My Christian friends, I could not teach you as I would teach peop...”",
-        "reference": "1 Corinthians 3:1",
-        "explanation": "The chapter begins directly with the statement: 'My Christian friends, I could not teach you as I would teach people who have God's Spirit with them. Instead, I had to teach you as people who belong to this world. You were like little children who could not understand the message about Christ very well.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Christians should work together as God's servants",
+        "reference": "1 Corinthians 3:1–9",
+        "explanation": "1 Corinthians Chapter 3 opens with \"Christians should work together as God's servants\"."
       },
       {
         "id": "1co-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 3:2?",
+        "question": "In 1 Corinthians 3:1 (Christians should work together as God's servants), what teaching or encouragement is given?",
         "options": [
-          "“Is Apollos important? Is Paul important? No! We are...”",
-          "“I had to teach you things that were easy to understand,...”",
-          "“Apollos and I work together as God's servants. You...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God caused most of them to die in the wilderness",
+          "Instead, I had to teach you as people who belong to this world",
+          "But each person must be careful how he builds",
+          "You have heard this good news, like people all over the world have heard it"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“I had to teach you things that were easy to understand,...”",
-        "reference": "1 Corinthians 3:2",
-        "explanation": "1 Corinthians 3:2 records: 'I had to teach you things that were easy to understand, like milk that a mother feeds to her baby. You were not yet ready to receive proper food. And you are still not ready to receive God's complete message!'."
+        "correctAnswer": "Instead, I had to teach you as people who belong to this world",
+        "reference": "1 Corinthians 3:1",
+        "explanation": "1 Corinthians 3:1 notes: instead, I had to teach you as people who belong to this world."
       },
       {
         "id": "1co-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 3:4?",
+        "question": "In 1 Corinthians 3:2 (Christians should work together as God's servants), what teaching or encouragement is given?",
         "options": [
-          "“The person who plants the seeds is not important....”",
-          "“God has already put Jesus Christ as the only...”",
-          "“Some of you say, ‘Paul is my leader.’ And other people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I had to teach you things that were easy to understand",
+          "Perhaps a man has agreed to marry a young woman",
+          "We show it when we live in a way that makes God happy",
+          "Zechariah was a priest and he belonged to a group of priests from the family of Abijah"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Some of you say, ‘Paul is my leader.’ And other people...”",
-        "reference": "1 Corinthians 3:4",
-        "explanation": "1 Corinthians 3:4 records: 'Some of you say, ‘Paul is my leader.’ And other people say, ‘Apollos is my leader.’ When you speak like that, you are talking like people who belong to this world.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "I had to teach you things that were easy to understand",
+        "reference": "1 Corinthians 3:2",
+        "explanation": "1 Corinthians 3:2 notes: I had to teach you things that were easy to understand."
       },
       {
         "id": "1co-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 3:6?",
+        "question": "In 1 Corinthians 3:3 (Christians should work together as God's servants), what teaching or encouragement is given?",
         "options": [
-          "“Apollos and I work together as God's servants. You...”",
-          "“One day, God will show clearly how good each...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“When I told you God's good news, I was like someone...”"
+          "We also say to the group of Christians who meet in your home",
+          "I tell God's good news to people",
+          "I do not fight like someone who only hits the air",
+          "You still do what your human nature wants to do"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“When I told you God's good news, I was like someone...”",
-        "reference": "1 Corinthians 3:6",
-        "explanation": "1 Corinthians 3:6 records: 'When I told you God's good news, I was like someone who planted seeds. Then Apollos was like someone who gave water to the young plants. But it was God who caused everything to grow.'."
+        "correctAnswer": "You still do what your human nature wants to do",
+        "reference": "1 Corinthians 3:3",
+        "explanation": "1 Corinthians 3:3 notes: you still do what your human nature wants to do."
       },
       {
         "id": "1co-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 3:8?",
+        "question": "In 1 Corinthians Chapter 3, what happens after \"Christians should work together as God's servants\"?",
         "options": [
-          "“The person who plants and the person who gives water both...”",
-          "“God has already put Jesus Christ as the only...”",
-          "“But if the fire destroys a builder's work, that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The person who plants and the person who gives water both...”",
-        "reference": "1 Corinthians 3:8",
-        "explanation": "1 Corinthians 3:8 records: 'The person who plants and the person who gives water both have the same purpose. God will pay each person what is right for their work.'."
-      },
-      {
-        "id": "1co-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 3:10?",
-        "options": [
-          "“One day, God will show clearly how good each...”",
-          "“I am like a wise builder. God has given me that...”",
-          "“If anyone destroys God's house, then God will destroy...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I am like a wise builder. God has given me that...”",
-        "reference": "1 Corinthians 3:10",
-        "explanation": "1 Corinthians 3:10 records: 'I am like a wise builder. God has given me that job. He has helped me to do it well. I was the person who built the foundation. Now other people are building on that foundation. But each person must be careful how he builds.'."
-      },
-      {
-        "id": "1co-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 3:12?",
-        "options": [
-          "“But if the fire destroys a builder's work, that...”",
-          "“People in this world think that some people are...”",
-          "“People may build on this foundation with gold, silver or valuable...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“People may build on this foundation with gold, silver or valuable...”",
-        "reference": "1 Corinthians 3:12",
-        "explanation": "1 Corinthians 3:12 records: 'People may build on this foundation with gold, silver or valuable stones. Or they may build on it with wood, dry grass or straw.'."
-      },
-      {
-        "id": "1co-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 3:14?",
-        "options": [
-          "“If anyone destroys God's house, then God will destroy...”",
-          "“Because of that, you should not boast about any...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“If the fire does not destroy the work, then that builder...”"
+          "Listen to God and do what he wants",
+          "The good news about Christ brings new life to people",
+          "Paul has served God among the Thessalonian Christians",
+          "Jesus Christ is the only foundation for true teaching"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“If the fire does not destroy the work, then that builder...”",
-        "reference": "1 Corinthians 3:14",
-        "explanation": "1 Corinthians 3:14 records: 'If the fire does not destroy the work, then that builder will receive good things from God.'."
-      },
-      {
-        "id": "1co-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 3:16?",
-        "options": [
-          "“You surely know that you are like God's own house, the...”",
-          "“People in this world think that some people are...”",
-          "“My Christian friends, I could not teach you as...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You surely know that you are like God's own house, the...”",
-        "reference": "1 Corinthians 3:16",
-        "explanation": "1 Corinthians 3:16 records: 'You surely know that you are like God's own house, the temple. As God's people, God's Spirit lives in you.'."
-      },
-      {
-        "id": "1co-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 3:18?",
-        "options": [
-          "“Because of that, you should not boast about any...”",
-          "“Be careful! Do not think that you are better than you...”",
-          "“I had to teach you things that were easy...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Be careful! Do not think that you are better than you...”",
-        "reference": "1 Corinthians 3:18",
-        "explanation": "1 Corinthians 3:18 records: 'Be careful! Do not think that you are better than you really are. Maybe you think that you are wise, like people today want to be wise. But if you want to become truly wise, be ready for other people to think that you are a fool.'."
+        "correctAnswer": "Jesus Christ is the only foundation for true teaching",
+        "reference": "1 Corinthians 3:10–23",
+        "explanation": "Following Christians should work together as God's servants, the chapter moves to Jesus Christ is the only foundation for true teaching."
       }
     ],
     "4": [
       {
         "id": "1co-4-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Corinthians Chapter 4 begin?",
         "options": [
-          "It records: “This is how you should think about us, who are leaders in the chu...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Wise men come to worship Jesus",
+          "Church leaders serve God as their master",
+          "The fifth and sixth angels with trumpets bring more troubles",
+          "Peter writes to church leaders and young men"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is how you should think about us, who are leaders in the chu...”",
-        "reference": "1 Corinthians 4:1",
-        "explanation": "The chapter begins directly with the statement: 'This is how you should think about us, who are leaders in the church. We are Christ's servants. God has given us a special work to do. We must explain his message to people so that they understand it.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Church leaders serve God as their master",
+        "reference": "1 Corinthians 4:1–13",
+        "explanation": "1 Corinthians Chapter 4 opens with \"Church leaders serve God as their master\"."
       },
       {
         "id": "1co-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 4:2?",
+        "question": "In 1 Corinthians 4:2 (Church leaders serve God as their master), what teaching or encouragement is given?",
         "options": [
-          "“So you should not judge anyone before the time...”",
-          "“Anyone who has that kind of job must do what his...”",
-          "“This is what I think: as apostles, God has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I pray that God will help you and give you peace in your minds more and more",
+          "I must tell it to people who are wise and to those who are not very clever",
+          "Anyone who has that kind of job must do what his master wants",
+          "We take special care of those parts that we do not want people to see"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Anyone who has that kind of job must do what his...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Anyone who has that kind of job must do what his master wants",
         "reference": "1 Corinthians 4:2",
-        "explanation": "1 Corinthians 4:2 records: 'Anyone who has that kind of job must do what his master wants. That is the important thing.'."
+        "explanation": "1 Corinthians 4:2 notes: anyone who has that kind of job must do what his master wants."
       },
       {
         "id": "1co-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 4:4?",
+        "question": "In 1 Corinthians 4:3 (Church leaders serve God as their master), what teaching or encouragement is given?",
         "options": [
-          "“None of you should think that you are better...”",
-          "“Until now, we continue to be hungry and thirsty....”",
-          "“I am sure in my own mind that I have not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So what you think about me does not matter to me",
+          "A long time ago God said that he would punish people like them",
+          "But other people cannot truly understand us, who belong to God",
+          "But as it is, a body has many parts"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I am sure in my own mind that I have not...”",
-        "reference": "1 Corinthians 4:4",
-        "explanation": "1 Corinthians 4:4 records: 'I am sure in my own mind that I have not done anything wrong. But that does not make me right. The Lord himself is the one who judges me.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "So what you think about me does not matter to me",
+        "reference": "1 Corinthians 4:3",
+        "explanation": "1 Corinthians 4:3 notes: so what you think about me does not matter to me."
       },
       {
         "id": "1co-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 4:6?",
+        "question": "In 1 Corinthians 4:10, why are but you think that you wise?",
         "options": [
-          "“This is what I think: as apostles, God has...”",
-          "“When people say bad things against us, we answer...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“My Christian friends, I want to help you to understand these...”"
+          "I want you to be strong",
+          "We are God's children, we should not think that he is a thing like an idol",
+          "You belong to Christ",
+          "I tell that good news to people"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“My Christian friends, I want to help you to understand these...”",
-        "reference": "1 Corinthians 4:6",
-        "explanation": "1 Corinthians 4:6 records: 'My Christian friends, I want to help you to understand these things. That is why I have used Apollos and myself as examples. You should learn from us what this means: ‘Obey the commands in the Bible.’ Remember that. Then nobody will be proud of one leader and not respect another leader.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "You belong to Christ",
+        "reference": "1 Corinthians 4:10",
+        "explanation": "1 Corinthians 4:10 explains that but you think that you are wise because you belong to Christ."
       },
       {
         "id": "1co-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 4:8?",
+        "question": "In 1 Corinthians Chapter 4, what happens after \"Church leaders serve God as their master\"?",
         "options": [
-          "“You already have everything that you need, do you? You think...”",
-          "“Until now, we continue to be hungry and thirsty....”",
-          "“When I told you the good news about Jesus...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul warns the Christians as their spiritual father",
+          "Paul will only boast about Jesus' death on the cross",
+          "Paul writes to Timothy",
+          "Peter tells Christians to be faithful to God"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“You already have everything that you need, do you? You think...”",
-        "reference": "1 Corinthians 4:8",
-        "explanation": "1 Corinthians 4:8 records: 'You already have everything that you need, do you? You think that you are very rich already! You are ready to rule as kings. You no longer need us to help you. I think it would be good if you had really become kings. Then we could also rule together with you!'."
-      },
-      {
-        "id": "1co-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 4:10?",
-        "options": [
-          "“When people say bad things against us, we answer...”",
-          "“We have become like fools so that we can serve Christ....”",
-          "“To help you to do that, I have sent...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“We have become like fools so that we can serve Christ....”",
-        "reference": "1 Corinthians 4:10",
-        "explanation": "1 Corinthians 4:10 records: 'We have become like fools so that we can serve Christ. But you think that you are wise because you belong to Christ. We are weak people, but you are so strong! People respect you but they insult us!'."
-      },
-      {
-        "id": "1co-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 4:12?",
-        "options": [
-          "“When I told you the good news about Jesus...”",
-          "“But I will come to visit you again soon,...”",
-          "“We work hard, so that we become very tired. When people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We work hard, so that we become very tired. When people...”",
-        "reference": "1 Corinthians 4:12",
-        "explanation": "1 Corinthians 4:12 records: 'We work hard, so that we become very tired. When people insult us, we ask God to bless them. When people give us trouble, we are patient and brave.'."
-      },
-      {
-        "id": "1co-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 4:14?",
-        "options": [
-          "“To help you to do that, I have sent...”",
-          "“This is how you should think about us, who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I do not write these things to make you ashamed. You...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I do not write these things to make you ashamed. You...”",
-        "reference": "1 Corinthians 4:14",
-        "explanation": "1 Corinthians 4:14 records: 'I do not write these things to make you ashamed. You are like my own children that I love. So I want to teach you what is right.'."
-      },
-      {
-        "id": "1co-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 4:16?",
-        "options": [
-          "“That is why I want you to copy my example.”",
-          "“But I will come to visit you again soon,...”",
-          "“Anyone who has that kind of job must do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“That is why I want you to copy my example.”",
-        "reference": "1 Corinthians 4:16",
-        "explanation": "1 Corinthians 4:16 records: 'That is why I want you to copy my example.'."
-      },
-      {
-        "id": "1co-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 4:18?",
-        "options": [
-          "“This is how you should think about us, who...”",
-          "“Some people among you have become proud. They think that I...”",
-          "“I am sure in my own mind that I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Some people among you have become proud. They think that I...”",
-        "reference": "1 Corinthians 4:18",
-        "explanation": "1 Corinthians 4:18 records: 'Some people among you have become proud. They think that I will never come back to warn them.'."
+        "correctAnswer": "Paul warns the Christians as their spiritual father",
+        "reference": "1 Corinthians 4:14–21",
+        "explanation": "Following church leaders serve God as their master, the chapter moves to Paul warns the Christians as their spiritual father."
       }
     ],
     "5": [
       {
         "id": "1co-5-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 5:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of 1 Corinthians Chapter 5?",
         "options": [
-          "It records: “We have heard bad news about what is happening among you. Some of...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The believers in Jerusalem help each other",
+          "Timothy and Epaphroditus are good examples",
+          "Paul thanks God for Philemon's love and faith",
+          "A wicked person must not remain as part of the church"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “We have heard bad news about what is happening among you. Some of...”",
-        "reference": "1 Corinthians 5:1",
-        "explanation": "The chapter begins directly with the statement: 'We have heard bad news about what is happening among you. Some of you are having sex in wrong ways. We have heard that one man is even having sex with his own father's wife! Even people who do not know God do not do things as bad as that!'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "A wicked person must not remain as part of the church",
+        "reference": "1 Corinthians 5:1–12",
+        "explanation": "1 Corinthians Chapter 5 centers on a wicked person must not remain as part of the church."
       },
       {
         "id": "1co-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 5:2?",
+        "question": "In 1 Corinthians 5:1 (A wicked person must not remain as part of the church), what teaching or encouragement is given?",
         "options": [
-          "“When you meet, put this man under Satan's authority....”",
-          "“But, you are still proud of yourselves! Instead, you ought to...”",
-          "“I wrote a letter to you before now. I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We have heard bad news about what is happening among you",
+          "The believers here say to you",
+          "You are those who continue to believe in Christ Jesus, and so you belong to him",
+          "I was very afraid"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But, you are still proud of yourselves! Instead, you ought to...”",
-        "reference": "1 Corinthians 5:2",
-        "explanation": "1 Corinthians 5:2 records: 'But, you are still proud of yourselves! Instead, you ought to be very sad and ashamed. You should have sent this man away from your group.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "We have heard bad news about what is happening among you",
+        "reference": "1 Corinthians 5:1",
+        "explanation": "1 Corinthians 5:1 notes: we have heard bad news about what is happening among you."
       },
       {
         "id": "1co-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 5:3?",
+        "question": "In 1 Corinthians 5:2 (A wicked person must not remain as part of the church), what teaching or encouragement is given?",
         "options": [
-          "“You should not be so proud of yourselves. Think...”",
-          "“But I was not talking about people who do...”",
-          "“My body is not there with you, but my spirit is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You are not living in God's true way",
+          "Someone who is sitting in your meeting may receive a special message from God",
+          "I know that I will die soon",
+          "But, you are still proud of yourselves!"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“My body is not there with you, but my spirit is...”",
-        "reference": "1 Corinthians 5:3",
-        "explanation": "1 Corinthians 5:3 records: 'My body is not there with you, but my spirit is with you. It seems like I am there with you. I have already decided that this man is guilty. So you should punish him for what he has done.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "But, you are still proud of yourselves!",
+        "reference": "1 Corinthians 5:2",
+        "explanation": "1 Corinthians 5:2 notes: but, you are still proud of yourselves!."
       },
       {
         "id": "1co-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 5:4?",
+        "question": "In 1 Corinthians 5:3 (A wicked person must not remain as part of the church), what teaching or encouragement is given?",
         "options": [
-          "“The yeast in the flour is like one person...”",
-          "“When I wrote to you before, I was writing...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You have the authority of the Lord Jesus to do this....”"
+          "I have already decided that this man is guilty",
+          "So none of you can say",
+          "I thank him because he has been very kind to you",
+          "Then they will have nothing"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“You have the authority of the Lord Jesus to do this....”",
-        "reference": "1 Corinthians 5:4",
-        "explanation": "1 Corinthians 5:4 records: 'You have the authority of the Lord Jesus to do this. When you meet together as a group, my spirit will be with you. The power of our Lord Jesus will also be with you.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "I have already decided that this man is guilty",
+        "reference": "1 Corinthians 5:3",
+        "explanation": "1 Corinthians 5:3 notes: I have already decided that this man is guilty."
       },
       {
         "id": "1co-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 5:5?",
+        "question": "In 1 Corinthians 5:4 (A wicked person must not remain as part of the church), what teaching or encouragement is given?",
         "options": [
-          "“When you meet, put this man under Satan's authority. Satan will...”",
-          "“As a result, we can have our own Passover...”",
-          "“We have heard bad news about what is happening...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You have the authority of the Lord Jesus to do this",
+          "If a man has long hair, that should make him ashamed",
+          "You are not living in God's true way",
+          "Amon was the father of Josiah"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“When you meet, put this man under Satan's authority. Satan will...”",
-        "reference": "1 Corinthians 5:5",
-        "explanation": "1 Corinthians 5:5 records: 'When you meet, put this man under Satan's authority. Satan will then destroy the man's body. Then God may save the man's spirit on the day when the Lord Jesus returns.'."
-      },
-      {
-        "id": "1co-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 5:6?",
-        "options": [
-          "“I wrote a letter to you before now. I...”",
-          "“You should not be so proud of yourselves. Think about what...”",
-          "“We have heard bad news about what is happening...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You should not be so proud of yourselves. Think about what...”",
-        "reference": "1 Corinthians 5:6",
-        "explanation": "1 Corinthians 5:6 records: 'You should not be so proud of yourselves. Think about what yeast does in bread. A very small bit of yeast changes the whole loaf of bread.'."
-      },
-      {
-        "id": "1co-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 5:7?",
-        "options": [
-          "“But I was not talking about people who do...”",
-          "“But, you are still proud of yourselves! Instead, you...”",
-          "“The yeast in the flour is like one person who does...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The yeast in the flour is like one person who does...”",
-        "reference": "1 Corinthians 5:7",
-        "explanation": "1 Corinthians 5:7 records: 'The yeast in the flour is like one person who does wrong things. You must remove this old yeast from among you. Then you will be like a new loaf of bread. You are really like a loaf which has no yeast in it. You are pure, because Christ died as a sacrifice on our behalf. He is like the lamb that the Israelites killed for their Passover meal.'."
-      },
-      {
-        "id": "1co-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 5:8?",
-        "options": [
-          "“When I wrote to you before, I was writing...”",
-          "“My body is not there with you, but my...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“As a result, we can have our own Passover Festival. We...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“As a result, we can have our own Passover Festival. We...”",
-        "reference": "1 Corinthians 5:8",
-        "explanation": "1 Corinthians 5:8 records: 'As a result, we can have our own Passover Festival. We must remove everything that is bad from among us. That is like what the Israelites did when they removed all the old yeast from their homes. Instead, we live in a way that is pure and honest. It is like we are eating bread which has no yeast in it.'."
-      },
-      {
-        "id": "1co-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 5:9?",
-        "options": [
-          "“I wrote a letter to you before now. I told you...”",
-          "“We have heard bad news about what is happening...”",
-          "“You have the authority of the Lord Jesus to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I wrote a letter to you before now. I told you...”",
-        "reference": "1 Corinthians 5:9",
-        "explanation": "1 Corinthians 5:9 records: 'I wrote a letter to you before now. I told you that you must not be friends with people who have sex in wrong ways.'."
-      },
-      {
-        "id": "1co-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 5:10?",
-        "options": [
-          "“We have heard bad news about what is happening...”",
-          "“But I was not talking about people who do not know...”",
-          "“When you meet, put this man under Satan's authority....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But I was not talking about people who do not know...”",
-        "reference": "1 Corinthians 5:10",
-        "explanation": "1 Corinthians 5:10 records: 'But I was not talking about people who do not know God. Those people have sex in wrong ways. They want many things to please themselves. They deceive people and they rob them. They worship idols. You could never keep away from all people like that, unless you left this world!'."
+        "correctAnswer": "You have the authority of the Lord Jesus to do this",
+        "reference": "1 Corinthians 5:4",
+        "explanation": "1 Corinthians 5:4 notes: you have the authority of the Lord Jesus to do this."
       }
     ],
     "6": [
       {
         "id": "1co-6-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 6:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Corinthians Chapter 6 begin?",
         "options": [
-          "It records: “Perhaps one of you has an argument with another Christian. Who sh...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Clear messages from God help the church",
+          "Christians should judge arguments between believers",
+          "An angel sends some shepherds to see the baby Jesus",
+          "Jesus teaches about the Jewish day of rest"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Perhaps one of you has an argument with another Christian. Who sh...”",
-        "reference": "1 Corinthians 6:1",
-        "explanation": "The chapter begins directly with the statement: 'Perhaps one of you has an argument with another Christian. Who should decide which of you is right? You should never ask people who do not know God to decide. No! Instead, you should go to God's people. They should decide.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Christians should judge arguments between believers",
+        "reference": "1 Corinthians 6:1–11",
+        "explanation": "1 Corinthians Chapter 6 opens with \"Christians should judge arguments between believers\"."
       },
       {
         "id": "1co-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 6:2?",
+        "question": "In 1 Corinthians 6:1 (Christians should judge arguments between believers), what teaching or encouragement is given?",
         "options": [
-          "“I say this so that you will feel ashamed....”",
-          "“It is God's people who will judge all the people in...”",
-          "“Wicked people will never belong to God's kingdom. You...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I am not good enough even to undo his shoes for him",
+          "The person who plants the seeds is not important",
+          "Think about what yeast does in bread",
+          "Perhaps one of you has an argument with another Christian"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“It is God's people who will judge all the people in...”",
-        "reference": "1 Corinthians 6:2",
-        "explanation": "1 Corinthians 6:2 records: 'It is God's people who will judge all the people in the world one day. You surely know that. So you should be able to decide about small arguments between yourselves.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Perhaps one of you has an argument with another Christian",
+        "reference": "1 Corinthians 6:1",
+        "explanation": "1 Corinthians 6:1 notes: perhaps one of you has an argument with another Christian."
       },
       {
         "id": "1co-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 6:4?",
+        "question": "In 1 Corinthians 6:2 (Christians should judge arguments between believers), what teaching or encouragement is given?",
         "options": [
-          "“When you accuse each other like that, it shows...”",
-          "“At one time, some of you were people like...”",
-          "“If you want to decide an ordinary matter like that, what...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You surely know that",
+          "But I did not want to do anything unless you agreed",
+          "We must remove everything that is bad from among us",
+          "But you surely must accept me"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“If you want to decide an ordinary matter like that, what...”",
-        "reference": "1 Corinthians 6:4",
-        "explanation": "1 Corinthians 6:4 records: 'If you want to decide an ordinary matter like that, what do you do? Why do you go to a judge that people in the church do not respect?'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "You surely know that",
+        "reference": "1 Corinthians 6:2",
+        "explanation": "1 Corinthians 6:2 notes: you surely know that."
       },
       {
         "id": "1co-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 6:6?",
+        "question": "In 1 Corinthians 6:3 (Christians should judge arguments between believers), what teaching or encouragement is given?",
         "options": [
-          "“Wicked people will never belong to God's kingdom. You...”",
-          "“Some of you might say, ‘God made food to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But instead, some believers among you accuse other believers in front...”"
+          "You know that we will judge the angels one day",
+          "But if you do marry, that is not wrong",
+          "Each of you should continue to live in the way that God has chosen for you",
+          "Copy my example"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But instead, some believers among you accuse other believers in front...”",
-        "reference": "1 Corinthians 6:6",
-        "explanation": "1 Corinthians 6:6 records: 'But instead, some believers among you accuse other believers in front of judges. And those judges are not believers!'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "You know that we will judge the angels one day",
+        "reference": "1 Corinthians 6:3",
+        "explanation": "1 Corinthians 6:3 notes: you know that we will judge the angels one day."
       },
       {
         "id": "1co-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 6:8?",
+        "question": "In 1 Corinthians Chapter 6, what happens after \"Christians should judge arguments between believers\"?",
         "options": [
-          "“Instead, you yourselves hurt other people, and you even rob them....”",
-          "“At one time, some of you were people like...”",
-          "“You know that your bodies are parts of Christ's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Use your bodies in a way that pleases God",
+          "God's kingdom is like seeds that grow into plants",
+          "Paul writes to Christians in Philippi",
+          "The words we speak have the power to hurt people"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Instead, you yourselves hurt other people, and you even rob them....”",
-        "reference": "1 Corinthians 6:8",
-        "explanation": "1 Corinthians 6:8 records: 'Instead, you yourselves hurt other people, and you even rob them. And those other people are believers like you!'."
-      },
-      {
-        "id": "1co-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 6:10?",
-        "options": [
-          "“Some of you might say, ‘God made food to...”",
-          "“People who rob other people. People who want many things for...”",
-          "“But everyone who joins himself to the Lord has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“People who rob other people. People who want many things for...”",
-        "reference": "1 Corinthians 6:10",
-        "explanation": "1 Corinthians 6:10 records: 'People who rob other people. People who want many things for themselves. Drunks. People who insult other people. People who deceive other people to take things from them. None of these people will receive the good things of God's kingdom.'."
-      },
-      {
-        "id": "1co-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 6:12?",
-        "options": [
-          "“You know that your bodies are parts of Christ's...”",
-          "“Remember this: your body is the home of God's...”",
-          "“Some of you believers might say, ‘I am free to do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Some of you believers might say, ‘I am free to do...”",
-        "reference": "1 Corinthians 6:12",
-        "explanation": "1 Corinthians 6:12 records: 'Some of you believers might say, ‘I am free to do anything that I want to do.’ That may be true, but not everything will help you. I could say, ‘I am free to do the things that I want to do.’ Yes, but I will not let anything like that have power over me.'."
-      },
-      {
-        "id": "1co-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 6:14?",
-        "options": [
-          "“But everyone who joins himself to the Lord has...”",
-          "“Perhaps one of you has an argument with another...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God raised the Lord Jesus after he died. And God will...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“God raised the Lord Jesus after he died. And God will...”",
-        "reference": "1 Corinthians 6:14",
-        "explanation": "1 Corinthians 6:14 records: 'God raised the Lord Jesus after he died. And God will use his power to make us alive again too.'."
-      },
-      {
-        "id": "1co-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 6:16?",
-        "options": [
-          "“Anyone who joins himself to a prostitute becomes one body with...”",
-          "“Remember this: your body is the home of God's...”",
-          "“You know that we will judge the angels one...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Anyone who joins himself to a prostitute becomes one body with...”",
-        "reference": "1 Corinthians 6:16",
-        "explanation": "1 Corinthians 6:16 records: 'Anyone who joins himself to a prostitute becomes one body with that prostitute. You should know that. It says in the Bible: ‘The man and the woman become as one body.’'."
-      },
-      {
-        "id": "1co-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 6:18?",
-        "options": [
-          "“Perhaps one of you has an argument with another...”",
-          "“So never have sex in a wrong way! You might say,...”",
-          "“I say this so that you will feel ashamed....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So never have sex in a wrong way! You might say,...”",
-        "reference": "1 Corinthians 6:18",
-        "explanation": "1 Corinthians 6:18 records: 'So never have sex in a wrong way! You might say, ‘If a person does a bad thing, it is not his body that does it.’ But if you have sex in a wrong way, you are doing a bad thing to your own body.'."
+        "correctAnswer": "Use your bodies in a way that pleases God",
+        "reference": "1 Corinthians 6:12–20",
+        "explanation": "Following Christians should judge arguments between believers, the chapter moves to use your bodies in a way that pleases God."
       }
     ],
     "7": [
       {
         "id": "1co-7-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 7:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Corinthians Chapter 7 begin?",
         "options": [
-          "It records: “You wrote to ask me about certain things. You say, ‘It is a good ...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The believers in Jerusalem help each other",
+          "Paul teaches about Christian marriage",
+          "The good news about Christ brings new life to people",
+          "Paul thanks God for the Thessalonian Christians"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “You wrote to ask me about certain things. You say, ‘It is a good ...”",
-        "reference": "1 Corinthians 7:1",
-        "explanation": "The chapter begins directly with the statement: 'You wrote to ask me about certain things. You say, ‘It is a good thing when a man does not marry.’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Paul teaches about Christian marriage",
+        "reference": "1 Corinthians 7:1–16",
+        "explanation": "1 Corinthians Chapter 7 opens with \"Paul teaches about Christian marriage\"."
       },
       {
         "id": "1co-7-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 7:4?",
+        "question": "In 1 Corinthians 7:2 (Paul teaches about Christian marriage), what teaching or encouragement is given?",
         "options": [
-          "“It would be good if all of you could...”",
-          "“The wife does not have authority over her own body. She...”",
-          "“But if she does leave him, she must not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So every man should have his own wife and every woman should have her own husband",
+          "God did this so that the things that seem important would become unimportant",
+          "Let those words be an example to you, so that you also teach what is true",
+          "One of you may ask"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The wife does not have authority over her own body. She...”",
-        "reference": "1 Corinthians 7:4",
-        "explanation": "1 Corinthians 7:4 records: 'The wife does not have authority over her own body. She belongs to her husband. In the same way, the husband does not have authority over his own body. He belongs to his wife.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "So every man should have his own wife and every woman should have her own husband",
+        "reference": "1 Corinthians 7:2",
+        "explanation": "1 Corinthians 7:2 notes: so every man should have his own wife and every woman should have her own husband."
       },
       {
         "id": "1co-7-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 7:8?",
+        "question": "In 1 Corinthians 7:3 (Paul teaches about Christian marriage), what teaching or encouragement is given?",
         "options": [
-          "“But if she does leave him, she must not...”",
-          "“But the husband or wife who does not believe...”",
-          "“I will say this to those of you who have not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Then they can continue to have sex with each other in a way that is good",
+          "We belong together because Christ died on our behalf",
+          "When we tell people to obey God's message, we are not saying anything that is not true",
+          "You belong to God because you are united with Christ Jesus"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I will say this to those of you who have not...”",
-        "reference": "1 Corinthians 7:8",
-        "explanation": "1 Corinthians 7:8 records: 'I will say this to those of you who have not married yet, and to those who are widows. It is better for you to remain alone. That is how I myself live.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Then they can continue to have sex with each other in a way that is good",
+        "reference": "1 Corinthians 7:3",
+        "explanation": "1 Corinthians 7:3 notes: then they can continue to have sex with each other in a way that is good."
       },
       {
         "id": "1co-7-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 7:12?",
+        "question": "In 1 Corinthians Chapter 7, what happens right after \"Paul teaches about Christian marriage\"?",
         "options": [
-          "“But the husband or wife who does not believe...”",
-          "“It is not important whether someone has circumcised you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“To all you other people, I say this. (This is what...”"
+          "A picture of two mountains",
+          "A wicked person must not remain as part of the church",
+          "Jesus speaks to Saul on the way to Damascus",
+          "Live in the way that God has chosen for you"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“To all you other people, I say this. (This is what...”",
-        "reference": "1 Corinthians 7:12",
-        "explanation": "1 Corinthians 7:12 records: 'To all you other people, I say this. (This is what I think. The Lord has not spoken about it.) A Christian man may have a wife who does not believe in Christ. If she agrees to continue living with him, then he should not send her away.'."
+        "correctAnswer": "Live in the way that God has chosen for you",
+        "reference": "1 Corinthians 7:17–24",
+        "explanation": "After Paul teaches about Christian marriage, the narrative moves to live in the way that God has chosen for you."
       },
       {
         "id": "1co-7-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 7:16?",
+        "question": "Which event brings 1 Corinthians Chapter 7 to a close?",
         "options": [
-          "“If you are a Christian wife, you might save your husband....”",
-          "“It is not important whether someone has circumcised you...”",
-          "“God bought you for himself. He paid the price...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“If you are a Christian wife, you might save your husband....”",
-        "reference": "1 Corinthians 7:16",
-        "explanation": "1 Corinthians 7:16 records: 'If you are a Christian wife, you might save your husband. If you are a Christian husband, you might save your wife. But you cannot be sure of what will happen.'."
-      },
-      {
-        "id": "1co-7-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 7:20?",
-        "options": [
-          "“God bought you for himself. He paid the price...”",
-          "“Each of you should continue as you were when God called...”",
-          "“If you have a wife, do not try to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Each of you should continue as you were when God called...”",
-        "reference": "1 Corinthians 7:20",
-        "explanation": "1 Corinthians 7:20 records: 'Each of you should continue as you were when God called you to come to him.'."
-      },
-      {
-        "id": "1co-7-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 7:24?",
-        "options": [
-          "“If you have a wife, do not try to...”",
-          "“If you enjoy the things of this world, do...”",
-          "“My Christian friends, each of you should continue as you were...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "People who belong to Christ have a new nature",
+          "Use your bodies in a way that pleases God",
+          "Paul teaches about people who have not yet married",
+          "Believers must be careful to do good things"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“My Christian friends, each of you should continue as you were...”",
-        "reference": "1 Corinthians 7:24",
-        "explanation": "1 Corinthians 7:24 records: 'My Christian friends, each of you should continue as you were when God first called you to come to him. Remember that you serve God.'."
-      },
-      {
-        "id": "1co-7-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 7:28?",
-        "options": [
-          "“If you enjoy the things of this world, do...”",
-          "“I am saying this because I want to help...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But if you do marry, that is not wrong. And if...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But if you do marry, that is not wrong. And if...”",
-        "reference": "1 Corinthians 7:28",
-        "explanation": "1 Corinthians 7:28 records: 'But if you do marry, that is not wrong. And if a young woman marries, that is not wrong. But people who marry will have many troubles during their life together. I want to save you from problems like that.'."
-      },
-      {
-        "id": "1co-7-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 7:32?",
-        "options": [
-          "“I do not want you to worry about anything. A man...”",
-          "“I am saying this because I want to help...”",
-          "“If a woman has married, she may not leave...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I do not want you to worry about anything. A man...”",
-        "reference": "1 Corinthians 7:32",
-        "explanation": "1 Corinthians 7:32 records: 'I do not want you to worry about anything. A man who has not married wants to serve the Lord. He wants to live in a way that pleases the Lord.'."
-      },
-      {
-        "id": "1co-7-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 7:36?",
-        "options": [
-          "“If a woman has married, she may not leave...”",
-          "“Perhaps a man has agreed to marry a young woman. They...”",
-          "“Then they can continue to have sex with each...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Perhaps a man has agreed to marry a young woman. They...”",
-        "reference": "1 Corinthians 7:36",
-        "explanation": "1 Corinthians 7:36 records: 'Perhaps a man has agreed to marry a young woman. They may have decided to wait before they marry. But, as they grow older, the man may think differently. He may think that he needs to marry her. Then, he should do what he wants to do. It is good for them to marry. It is not wrong.'."
+        "correctAnswer": "Paul teaches about people who have not yet married",
+        "reference": "1 Corinthians 7:25–40",
+        "explanation": "The final section of 1 Corinthians Chapter 7 covers Paul teaches about people who have not yet married."
       }
     ],
     "8": [
       {
         "id": "1co-8-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 8:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of 1 Corinthians Chapter 8?",
         "options": [
-          "It records: “You asked me a question about food that people have offered to id...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul teaches about food that people offer to idols",
+          "Jesus explains about the day of rest",
+          "Jesus' message to the Christians in Philadelphia",
+          "Paul has suffered as a servant of God"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “You asked me a question about food that people have offered to id...”",
-        "reference": "1 Corinthians 8:1",
-        "explanation": "The chapter begins directly with the statement: 'You asked me a question about food that people have offered to idols. You say, ‘We all know about these things.’ We know that is true. But when you know about something, that can make you proud. Love is better. Love helps people to become strong.'."
+        "correctAnswer": "Paul teaches about food that people offer to idols",
+        "reference": "1 Corinthians 8:1–13",
+        "explanation": "1 Corinthians Chapter 8 centers on Paul teaches about food that people offer to idols."
       },
       {
         "id": "1co-8-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 8:2?",
+        "question": "In 1 Corinthians 8:1 (Paul teaches about food that people offer to idols), what teaching or encouragement is given?",
         "options": [
-          "“It is true that people call many things their...”",
-          "“Some people may think that they know everything. People like that...”",
-          "“You are free to eat any kind of food....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You asked me a question about food that people have offered to idols",
+          "But that wisdom does not belong to this world",
+          "I was very afraid",
+          "Because of all this, nobody can be proud of themselves in front of God"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Some people may think that they know everything. People like that...”",
-        "reference": "1 Corinthians 8:2",
-        "explanation": "1 Corinthians 8:2 records: 'Some people may think that they know everything. People like that do not know as much as they ought to know.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "You asked me a question about food that people have offered to idols",
+        "reference": "1 Corinthians 8:1",
+        "explanation": "1 Corinthians 8:1 notes: you asked me a question about food that people have offered to idols."
       },
       {
         "id": "1co-8-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 8:3?",
+        "question": "In 1 Corinthians 8:2 (Paul teaches about food that people offer to idols), what teaching or encouragement is given?",
         "options": [
-          "“But for us there is only one God, who...”",
-          "“You may be eating food in a place where...”",
-          "“But if somebody loves God, God knows that person.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Some people may think that they know everything",
+          "After that, there are people who do miracles",
+          "Solomon was the father of Rehoboam",
+          "So, if we live in the light, we share together in the life which God gives"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But if somebody loves God, God knows that person.”",
-        "reference": "1 Corinthians 8:3",
-        "explanation": "1 Corinthians 8:3 records: 'But if somebody loves God, God knows that person.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Some people may think that they know everything",
+        "reference": "1 Corinthians 8:2",
+        "explanation": "1 Corinthians 8:2 notes: some people may think that they know everything."
       },
       {
         "id": "1co-8-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 8:4?",
+        "question": "In 1 Corinthians 8:3 (Paul teaches about food that people offer to idols), what teaching or encouragement is given?",
         "options": [
-          "“But not everyone understands properly about idols. Before they...”",
-          "“Because you understand properly, you are hurting someone who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So think about food that people have offered to idols. You...”"
+          "But if somebody loves God, God knows that person",
+          "Even the leader of God's angels, Michael, did not speak bad words like that against the devil",
+          "I know that I will die soon",
+          "You might say, But if you have sex in a wrong way, you are doing a bad thing to your own body"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So think about food that people have offered to idols. You...”",
-        "reference": "1 Corinthians 8:4",
-        "explanation": "1 Corinthians 8:4 records: 'So think about food that people have offered to idols. You ask, ‘Should Christians eat that food?’ We know that no idol is really alive. We also know that there is only one God.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "But if somebody loves God, God knows that person",
+        "reference": "1 Corinthians 8:3",
+        "explanation": "1 Corinthians 8:3 notes: but if somebody loves God, God knows that person."
       },
       {
         "id": "1co-8-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 8:5?",
+        "question": "In 1 Corinthians 8:4 (Paul teaches about food that people offer to idols), what teaching or encouragement is given?",
         "options": [
-          "“It is true that people call many things their gods. Those...”",
-          "“But the food that we eat will not help...”",
-          "“If you do that kind of bad thing to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So think about food that people have offered to idols",
+          "You received it from me and you continue to trust it as a true message",
+          "I have worked harder than all the other apostles",
+          "We also want you to share this new life with us"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“It is true that people call many things their gods. Those...”",
-        "reference": "1 Corinthians 8:5",
-        "explanation": "1 Corinthians 8:5 records: 'It is true that people call many things their gods. Those are things both in heaven and on earth. People have many gods and many lords.'."
-      },
-      {
-        "id": "1co-8-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 8:6?",
-        "options": [
-          "“You are free to eat any kind of food....”",
-          "“But for us there is only one God, who is the...”",
-          "“You asked me a question about food that people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But for us there is only one God, who is the...”",
-        "reference": "1 Corinthians 8:6",
-        "explanation": "1 Corinthians 8:6 records: 'But for us there is only one God, who is the Father. All things come from him. We live to serve him. And for us there is only one Lord, who is Jesus Christ. All things are there because of him. We ourselves live because of him.'."
-      },
-      {
-        "id": "1co-8-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 8:7?",
-        "options": [
-          "“You may be eating food in a place where...”",
-          "“You asked me a question about food that people...”",
-          "“But not everyone understands properly about idols. Before they believed in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But not everyone understands properly about idols. Before they believed in...”",
-        "reference": "1 Corinthians 8:7",
-        "explanation": "1 Corinthians 8:7 records: 'But not everyone understands properly about idols. Before they believed in Christ, some people worshipped idols for many years. So if they eat food that people have offered to an idol, they become afraid. They think that the food belongs to a real god. Their thoughts are weak. They think that they are doing something wrong.'."
-      },
-      {
-        "id": "1co-8-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 8:8?",
-        "options": [
-          "“Because you understand properly, you are hurting someone who...”",
-          "“Some people may think that they know everything. People...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But the food that we eat will not help us to...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But the food that we eat will not help us to...”",
-        "reference": "1 Corinthians 8:8",
-        "explanation": "1 Corinthians 8:8 records: 'But the food that we eat will not help us to please God. If we do not eat certain food, that will not make us worse. If we do eat that food, it will not make us better.'."
-      },
-      {
-        "id": "1co-8-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 8:9?",
-        "options": [
-          "“You are free to eat any kind of food. You understand...”",
-          "“If you do that kind of bad thing to...”",
-          "“But if somebody loves God, God knows that person.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You are free to eat any kind of food. You understand...”",
-        "reference": "1 Corinthians 8:9",
-        "explanation": "1 Corinthians 8:9 records: 'You are free to eat any kind of food. You understand that. But other Christians do not understand so well. So you must be careful. Do not cause them to do something that they think is wrong.'."
-      },
-      {
-        "id": "1co-8-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 8:10?",
-        "options": [
-          "“You asked me a question about food that people...”",
-          "“You may be eating food in a place where people worship...”",
-          "“So think about food that people have offered to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You may be eating food in a place where people worship...”",
-        "reference": "1 Corinthians 8:10",
-        "explanation": "1 Corinthians 8:10 records: 'You may be eating food in a place where people worship idols. Then another Christian sees you there. You know that the idols are not real gods. But the other Christian may have weak thoughts about this. So, because he sees you, he may think that he can eat that food too.'."
+        "correctAnswer": "So think about food that people have offered to idols",
+        "reference": "1 Corinthians 8:4",
+        "explanation": "1 Corinthians 8:4 notes: so think about food that people have offered to idols."
       }
     ],
     "9": [
       {
         "id": "1co-9-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 9:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Corinthians Chapter 9 begin?",
         "options": [
-          "It records: “I am a free man. I am an apostle. I have seen Jesus, our Lord. Yo...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus chooses 12 men to be his apostles",
+          "Paul works freely as an apostle",
+          "Jesus teaches about Abraham's true descendants",
+          "An angel leads the apostles out of prison"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I am a free man. I am an apostle. I have seen Jesus, our Lord. Yo...”",
-        "reference": "1 Corinthians 9:1",
-        "explanation": "The chapter begins directly with the statement: 'I am a free man. I am an apostle. I have seen Jesus, our Lord. You yourselves are the result of the work that I do to serve the Lord. You know that is all true.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Paul works freely as an apostle",
+        "reference": "1 Corinthians 9:1–23",
+        "explanation": "1 Corinthians Chapter 9 opens with \"Paul works freely as an apostle\"."
       },
       {
         "id": "1co-9-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 9:2?",
+        "question": "In 1 Corinthians 9:2 (Paul works freely as an apostle), what teaching or encouragement is given?",
         "options": [
-          "“We should be able to take a Christian wife...”",
-          "“Other people may not accept me as a true apostle. But...”",
-          "“The Law that God gave to Moses says this:...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Instead, I want to help other people",
+          "Other people may not accept me as a true apostle",
+          "Now, at the proper time, he has made his message clear",
+          "But God's only Son has shown God to us"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Other people may not accept me as a true apostle. But...”",
+        "correctAnswer": "Other people may not accept me as a true apostle",
         "reference": "1 Corinthians 9:2",
-        "explanation": "1 Corinthians 9:2 records: 'Other people may not accept me as a true apostle. But you surely must accept me. As a result of my work, you now belong to the Lord. That shows that I am truly his apostle.'."
+        "explanation": "1 Corinthians 9:2 notes: other people may not accept me as a true apostle."
       },
       {
         "id": "1co-9-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 9:4?",
+        "question": "In 1 Corinthians 9:4 (Paul works freely as an apostle), what teaching or encouragement is given?",
         "options": [
-          "“Think about these examples: A soldier never has to...”",
-          "“Our spiritual work among you is like a farmer...”",
-          "“As apostles, Barnabas and I should receive food and drink from...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I would need to speak a clear message from God, or to teach you something",
+          "As apostles, Barnabas and I should receive food and drink from the people that we help",
+          "God has prepared good things for his people to receive in heaven",
+          "Perhaps some people come in who do not believe in God"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“As apostles, Barnabas and I should receive food and drink from...”",
+        "correctAnswerIndex": 1,
+        "correctAnswer": "As apostles, Barnabas and I should receive food and drink from the people that we help",
         "reference": "1 Corinthians 9:4",
-        "explanation": "1 Corinthians 9:4 records: 'As apostles, Barnabas and I should receive food and drink from the people that we help.'."
+        "explanation": "1 Corinthians 9:4 notes: as apostles, Barnabas and I should receive food and drink from the people that we help."
       },
       {
         "id": "1co-9-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 9:6?",
+        "question": "In 1 Corinthians 9:21, why did but I live like a Gentile,?",
         "options": [
-          "“The Law that God gave to Moses says this:...”",
-          "“Think about this: The people who work in the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Barnabas and I seem to be the only leaders who must...”"
+          "I could help Gentiles to believe in Christ",
+          "I love you very much",
+          "Because of human ideas",
+          "I taught God's message"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Barnabas and I seem to be the only leaders who must...”",
-        "reference": "1 Corinthians 9:6",
-        "explanation": "1 Corinthians 9:6 records: 'Barnabas and I seem to be the only leaders who must work at other jobs. We should not need to do that!'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "I could help Gentiles to believe in Christ",
+        "reference": "1 Corinthians 9:21",
+        "explanation": "In 1 Corinthians 9:21, this took place so that I could help Gentiles to believe in Christ."
       },
       {
         "id": "1co-9-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 9:8?",
+        "question": "In 1 Corinthians Chapter 9, what happens after \"Paul works freely as an apostle\"?",
         "options": [
-          "“I am not just telling you human ideas. God's Law teaches...”",
-          "“Our spiritual work among you is like a farmer...”",
-          "“But I have not used my authority as an...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I am not just telling you human ideas. God's Law teaches...”",
-        "reference": "1 Corinthians 9:8",
-        "explanation": "1 Corinthians 9:8 records: 'I am not just telling you human ideas. God's Law teaches the same thing.'."
-      },
-      {
-        "id": "1co-9-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 9:10?",
-        "options": [
-          "“Think about this: The people who work in the...”",
-          "“No, God wanted to help us too. That is why he...”",
-          "“If I myself had chosen to do this work,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Teaching about leaders in the church",
+          "Christians receive a prize that will never spoil",
+          "God is pure like light",
+          "Paul is proud of the work that God has given him to do"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“No, God wanted to help us too. That is why he...”",
-        "reference": "1 Corinthians 9:10",
-        "explanation": "1 Corinthians 9:10 records: 'No, God wanted to help us too. That is why he gave this rule to Moses for his people. Any farmer who works hard to grow food should get some of the food for himself. He ploughs his fields and he threshes the grain. He does that because he hopes to eat some of the food.'."
-      },
-      {
-        "id": "1co-9-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 9:12?",
-        "options": [
-          "“But I have not used my authority as an...”",
-          "“Yes, I am a free man. I am not...”",
-          "“You give help to other people who teach you God's message....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“You give help to other people who teach you God's message....”",
-        "reference": "1 Corinthians 9:12",
-        "explanation": "1 Corinthians 9:12 records: 'You give help to other people who teach you God's message. So surely we deserve it even more! But Barnabas and I have not used our authority to make you help us like that. Instead, we accept all these difficult things patiently. We want the good news about Christ to go everywhere. We do not want to do anything that might stop it.'."
-      },
-      {
-        "id": "1co-9-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 9:14?",
-        "options": [
-          "“If I myself had chosen to do this work,...”",
-          "“With Gentile people, who do not have Moses' Law,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord has given the same command about the people who...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord has given the same command about the people who...”",
-        "reference": "1 Corinthians 9:14",
-        "explanation": "1 Corinthians 9:14 records: 'The Lord has given the same command about the people who tell his good news to others. They should receive what they need to live from the people who hear the good news from them.'."
-      },
-      {
-        "id": "1co-9-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 9:16?",
-        "options": [
-          "“I tell God's good news to people. But I have no...”",
-          "“Yes, I am a free man. I am not...”",
-          "“I want to help people to accept God's good...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I tell God's good news to people. But I have no...”",
-        "reference": "1 Corinthians 9:16",
-        "explanation": "1 Corinthians 9:16 records: 'I tell God's good news to people. But I have no reason to be proud because of that. It is something that I have to do. If I did not tell people the good news, I would suffer very much.'."
-      },
-      {
-        "id": "1co-9-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 9:18?",
-        "options": [
-          "“With Gentile people, who do not have Moses' Law,...”",
-          "“What kind of pay do I receive? It is this: I...”",
-          "“People who run in races prepare their bodies well....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“What kind of pay do I receive? It is this: I...”",
-        "reference": "1 Corinthians 9:18",
-        "explanation": "1 Corinthians 9:18 records: 'What kind of pay do I receive? It is this: I tell people God's good news and I do not ask them to pay me. I have that authority but I do not use it. That is what makes me happy.'."
+        "correctAnswer": "Christians receive a prize that will never spoil",
+        "reference": "1 Corinthians 9:24–27",
+        "explanation": "Following Paul works freely as an apostle, the chapter moves to Christians receive a prize that will never spoil."
       }
     ],
     "10": [
       {
         "id": "1co-10-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 10:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Corinthians Chapter 10 begin?",
         "options": [
-          "It records: “My Christian friends, remember what happened to our Israelite anc...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus is born",
+          "John the Baptist tells God's message to people",
+          "Jesus' mother and his brothers come to find him",
+          "Paul uses Israel's history to warn Christians"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “My Christian friends, remember what happened to our Israelite anc...”",
-        "reference": "1 Corinthians 10:1",
-        "explanation": "The chapter begins directly with the statement: 'My Christian friends, remember what happened to our Israelite ancestors. Moses led them out of Egypt long ago. While they followed Moses, they all walked under the same cloud. All of them walked across the Red Sea.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Paul uses Israel's history to warn Christians",
+        "reference": "1 Corinthians 10:1–13",
+        "explanation": "1 Corinthians Chapter 10 opens with \"Paul uses Israel's history to warn Christians\"."
       },
       {
         "id": "1co-10-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 10:3?",
+        "question": "In 1 Corinthians 10:2 (Paul uses Israel's history to warn Christians), what teaching or encouragement is given?",
         "options": [
-          "“We must learn from the things that happened to...”",
-          "“All our ancestors ate the same spiritual food.”",
-          "“Do not complain against God. When some of our...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Third, there are teachers",
+          "In that way, they became people who followed Moses",
+          "I was very afraid",
+          "If not, nobody will understand what you are saying"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“All our ancestors ate the same spiritual food.”",
-        "reference": "1 Corinthians 10:3",
-        "explanation": "1 Corinthians 10:3 records: 'All our ancestors ate the same spiritual food.'."
+        "correctAnswer": "In that way, they became people who followed Moses",
+        "reference": "1 Corinthians 10:2",
+        "explanation": "1 Corinthians 10:2 notes: in that way, they became people who followed Moses."
       },
       {
         "id": "1co-10-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 10:6?",
+        "question": "In 1 Corinthians 10:3 (Paul uses Israel's history to warn Christians), what teaching or encouragement is given?",
         "options": [
-          "“We must not do bad things to see whether...”",
-          "“The things that test you are the same things...”",
-          "“We must learn from the things that happened to our ancestors....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I am an apostle of Christ Jesus",
+          "I caused great trouble for his people",
+          "All our ancestors ate the same spiritual food",
+          "I pray that God will be very kind to you"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“We must learn from the things that happened to our ancestors....”",
-        "reference": "1 Corinthians 10:6",
-        "explanation": "1 Corinthians 10:6 records: 'We must learn from the things that happened to our ancestors. We must not want to do very bad things, like they did.'."
+        "correctAnswer": "All our ancestors ate the same spiritual food",
+        "reference": "1 Corinthians 10:3",
+        "explanation": "1 Corinthians 10:3 notes: all our ancestors ate the same spiritual food."
       },
       {
         "id": "1co-10-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 10:9?",
+        "question": "In 1 Corinthians Chapter 10, what happens right after \"Paul uses Israel's history to warn Christians\"?",
         "options": [
-          "“If you think that you are standing strongly against...”",
-          "“When we eat the Lord's Supper together, we remember...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We must not do bad things to see whether the Lord...”"
+          "Jesus explains that his authority comes from God the Father",
+          "Paul's advice to Timothy about how to lead the church",
+          "Christians must be careful not to worship idols",
+          "An angel sends some shepherds to see the baby Jesus"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“We must not do bad things to see whether the Lord...”",
-        "reference": "1 Corinthians 10:9",
-        "explanation": "1 Corinthians 10:9 records: 'We must not do bad things to see whether the Lord will punish us. Some of our ancestors did that, and God sent snakes to destroy them.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Christians must be careful not to worship idols",
+        "reference": "1 Corinthians 10:14–22",
+        "explanation": "After Paul uses Israel's history to warn Christians, the narrative moves to Christians must be careful not to worship idols."
       },
       {
         "id": "1co-10-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 10:12?",
+        "question": "Which event brings 1 Corinthians Chapter 10 to a close?",
         "options": [
-          "“If you think that you are standing strongly against sin, be...”",
-          "“You are people who think carefully about things. So...”",
-          "“So think about food that people offer to idols...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“If you think that you are standing strongly against sin, be...”",
-        "reference": "1 Corinthians 10:12",
-        "explanation": "1 Corinthians 10:12 records: 'If you think that you are standing strongly against sin, be careful! Do not fall down!'."
-      },
-      {
-        "id": "1co-10-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 10:15?",
-        "options": [
-          "“Think about Israel's people. They eat part of the...”",
-          "“You are people who think carefully about things. So think about...”",
-          "“If we do things like that, we will cause...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You are people who think carefully about things. So think about...”",
-        "reference": "1 Corinthians 10:15",
-        "explanation": "1 Corinthians 10:15 records: 'You are people who think carefully about things. So think about what I am saying to you.'."
-      },
-      {
-        "id": "1co-10-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 10:18?",
-        "options": [
-          "“If you drink anything from the cup of demons,...”",
-          "“You can eat any meat that people sell in...”",
-          "“Think about Israel's people. They eat part of the animals that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Think about Israel's people. They eat part of the animals that...”",
-        "reference": "1 Corinthians 10:18",
-        "explanation": "1 Corinthians 10:18 records: 'Think about Israel's people. They eat part of the animals that the priests offer on the altar as a sacrifice. This shows that they share together in the sacrifice.'."
-      },
-      {
-        "id": "1co-10-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 10:21?",
-        "options": [
-          "“Do not think about the things that will help...”",
-          "“But someone there might say to you, ‘People have...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“If you drink anything from the cup of demons, you cannot...”"
+          "The seventh angel with a trumpet brings a vision of heaven",
+          "Christians fight against sin in their lives",
+          "God blesses those who belong to Christ",
+          "Christians should live in a way that pleases God"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“If you drink anything from the cup of demons, you cannot...”",
-        "reference": "1 Corinthians 10:21",
-        "explanation": "1 Corinthians 10:21 records: 'If you drink anything from the cup of demons, you cannot then drink wine from the Lord's cup. If you share a meal with demons, you cannot also share in the Lord's meal.'."
-      },
-      {
-        "id": "1co-10-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 10:24?",
-        "options": [
-          "“Do not think about the things that will help you. Instead,...”",
-          "“Someone who does not believe in Christ may ask...”",
-          "“Whatever you are doing, give honour to God. That...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Do not think about the things that will help you. Instead,...”",
-        "reference": "1 Corinthians 10:24",
-        "explanation": "1 Corinthians 10:24 records: 'Do not think about the things that will help you. Instead, each of you should think about what will help other people.'."
-      },
-      {
-        "id": "1co-10-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 10:27?",
-        "options": [
-          "“I thank God for my food before I eat...”",
-          "“Someone who does not believe in Christ may ask you to...”",
-          "“My Christian friends, remember what happened to our Israelite...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Someone who does not believe in Christ may ask you to...”",
-        "reference": "1 Corinthians 10:27",
-        "explanation": "1 Corinthians 10:27 records: 'Someone who does not believe in Christ may ask you to eat a meal with him. Agree to go to his home, if you want to. Then you should eat whatever food he gives you. Do not ask questions about the food. Do not worry about it.'."
+        "correctAnswer": "Christians should live in a way that pleases God",
+        "reference": "1 Corinthians 10:23–33",
+        "explanation": "The final section of 1 Corinthians Chapter 10 covers Christians should live in a way that pleases God."
       }
     ],
     "11": [
       {
         "id": "1co-11-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 11:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Corinthians Chapter 11 begin?",
         "options": [
-          "It records: “Copy my example, in the same way that I copy Christ's example.”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus is born",
+          "Jesus is born in Bethlehem",
+          "Paul teaches about men and women in Christian meetings",
+          "Nicodemus goes to talk with Jesus at night"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Copy my example, in the same way that I copy Christ's example.”",
-        "reference": "1 Corinthians 11:1",
-        "explanation": "The chapter begins directly with the statement: 'Copy my example, in the same way that I copy Christ's example.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Paul teaches about men and women in Christian meetings",
+        "reference": "1 Corinthians 11:1–1",
+        "explanation": "1 Corinthians Chapter 11 opens with \"Paul teaches about men and women in Christian meetings\"."
       },
       {
         "id": "1co-11-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 11:3?",
+        "question": "In 1 Corinthians 11:1 (1 Corinthians Chapter 11), what teaching or encouragement is given?",
         "options": [
-          "“If a woman refuses to cover her head, she...”",
-          "“This is something that I want you to know: Christ is...”",
-          "“That is why a woman should cover her head....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "In that way, we remember that we all belong to Christ because of his blood",
+          "You have heard me tell you about God's true message",
+          "I have already decided that this man is guilty",
+          "Copy my example, in the same way that I copy Christ's example"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“This is something that I want you to know: Christ is...”",
-        "reference": "1 Corinthians 11:3",
-        "explanation": "1 Corinthians 11:3 records: 'This is something that I want you to know: Christ is the head of every man. Also, the head of a woman is her husband. And the head of Christ is God.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Copy my example, in the same way that I copy Christ's example",
+        "reference": "1 Corinthians 11:1",
+        "explanation": "1 Corinthians 11:1 notes: copy my example, in the same way that I copy Christ's example."
       },
       {
         "id": "1co-11-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 11:6?",
+        "question": "In 1 Corinthians Chapter 11, what happens after \"Paul teaches about men and women in Christian meetings\"?",
         "options": [
-          "“God did not make the man as a helper...”",
-          "“Think about this: If a woman prays to God...”",
-          "“If a woman refuses to cover her head, she should cut...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul prays that the Christians will know God more",
+          "Christians should live as God's holy people",
+          "Paul teaches about the Lord's Supper",
+          "The Lamb opens the seals on the scroll"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“If a woman refuses to cover her head, she should cut...”",
-        "reference": "1 Corinthians 11:6",
-        "explanation": "1 Corinthians 11:6 records: 'If a woman refuses to cover her head, she should cut off her hair. But, if a woman has no hair, or she has very short hair, she will be very ashamed. So it is better that she should cover her head in your meetings.'."
+        "correctAnswer": "Paul teaches about the Lord's Supper",
+        "reference": "1 Corinthians 11:2–16",
+        "explanation": "Following Paul teaches about men and women in Christian meetings, the chapter moves to Paul teaches about the Lord's Supper."
       },
       {
         "id": "1co-11-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 11:9?",
+        "question": "In 1 Corinthians 11:3 (Paul teaches about men and women in Christian meetings), what teaching or encouragement is given?",
         "options": [
-          "“It is true that God used part of the...”",
-          "“Some people may want to argue about this. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God did not make the man as a helper for the...”"
+          "Also, the head of a woman is her husband",
+          "If someone is clean and good inside, everything is clean and good for them to enjoy",
+          "People who buy things should live as if those things do not belong to them",
+          "What we bury in the ground is a human body"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“God did not make the man as a helper for the...”",
-        "reference": "1 Corinthians 11:9",
-        "explanation": "1 Corinthians 11:9 records: 'God did not make the man as a helper for the woman. No, God made the woman as a helper for the man.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Also, the head of a woman is her husband",
+        "reference": "1 Corinthians 11:3",
+        "explanation": "1 Corinthians 11:3 notes: also, the head of a woman is her husband."
       },
       {
         "id": "1co-11-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 11:12?",
+        "question": "In 1 Corinthians 11:4 (Paul teaches about men and women in Christian meetings), what teaching or encouragement is given?",
         "options": [
-          "“It is true that God used part of the man to...”",
-          "“But if a woman has long hair, she can...”",
-          "“Perhaps there must be separate groups among you. Then...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So, when you meet together to worship God, remember this",
+          "I am not anybody's slave",
+          "Then you should eat whatever food he gives you",
+          "None of these people will receive the good things of God's kingdom"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“It is true that God used part of the man to...”",
-        "reference": "1 Corinthians 11:12",
-        "explanation": "1 Corinthians 11:12 records: 'It is true that God used part of the man to make the first woman. But it is also true that women give birth to men. Remember that all things come from God himself.'."
-      },
-      {
-        "id": "1co-11-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 11:15?",
-        "options": [
-          "“First, I hear that there are separate groups when...”",
-          "“But if a woman has long hair, she can be proud...”",
-          "“If you want to eat like that, you have...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But if a woman has long hair, she can be proud...”",
-        "reference": "1 Corinthians 11:15",
-        "explanation": "1 Corinthians 11:15 records: 'But if a woman has long hair, she can be proud of it. God gave beautiful hair to women to cover their heads.'."
-      },
-      {
-        "id": "1co-11-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 11:18?",
-        "options": [
-          "“When you are ready to eat, each of you...”",
-          "“After they had eaten supper, Jesus took a cup...”",
-          "“First, I hear that there are separate groups when you meet...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“First, I hear that there are separate groups when you meet...”",
-        "reference": "1 Corinthians 11:18",
-        "explanation": "1 Corinthians 11:18 records: 'First, I hear that there are separate groups when you meet together as God's people. I believe that some of what I have heard about you is true.'."
-      },
-      {
-        "id": "1co-11-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 11:21?",
-        "options": [
-          "“He thanked God for the bread and then he...”",
-          "“So everyone must think carefully about how they eat...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“When you are ready to eat, each of you eats your...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“When you are ready to eat, each of you eats your...”",
-        "reference": "1 Corinthians 11:21",
-        "explanation": "1 Corinthians 11:21 records: 'When you are ready to eat, each of you eats your own meal. You do not wait for anyone else. As a result, one of you may be hungry, while another person becomes drunk.'."
-      },
-      {
-        "id": "1co-11-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 11:24?",
-        "options": [
-          "“He thanked God for the bread and then he broke it...”",
-          "“Since that is true, you must be careful. Eat...”",
-          "“But if we think carefully about ourselves, then God...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“He thanked God for the bread and then he broke it...”",
-        "reference": "1 Corinthians 11:24",
-        "explanation": "1 Corinthians 11:24 records: 'He thanked God for the bread and then he broke it into pieces. He said: ‘This is my body that I give to save you. Eat this bread, so that you remember me.’'."
-      },
-      {
-        "id": "1co-11-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 11:27?",
-        "options": [
-          "“That is why many of you are weak and...”",
-          "“Since that is true, you must be careful. Eat the bread...”",
-          "“Copy my example, in the same way that I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Since that is true, you must be careful. Eat the bread...”",
-        "reference": "1 Corinthians 11:27",
-        "explanation": "1 Corinthians 11:27 records: 'Since that is true, you must be careful. Eat the bread and drink from the cup in a way that is right. Anyone who does not do that will be guilty. They show that they do not respect the Lord's body and his blood.'."
+        "correctAnswer": "So, when you meet together to worship God, remember this",
+        "reference": "1 Corinthians 11:4",
+        "explanation": "1 Corinthians 11:4 notes: so, when you meet together to worship God, remember this."
       }
     ],
     "12": [
       {
         "id": "1co-12-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 12:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Corinthians Chapter 12 begin?",
         "options": [
-          "It records: “My Christian friends, I want you to understand clearly about spir...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Christians should judge arguments between believers",
+          "The Holy Spirit gives spiritual gifts to Christians",
+          "A picture of two mountains",
+          "Seven angels bring the final troubles"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “My Christian friends, I want you to understand clearly about spir...”",
-        "reference": "1 Corinthians 12:1",
-        "explanation": "The chapter begins directly with the statement: 'My Christian friends, I want you to understand clearly about spiritual gifts.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The Holy Spirit gives spiritual gifts to Christians",
+        "reference": "1 Corinthians 12:1–11",
+        "explanation": "1 Corinthians Chapter 12 opens with \"The Holy Spirit gives spiritual gifts to Christians\"."
       },
       {
         "id": "1co-12-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 12:3?",
+        "question": "In 1 Corinthians 12:2 (The Holy Spirit gives spiritual gifts to Christians), what teaching or encouragement is given?",
         "options": [
-          "“We do different kinds of work to serve God....”",
-          "“This is what I want you to understand now: God's Spirit...”",
-          "“The same Spirit gives some people power to do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "If anyone does that, I pray that God would curse them",
+          "You know how you lived before you believed in God",
+          "You continue to trust Christ Jesus",
+          "But really he is stronger than any human power"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“This is what I want you to understand now: God's Spirit...”",
-        "reference": "1 Corinthians 12:3",
-        "explanation": "1 Corinthians 12:3 records: 'This is what I want you to understand now: God's Spirit will never lead anyone to say, ‘God has cursed Jesus.’ And only God's Spirit will lead someone to say, ‘Jesus is Lord.’'."
+        "correctAnswer": "You know how you lived before you believed in God",
+        "reference": "1 Corinthians 12:2",
+        "explanation": "1 Corinthians 12:2 notes: you know how you lived before you believed in God."
       },
       {
         "id": "1co-12-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 12:6?",
+        "question": "In 1 Corinthians 12:4 (The Holy Spirit gives spiritual gifts to Christians), what teaching or encouragement is given?",
         "options": [
-          "“The same Spirit causes other people to trust God...”",
-          "“When they baptized us, we all became parts of...”",
-          "“We do different kinds of work to serve God. But it...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But he did send me to tell God's good news to people",
+          "I love all of you, because you have believed God's true message",
+          "All the Christians here say to you",
+          "There are different kinds of spiritual gifts"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We do different kinds of work to serve God. But it...”",
-        "reference": "1 Corinthians 12:6",
-        "explanation": "1 Corinthians 12:6 records: 'We do different kinds of work to serve God. But it is the same God who helps us all to work in different ways.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "There are different kinds of spiritual gifts",
+        "reference": "1 Corinthians 12:4",
+        "explanation": "1 Corinthians 12:4 notes: there are different kinds of spiritual gifts."
       },
       {
         "id": "1co-12-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 12:9?",
+        "question": "In 1 Corinthians 12:5 (The Holy Spirit gives spiritual gifts to Christians), what teaching or encouragement is given?",
         "options": [
-          "“Each person has only one body, but that body...”",
-          "“If the ear could speak, it might say, ‘I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The same Spirit causes other people to trust God completely. He...”"
+          "We serve the Lord in different ways, but all of us serve the same Lord",
+          "Salmon was the father of Boaz",
+          "When they baptized you, it was not on my behalf",
+          "You should do it in the same way that I told the churches in Galatia"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The same Spirit causes other people to trust God completely. He...”",
-        "reference": "1 Corinthians 12:9",
-        "explanation": "1 Corinthians 12:9 records: 'The same Spirit causes other people to trust God completely. He gives other people gifts to make sick people well.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "We serve the Lord in different ways, but all of us serve the same Lord",
+        "reference": "1 Corinthians 12:5",
+        "explanation": "1 Corinthians 12:5 notes: we serve the Lord in different ways, but all of us serve the same Lord."
       },
       {
         "id": "1co-12-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 12:12?",
+        "question": "In 1 Corinthians Chapter 12, what happens after \"The Holy Spirit gives spiritual gifts to Christians\"?",
         "options": [
-          "“Each person has only one body, but that body has many...”",
-          "“If the foot could speak, it might say, ‘I...”",
-          "“If our body was all the same part, it...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Each person has only one body, but that body has many...”",
-        "reference": "1 Corinthians 12:12",
-        "explanation": "1 Corinthians 12:12 records: 'Each person has only one body, but that body has many parts. All the different parts make only one body. It is like that with Christ too.'."
-      },
-      {
-        "id": "1co-12-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 12:15?",
-        "options": [
-          "“But God has decided where each different part of...”",
-          "“If the foot could speak, it might say, ‘I am not...”",
-          "“No. Even the parts of a body that seem...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If the foot could speak, it might say, ‘I am not...”",
-        "reference": "1 Corinthians 12:15",
-        "explanation": "1 Corinthians 12:15 records: 'If the foot could speak, it might say, ‘I am not a hand, so I do not belong to this body.’ But what it says makes no difference. It is still a part of the body.'."
-      },
-      {
-        "id": "1co-12-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 12:18?",
-        "options": [
-          "“For that reason, the eye cannot say to the...”",
-          "“He has done that to bring all the parts...”",
-          "“But God has decided where each different part of our body...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But God has decided where each different part of our body...”",
-        "reference": "1 Corinthians 12:18",
-        "explanation": "1 Corinthians 12:18 records: 'But God has decided where each different part of our body should be.'."
-      },
-      {
-        "id": "1co-12-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 12:21?",
-        "options": [
-          "“But we do not need to do this with...”",
-          "“Like the parts of a body, God has put...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“For that reason, the eye cannot say to the hand, ‘I...”"
+          "A sick woman touches Jesus' coat",
+          "God helps Christians to fight against evil things",
+          "Paul explains about the Jews and God's Law",
+          "People in the church are like many parts in one body"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“For that reason, the eye cannot say to the hand, ‘I...”",
-        "reference": "1 Corinthians 12:21",
-        "explanation": "1 Corinthians 12:21 records: 'For that reason, the eye cannot say to the hand, ‘I do not need you.’ And the head cannot say to the feet, ‘I do not need you.’'."
-      },
-      {
-        "id": "1co-12-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 12:24?",
-        "options": [
-          "“But we do not need to do this with the beautiful...”",
-          "“All of you together are Christ's body. And each...”",
-          "“My Christian friends, I want you to understand clearly...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But we do not need to do this with the beautiful...”",
-        "reference": "1 Corinthians 12:24",
-        "explanation": "1 Corinthians 12:24 records: 'But we do not need to do this with the beautiful parts of our body. God has put all these parts together in one body. Some parts seem to be not very special. But God has shown that those parts are very valuable.'."
-      },
-      {
-        "id": "1co-12-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 12:27?",
-        "options": [
-          "“Not everyone has the gifts to make sick people...”",
-          "“All of you together are Christ's body. And each of you...”",
-          "“This is what I want you to understand now:...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“All of you together are Christ's body. And each of you...”",
-        "reference": "1 Corinthians 12:27",
-        "explanation": "1 Corinthians 12:27 records: 'All of you together are Christ's body. And each of you is a part of that body.'."
+        "correctAnswer": "People in the church are like many parts in one body",
+        "reference": "1 Corinthians 12:12–31",
+        "explanation": "Following the Holy Spirit gives spiritual gifts to Christians, the chapter moves to people in the church are like many parts in one body."
       }
     ],
     "13": [
       {
         "id": "1co-13-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 13:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of 1 Corinthians Chapter 13?",
         "options": [
-          "It records: “I may be able to speak many different languages that people or an...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Be kind to all people, rich and poor",
+          "Paul asks the Christians to pray for him",
+          "Love is God's most important gift to his people",
+          "Nobody is right with God"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I may be able to speak many different languages that people or an...”",
-        "reference": "1 Corinthians 13:1",
-        "explanation": "The chapter begins directly with the statement: 'I may be able to speak many different languages that people or angels speak. But that is worth nothing if I do not love other people. I would only be making a loud noise, like someone who hits a metal cymbal.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Love is God's most important gift to his people",
+        "reference": "1 Corinthians 13:1–13",
+        "explanation": "1 Corinthians Chapter 13 centers on love is God's most important gift to his people."
       },
       {
         "id": "1co-13-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 13:2?",
+        "question": "In 1 Corinthians 13:1 (Love is God's most important gift to his people), what teaching or encouragement is given?",
         "options": [
-          "“If I love people, I will be careful to...”",
-          "“I may be able to speak messages from God. I may...”",
-          "“At this time, we know only a part of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus did many things when he was living on earth",
+          "But God has shown that those parts are very valuable",
+          "I may be able to speak many different languages that people or angels speak",
+          "I, John, have written about everything that God showed me"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I may be able to speak messages from God. I may...”",
-        "reference": "1 Corinthians 13:2",
-        "explanation": "1 Corinthians 13:2 records: 'I may be able to speak messages from God. I may understand all God's secret things, and I may know all the facts. I may have great faith so that I trust God to move mountains. But I am nothing if I do not love other people.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "I may be able to speak many different languages that people or angels speak",
+        "reference": "1 Corinthians 13:1",
+        "explanation": "1 Corinthians 13:1 notes: I may be able to speak many different languages that people or angels speak."
       },
       {
         "id": "1co-13-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 13:3?",
+        "question": "In 1 Corinthians 13:2 (Love is God's most important gift to his people), what teaching or encouragement is given?",
         "options": [
-          "“If I love people, I will not be happy...”",
-          "“But a time will come when everything becomes complete....”",
-          "“I may give all my things to poor people. I may...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But I did not choose to do it",
+          "John himself was not that light",
+          "You are like brothers and sisters to us because you continue to believe in Christ",
+          "I may be able to speak messages from God"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I may give all my things to poor people. I may...”",
-        "reference": "1 Corinthians 13:3",
-        "explanation": "1 Corinthians 13:3 records: 'I may give all my things to poor people. I may let other people take my body to burn it. But that would not help me if I do not love others.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "I may be able to speak messages from God",
+        "reference": "1 Corinthians 13:2",
+        "explanation": "1 Corinthians 13:2 notes: I may be able to speak messages from God."
       },
       {
         "id": "1co-13-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 13:4?",
+        "question": "In 1 Corinthians 13:3 (Love is God's most important gift to his people), what teaching or encouragement is given?",
         "options": [
-          "“If I love people, I will always accept their...”",
-          "“When I was a child, I talked like a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“If I love people, I will be patient. I will be...”"
+          "I may give all my things to poor people",
+          "All this is possible because our God and the Lord Jesus Christ are very kind",
+          "Jesus did many things when he was living on earth",
+          "Men who have sex with other men"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“If I love people, I will be patient. I will be...”",
-        "reference": "1 Corinthians 13:4",
-        "explanation": "1 Corinthians 13:4 records: 'If I love people, I will be patient. I will be kind. I will not be jealous of other people. I will not be proud or boast.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "I may give all my things to poor people",
+        "reference": "1 Corinthians 13:3",
+        "explanation": "1 Corinthians 13:3 notes: I may give all my things to poor people."
       },
       {
         "id": "1co-13-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 13:5?",
+        "question": "In 1 Corinthians 13:4 (Love is God's most important gift to his people), what teaching or encouragement is given?",
         "options": [
-          "“If I love people, I will be careful to respect them....”",
-          "“Love will always continue. The gift to speak messages...”",
-          "“At this time, we see things as if we...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“If I love people, I will be careful to respect them....”",
-        "reference": "1 Corinthians 13:5",
-        "explanation": "1 Corinthians 13:5 records: 'If I love people, I will be careful to respect them. I will not just want to please myself. I will not quickly become angry. If someone does a wrong thing against me, I will not keep it in my thoughts.'."
-      },
-      {
-        "id": "1co-13-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 13:6?",
-        "options": [
-          "“At this time, we know only a part of...”",
-          "“If I love people, I will not be happy when wicked...”",
-          "“I may be able to speak many different languages...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If I love people, I will not be happy when wicked...”",
-        "reference": "1 Corinthians 13:6",
-        "explanation": "1 Corinthians 13:6 records: 'If I love people, I will not be happy when wicked things happen. Instead, I will be happy when things happen that are right and true.'."
-      },
-      {
-        "id": "1co-13-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 13:7?",
-        "options": [
-          "“But a time will come when everything becomes complete....”",
-          "“I may be able to speak many different languages...”",
-          "“If I love people, I will always accept their problems. I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“If I love people, I will always accept their problems. I...”",
-        "reference": "1 Corinthians 13:7",
-        "explanation": "1 Corinthians 13:7 records: 'If I love people, I will always accept their problems. I will always believe them. I will always hope for what is best. I will always be patient in any kind of trouble.'."
-      },
-      {
-        "id": "1co-13-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 13:8?",
-        "options": [
-          "“When I was a child, I talked like a...”",
-          "“I may be able to speak messages from God....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Love will always continue. The gift to speak messages from God...”"
+          "If we continue to live like that, the result of our sins is death",
+          "If the fire does not destroy the work, then that builder will receive good things from God",
+          "We have faith to trust God",
+          "If I love people, I will be patient"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Love will always continue. The gift to speak messages from God...”",
-        "reference": "1 Corinthians 13:8",
-        "explanation": "1 Corinthians 13:8 records: 'Love will always continue. The gift to speak messages from God will not always be necessary. The gift to speak in different languages will stop one day. The gift to know special things will not always be necessary.'."
-      },
-      {
-        "id": "1co-13-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 13:9?",
-        "options": [
-          "“At this time, we know only a part of everything. We...”",
-          "“At this time, we see things as if we...”",
-          "“I may give all my things to poor people....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“At this time, we know only a part of everything. We...”",
-        "reference": "1 Corinthians 13:9",
-        "explanation": "1 Corinthians 13:9 records: 'At this time, we know only a part of everything. We can only speak a part of God's whole message.'."
-      },
-      {
-        "id": "1co-13-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 13:10?",
-        "options": [
-          "“I may be able to speak many different languages...”",
-          "“But a time will come when everything becomes complete. When God...”",
-          "“If I love people, I will be patient. I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But a time will come when everything becomes complete. When God...”",
-        "reference": "1 Corinthians 13:10",
-        "explanation": "1 Corinthians 13:10 records: 'But a time will come when everything becomes complete. When God does that, we will not need the small bits that we have now.'."
+        "correctAnswer": "If I love people, I will be patient",
+        "reference": "1 Corinthians 13:4",
+        "explanation": "1 Corinthians 13:4 notes: if I love people, I will be patient."
       }
     ],
     "14": [
       {
         "id": "1co-14-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 14:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Corinthians Chapter 14 begin?",
         "options": [
-          "It records: “Always want to love other people. Also, want very much to receive...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Thessalonian Christians must continue to trust God",
+          "Jesus chooses his first disciples",
+          "Clear messages from God help the church",
+          "Jesus causes a bad spirit to leave a man"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Always want to love other people. Also, want very much to receive...”",
-        "reference": "1 Corinthians 14:1",
-        "explanation": "The chapter begins directly with the statement: 'Always want to love other people. Also, want very much to receive spiritual gifts from God. More than anything else, want to speak messages from God.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Clear messages from God help the church",
+        "reference": "1 Corinthians 14:1–25",
+        "explanation": "1 Corinthians Chapter 14 opens with \"Clear messages from God help the church\"."
       },
       {
         "id": "1co-14-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 14:4?",
+        "question": "In 1 Corinthians Chapter 14, what happens after \"Clear messages from God help the church\"?",
         "options": [
-          "“Think about how people make music with flutes or...”",
-          "“Anyone who speaks in a different language only helps himself. But...”",
-          "“Perhaps somebody may speak to me in a language...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Melchizedek served God as a king and a priest",
+          "James writes to Christians in many different places",
+          "Forgive and comfort the wicked person",
+          "Paul teaches about church meetings"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Anyone who speaks in a different language only helps himself. But...”",
-        "reference": "1 Corinthians 14:4",
-        "explanation": "1 Corinthians 14:4 records: 'Anyone who speaks in a different language only helps himself. But a person who speaks a message from God helps the believers in the church to become strong.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Paul teaches about church meetings",
+        "reference": "1 Corinthians 14:26–40",
+        "explanation": "Following clear messages from God help the church, the chapter moves to Paul teaches about church meetings."
       },
       {
         "id": "1co-14-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 14:8?",
+        "question": "According to 1 Corinthians 14:27, how many people are involved in this account?",
         "options": [
-          "“Perhaps somebody may speak to me in a language...”",
-          "“So this is what is best: I will not...”",
-          "“For example, soldiers will not prepare to fight unless they hear...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "14 people",
+          "40 people",
+          "Three people",
+          "5 people"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“For example, soldiers will not prepare to fight unless they hear...”",
-        "reference": "1 Corinthians 14:8",
-        "explanation": "1 Corinthians 14:8 records: 'For example, soldiers will not prepare to fight unless they hear a clear sound from the trumpet.'."
+        "correctAnswer": "Three people",
+        "reference": "1 Corinthians 14:27",
+        "explanation": "1 Corinthians 14:27 notes three people in this passage."
       },
       {
         "id": "1co-14-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 14:12?",
+        "question": "In 1 Corinthians 14:29, when you meet together, two or how many people should speak a message from God?",
         "options": [
-          "“So this is what is best: I will not...”",
-          "“But when the church meets together, I want to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So think about what is best for you. You really want...”"
+          "30 people",
+          "Three people",
+          "40 people",
+          "14 people"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So think about what is best for you. You really want...”",
-        "reference": "1 Corinthians 14:12",
-        "explanation": "1 Corinthians 14:12 records: 'So think about what is best for you. You really want the gifts that come from God's Spirit. So you should want the gifts that will help the whole church most of all.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Three people",
+        "reference": "1 Corinthians 14:29",
+        "explanation": "1 Corinthians 14:29 notes three people in this passage."
       },
       {
         "id": "1co-14-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 14:16?",
+        "question": "Where did remember that God's message not start from you in 1 Corinthians 14:36?",
         "options": [
-          "“If you are praising God only with your spirit, not everyone...”",
-          "“But when the church meets together, I want to...”",
-          "“Think about what happens when the whole church meets...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“If you are praising God only with your spirit, not everyone...”",
-        "reference": "1 Corinthians 14:16",
-        "explanation": "1 Corinthians 14:16 records: 'If you are praising God only with your spirit, not everyone will understand. People who have not learned these things will not know what you are saying. They cannot agree and say ‘ Amen’.'."
-      },
-      {
-        "id": "1co-14-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 14:20?",
-        "options": [
-          "“Think about what happens when the whole church meets...”",
-          "“My Christian friends, do not continue to think like children think....”",
-          "“If some people speak in different languages, it should...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Capernaum",
+          "Corinth",
+          "Rome",
+          "Samaria"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“My Christian friends, do not continue to think like children think....”",
-        "reference": "1 Corinthians 14:20",
-        "explanation": "1 Corinthians 14:20 records: 'My Christian friends, do not continue to think like children think. Instead, think properly like men and women should think. The only way you should be like babies is to keep away from evil things.'."
-      },
-      {
-        "id": "1co-14-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 14:24?",
-        "options": [
-          "“If some people speak in different languages, it should...”",
-          "“In this way, each person can speak a message...”",
-          "“But if all of you are speaking clear messages from God,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But if all of you are speaking clear messages from God,...”",
-        "reference": "1 Corinthians 14:24",
-        "explanation": "1 Corinthians 14:24 records: 'But if all of you are speaking clear messages from God, a visitor will understand you. He may not believe in God. He may not have learned much about God. But he will hear God's message. He will understand that he has done wrong things. He will know that he is guilty because of all the things that you are saying.'."
-      },
-      {
-        "id": "1co-14-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 14:28?",
-        "options": [
-          "“In this way, each person can speak a message...”",
-          "“If a woman wants to ask about something, she...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But perhaps there is nobody among you who can explain like...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But perhaps there is nobody among you who can explain like...”",
-        "reference": "1 Corinthians 14:28",
-        "explanation": "1 Corinthians 14:28 records: 'But perhaps there is nobody among you who can explain like that. Then, anyone who wants to speak in a different language must be quiet in your meeting. Instead, they should speak to God by themselves.'."
-      },
-      {
-        "id": "1co-14-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 14:32?",
-        "options": [
-          "“All of you who speak messages from God are able to...”",
-          "“If a woman wants to ask about something, she...”",
-          "“My Christian friends, it is good when you want...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“All of you who speak messages from God are able to...”",
-        "reference": "1 Corinthians 14:32",
-        "explanation": "1 Corinthians 14:32 records: 'All of you who speak messages from God are able to control your own spirits.'."
-      },
-      {
-        "id": "1co-14-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 14:36?",
-        "options": [
-          "“My Christian friends, it is good when you want...”",
-          "“Remember that God's message did not start from you in Corinth!...”",
-          "“But if someone speaks a clear message from God,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Remember that God's message did not start from you in Corinth!...”",
+        "correctAnswer": "Corinth",
         "reference": "1 Corinthians 14:36",
-        "explanation": "1 Corinthians 14:36 records: 'Remember that God's message did not start from you in Corinth! You are not the only people who have heard it, either.'."
+        "explanation": "1 Corinthians 14:36 places this event in/at Corinth."
       }
     ],
     "15": [
       {
         "id": "1co-15-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 15:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Corinthians Chapter 15 begin?",
         "options": [
-          "It records: “My Christian friends, I want you to remember the good news that I...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Christ died and God raised him up to live again",
+          "Christians receive a prize that will never spoil",
+          "The Lamb opens the last seal on the scroll",
+          "Paul thanks the Christians in Philippi"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “My Christian friends, I want you to remember the good news that I...”",
-        "reference": "1 Corinthians 15:1",
-        "explanation": "The chapter begins directly with the statement: 'My Christian friends, I want you to remember the good news that I taught to you. You received it from me and you continue to trust it as a true message.'."
+        "correctAnswer": "Christ died and God raised him up to live again",
+        "reference": "1 Corinthians 15:1–11",
+        "explanation": "1 Corinthians Chapter 15 opens with \"Christ died and God raised him up to live again\"."
       },
       {
         "id": "1co-15-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 15:5?",
+        "question": "In 1 Corinthians 15:5, later, he appeared to his how many disciples?",
         "options": [
-          "“After all these people had seen him, Christ also...”",
-          "“After that, Christ appeared to Peter. Later, he appeared to his...”",
-          "“We all teach this message: God raised Christ up...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "14 disciples",
+          "12 disciples",
+          "70 disciples",
+          "30 disciples"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“After that, Christ appeared to Peter. Later, he appeared to his...”",
+        "correctAnswer": "12 disciples",
         "reference": "1 Corinthians 15:5",
-        "explanation": "1 Corinthians 15:5 records: 'After that, Christ appeared to Peter. Later, he appeared to his 12 disciples.'."
+        "explanation": "1 Corinthians 15:5 notes 12 disciples in this passage."
       },
       {
         "id": "1co-15-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 15:10?",
+        "question": "In 1 Corinthians Chapter 15, what happens right after \"Christ died and God raised him up to live again\"?",
         "options": [
-          "“Anyone who says that is wrong. If dead people...”",
-          "“And if Christ did not rise, then you have...”",
-          "“But God was very kind to me. He helped me to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christians will live again after death",
+          "Jesus' message to the Christians in Sardis",
+          "Paul teaches about food that people offer to idols",
+          "Paul tells Timothy how to serve God well"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But God was very kind to me. He helped me to...”",
-        "reference": "1 Corinthians 15:10",
-        "explanation": "1 Corinthians 15:10 records: 'But God was very kind to me. He helped me to become a different person. And because God has been so kind to me, the result has been great. I have worked harder than all the other apostles. But I could not do that work myself. No, I could only do it because God is kind and he helped me.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Christians will live again after death",
+        "reference": "1 Corinthians 15:12–34",
+        "explanation": "After Christ died and God raised him up to live again, the narrative moves to Christians will live again after death."
       },
       {
         "id": "1co-15-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 15:15?",
+        "question": "In 1 Corinthians 15:17, why would God still say that you are guilty,?",
         "options": [
-          "“Also, think about those people who believed in Christ...”",
-          "“As people, all of us belong to Adam's family....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We would have been telling lies about God, because we told...”"
+          "Because of what Christ has done, God has brought us back to himself, as his friends",
+          "Because of the strong wind, we could not continue to sail in that direction",
+          "Because of your sins",
+          "People have known the Law of Moses for a very long time"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“We would have been telling lies about God, because we told...”",
-        "reference": "1 Corinthians 15:15",
-        "explanation": "1 Corinthians 15:15 records: 'We would have been telling lies about God, because we told you that God raised Christ up after his death. But if dead people do not live again, it means that God did not raise Christ.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Because of your sins",
+        "reference": "1 Corinthians 15:17",
+        "explanation": "1 Corinthians 15:17 explains that this happened because of your sins."
       },
       {
         "id": "1co-15-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 15:20?",
+        "question": "Which event brings 1 Corinthians Chapter 15 to a close?",
         "options": [
-          "“But God did raise Christ up after his death. We know...”",
-          "“But it must happen like this: first of all,...”",
-          "“The Bible says, ‘God has put all things under...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But God did raise Christ up after his death. We know...”",
-        "reference": "1 Corinthians 15:20",
-        "explanation": "1 Corinthians 15:20 records: 'But God did raise Christ up after his death. We know that is true! Christ rose up to go to God in heaven. He was the first, so we know that believers who die will also rise up.'."
-      },
-      {
-        "id": "1co-15-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 15:25?",
-        "options": [
-          "“When God has put all things under Christ's authority,...”",
-          "“Christ himself must rule as king until he has won against...”",
-          "“At Ephesus, people attacked me like wild animals and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Christ himself must rule as king until he has won against...”",
-        "reference": "1 Corinthians 15:25",
-        "explanation": "1 Corinthians 15:25 records: 'Christ himself must rule as king until he has won against all his enemies.'."
-      },
-      {
-        "id": "1co-15-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 15:30?",
-        "options": [
-          "“Do not let anyone deceive you. Remember this: ‘If...”",
-          "“You put a seed into the ground. It might...”",
-          "“Also, think about us! All the time we are in great danger.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Also, think about us! All the time we are in great danger.”",
-        "reference": "1 Corinthians 15:30",
-        "explanation": "1 Corinthians 15:30 records: 'Also, think about us! All the time we are in great danger.'."
-      },
-      {
-        "id": "1co-15-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 15:35?",
-        "options": [
-          "“But God makes that seed become a plant. Each...”",
-          "“It will be like that when God raises a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“One of you may ask, ‘How does God raise dead people,...”"
+          "Peter writes to church leaders and young men",
+          "Christians must continue to learn from God",
+          "Paul is proud of the work that God has given him to do",
+          "Christians will have new bodies after they die"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“One of you may ask, ‘How does God raise dead people,...”",
-        "reference": "1 Corinthians 15:35",
-        "explanation": "1 Corinthians 15:35 records: 'One of you may ask, ‘How does God raise dead people, to make them alive again? What kind of body will they have?’'."
-      },
-      {
-        "id": "1co-15-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 15:40?",
-        "options": [
-          "“There are also things up in the sky that are different...”",
-          "“When we bury the body, it is not beautiful....”",
-          "“God used soil from the ground to make the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“There are also things up in the sky that are different...”",
-        "reference": "1 Corinthians 15:40",
-        "explanation": "1 Corinthians 15:40 records: 'There are also things up in the sky that are different from the things here on the earth. The things in the sky are beautiful in a different way from the things on the earth.'."
-      },
-      {
-        "id": "1co-15-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 15:45?",
-        "options": [
-          "“People who live on the earth have bodies like...”",
-          "“The Bible says, ‘The first man, Adam, became a person who...”",
-          "“It will happen in a short moment, when the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Bible says, ‘The first man, Adam, became a person who...”",
-        "reference": "1 Corinthians 15:45",
-        "explanation": "1 Corinthians 15:45 records: 'The Bible says, ‘The first man, Adam, became a person who received life.’ But Christ is like the final Adam. He is a spirit who gives life to people.'."
+        "correctAnswer": "Christians will have new bodies after they die",
+        "reference": "1 Corinthians 15:35–58",
+        "explanation": "The final section of 1 Corinthians Chapter 15 covers Christians will have new bodies after they die."
       }
     ],
     "16": [
       {
         "id": "1co-16-q1",
         "questionNumber": 1,
-        "question": "According to 1 Corinthians 16:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Corinthians Chapter 16 begin?",
         "options": [
-          "It records: “You asked me about the money that you want to give to God's peopl...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Corinthians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Jewish leaders kill Stephen",
+          "Adam brought sin and Christ brings new life",
+          "Jesus tells a story about a tree and its fruit",
+          "Be ready to send money to help Christians in Jerusalem"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “You asked me about the money that you want to give to God's peopl...”",
-        "reference": "1 Corinthians 16:1",
-        "explanation": "The chapter begins directly with the statement: 'You asked me about the money that you want to give to God's people at Jerusalem. You should do it in the same way that I told the churches in Galatia.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Be ready to send money to help Christians in Jerusalem",
+        "reference": "1 Corinthians 16:1–4",
+        "explanation": "1 Corinthians Chapter 16 opens with \"Be ready to send money to help Christians in Jerusalem\"."
       },
       {
         "id": "1co-16-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Corinthians 16:2?",
+        "question": "In 1 Corinthians 16:2 (Be ready to send money to help Christians in Jerusalem), what teaching or encouragement is given?",
         "options": [
-          "“But I must travel through Macedonia first. After I...”",
-          "“On the first day of every week, each of you should...”",
-          "“God has given me the chance to do a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "And the believers who are rich should also be happy",
+          "On the first day of every week, each of you should put some of your money in a safe place",
+          "First, because of what Jesus Christ has done for us, I thank my God for all of you",
+          "The sun is beautiful in a special way"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“On the first day of every week, each of you should...”",
+        "correctAnswer": "On the first day of every week, each of you should put some of your money in a safe place",
         "reference": "1 Corinthians 16:2",
-        "explanation": "1 Corinthians 16:2 records: 'On the first day of every week, each of you should put some of your money in a safe place. Think about how much God has given you. Then decide how much you can give to other people. If you do that, the gift will be ready when I come to you. We will not need to start doing it after I come.'."
+        "explanation": "1 Corinthians 16:2 notes: on the first day of every week, each of you should put some of your money in a safe place."
       },
       {
         "id": "1co-16-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Corinthians 16:4?",
+        "question": "In 1 Corinthians 16:3 (Be ready to send money to help Christians in Jerusalem), what teaching or encouragement is given?",
         "options": [
-          "“If I come now, I would only have a...”",
-          "“So you should all respect him. When he is...”",
-          "“I may also go myself, if that seems the right thing...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Also, think about us!",
+          "Then they can continue to have sex with each other in a way that is good",
+          "When I arrive there, you should choose some people from your group",
+          "I am writing to make the facts clear to you, my great friend Theophilus"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“I may also go myself, if that seems the right thing...”",
-        "reference": "1 Corinthians 16:4",
-        "explanation": "1 Corinthians 16:4 records: 'I may also go myself, if that seems the right thing for me to do. Then they can travel with me.'."
+        "correctAnswer": "When I arrive there, you should choose some people from your group",
+        "reference": "1 Corinthians 16:3",
+        "explanation": "1 Corinthians 16:3 notes: when I arrive there, you should choose some people from your group."
       },
       {
         "id": "1co-16-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Corinthians 16:6?",
+        "question": "In 1 Corinthians Chapter 16, what happens right after \"Be ready to send money to help Christians in Jerusalem\"?",
         "options": [
-          "“God has given me the chance to do a...”",
-          "“Watch carefully for danger. Never stop trusting God. Continue...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I will probably remain with you for some time. I may...”"
+          "Paul expects to visit Corinth again",
+          "God's place of rest is for people who trust him",
+          "Nobody is right with God",
+          "Jesus starts to speak God's message in Galilee"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I will probably remain with you for some time. I may...”",
-        "reference": "1 Corinthians 16:6",
-        "explanation": "1 Corinthians 16:6 records: 'I will probably remain with you for some time. I may even stay for the whole winter. Then you can help me to continue my journey to the next place. I am not sure yet where that may be.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Paul expects to visit Corinth again",
+        "reference": "1 Corinthians 16:5–12",
+        "explanation": "After be ready to send money to help Christians in Jerusalem, the narrative moves to Paul expects to visit Corinth again."
       },
       {
         "id": "1co-16-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Corinthians 16:8?",
+        "question": "Which event brings 1 Corinthians Chapter 16 to a close?",
         "options": [
-          "“So I will remain here at Ephesus until the Pentecost festival.”",
-          "“So you should all respect him. When he is...”",
-          "“My Christian friends, you know about Stephanas and his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So I will remain here at Ephesus until the Pentecost festival.”",
-        "reference": "1 Corinthians 16:8",
-        "explanation": "1 Corinthians 16:8 records: 'So I will remain here at Ephesus until the Pentecost festival.'."
-      },
-      {
-        "id": "1co-16-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Corinthians 16:10?",
-        "options": [
-          "“Watch carefully for danger. Never stop trusting God. Continue...”",
-          "“If Timothy comes to you, please take care of him. Make...”",
-          "“I was very happy when Stephanas, Fortunatus and Achaicus...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If Timothy comes to you, please take care of him. Make...”",
-        "reference": "1 Corinthians 16:10",
-        "explanation": "1 Corinthians 16:10 records: 'If Timothy comes to you, please take care of him. Make sure that you welcome him. He is doing the Lord's work, as I am also doing.'."
-      },
-      {
-        "id": "1co-16-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Corinthians 16:12?",
-        "options": [
-          "“My Christian friends, you know about Stephanas and his...”",
-          "“The churches here in the region of Asia say...”",
-          "“As for our Christian friend Apollos, I wanted him to visit...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul warns about false teachers",
+          "Paul serves God in prison",
+          "Paul finishes his letter",
+          "Paul writes to the Christians in Thessalonica"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“As for our Christian friend Apollos, I wanted him to visit...”",
-        "reference": "1 Corinthians 16:12",
-        "explanation": "1 Corinthians 16:12 records: 'As for our Christian friend Apollos, I wanted him to visit you. I have often told him to come to you together with the other believers. But he does not think that this is the right time. He will come to you when he has the chance.'."
-      },
-      {
-        "id": "1co-16-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Corinthians 16:14?",
-        "options": [
-          "“I was very happy when Stephanas, Fortunatus and Achaicus...”",
-          "“I, Paul, am writing these words at the end...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Whatever you do, do it with love.”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Whatever you do, do it with love.”",
-        "reference": "1 Corinthians 16:14",
-        "explanation": "1 Corinthians 16:14 records: 'Whatever you do, do it with love.'."
-      },
-      {
-        "id": "1co-16-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Corinthians 16:16?",
-        "options": [
-          "“So you must respect people like them. Do what they say....”",
-          "“The churches here in the region of Asia say...”",
-          "“I pray that the Lord Jesus will continue to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So you must respect people like them. Do what they say....”",
-        "reference": "1 Corinthians 16:16",
-        "explanation": "1 Corinthians 16:16 records: 'So you must respect people like them. Do what they say. And also respect everyone who works hard to serve God together with them.'."
-      },
-      {
-        "id": "1co-16-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Corinthians 16:18?",
-        "options": [
-          "“I, Paul, am writing these words at the end...”",
-          "“They have helped me to feel stronger in my spirit, as...”",
-          "“You asked me about the money that you want...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They have helped me to feel stronger in my spirit, as...”",
-        "reference": "1 Corinthians 16:18",
-        "explanation": "1 Corinthians 16:18 records: 'They have helped me to feel stronger in my spirit, as they also did for you. You should recognize the authority of people like them.'."
+        "correctAnswer": "Paul finishes his letter",
+        "reference": "1 Corinthians 16:13–24",
+        "explanation": "The final section of 1 Corinthians Chapter 16 covers Paul finishes his letter."
       }
     ]
   }

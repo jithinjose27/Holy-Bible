@@ -1,613 +1,316 @@
 {
+  "book": "Ruth",
   "bookId": "RUT",
-  "bookName": "Ruth",
+  "totalChapters": 4,
+  "totalQuestions": 20,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "rut-1-q1",
         "questionNumber": 1,
-        "question": "According to Ruth 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ruth Chapter 1 begin?",
         "options": [
-          "It records: “There was a time when judges ruled Israel. During that time there...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ruth",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God will punish the nations near Israel",
+          "Naomi's husband and her sons all die",
+          "David fights against the Ammonites and the Syrians",
+          "Absalom kills Amnon"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “There was a time when judges ruled Israel. During that time there...”",
-        "reference": "Ruth 1:1",
-        "explanation": "The chapter begins directly with the statement: 'There was a time when judges ruled Israel. During that time there was a famine in Judah. A man who lived in Bethlehem, in Judah, had a wife and two sons. His name was Elimelech. Elimelech's wife was called Naomi, and his sons were called Mahlon and Kilion. They were from Ephrathah's clan. Because there was not enough food in Judah, Elimelech and his family left Bethlehem. They went to live as strangers in Moab.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Naomi's husband and her sons all die",
+        "reference": "Ruth 1:1–6",
+        "explanation": "Ruth Chapter 1 opens with \"Naomi's husband and her sons all die\"."
       },
       {
         "id": "rut-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ruth 1:2?",
+        "question": "Where were elimelech died while they living in Ruth 1:3?",
         "options": [
-          "“After they had all lived in Moab for about...”",
-          "“Elimelech died while they were living in Moab. Naomi and her...”",
-          "“I also pray that God will give each of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Bethlehem",
+          "Goshen",
+          "Midian",
+          "Moab"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Elimelech died while they were living in Moab. Naomi and her...”",
-        "reference": "Ruth 1:2",
-        "explanation": "Ruth 1:2 records: 'Elimelech died while they were living in Moab. Naomi and her two sons remained there alone.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Moab",
+        "reference": "Ruth 1:3",
+        "explanation": "Ruth 1:3 places this event in/at Moab."
       },
       {
         "id": "rut-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ruth 1:4?",
+        "question": "Where had after they all lived in Ruth 1:5?",
         "options": [
-          "“Naomi and her sons' wives left their home in...”",
-          "“But Naomi said, ‘My daughters, you should return to...”",
-          "“Then Naomi's sons married women from Moab. Mahlon married a woman...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jordan River",
+          "Moab",
+          "Jerusalem",
+          "Bethel"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Then Naomi's sons married women from Moab. Mahlon married a woman...”",
-        "reference": "Ruth 1:4",
-        "explanation": "Ruth 1:4 records: 'Then Naomi's sons married women from Moab. Mahlon married a woman called Ruth. Kilion married a woman called Orpah.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Moab",
+        "reference": "Ruth 1:5",
+        "explanation": "Ruth 1:5 places this event in/at Moab."
       },
       {
         "id": "rut-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ruth 1:6?",
+        "question": "In Ruth Chapter 1, what happens right after \"Naomi's husband and her sons all die\"?",
         "options": [
-          "“I also pray that God will give each of...”",
-          "“I am sure that you do not want to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Naomi received news from Judah that the Lord had helped his...”"
+          "Wisdom warns foolish people",
+          "Rules about regular gifts to God",
+          "A man and a woman who love each other",
+          "Ruth chooses to stay with Naomi"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Naomi received news from Judah that the Lord had helped his...”",
-        "reference": "Ruth 1:6",
-        "explanation": "Ruth 1:6 records: 'Naomi received news from Judah that the Lord had helped his people. There was now enough food in Judah again. So Naomi decided to leave Moab and return to Judah with Ruth and Orpah.'."
+        "correctAnswer": "Ruth chooses to stay with Naomi",
+        "reference": "Ruth 1:7–18",
+        "explanation": "After naomi's husband and her sons all die, the narrative moves to Ruth chooses to stay with Naomi."
       },
       {
         "id": "rut-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ruth 1:8?",
+        "question": "Which event brings Ruth Chapter 1 to a close?",
         "options": [
-          "“On the way, Naomi said to Ruth and Orpah, ‘Listen! You...”",
-          "“But Naomi said, ‘My daughters, you should return to...”",
-          "“Naomi said to Ruth, ‘Look! Orpah has returned to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“On the way, Naomi said to Ruth and Orpah, ‘Listen! You...”",
-        "reference": "Ruth 1:8",
-        "explanation": "Ruth 1:8 records: 'On the way, Naomi said to Ruth and Orpah, ‘Listen! You should return to your mothers' homes in Moab and stay there. Your husbands are dead now. You have been kind to them and to me. I pray that the Lord will be as kind to you.'."
-      },
-      {
-        "id": "rut-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ruth 1:10?",
-        "options": [
-          "“I am sure that you do not want to...”",
-          "“They said to Naomi, ‘No! We will go with you to...”",
-          "“I will die in the same place that you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Samuel anoints David to be king of Israel",
+          "Naomi returns to Bethlehem with Ruth",
+          "Solomon offers the temple as a gift to God",
+          "The Philistines send God's Covenant Box back to Israel"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“They said to Naomi, ‘No! We will go with you to...”",
-        "reference": "Ruth 1:10",
-        "explanation": "Ruth 1:10 records: 'They said to Naomi, ‘No! We will go with you to live with your people.’'."
-      },
-      {
-        "id": "rut-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ruth 1:12?",
-        "options": [
-          "“Naomi said to Ruth, ‘Look! Orpah has returned to...”",
-          "“Naomi and Ruth travelled together to Bethlehem. When they...”",
-          "“Return to your own country, my daughters. I am too old...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Return to your own country, my daughters. I am too old...”",
-        "reference": "Ruth 1:12",
-        "explanation": "Ruth 1:12 records: 'Return to your own country, my daughters. I am too old to marry another husband. Even if I did marry a man immediately, when might I give birth to sons?'."
-      },
-      {
-        "id": "rut-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ruth 1:14?",
-        "options": [
-          "“I will die in the same place that you...”",
-          "“There was a time when judges ruled Israel. During...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Ruth and Orpah wept loudly again. Orpah kissed Naomi and she...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Ruth and Orpah wept loudly again. Orpah kissed Naomi and she...”",
-        "reference": "Ruth 1:14",
-        "explanation": "Ruth 1:14 records: 'Ruth and Orpah wept loudly again. Orpah kissed Naomi and she said ‘goodbye’. But Ruth would not leave Naomi. She held on to Naomi.'."
-      },
-      {
-        "id": "rut-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ruth 1:16?",
-        "options": [
-          "“Ruth said to Naomi, ‘Do not say that I must leave...”",
-          "“Naomi and Ruth travelled together to Bethlehem. When they...”",
-          "“Elimelech died while they were living in Moab. Naomi...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Ruth said to Naomi, ‘Do not say that I must leave...”",
-        "reference": "Ruth 1:16",
-        "explanation": "Ruth 1:16 records: 'Ruth said to Naomi, ‘Do not say that I must leave you. I will go with you, wherever you go. I will live wherever you live. You belong to Israel's people. I will belong to them too. Your God will be my God.'."
-      },
-      {
-        "id": "rut-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ruth 1:18?",
-        "options": [
-          "“There was a time when judges ruled Israel. During...”",
-          "“Then Naomi understood that Ruth would not agree to return to...”",
-          "“Then Naomi's sons married women from Moab. Mahlon married...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then Naomi understood that Ruth would not agree to return to...”",
-        "reference": "Ruth 1:18",
-        "explanation": "Ruth 1:18 records: 'Then Naomi understood that Ruth would not agree to return to her own country. So she stopped saying that Ruth should leave her.'."
+        "correctAnswer": "Naomi returns to Bethlehem with Ruth",
+        "reference": "Ruth 1:19–22",
+        "explanation": "The final section of Ruth Chapter 1 covers naomi returns to Bethlehem with Ruth."
       }
     ],
     "2": [
       {
         "id": "rut-2-q1",
         "questionNumber": 1,
-        "question": "According to Ruth 2:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Ruth Chapter 2?",
         "options": [
-          "It records: “Boaz was a rich and important man who lived in Bethlehem. He was ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ruth",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jeremiah has a vision of the trouble that will come",
+          "Land for Gad's tribe",
+          "Ruth meets Boaz when she works in his field",
+          "Rules about grain offerings"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Boaz was a rich and important man who lived in Bethlehem. He was ...”",
-        "reference": "Ruth 2:1",
-        "explanation": "The chapter begins directly with the statement: 'Boaz was a rich and important man who lived in Bethlehem. He was from the family of Naomi's husband, Elimelech.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Ruth meets Boaz when she works in his field",
+        "reference": "Ruth 2:1–23",
+        "explanation": "Ruth Chapter 2 centers on Ruth meets Boaz when she works in his field."
       },
       {
         "id": "rut-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ruth 2:2?",
+        "question": "In Ruth 2:3, who was from Elimelech's clan?",
         "options": [
-          "“Boaz asked the leader of his workers, ‘Who is...”",
-          "“One day, Ruth, the woman from Moab, said to Naomi, ‘Let...”",
-          "“Watch carefully where the men are working. Then follow...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jeremiah",
+          "Jesse",
+          "Hezekiah",
+          "Boaz"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“One day, Ruth, the woman from Moab, said to Naomi, ‘Let...”",
-        "reference": "Ruth 2:2",
-        "explanation": "Ruth 2:2 records: 'One day, Ruth, the woman from Moab, said to Naomi, ‘Let me go to the fields to pick up some grains from the harvest. I will walk behind anyone who lets me do that.’ Naomi said, ‘Yes, my daughter, go and do that.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Boaz",
+        "reference": "Ruth 2:3",
+        "explanation": "Ruth 2:3 records that Boaz was from Elimelech's clan."
       },
       {
         "id": "rut-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ruth 2:4?",
+        "question": "During \"Ruth meets Boaz when she works in his field\" (Ruth 2:4), what takes place?",
         "options": [
-          "“She asked me, “Please let me walk behind your...”",
-          "“Boaz replied, ‘People have told me all about you....”",
-          "“At that moment, Boaz arrived from Bethlehem. He said ‘hello’ to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lord remembered what she had asked him for",
+          "At that moment, Boaz arrived from Bethlehem",
+          "After some time, Joseph died",
+          "The plants made seeds"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“At that moment, Boaz arrived from Bethlehem. He said ‘hello’ to...”",
+        "correctAnswerIndex": 1,
+        "correctAnswer": "At that moment, Boaz arrived from Bethlehem",
         "reference": "Ruth 2:4",
-        "explanation": "Ruth 2:4 records: 'At that moment, Boaz arrived from Bethlehem. He said ‘hello’ to the workers. He said, ‘May the Lord help you.’ The men replied, ‘May the Lord bless you!’'."
+        "explanation": "Ruth 2:4 notes: at that moment, Boaz arrived from Bethlehem."
       },
       {
         "id": "rut-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ruth 2:6?",
+        "question": "During \"Ruth meets Boaz when she works in his field\" (Ruth 2:5), what takes place?",
         "options": [
-          "“Watch carefully where the men are working. Then follow...”",
-          "“Ruth said, ‘Thank you, sir. You are being very...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The man said, ‘She is that young woman from Moab, who...”"
+          "Yes, their mother has lived as a prostitute",
+          "Those brave men have fallen to the ground!",
+          "Will you let them continue to do that?",
+          "Boaz asked the leader of his workers"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“The man said, ‘She is that young woman from Moab, who...”",
-        "reference": "Ruth 2:6",
-        "explanation": "Ruth 2:6 records: 'The man said, ‘She is that young woman from Moab, who returned from Moab with Naomi.'."
+        "correctAnswer": "Boaz asked the leader of his workers",
+        "reference": "Ruth 2:5",
+        "explanation": "Ruth 2:5 notes: boaz asked the leader of his workers."
       },
       {
         "id": "rut-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ruth 2:8?",
+        "question": "In Ruth 2:10, who went down on her knees with her head towards the ground in front of Boaz?",
         "options": [
-          "“So Boaz said to Ruth, ‘Young woman, listen to me. Do...”",
-          "“Boaz replied, ‘People have told me all about you....”",
-          "“After the meal, Ruth returned to work in the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So Boaz said to Ruth, ‘Young woman, listen to me. Do...”",
-        "reference": "Ruth 2:8",
-        "explanation": "Ruth 2:8 records: 'So Boaz said to Ruth, ‘Young woman, listen to me. Do not go and pick up grains of barley in any other field. Stay here in this field and work beside my servant girls.'."
-      },
-      {
-        "id": "rut-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ruth 2:10?",
-        "options": [
-          "“Ruth said, ‘Thank you, sir. You are being very...”",
-          "“Ruth went down on her knees with her head towards the...”",
-          "“Ruth picked up grains in Boaz's field until that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Abram",
+          "Ruth",
+          "Aaron",
+          "Joseph"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Ruth went down on her knees with her head towards the...”",
+        "correctAnswer": "Ruth",
         "reference": "Ruth 2:10",
-        "explanation": "Ruth 2:10 records: 'Ruth went down on her knees with her head towards the ground in front of Boaz. She said, ‘I am a foreign woman. So why do you choose to be so kind to me? Why are you taking care of me?’'."
-      },
-      {
-        "id": "rut-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ruth 2:12?",
-        "options": [
-          "“After the meal, Ruth returned to work in the...”",
-          "“Naomi asked Ruth, ‘Where did you work today, to...”",
-          "“You have done many good things. So I pray that the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“You have done many good things. So I pray that the...”",
-        "reference": "Ruth 2:12",
-        "explanation": "Ruth 2:12 records: 'You have done many good things. So I pray that the Lord will do good things for you in return. You have come here to be safe with the Lord, who is Israel's God. I pray that he will bless you.’'."
-      },
-      {
-        "id": "rut-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ruth 2:14?",
-        "options": [
-          "“Ruth picked up grains in Boaz's field until that...”",
-          "“Then Ruth said, ‘Boaz even said to me, “Stay...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“When it was time to eat a meal, Boaz said to...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“When it was time to eat a meal, Boaz said to...”",
-        "reference": "Ruth 2:14",
-        "explanation": "Ruth 2:14 records: 'When it was time to eat a meal, Boaz said to Ruth, ‘Come here and eat with us. Take some bread and mix it with the wine.’ So Ruth sat down to eat with the workers. Boaz gave her some grain that someone had cooked. She ate all that she wanted and she still had some with her.'."
-      },
-      {
-        "id": "rut-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ruth 2:16?",
-        "options": [
-          "“You should also pull out some barley and drop it for...”",
-          "“Naomi asked Ruth, ‘Where did you work today, to...”",
-          "“Boaz was a rich and important man who lived...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You should also pull out some barley and drop it for...”",
-        "reference": "Ruth 2:16",
-        "explanation": "Ruth 2:16 records: 'You should also pull out some barley and drop it for her to pick up. Do not be angry with her.’'."
-      },
-      {
-        "id": "rut-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ruth 2:18?",
-        "options": [
-          "“Then Ruth said, ‘Boaz even said to me, “Stay...”",
-          "“She carried the barley back to Naomi's home in the town....”",
-          "“One day, Ruth, the woman from Moab, said to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“She carried the barley back to Naomi's home in the town....”",
-        "reference": "Ruth 2:18",
-        "explanation": "Ruth 2:18 records: 'She carried the barley back to Naomi's home in the town. Naomi saw how much Ruth had picked up. Ruth also took the grains that she did not eat at the meal and she gave them to Naomi.'."
+        "explanation": "Ruth 2:10 records that Ruth went down on her knees with her head towards the ground in front of Boaz."
       }
     ],
     "3": [
       {
         "id": "rut-3-q1",
         "questionNumber": 1,
-        "question": "According to Ruth 3:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Ruth Chapter 3?",
         "options": [
-          "It records: “One day, Naomi said to Ruth, ‘My daughter, I must find a home for...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ruth",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Naomi wants Ruth to marry Boaz",
+          "Jerusalem is like a useless vine",
+          "A list of Solomon's officers",
+          "Daniel has a vision about four animals and a little horn"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “One day, Naomi said to Ruth, ‘My daughter, I must find a home for...”",
-        "reference": "Ruth 3:1",
-        "explanation": "The chapter begins directly with the statement: 'One day, Naomi said to Ruth, ‘My daughter, I must find a home for you. Then you will have everything that you need.'."
+        "correctAnswer": "Naomi wants Ruth to marry Boaz",
+        "reference": "Ruth 3:1–18",
+        "explanation": "Ruth Chapter 3 centers on naomi wants Ruth to marry Boaz."
       },
       {
         "id": "rut-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ruth 3:2?",
+        "question": "During \"Naomi wants Ruth to marry Boaz\" (Ruth 3:2), what takes place?",
         "options": [
-          "“Ruth said, ‘I will do what you have said...”",
-          "“You have worked with Boaz's women workers, and he is our...”",
-          "“He asked, ‘Who are you?’ Ruth replied, ‘I am...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You have worked with Boaz's women workers, and he is our relative",
+          "2,056 descendants of Bigvai",
+          "You threw me into the deep water, and I fell into the middle of the sea",
+          "Samaria has bad wounds that will not get better"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You have worked with Boaz's women workers, and he is our...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "You have worked with Boaz's women workers, and he is our relative",
         "reference": "Ruth 3:2",
-        "explanation": "Ruth 3:2 records: 'You have worked with Boaz's women workers, and he is our relative. Tonight, he will be at the threshing floor where he prepares the barley seeds.'."
+        "explanation": "Ruth 3:2 notes: you have worked with Boaz's women workers, and he is our relative."
       },
       {
         "id": "rut-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ruth 3:3?",
+        "question": "During \"Naomi wants Ruth to marry Boaz\" (Ruth 3:3), what takes place?",
         "options": [
-          "“So she went down to the threshing floor. She...”",
-          "“Boaz replied, ‘Young woman, I pray that the Lord...”",
-          "“So wash yourself carefully. Put some perfume on yourself. Put on...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Be very careful to do all the things that Moses commanded you to do",
+          "But these people did not join Adonijah's group: Zadok the priest, Jehoiada's son Benaiah",
+          "So wash yourself carefully",
+          "A person may want to give a burnt offering to the Lord"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“So wash yourself carefully. Put some perfume on yourself. Put on...”",
+        "correctAnswer": "So wash yourself carefully",
         "reference": "Ruth 3:3",
-        "explanation": "Ruth 3:3 records: 'So wash yourself carefully. Put some perfume on yourself. Put on your best clothes. Then go down to the threshing floor. Do not let Boaz know that you are there. Wait quietly until he has finished his food and drink.'."
+        "explanation": "Ruth 3:3 notes: so wash yourself carefully."
       },
       {
         "id": "rut-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ruth 3:4?",
+        "question": "In Ruth 3:7, who felt very happy when he had finished his food and drink?",
         "options": [
-          "“Boaz felt very happy when he had finished his...”",
-          "“So, young woman, do not be afraid. All the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“After that, he will lie down to sleep. Then you will...”"
+          "Boaz",
+          "Ezra",
+          "Aaron",
+          "Joshua"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“After that, he will lie down to sleep. Then you will...”",
-        "reference": "Ruth 3:4",
-        "explanation": "Ruth 3:4 records: 'After that, he will lie down to sleep. Then you will see where he is lying. Go and lift the cloth from over his feet. Lie down there. Then he will tell you what you should do.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Boaz",
+        "reference": "Ruth 3:7",
+        "explanation": "Ruth 3:7 records that Boaz felt very happy when he had finished his food and drink."
       },
       {
         "id": "rut-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ruth 3:5?",
+        "question": "In Ruth 3:7, who went to him very quietly?",
         "options": [
-          "“Ruth said, ‘I will do what you have said to me.’”",
-          "“In the middle of the night, something caused Boaz...”",
-          "“It is true that I am a family-redeemer for...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Ruth said, ‘I will do what you have said to me.’”",
-        "reference": "Ruth 3:5",
-        "explanation": "Ruth 3:5 records: 'Ruth said, ‘I will do what you have said to me.’'."
-      },
-      {
-        "id": "rut-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ruth 3:6?",
-        "options": [
-          "“He asked, ‘Who are you?’ Ruth replied, ‘I am...”",
-          "“So she went down to the threshing floor. She did everything...”",
-          "“Stay here for this night. In the morning, we...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So she went down to the threshing floor. She did everything...”",
-        "reference": "Ruth 3:6",
-        "explanation": "Ruth 3:6 records: 'So she went down to the threshing floor. She did everything that Naomi had told her to do.'."
-      },
-      {
-        "id": "rut-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ruth 3:7?",
-        "options": [
-          "“Boaz replied, ‘Young woman, I pray that the Lord...”",
-          "“So Ruth lay beside Boaz's feet until morning arrived....”",
-          "“Boaz felt very happy when he had finished his food and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Saul",
+          "Pharaoh",
+          "Ruth",
+          "Rebekah"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Boaz felt very happy when he had finished his food and...”",
+        "correctAnswer": "Ruth",
         "reference": "Ruth 3:7",
-        "explanation": "Ruth 3:7 records: 'Boaz felt very happy when he had finished his food and drink. He lay down next to the heap of barley seeds. Ruth went to him very quietly. She lifted the cloth that covered his feet. Then she lay down there.'."
-      },
-      {
-        "id": "rut-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ruth 3:8?",
-        "options": [
-          "“So, young woman, do not be afraid. All the...”",
-          "“He said to Ruth, ‘Bring me the coat that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“In the middle of the night, something caused Boaz to wake...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“In the middle of the night, something caused Boaz to wake...”",
-        "reference": "Ruth 3:8",
-        "explanation": "Ruth 3:8 records: 'In the middle of the night, something caused Boaz to wake up suddenly. When he turned over, he saw a woman who was lying there at his feet!'."
-      },
-      {
-        "id": "rut-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ruth 3:9?",
-        "options": [
-          "“He asked, ‘Who are you?’ Ruth replied, ‘I am your servant,...”",
-          "“It is true that I am a family-redeemer for...”",
-          "“When Ruth returned home to Naomi, Naomi asked her,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“He asked, ‘Who are you?’ Ruth replied, ‘I am your servant,...”",
-        "reference": "Ruth 3:9",
-        "explanation": "Ruth 3:9 records: 'He asked, ‘Who are you?’ Ruth replied, ‘I am your servant, Ruth. You are our family-redeemer, so please cover me with the corner of your cloth.’'."
-      },
-      {
-        "id": "rut-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ruth 3:10?",
-        "options": [
-          "“Stay here for this night. In the morning, we...”",
-          "“Boaz replied, ‘Young woman, I pray that the Lord will bless...”",
-          "“She said to Naomi, ‘He also gave me all...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Boaz replied, ‘Young woman, I pray that the Lord will bless...”",
-        "reference": "Ruth 3:10",
-        "explanation": "Ruth 3:10 records: 'Boaz replied, ‘Young woman, I pray that the Lord will bless you. You have already been very kind to Naomi. Now you have been even more kind to me. You have not tried to marry a man who is younger than I am, whether he is rich or poor.'."
+        "explanation": "Ruth 3:7 records that Ruth went to him very quietly."
       }
     ],
     "4": [
       {
         "id": "rut-4-q1",
         "questionNumber": 1,
-        "question": "According to Ruth 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ruth Chapter 4 begin?",
         "options": [
-          "It records: “In the morning, Boaz went to the gate of the town and he sat down...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ruth",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God makes Daniel and his friends wise",
+          "Rules about animals that people may eat",
+          "Solomon's workers make things for the temple",
+          "Boaz makes an agreement to marry Ruth"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “In the morning, Boaz went to the gate of the town and he sat down...”",
-        "reference": "Ruth 4:1",
-        "explanation": "The chapter begins directly with the statement: 'In the morning, Boaz went to the gate of the town and he sat down there. Later, the family-redeemer that Boaz had talked about to Ruth came there. Boaz said to him, ‘Come here, my friend, and sit down.’ So the man went to sit with Boaz.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Boaz makes an agreement to marry Ruth",
+        "reference": "Ruth 4:1–12",
+        "explanation": "Ruth Chapter 4 opens with \"Boaz makes an agreement to marry Ruth\"."
       },
       {
         "id": "rut-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ruth 4:2?",
+        "question": "In Ruth 4:4, why will tell us if you buy this land from Naomi,?",
         "options": [
-          "“Then Boaz said, ‘You should also know this: When...”",
-          "“Boaz chose ten of the town's leaders and he said to...”",
-          "“Boaz said to the town's leaders and to all...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You are righteous",
+          "All the people who sit here know what you decide",
+          "You told lies to us, you will always have to be our servants",
+          "I am no longer sad"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Boaz chose ten of the town's leaders and he said to...”",
-        "reference": "Ruth 4:2",
-        "explanation": "Ruth 4:2 records: 'Boaz chose ten of the town's leaders and he said to them, ‘Come and sit here.’ So they sat down.'."
+        "correctAnswer": "All the people who sit here know what you decide",
+        "reference": "Ruth 4:4",
+        "explanation": "In Ruth 4:4, this took place so that all the people who sit here know what you decide."
       },
       {
         "id": "rut-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ruth 4:4?",
+        "question": "Where will and we pray that you become famous in Ruth 4:11?",
         "options": [
-          "“In Israel at this time, when somebody agreed to...”",
-          "“Then all the leaders and the other people at...”",
-          "“I thought that I should tell you about this, in front...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Damascus",
+          "Mount Carmel",
+          "Bethlehem",
+          "Shiloh"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“I thought that I should tell you about this, in front...”",
-        "reference": "Ruth 4:4",
-        "explanation": "Ruth 4:4 records: 'I thought that I should tell you about this, in front of the leaders of our town. Tell us if you will buy this land from Naomi, so that all the people who sit here know what you decide. If you want to buy it, then you should buy it. If you do not want to buy it, then you must tell me. Then I will know what to do. You are the person who must decide. If you do not choose to buy the land, then I can buy it.’ The relative said, ‘I will buy it.’'."
+        "correctAnswer": "Bethlehem",
+        "reference": "Ruth 4:11",
+        "explanation": "Ruth 4:11 places this event in/at Bethlehem."
       },
       {
         "id": "rut-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ruth 4:6?",
+        "question": "In Ruth Chapter 4, what happens right after \"Boaz makes an agreement to marry Ruth\"?",
         "options": [
-          "“Boaz said to the town's leaders and to all...”",
-          "“So Boaz married Ruth. He lived with her as...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“When Boaz said that, the relative replied, ‘If that is true,...”"
+          "Jonah prays for God's help from inside the fish",
+          "God gives Habakkuk a surprising answer",
+          "Ruth gives birth to a son called Obed",
+          "God will punish the people of Israel and Judah"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“When Boaz said that, the relative replied, ‘If that is true,...”",
-        "reference": "Ruth 4:6",
-        "explanation": "Ruth 4:6 records: 'When Boaz said that, the relative replied, ‘If that is true, I cannot buy the land. It would not belong to my own children when I die. You may buy the land instead of me. I cannot buy it myself.’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Ruth gives birth to a son called Obed",
+        "reference": "Ruth 4:13–17",
+        "explanation": "After boaz makes an agreement to marry Ruth, the narrative moves to Ruth gives birth to a son called Obed."
       },
       {
         "id": "rut-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ruth 4:8?",
+        "question": "Which event brings Ruth Chapter 4 to a close?",
         "options": [
-          "“So the relative said to Boaz, ‘You may buy the land.’...”",
-          "“Then all the leaders and the other people at...”",
-          "“He will help you to feel young again. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Obed is King David's grandfather",
+          "Jehu kills all Ahab's descendants",
+          "God makes Daniel and his friends wise",
+          "King Solomon dies"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“So the relative said to Boaz, ‘You may buy the land.’...”",
-        "reference": "Ruth 4:8",
-        "explanation": "Ruth 4:8 records: 'So the relative said to Boaz, ‘You may buy the land.’ When he said that, he removed his shoe.'."
-      },
-      {
-        "id": "rut-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ruth 4:10?",
-        "options": [
-          "“So Boaz married Ruth. He lived with her as...”",
-          "“I will also marry Ruth, who came here from Moab. She...”",
-          "“The women who lived there said, ‘Now Naomi has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I will also marry Ruth, who came here from Moab. She...”",
-        "reference": "Ruth 4:10",
-        "explanation": "Ruth 4:10 records: 'I will also marry Ruth, who came here from Moab. She was Mahlon's wife. In that way, the land will still belong to Elimelech's family. Ruth's descendants will still have his family's name. His family will continue to belong to this town where he lived. Today you have seen that this is what we have agreed together.’'."
-      },
-      {
-        "id": "rut-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ruth 4:12?",
-        "options": [
-          "“He will help you to feel young again. He...”",
-          "“Hezron was the father of Ram. Ram was the...”",
-          "“We pray that this woman will give birth to many children...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We pray that this woman will give birth to many children...”",
-        "reference": "Ruth 4:12",
-        "explanation": "Ruth 4:12 records: 'We pray that this woman will give birth to many children for you. Then the Lord will give you many descendants, so that you have a large family. We pray that your family will be like the family of Perez, who was the son of Judah and his wife, Tamar.’'."
-      },
-      {
-        "id": "rut-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ruth 4:14?",
-        "options": [
-          "“The women who lived there said, ‘Now Naomi has...”",
-          "“Salmon was the father of Boaz. Boaz was the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The women of Bethlehem said to Naomi, ‘We praise the Lord!...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The women of Bethlehem said to Naomi, ‘We praise the Lord!...”",
-        "reference": "Ruth 4:14",
-        "explanation": "Ruth 4:14 records: 'The women of Bethlehem said to Naomi, ‘We praise the Lord! Today, he has given you a relative to take care of you! We pray that the child will become famous everywhere in Israel!'."
-      },
-      {
-        "id": "rut-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ruth 4:16?",
-        "options": [
-          "“Naomi took the child and she held him near to her....”",
-          "“Hezron was the father of Ram. Ram was the...”",
-          "“In the morning, Boaz went to the gate of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Naomi took the child and she held him near to her....”",
-        "reference": "Ruth 4:16",
-        "explanation": "Ruth 4:16 records: 'Naomi took the child and she held him near to her. She took care of him as if he was her own son.'."
-      },
-      {
-        "id": "rut-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ruth 4:18?",
-        "options": [
-          "“Salmon was the father of Boaz. Boaz was the...”",
-          "“These are the descendants of Perez: Perez was the father of Hezron.”",
-          "“Then Boaz said to the family-redeemer, ‘Naomi has returned...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“These are the descendants of Perez: Perez was the father of Hezron.”",
-        "reference": "Ruth 4:18",
-        "explanation": "Ruth 4:18 records: 'These are the descendants of Perez: Perez was the father of Hezron.'."
+        "correctAnswer": "Obed is King David's grandfather",
+        "reference": "Ruth 4:18–22",
+        "explanation": "The final section of Ruth Chapter 4 covers obed is King David's grandfather."
       }
     ]
   }

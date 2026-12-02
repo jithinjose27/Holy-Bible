@@ -15,7 +15,8 @@ import {
   Award,
   Trophy,
   Filter,
-  X
+  X,
+  Play
 } from 'lucide-react';
 import bibleCatalog from '../data/bible_catalog.json';
 
@@ -37,6 +38,8 @@ export default function Navbar({
   onOpenCopyright,
   onOpenInstall,
   onOpenBookReview,
+  continueReadingSpot = null,
+  onContinueReading = null,
   isInstalled = false,
   isOnline = true,
   bookmarkCount = 0
@@ -339,6 +342,17 @@ export default function Navbar({
             >
               <ChevronRight className="w-4 h-4" />
             </button>
+
+            {continueReadingSpot && onContinueReading && (
+              <button
+                onClick={onContinueReading}
+                className="h-8 inline-flex items-center gap-1 px-2.5 text-[11px] font-bold rounded-lg bg-amber-700 hover:bg-amber-800 text-white shadow-xs transition cursor-pointer shrink-0"
+                title={`Continue Reading: ${continueReadingSpot.bookName} ${continueReadingSpot.chapter}${continueReadingSpot.verse ? `:${continueReadingSpot.verse}` : ''}`}
+              >
+                <Play className="w-3 h-3 fill-current" />
+                <span>Continue</span>
+              </button>
+            )}
           </div>
         </div>
 
@@ -518,6 +532,17 @@ export default function Navbar({
 
           {/* Desktop Actions */}
           <div className="flex items-center gap-1.5 sm:gap-2">
+            {continueReadingSpot && onContinueReading && (
+              <button
+                onClick={onContinueReading}
+                className="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-bold rounded-lg bg-amber-700 hover:bg-amber-800 text-white shadow-xs transition cursor-pointer"
+                title={`Continue Reading: ${continueReadingSpot.bookName} ${continueReadingSpot.chapter}${continueReadingSpot.verse ? `:${continueReadingSpot.verse}` : ''}`}
+              >
+                <Play className="w-3 h-3 fill-current" />
+                <span>Continue Reading</span>
+              </button>
+            )}
+
             {onOpenBookReview && (
               <button
                 onClick={onOpenBookReview}

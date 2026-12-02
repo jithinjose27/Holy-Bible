@@ -1,613 +1,316 @@
 {
+  "book": "Philippians",
   "bookId": "PHP",
-  "bookName": "Philippians",
+  "totalChapters": 4,
+  "totalQuestions": 20,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "php-1-q1",
         "questionNumber": 1,
-        "question": "According to Philippians 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Philippians Chapter 1 begin?",
         "options": [
-          "It records: “Paul and Timothy write this letter to you. We are servants of Chr...”",
-          "It begins with a prayer of thanksgiving for deliverance in Philippians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Peter tells a man to walk again",
+          "Paul writes to Christians in Philippi",
+          "The Lord Jesus will certainly return to this world",
+          "A picture of two mountains"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Paul and Timothy write this letter to you. We are servants of Chr...”",
-        "reference": "Philippians 1:1",
-        "explanation": "The chapter begins directly with the statement: 'Paul and Timothy write this letter to you. We are servants of Christ Jesus. We are writing to you, God's own people who live in Philippi. You belong to God because you are united with Christ Jesus. We are writing to all of you. This includes the leaders and the deacons in the church there.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Paul writes to Christians in Philippi",
+        "reference": "Philippians 1:1–2",
+        "explanation": "Philippians Chapter 1 opens with \"Paul writes to Christians in Philippi\"."
       },
       {
         "id": "php-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Philippians 1:3?",
+        "question": "In Philippians 1:2 (Paul writes to Christians in Philippi), what teaching or encouragement is given?",
         "options": [
-          "“I know that God has begun to do good...”",
-          "“Every time that I think about you, I thank my God...”",
-          "“Then you will be able to choose what is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Even the people who pushed a spear into his body will see him",
+          "And it will help to keep you safe",
+          "You know that he has prepared good things for you and he is keeping them safe in heaven",
+          "We pray that God our Father and the Lord Jesus Christ will continue to help you"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Every time that I think about you, I thank my God...”",
-        "reference": "Philippians 1:3",
-        "explanation": "Philippians 1:3 records: 'Every time that I think about you, I thank my God because of you.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "We pray that God our Father and the Lord Jesus Christ will continue to help you",
+        "reference": "Philippians 1:2",
+        "explanation": "Philippians 1:2 notes: we pray that God our Father and the Lord Jesus Christ will continue to help you."
       },
       {
         "id": "php-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Philippians 1:6?",
+        "question": "In Philippians Chapter 1, what happens right after \"Paul writes to Christians in Philippi\"?",
         "options": [
-          "“This is what I pray for you. I pray...”",
-          "“I am in prison because I am Christ's servant....”",
-          "“I know that God has begun to do good things in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus teaches how to help poor people",
+          "God takes care of his people",
+          "Diotrephes is causing problems",
+          "Paul thanks God for the Christians in Philippi"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I know that God has begun to do good things in...”",
-        "reference": "Philippians 1:6",
-        "explanation": "Philippians 1:6 records: 'I know that God has begun to do good things in you. And I am sure that he will continue to work in you. Then, on the day when Jesus Christ returns, his work in you will be finished.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Paul thanks God for the Christians in Philippi",
+        "reference": "Philippians 1:3–11",
+        "explanation": "After Paul writes to Christians in Philippi, the narrative moves to Paul thanks God for the Christians in Philippi."
       },
       {
         "id": "php-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Philippians 1:9?",
+        "question": "In Philippians Chapter 1, what happens right after \"Paul thanks God for the Christians in Philippi\"?",
         "options": [
-          "“My friends, I want you to know this. The...”",
-          "“They tell people about him because they love me....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“This is what I pray for you. I pray that you...”"
+          "John writes to his friend Gaius",
+          "Paul warns Timothy about false teachers",
+          "Christians should be like lights in the world",
+          "Paul serves God in prison"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“This is what I pray for you. I pray that you...”",
-        "reference": "Philippians 1:9",
-        "explanation": "Philippians 1:9 records: 'This is what I pray for you. I pray that you will continue to love each other more and more. I pray that you will know God better and better. I pray that you will understand all those things that are true.'."
+        "correctAnswer": "Paul serves God in prison",
+        "reference": "Philippians 1:12–26",
+        "explanation": "After Paul thanks God for the Christians in Philippi, the narrative moves to Paul serves God in prison."
       },
       {
         "id": "php-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Philippians 1:12?",
+        "question": "Which event brings Philippians Chapter 1 to a close?",
         "options": [
-          "“My friends, I want you to know this. The trouble that...”",
-          "“It is true that some of these Christians are...”",
-          "“You are praying for me and Jesus Christ's Spirit...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“My friends, I want you to know this. The trouble that...”",
-        "reference": "Philippians 1:12",
-        "explanation": "Philippians 1:12 records: 'My friends, I want you to know this. The trouble that has happened to me has helped more people to know about God's good news.'."
-      },
-      {
-        "id": "php-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Philippians 1:15?",
-        "options": [
-          "“But it does not matter to me! All of...”",
-          "“It is true that some of these Christians are jealous of...”",
-          "“But if I continue to live, I will be...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus chooses four men to be his first disciples",
+          "Christians will suffer as they serve Christ",
+          "We can trust God to do what he has promised",
+          "John sees God on his throne in heaven"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“It is true that some of these Christians are jealous of...”",
-        "reference": "Philippians 1:15",
-        "explanation": "Philippians 1:15 records: 'It is true that some of these Christians are jealous of me. They want to cause trouble for me. That is why they tell people the message about Christ. But other Christians speak about Christ because they want to help me.'."
-      },
-      {
-        "id": "php-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Philippians 1:18?",
-        "options": [
-          "“Christ is everything that I live for. If I...”",
-          "“Yes, I am sure that you need me. For...”",
-          "“But it does not matter to me! All of them are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But it does not matter to me! All of them are...”",
-        "reference": "Philippians 1:18",
-        "explanation": "Philippians 1:18 records: 'But it does not matter to me! All of them are telling people about Christ. That is the most important thing. Whether they speak because of wrong reasons or because of right reasons, they are speaking the message about Christ! Because of that, I am happy. Yes, I will continue to be happy.'."
-      },
-      {
-        "id": "php-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Philippians 1:21?",
-        "options": [
-          "“But it is necessary for me to live here...”",
-          "“I also want to know that you are not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Christ is everything that I live for. If I die, that...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Christ is everything that I live for. If I die, that...”",
-        "reference": "Philippians 1:21",
-        "explanation": "Philippians 1:21 records: 'Christ is everything that I live for. If I die, that will be even better for me.'."
-      },
-      {
-        "id": "php-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Philippians 1:24?",
-        "options": [
-          "“But it is necessary for me to live here in this...”",
-          "“The most important thing is that you continue to...”",
-          "“Paul and Timothy write this letter to you. We...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But it is necessary for me to live here in this...”",
-        "reference": "Philippians 1:24",
-        "explanation": "Philippians 1:24 records: 'But it is necessary for me to live here in this world so that I can help you.'."
-      },
-      {
-        "id": "php-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Philippians 1:27?",
-        "options": [
-          "“Paul and Timothy write this letter to you. We...”",
-          "“The most important thing is that you continue to live in...”",
-          "“I am always praying for you. Every time that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The most important thing is that you continue to live in...”",
-        "reference": "Philippians 1:27",
-        "explanation": "Philippians 1:27 records: 'The most important thing is that you continue to live in a good way. Live in the way that the good news about Christ teaches. I want to know that you agree together about the good news. And that you work together to show others that the good news is true. Whether I come to visit you or not, I want to know that you all help one another like that.'."
+        "correctAnswer": "Christians will suffer as they serve Christ",
+        "reference": "Philippians 1:27–30",
+        "explanation": "The final section of Philippians Chapter 1 covers Christians will suffer as they serve Christ."
       }
     ],
     "2": [
       {
         "id": "php-2-q1",
         "questionNumber": 1,
-        "question": "According to Philippians 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Philippians Chapter 2 begin?",
         "options": [
-          "It records: “You belong to Christ and he helps you to be strong. His love comf...”",
-          "It begins with a prayer of thanksgiving for deliverance in Philippians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Christians should live in the way that Christ lived",
+          "Jesus' message to the Christians in Philadelphia",
+          "Jesus causes a bad spirit to leave a man",
+          "John's message that comes from God"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “You belong to Christ and he helps you to be strong. His love comf...”",
-        "reference": "Philippians 2:1",
-        "explanation": "The chapter begins directly with the statement: 'You belong to Christ and he helps you to be strong. His love comforts you. You are able to help one another because his Spirit is in you. You can be kind to each other, and you can forgive each other.'."
+        "correctAnswer": "Christians should live in the way that Christ lived",
+        "reference": "Philippians 2:1–11",
+        "explanation": "Philippians Chapter 2 opens with \"Christians should live in the way that Christ lived\"."
       },
       {
         "id": "php-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Philippians 2:3?",
+        "question": "In Philippians 2:2 (Christians should live in the way that Christ lived), what teaching or encouragement is given?",
         "options": [
-          "“He had the same nature as God. He was...”",
-          "“In the way that you live, do not just try to...”",
-          "“As a result, when people hear Jesus' name, they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Uzziah was the father of Jotham",
+          "And I want to do that if I die",
+          "Because of that, this is how you can make me completely happy: In your mind",
+          "Jesus is the one who saves us"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“In the way that you live, do not just try to...”",
-        "reference": "Philippians 2:3",
-        "explanation": "Philippians 2:3 records: 'In the way that you live, do not just try to help yourself. Do not be proud. Instead, respect other people. Think about other people as more important than yourself.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Because of that, this is how you can make me completely happy: In your mind",
+        "reference": "Philippians 2:2",
+        "explanation": "Philippians 2:2 notes: because of that, this is how you can make me completely happy: In your mind."
       },
       {
         "id": "php-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Philippians 2:6?",
+        "question": "In Philippians 2:3 (Christians should live in the way that Christ lived), what teaching or encouragement is given?",
         "options": [
-          "“Because of that, God raised Jesus Christ to the...”",
-          "“It is God himself who is working in you....”",
-          "“He had the same nature as God. He was completely equal...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "All these things will come to an end",
+          "In the way that you live, do not just try to help yourself",
+          "And they will do them",
+          "We were able to help one another, as you know"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“He had the same nature as God. He was completely equal...”",
-        "reference": "Philippians 2:6",
-        "explanation": "Philippians 2:6 records: 'He had the same nature as God. He was completely equal with God. But he did not try to keep hold of that.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "In the way that you live, do not just try to help yourself",
+        "reference": "Philippians 2:3",
+        "explanation": "Philippians 2:3 notes: in the way that you live, do not just try to help yourself."
       },
       {
         "id": "php-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Philippians 2:9?",
+        "question": "In Philippians Chapter 2, what happens right after \"Christians should live in the way that Christ lived\"?",
         "options": [
-          "“So, my friends, you must continue to obey. When...”",
-          "“Tell people the true message that can give them...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Because of that, God raised Jesus Christ to the most important...”"
+          "Christians should be like lights in the world",
+          "Rich Christians should help other people",
+          "Like Melchizedek, Jesus is greater than the Levite priests",
+          "Church leaders serve God as their master"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Because of that, God raised Jesus Christ to the most important...”",
-        "reference": "Philippians 2:9",
-        "explanation": "Philippians 2:9 records: 'Because of that, God raised Jesus Christ to the most important place. God gave him the name that is greater than every other name.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Christians should be like lights in the world",
+        "reference": "Philippians 2:12–18",
+        "explanation": "After Christians should live in the way that Christ lived, the narrative moves to Christians should be like lights in the world."
       },
       {
         "id": "php-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Philippians 2:12?",
+        "question": "Which event brings Philippians Chapter 2 to a close?",
         "options": [
-          "“So, my friends, you must continue to obey. When I was...”",
-          "“Then you will not be guilty of anything that...”",
-          "“I want to send Timothy to come to you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So, my friends, you must continue to obey. When I was...”",
-        "reference": "Philippians 2:12",
-        "explanation": "Philippians 2:12 records: 'So, my friends, you must continue to obey. When I was with you, you always obeyed. Now that I am not with you, that is even more important. God has saved you. You must always live in a way which shows that this is true. Respect God and remember his great power.'."
-      },
-      {
-        "id": "php-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Philippians 2:15?",
-        "options": [
-          "“Yes, it is right that you should be happy,...”",
-          "“Then you will not be guilty of anything that is wrong....”",
-          "“But you know what Timothy is like. He has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul works to serve the church",
+          "Timothy and Epaphroditus are good examples",
+          "People talk about whether Jesus is the Messiah",
+          "Paul explains the purpose of God's Law"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Then you will not be guilty of anything that is wrong....”",
-        "reference": "Philippians 2:15",
-        "explanation": "Philippians 2:15 records: 'Then you will not be guilty of anything that is wrong. You will be clean inside yourselves. You will be living in a completely good way, as God's children should. In this world, you are living among bad people who have turned away from what is good. But you must bring light into this dark place, like stars that shine in the night.'."
-      },
-      {
-        "id": "php-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Philippians 2:18?",
-        "options": [
-          "“Everyone else thinks only about themselves. They have no...”",
-          "“But I think I must send Epaphroditus to come...”",
-          "“Yes, it is right that you should be happy, and I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Yes, it is right that you should be happy, and I...”",
-        "reference": "Philippians 2:18",
-        "explanation": "Philippians 2:18 records: 'Yes, it is right that you should be happy, and I will also be happy with you.'."
-      },
-      {
-        "id": "php-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Philippians 2:21?",
-        "options": [
-          "“I trust the Lord that I will soon come...”",
-          "“So I want even more to send him back...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Everyone else thinks only about themselves. They have no interest in...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Everyone else thinks only about themselves. They have no interest in...”",
-        "reference": "Philippians 2:21",
-        "explanation": "Philippians 2:21 records: 'Everyone else thinks only about themselves. They have no interest in the things that are important to Jesus Christ.'."
-      },
-      {
-        "id": "php-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Philippians 2:24?",
-        "options": [
-          "“I trust the Lord that I will soon come to you myself.”",
-          "“Certainly, he was very ill and he almost died....”",
-          "“You belong to Christ and he helps you to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I trust the Lord that I will soon come to you myself.”",
-        "reference": "Philippians 2:24",
-        "explanation": "Philippians 2:24 records: 'I trust the Lord that I will soon come to you myself.'."
-      },
-      {
-        "id": "php-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Philippians 2:27?",
-        "options": [
-          "“You belong to Christ and he helps you to...”",
-          "“Certainly, he was very ill and he almost died. But God...”",
-          "“Do not think only about the things that you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Certainly, he was very ill and he almost died. But God...”",
-        "reference": "Philippians 2:27",
-        "explanation": "Philippians 2:27 records: 'Certainly, he was very ill and he almost died. But God was kind to him. And God was kind to me too. If Epaphroditus had died, I would have become even more sad.'."
+        "correctAnswer": "Timothy and Epaphroditus are good examples",
+        "reference": "Philippians 2:19–30",
+        "explanation": "The final section of Philippians Chapter 2 covers timothy and Epaphroditus are good examples."
       }
     ],
     "3": [
       {
         "id": "php-3-q1",
         "questionNumber": 1,
-        "question": "According to Philippians 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Philippians Chapter 3 begin?",
         "options": [
-          "It records: “My Christian friends, there are a few more things that I want to ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Philippians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Christ is more important than anything",
+          "Christian women should live in a way that pleases God",
+          "Not all Israelites are God's true people",
+          "God is great and we should praise him"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “My Christian friends, there are a few more things that I want to ...”",
-        "reference": "Philippians 3:1",
-        "explanation": "The chapter begins directly with the statement: 'My Christian friends, there are a few more things that I want to say. You belong to the Lord, so be happy! It is no trouble for me to write the same things to you again. And it will help to keep you safe.'."
+        "correctAnswer": "Christ is more important than anything",
+        "reference": "Philippians 3:1–11",
+        "explanation": "Philippians Chapter 3 opens with \"Christ is more important than anything\"."
       },
       {
         "id": "php-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Philippians 3:2?",
+        "question": "In Philippians 3:2 (Christ is more important than anything), what teaching or encouragement is given?",
         "options": [
-          "“I belong to Israel's people, to Benjamin's tribe. I...”",
-          "“Be very careful! Some people are teaching wicked ideas. They say...”",
-          "“I want to be united with him. Because I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "When they obey God's true message, it makes me very happy",
+          "Be very careful!",
+          "You have always helped me with that work",
+          "We can be proud of how we have lived in this world"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Be very careful! Some people are teaching wicked ideas. They say...”",
+        "correctAnswer": "Be very careful!",
         "reference": "Philippians 3:2",
-        "explanation": "Philippians 3:2 records: 'Be very careful! Some people are teaching wicked ideas. They say that you must cut your bodies. They are like dangerous dogs. Do not believe them!'."
+        "explanation": "Philippians 3:2 notes: be very careful!."
       },
       {
         "id": "php-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Philippians 3:4?",
+        "question": "In Philippians 3:3 (Christ is more important than anything), what teaching or encouragement is given?",
         "options": [
-          "“All those ideas seemed very important to me then....”",
-          "“Then I hope that I also will become alive...”",
-          "“I myself could have trusted those human ideas. Other people may...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God gave him the name that is greater than every other name",
+          "John will make you very happy",
+          "But we are those who are truly God's people",
+          "Soon after this, Jesus came from the town of Nazareth in Galilee"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“I myself could have trusted those human ideas. Other people may...”",
-        "reference": "Philippians 3:4",
-        "explanation": "Philippians 3:4 records: 'I myself could have trusted those human ideas. Other people may think that they could trust in those things to save them. Then I would have an even better reason to trust in them.'."
+        "correctAnswer": "But we are those who are truly God's people",
+        "reference": "Philippians 3:3",
+        "explanation": "Philippians 3:3 notes: but we are those who are truly God's people."
       },
       {
         "id": "php-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Philippians 3:6?",
+        "question": "In Philippians 3:7, why are but now they worth nothing to me,?",
         "options": [
-          "“I want to be united with him. Because I...”",
-          "“My Christian friends, I do not think that I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I tried very much to please God. So I caused the...”"
+          "Because of what God has done for us",
+          "I trust in Christ",
+          "You do not yet know God's true message",
+          "I love you very much"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I tried very much to please God. So I caused the...”",
-        "reference": "Philippians 3:6",
-        "explanation": "Philippians 3:6 records: 'I tried very much to please God. So I caused the Christians to suffer. I obeyed the rules of God's Law, and nobody could say that I did anything wrong.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "I trust in Christ",
+        "reference": "Philippians 3:7",
+        "explanation": "Philippians 3:7 explains that but now they are worth nothing to me, because I trust in Christ."
       },
       {
         "id": "php-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Philippians 3:8?",
+        "question": "In Philippians Chapter 3, what happens after \"Christ is more important than anything\"?",
         "options": [
-          "“Yes, now that I know Christ Jesus as my Lord, that...”",
-          "“Then I hope that I also will become alive...”",
-          "“All of us should agree to live like that,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Yes, now that I know Christ Jesus as my Lord, that...”",
-        "reference": "Philippians 3:8",
-        "explanation": "Philippians 3:8 records: 'Yes, now that I know Christ Jesus as my Lord, that is the most valuable thing. Nothing else is important at all. I have thrown everything else away, so that I can know Christ. All those other things are like dirt to me. I think about them like that, so that I can know Christ better.'."
-      },
-      {
-        "id": "php-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Philippians 3:10?",
-        "options": [
-          "“My Christian friends, I do not think that I...”",
-          "“Yes, I want to know Christ better and better. I want...”",
-          "“My Christian friends, you should live in the way...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Yes, I want to know Christ better and better. I want...”",
-        "reference": "Philippians 3:10",
-        "explanation": "Philippians 3:10 records: 'Yes, I want to know Christ better and better. I want to know the power which God showed when Christ rose from death. I want to suffer in the way that Christ did. I want to obey God like he did in his death.'."
-      },
-      {
-        "id": "php-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Philippians 3:12?",
-        "options": [
-          "“All of us should agree to live like that,...”",
-          "“Finally, God will destroy them. Their stomach is what...”",
-          "“I am not saying that I have already reached that place...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I am not saying that I have already reached that place...”",
-        "reference": "Philippians 3:12",
-        "explanation": "Philippians 3:12 records: 'I am not saying that I have already reached that place in my life. I have not yet completely become the person that God wants me to be. But I am trying very hard to reach that place. That was Christ's purpose when he first chose me to belong to him.'."
-      },
-      {
-        "id": "php-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Philippians 3:14?",
-        "options": [
-          "“My Christian friends, you should live in the way...”",
-          "“My Christian friends, there are a few more things...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I am like a runner who wants to reach the end...”"
+          "Live in a way that pleases God",
+          "God's Holy Spirit gives new life",
+          "Paul tells Timothy to teach God's message faithfully",
+          "Christians have their home in heaven"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“I am like a runner who wants to reach the end...”",
-        "reference": "Philippians 3:14",
-        "explanation": "Philippians 3:14 records: 'I am like a runner who wants to reach the end of the race. I run straight towards that place, so that I can win God's gift. Because I belong to Christ Jesus, God has called me to live with him in heaven. That is God's gift to me at the end of my life.'."
-      },
-      {
-        "id": "php-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Philippians 3:16?",
-        "options": [
-          "“But we should continue to live in the way that we...”",
-          "“Finally, God will destroy them. Their stomach is what...”",
-          "“Be very careful! Some people are teaching wicked ideas....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But we should continue to live in the way that we...”",
-        "reference": "Philippians 3:16",
-        "explanation": "Philippians 3:16 records: 'But we should continue to live in the way that we already know is right.'."
-      },
-      {
-        "id": "php-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Philippians 3:18?",
-        "options": [
-          "“My Christian friends, there are a few more things...”",
-          "“Many people live in a way that shows they do not...”",
-          "“I myself could have trusted those human ideas. Other...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Many people live in a way that shows they do not...”",
-        "reference": "Philippians 3:18",
-        "explanation": "Philippians 3:18 records: 'Many people live in a way that shows they do not agree with God's message. I have told you about these people many times before. And now I am crying when I tell you about them. I am very sad, because they hate Christ's death on the cross.'."
+        "correctAnswer": "Christians have their home in heaven",
+        "reference": "Philippians 3:12–21",
+        "explanation": "Following Christ is more important than anything, the chapter moves to Christians have their home in heaven."
       }
     ],
     "4": [
       {
         "id": "php-4-q1",
         "questionNumber": 1,
-        "question": "According to Philippians 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Philippians Chapter 4 begin?",
         "options": [
-          "It records: “My dear Christian friends, I love you very much. I want very much...”",
-          "It begins with a prayer of thanksgiving for deliverance in Philippians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Holy Spirit helps Christians to do what is right",
+          "Everyone who trusts God receives what God promised to Abraham",
+          "Christians should live to please the Lord",
+          "Peter tells a man to walk again"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “My dear Christian friends, I love you very much. I want very much...”",
-        "reference": "Philippians 4:1",
-        "explanation": "The chapter begins directly with the statement: 'My dear Christian friends, I love you very much. I want very much to see you again. You make me very happy. You show that my work among you had good results. Please continue to live in a way that pleases the Lord.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Christians should live to please the Lord",
+        "reference": "Philippians 4:1–3",
+        "explanation": "Philippians Chapter 4 opens with \"Christians should live to please the Lord\"."
       },
       {
         "id": "php-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Philippians 4:2?",
+        "question": "In Philippians Chapter 4, what happens right after \"Christians should live to please the Lord\"?",
         "options": [
-          "“Be kind and patient in a way that everyone...”",
-          "“I say this to Euodia and to Syntyche: ‘You belong to...”",
-          "“Remember what I have taught you. Remember the message...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God has prepared great things for his people",
+          "God teaches us good things when we suffer",
+          "Jesus makes a man's hand well on the day of rest",
+          "Christians should trust God and should not worry"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I say this to Euodia and to Syntyche: ‘You belong to...”",
-        "reference": "Philippians 4:2",
-        "explanation": "Philippians 4:2 records: 'I say this to Euodia and to Syntyche: ‘You belong to the Lord, so please agree with each other. Stop arguing.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Christians should trust God and should not worry",
+        "reference": "Philippians 4:4–9",
+        "explanation": "After Christians should live to please the Lord, the narrative moves to Christians should trust God and should not worry."
       },
       {
         "id": "php-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Philippians 4:4?",
+        "question": "In Philippians Chapter 4, what happens right after \"Christians should trust God and should not worry\"?",
         "options": [
-          "“If you do that, God will give you peace...”",
-          "“When I say this, it is not because I...”",
-          "“Always be happy because you belong to the Lord. I will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul teaches about Christian marriage",
+          "Jesus teaches a new way",
+          "Jesus is the bread that gives people life with God",
+          "Paul thanks the Christians in Philippi"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Always be happy because you belong to the Lord. I will...”",
-        "reference": "Philippians 4:4",
-        "explanation": "Philippians 4:4 records: 'Always be happy because you belong to the Lord. I will say that again, ‘Be happy!’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Paul thanks the Christians in Philippi",
+        "reference": "Philippians 4:10–20",
+        "explanation": "After Christians should trust God and should not worry, the narrative moves to Paul thanks the Christians in Philippi."
       },
       {
         "id": "php-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Philippians 4:6?",
+        "question": "In Philippians 4:18, why did I have receive those gifts,?",
         "options": [
-          "“Remember what I have taught you. Remember the message...”",
-          "“I can do all these things because Christ makes...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Do not worry about anything. Instead, pray to God about everything....”"
+          "You are united with Christ Jesus",
+          "We belong to Jesus Christ",
+          "The Jewish leaders there wanted to kill him",
+          "I no longer need anything"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Do not worry about anything. Instead, pray to God about everything....”",
-        "reference": "Philippians 4:6",
-        "explanation": "Philippians 4:6 records: 'Do not worry about anything. Instead, pray to God about everything. Ask him to help you with the things that you need. And thank him for his help.'."
+        "correctAnswer": "I no longer need anything",
+        "reference": "Philippians 4:18",
+        "explanation": "In Philippians 4:18, this took place so that I no longer need anything."
       },
       {
         "id": "php-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Philippians 4:8?",
+        "question": "Which event brings Philippians Chapter 4 to a close?",
         "options": [
-          "“Now my friends, I want to say this to you. Fill...”",
-          "“When I say this, it is not because I...”",
-          "“Also, you Christians in Philippi helped me at the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul finishes his letter",
+          "The Christians should prepare to send their gift to Jerusalem",
+          "Christians must be careful not to worship idols",
+          "A picture of two mountains"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Now my friends, I want to say this to you. Fill...”",
-        "reference": "Philippians 4:8",
-        "explanation": "Philippians 4:8 records: 'Now my friends, I want to say this to you. Fill your minds with thoughts about good things. Think about things that are true, clean, right and lovely. Always think about things which people know are very good.'."
-      },
-      {
-        "id": "php-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Philippians 4:10?",
-        "options": [
-          "“I can do all these things because Christ makes...”",
-          "“I am very happy that you want to help me again....”",
-          "“It is not your gifts themselves that I want....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I am very happy that you want to help me again....”",
-        "reference": "Philippians 4:10",
-        "explanation": "Philippians 4:10 records: 'I am very happy that you want to help me again. I praise the Lord for that. I know that you already wanted to help me. But you have not had a chance to do anything until now.'."
-      },
-      {
-        "id": "php-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Philippians 4:12?",
-        "options": [
-          "“Also, you Christians in Philippi helped me at the...”",
-          "“My Lord God in heaven has plenty of good...”",
-          "“I know how to be happy when I need things. I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I know how to be happy when I need things. I...”",
-        "reference": "Philippians 4:12",
-        "explanation": "Philippians 4:12 records: 'I know how to be happy when I need things. I also know how to be happy when I have more than enough. I have learned this secret. I can be happy when I have enough food to eat, and also when I am hungry. I can be happy when I have plenty of things, and also when I have nothing.'."
-      },
-      {
-        "id": "php-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Philippians 4:14?",
-        "options": [
-          "“It is not your gifts themselves that I want....”",
-          "“Say ‘hello’ on my behalf to all of God's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But certainly, you have been very kind to me. You have...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But certainly, you have been very kind to me. You have...”",
-        "reference": "Philippians 4:14",
-        "explanation": "Philippians 4:14 records: 'But certainly, you have been very kind to me. You have helped me while I have been in trouble.'."
-      },
-      {
-        "id": "php-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Philippians 4:16?",
-        "options": [
-          "“Even when I was in Thessalonica, you helped me. More than...”",
-          "“My Lord God in heaven has plenty of good...”",
-          "“My dear Christian friends, I love you very much....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Even when I was in Thessalonica, you helped me. More than...”",
-        "reference": "Philippians 4:16",
-        "explanation": "Philippians 4:16 records: 'Even when I was in Thessalonica, you helped me. More than once, you sent gifts to me because I needed things.'."
-      },
-      {
-        "id": "php-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Philippians 4:18?",
-        "options": [
-          "“Say ‘hello’ on my behalf to all of God's...”",
-          "“Epaphroditus has brought the gifts that you sent to me. I...”",
-          "“I say this to Euodia and to Syntyche: ‘You...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Epaphroditus has brought the gifts that you sent to me. I...”",
-        "reference": "Philippians 4:18",
-        "explanation": "Philippians 4:18 records: 'Epaphroditus has brought the gifts that you sent to me. I have received those gifts, so that I no longer need anything. You have sent me more than enough. Your gifts are like a sacrifice with a nice smell that you have offered to God. God accepts that kind of sacrifice. It makes him very happy.'."
+        "correctAnswer": "Paul finishes his letter",
+        "reference": "Philippians 4:21–23",
+        "explanation": "The final section of Philippians Chapter 4 covers Paul finishes his letter."
       }
     ]
   }

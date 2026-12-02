@@ -1,1221 +1,624 @@
 {
+  "book": "Song of Songs",
   "bookId": "SNG",
-  "bookName": "Song of Songs",
+  "totalChapters": 8,
+  "totalQuestions": 40,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "sng-1-q1",
         "questionNumber": 1,
-        "question": "According to Song of Songs 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Song of Songs Chapter 1 begin?",
         "options": [
-          "It records: “This is Solomon's most beautiful song.”",
-          "It begins with a prayer of thanksgiving for deliverance in Song of Songs",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "A man and a woman who love each other",
+          "Listen to Wisdom!",
+          "The Queen of Sheba visits Solomon",
+          "The Jews punish their enemies"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is Solomon's most beautiful song.”",
-        "reference": "Song of Songs 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This is Solomon's most beautiful song.'."
+        "correctAnswer": "A man and a woman who love each other",
+        "reference": "Song of Songs 1:1–1",
+        "explanation": "Song of Songs Chapter 1 opens with \"A man and a woman who love each other\"."
       },
       {
         "id": "sng-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Song of Songs 1:2?",
+        "question": "In Song of Songs Chapter 1, what happens right after \"A man and a woman who love each other\"?",
         "options": [
-          "“Young women of Jerusalem, my skin is dark but...”",
-          "“Please kiss me with your lips! Your love makes me happier...”",
-          "“My dear friend, you are very beautiful. You seem...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The young woman",
+          "God punishes Abimelech",
+          "God will punish the Israelites for their sins",
+          "Samuel anoints David to be king of Israel"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Please kiss me with your lips! Your love makes me happier...”",
-        "reference": "Song of Songs 1:2",
-        "explanation": "Song of Songs 1:2 records: 'Please kiss me with your lips! Your love makes me happier than wine does.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 1:2–4",
+        "explanation": "After a man and a woman who love each other, the narrative moves to the young woman:."
       },
       {
         "id": "sng-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Song of Songs 1:3?",
+        "question": "In Song of Songs 1:3 (The young woman:), what truth or reflection is expressed?",
         "options": [
-          "“The sun has caused my skin to become dark....”",
-          "“Your face is beautiful with jewels. A necklace makes...”",
-          "“You have put perfume on your body. It has a lovely...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "What I will show you must happen at the time that I have decided",
+          "You have put perfume on your body",
+          "The Lord gave me this message",
+          "But Lord, you are like a shield for me"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“You have put perfume on your body. It has a lovely...”",
+        "correctAnswerIndex": 1,
+        "correctAnswer": "You have put perfume on your body",
         "reference": "Song of Songs 1:3",
-        "explanation": "Song of Songs 1:3 records: 'You have put perfume on your body. It has a lovely smell. The sound of your name causes pleasure everywhere, like sweet perfume. All the young women love you!'."
+        "explanation": "Song of Songs 1:3 notes: you have put perfume on your body."
       },
       {
         "id": "sng-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Song of Songs 1:4?",
+        "question": "In Song of Songs Chapter 1, what happens right after \"The young woman:\"?",
         "options": [
-          "“I love you, my dear one. Tell me where...”",
-          "“We will use gold to make ear rings for...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Take me away with you. Come quickly. I want the king...”"
+          "The young woman",
+          "Nehemiah tells the Israelites to obey God's Law",
+          "Zechariah's vision of a man who wants to measure Jerusalem",
+          "Elisha helps a rich woman who lives in Shunem"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Take me away with you. Come quickly. I want the king...”",
-        "reference": "Song of Songs 1:4",
-        "explanation": "Song of Songs 1:4 records: 'Take me away with you. Come quickly. I want the king to take me into his rooms. We are very happy! You make us happy. We praise your love, because it is better than wine. I agree! The young women are right to praise you like that.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 1:5–7",
+        "explanation": "After the young woman:, the narrative moves to the young woman:."
       },
       {
         "id": "sng-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Song of Songs 1:5?",
+        "question": "Which event brings Song of Songs Chapter 1 to a close?",
         "options": [
-          "“Young women of Jerusalem, my skin is dark but I am...”",
-          "“You are the most beautiful woman of all. If...”",
-          "“While the king was eating a meal, the sweet...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Young women of Jerusalem, my skin is dark but I am...”",
-        "reference": "Song of Songs 1:5",
-        "explanation": "Song of Songs 1:5 records: 'Young women of Jerusalem, my skin is dark but I am beautiful. My skin is dark, like the tents of Kedar. It is beautiful, like the curtains of King Solomon's tent.'."
-      },
-      {
-        "id": "sng-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Song of Songs 1:6?",
-        "options": [
-          "“My dear friend, you are very beautiful. You seem...”",
-          "“The sun has caused my skin to become dark. Please do...”",
-          "“My lover is like a bag of myrrh that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The sun has caused my skin to become dark. Please do...”",
-        "reference": "Song of Songs 1:6",
-        "explanation": "Song of Songs 1:6 records: 'The sun has caused my skin to become dark. Please do not look at me as if I am strange. My brothers were angry with me. They caused me to work outside in the sun. I took care of the vineyards, and I could not take care of my own vineyard, my body.'."
-      },
-      {
-        "id": "sng-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Song of Songs 1:7?",
-        "options": [
-          "“Your face is beautiful with jewels. A necklace makes...”",
-          "“He is like a group of henna flowers that...”",
-          "“I love you, my dear one. Tell me where you take...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I love you, my dear one. Tell me where you take...”",
-        "reference": "Song of Songs 1:7",
-        "explanation": "Song of Songs 1:7 records: 'I love you, my dear one. Tell me where you take your sheep to eat grass. Where will you take them to rest at midday? I do not want to look for you everywhere among the sheep of your friends. They might not understand what I am doing.'."
-      },
-      {
-        "id": "sng-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Song of Songs 1:8?",
-        "options": [
-          "“We will use gold to make ear rings for...”",
-          "“My dear friend, I see that you are very...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You are the most beautiful woman of all. If you do...”"
+          "The Philistines send God's Covenant Box back to Israel",
+          "Gideon makes a gold image",
+          "Jerusalem's people pray to God",
+          "The young woman"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“You are the most beautiful woman of all. If you do...”",
-        "reference": "Song of Songs 1:8",
-        "explanation": "Song of Songs 1:8 records: 'You are the most beautiful woman of all. If you do not know where to find me, follow the marks from the feet of my sheep. Take your young goats to eat grass among the tents of the shepherds.'."
-      },
-      {
-        "id": "sng-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Song of Songs 1:9?",
-        "options": [
-          "“My dear friend, you are very beautiful. You seem to me...”",
-          "“While the king was eating a meal, the sweet...”",
-          "“My lover, I see that you are very handsome!...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“My dear friend, you are very beautiful. You seem to me...”",
-        "reference": "Song of Songs 1:9",
-        "explanation": "Song of Songs 1:9 records: 'My dear friend, you are very beautiful. You seem to me like a beautiful horse that pulls one of Pharaoh's chariots.'."
-      },
-      {
-        "id": "sng-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Song of Songs 1:10?",
-        "options": [
-          "“My lover is like a bag of myrrh that...”",
-          "“Your face is beautiful with jewels. A necklace makes your neck...”",
-          "“This is Solomon's most beautiful song.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Your face is beautiful with jewels. A necklace makes your neck...”",
-        "reference": "Song of Songs 1:10",
-        "explanation": "Song of Songs 1:10 records: 'Your face is beautiful with jewels. A necklace makes your neck beautiful too.'."
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 1:16–17",
+        "explanation": "The final section of Song of Songs Chapter 1 covers the young woman:."
       }
     ],
     "2": [
       {
         "id": "sng-2-q1",
         "questionNumber": 1,
-        "question": "According to Song of Songs 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Song of Songs Chapter 2 begin?",
         "options": [
-          "It records: “I am like a wild flower of Sharon. I am a lily from the valleys.”",
-          "It begins with a prayer of thanksgiving for deliverance in Song of Songs",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God's message for King Ahaz",
+          "God will punish Assyria",
+          "Circumcision is a sign of God's covenant with Abraham",
+          "The young woman"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I am like a wild flower of Sharon. I am a lily from the valleys.”",
-        "reference": "Song of Songs 2:1",
-        "explanation": "The chapter begins directly with the statement: 'I am like a wild flower of Sharon. I am a lily from the valleys.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 2:1–1",
+        "explanation": "Song of Songs Chapter 2 opens with \"The young woman:\"."
       },
       {
         "id": "sng-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Song of Songs 2:2?",
+        "question": "In Song of Songs Chapter 2, what happens right after \"The young woman:\"?",
         "options": [
-          "“I am weak with love. So give me raisins...”",
-          "“Among the other young women, my dear friend is like a...”",
-          "“My lover is like a gazelle or a young...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The three clans of Levi",
+          "Queen Vashti does not obey King Xerxes",
+          "The young man",
+          "Solomon builds more strong towns"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Among the other young women, my dear friend is like a...”",
-        "reference": "Song of Songs 2:2",
-        "explanation": "Song of Songs 2:2 records: 'Among the other young women, my dear friend is like a lily that grows among thorn bushes.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The young man",
+        "reference": "Song of Songs 2:2–2",
+        "explanation": "After the young woman:, the narrative moves to the young man:."
       },
       {
         "id": "sng-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Song of Songs 2:3?",
+        "question": "In Song of Songs Chapter 2, what happens right after \"The young man:\"?",
         "options": [
-          "“His left hand is under my head. His right...”",
-          "“My lover said this to me: ‘My beautiful friend,...”",
-          "“Among the other young men, my lover is like an apple...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Joash repairs God's temple in Jerusalem",
+          "The family leaders who returned with Ezra",
+          "A message about Damascus",
+          "The young woman"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Among the other young men, my lover is like an apple...”",
-        "reference": "Song of Songs 2:3",
-        "explanation": "Song of Songs 2:3 records: 'Among the other young men, my lover is like an apple tree that grows among the trees of the forest. I love to sit in his shade. His fruit is sweet when I taste it.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 2:3–7",
+        "explanation": "After the young man:, the narrative moves to the young woman:."
       },
       {
         "id": "sng-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Song of Songs 2:4?",
+        "question": "In Song of Songs 2:4 (The young woman:), what truth or reflection is expressed?",
         "options": [
-          "“Promise this to me, young women of Jerusalem: Do...”",
-          "“Look! The winter time has finished. The heavy rains...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“He has taken me to the room for feasts. Everyone can...”"
+          "Any plan that you make to hurt the Lord will be useless",
+          "I did not know where they had come from",
+          "You might try to fly high in the sky like an eagle",
+          "Everyone can see that he loves me"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“He has taken me to the room for feasts. Everyone can...”",
+        "correctAnswer": "Everyone can see that he loves me",
         "reference": "Song of Songs 2:4",
-        "explanation": "Song of Songs 2:4 records: 'He has taken me to the room for feasts. Everyone can see that he loves me.'."
+        "explanation": "Song of Songs 2:4 notes: everyone can see that he loves me."
       },
       {
         "id": "sng-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Song of Songs 2:5?",
+        "question": "Which event brings Song of Songs Chapter 2 to a close?",
         "options": [
-          "“I am weak with love. So give me raisins to make...”",
-          "“Listen! I hear the voice of my lover! Look!...”",
-          "“Flowers are appearing everywhere. It is now the season...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The young woman",
+          "Saul fails to obey God's command",
+          "Ezra arrives in Jerusalem",
+          "Land for Reuben's tribe"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“I am weak with love. So give me raisins to make...”",
-        "reference": "Song of Songs 2:5",
-        "explanation": "Song of Songs 2:5 records: 'I am weak with love. So give me raisins to make me strong. Give me apples to keep me awake.'."
-      },
-      {
-        "id": "sng-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Song of Songs 2:6?",
-        "options": [
-          "“My lover is like a gazelle or a young...”",
-          "“His left hand is under my head. His right hand brings...”",
-          "“New fruit is growing on the fig trees. There...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“His left hand is under my head. His right hand brings...”",
-        "reference": "Song of Songs 2:6",
-        "explanation": "Song of Songs 2:6 records: 'His left hand is under my head. His right hand brings me near to him.'."
-      },
-      {
-        "id": "sng-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Song of Songs 2:7?",
-        "options": [
-          "“My lover said this to me: ‘My beautiful friend,...”",
-          "“My dear friend, you are like a dove that...”",
-          "“Promise this to me, young women of Jerusalem: Do not cause...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Promise this to me, young women of Jerusalem: Do not cause...”",
-        "reference": "Song of Songs 2:7",
-        "explanation": "Song of Songs 2:7 records: 'Promise this to me, young women of Jerusalem: Do not cause our love to wake up. Do not cause it to become too strong until the time is right. The gazelles and the wild deer will know about your promise.'."
-      },
-      {
-        "id": "sng-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Song of Songs 2:8?",
-        "options": [
-          "“Look! The winter time has finished. The heavy rains...”",
-          "“Catch the foxes for us! Our vines now have...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Listen! I hear the voice of my lover! Look! He is...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Listen! I hear the voice of my lover! Look! He is...”",
-        "reference": "Song of Songs 2:8",
-        "explanation": "Song of Songs 2:8 records: 'Listen! I hear the voice of my lover! Look! He is coming! He moves quickly across the mountains. He runs across the hills.'."
-      },
-      {
-        "id": "sng-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Song of Songs 2:9?",
-        "options": [
-          "“My lover is like a gazelle or a young male deer....”",
-          "“Flowers are appearing everywhere. It is now the season...”",
-          "“My lover belongs to me, and I belong to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“My lover is like a gazelle or a young male deer....”",
-        "reference": "Song of Songs 2:9",
-        "explanation": "Song of Songs 2:9 records: 'My lover is like a gazelle or a young male deer. Look! There he is! He is standing behind our wall. He is looking through the window. He wants to see into the room.'."
-      },
-      {
-        "id": "sng-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Song of Songs 2:10?",
-        "options": [
-          "“New fruit is growing on the fig trees. There...”",
-          "“My lover said this to me: ‘My beautiful friend, I love...”",
-          "“I am like a wild flower of Sharon. I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“My lover said this to me: ‘My beautiful friend, I love...”",
-        "reference": "Song of Songs 2:10",
-        "explanation": "Song of Songs 2:10 records: 'My lover said this to me: ‘My beautiful friend, I love you. Get up now and come with me.'."
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 2:16–17",
+        "explanation": "The final section of Song of Songs Chapter 2 covers the young woman:."
       }
     ],
     "3": [
       {
         "id": "sng-3-q1",
         "questionNumber": 1,
-        "question": "According to Song of Songs 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Song of Songs Chapter 3 begin?",
         "options": [
-          "It records: “All night I lay on my bed. I wanted my lover to come to me. I loo...”",
-          "It begins with a prayer of thanksgiving for deliverance in Song of Songs",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God tells Moses to speak to Pharaoh",
+          "God gives Jericho city to the Israelites",
+          "The young woman",
+          "The Jews finish work on Jerusalem's walls"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “All night I lay on my bed. I wanted my lover to come to me. I loo...”",
-        "reference": "Song of Songs 3:1",
-        "explanation": "The chapter begins directly with the statement: 'All night I lay on my bed. I wanted my lover to come to me. I looked for him but he did not appear.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 3:1–5",
+        "explanation": "Song of Songs Chapter 3 opens with \"The young woman:\"."
       },
       {
         "id": "sng-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Song of Songs 3:2?",
+        "question": "In Song of Songs 3:1 (The young woman:), what truth or reflection is expressed?",
         "options": [
-          "“Promise this to me, young women of Jerusalem: Do...”",
-          "“I thought, ‘I will get up now and I will go...”",
-          "“King Solomon made the throne for himself. He used...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You attacked people who were trying to escape",
+          "I have taken my myrrh with my spice",
+          "King Solomon made the throne for himself",
+          "All night I lay on my bed"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I thought, ‘I will get up now and I will go...”",
-        "reference": "Song of Songs 3:2",
-        "explanation": "Song of Songs 3:2 records: 'I thought, ‘I will get up now and I will go into the city. I will look everywhere for my lover. I will look in all the streets. I will look in all the market places.’ So I looked for him, but I did not find him.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "All night I lay on my bed",
+        "reference": "Song of Songs 3:1",
+        "explanation": "Song of Songs 3:1 notes: all night I lay on my bed."
       },
       {
         "id": "sng-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Song of Songs 3:3?",
+        "question": "In Song of Songs 3:2 (The young woman:), what truth or reflection is expressed?",
         "options": [
-          "“Who is this who is coming from the desert?...”",
-          "“He used silver to make the posts for it....”",
-          "“The city guards found me as they walked in the streets...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Promise me to tell him this, if you find him",
+          "But their enemies will take away their valuable things",
+          "I will never leave you alone",
+          "I thought, So I looked for him, but I did not find him"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The city guards found me as they walked in the streets...”",
-        "reference": "Song of Songs 3:3",
-        "explanation": "Song of Songs 3:3 records: 'The city guards found me as they walked in the streets of the city. I asked them, ‘Have you seen the man that I love?’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "I thought, So I looked for him, but I did not find him",
+        "reference": "Song of Songs 3:2",
+        "explanation": "Song of Songs 3:2 notes: I thought, So I looked for him, but I did not find him."
       },
       {
         "id": "sng-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Song of Songs 3:4?",
+        "question": "In Song of Songs 3:3 (The young woman:), what truth or reflection is expressed?",
         "options": [
-          "“Look! They are carrying King Solomon on a throne!...”",
-          "“All night I lay on my bed. I wanted...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Then, as I left them, I found my lover! I hugged...”"
+          "But if she is a door, we will use boards of cedar wood to keep the door shut",
+          "If I drink a lot of wine, I thought that might make me happy",
+          "The more you learn, the more you suffer",
+          "The city guards found me as they walked in the streets of the city"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Then, as I left them, I found my lover! I hugged...”",
-        "reference": "Song of Songs 3:4",
-        "explanation": "Song of Songs 3:4 records: 'Then, as I left them, I found my lover! I hugged him and I would not let him go. I took him to my mother's house. I took him into my mother's bedroom. That is where my life started, inside my mother's body.'."
+        "correctAnswer": "The city guards found me as they walked in the streets of the city",
+        "reference": "Song of Songs 3:3",
+        "explanation": "Song of Songs 3:3 notes: the city guards found me as they walked in the streets of the city."
       },
       {
         "id": "sng-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Song of Songs 3:5?",
+        "question": "In Song of Songs Chapter 3, what happens after \"The young woman:\"?",
         "options": [
-          "“Promise this to me, young women of Jerusalem: Do not cause...”",
-          "“All of them have swords. They all know how...”",
-          "“All night I lay on my bed. I wanted...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "A royal wedding",
+          "A crown for Joshua",
+          "The tribe of Ephraim",
+          "Rules about animals that people may eat"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Promise this to me, young women of Jerusalem: Do not cause...”",
-        "reference": "Song of Songs 3:5",
-        "explanation": "Song of Songs 3:5 records: 'Promise this to me, young women of Jerusalem: Do not cause our love to wake up. Do not cause it to become too strong until the time is right. The gazelles and the wild deer will know about your promise.'."
-      },
-      {
-        "id": "sng-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Song of Songs 3:6?",
-        "options": [
-          "“King Solomon made the throne for himself. He used...”",
-          "“Who is this who is coming from the desert? It seems...”",
-          "“I thought, ‘I will get up now and I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Who is this who is coming from the desert? It seems...”",
-        "reference": "Song of Songs 3:6",
-        "explanation": "Song of Songs 3:6 records: 'Who is this who is coming from the desert? It seems that smoke is rising into the air! There is a lovely smell of myrrh and incense. It is the smell of all the spices that a trader sells.'."
-      },
-      {
-        "id": "sng-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Song of Songs 3:7?",
-        "options": [
-          "“He used silver to make the posts for it....”",
-          "“The city guards found me as they walked in...”",
-          "“Look! They are carrying King Solomon on a throne! 60 soldiers...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Look! They are carrying King Solomon on a throne! 60 soldiers...”",
-        "reference": "Song of Songs 3:7",
-        "explanation": "Song of Songs 3:7 records: 'Look! They are carrying King Solomon on a throne! 60 soldiers are travelling with it. They are Israel's bravest soldiers.'."
-      },
-      {
-        "id": "sng-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Song of Songs 3:8?",
-        "options": [
-          "“All night I lay on my bed. I wanted...”",
-          "“Then, as I left them, I found my lover!...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“All of them have swords. They all know how to fight...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“All of them have swords. They all know how to fight...”",
-        "reference": "Song of Songs 3:8",
-        "explanation": "Song of Songs 3:8 records: 'All of them have swords. They all know how to fight well. Their swords are ready for them to use. They are ready for any danger that comes in the night.'."
-      },
-      {
-        "id": "sng-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Song of Songs 3:9?",
-        "options": [
-          "“King Solomon made the throne for himself. He used wood from...”",
-          "“All night I lay on my bed. I wanted...”",
-          "“Promise this to me, young women of Jerusalem: Do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“King Solomon made the throne for himself. He used wood from...”",
-        "reference": "Song of Songs 3:9",
-        "explanation": "Song of Songs 3:9 records: 'King Solomon made the throne for himself. He used wood from Lebanon to make it.'."
-      },
-      {
-        "id": "sng-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Song of Songs 3:10?",
-        "options": [
-          "“I thought, ‘I will get up now and I...”",
-          "“He used silver to make the posts for it. He used...”",
-          "“Who is this who is coming from the desert?...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“He used silver to make the posts for it. He used...”",
-        "reference": "Song of Songs 3:10",
-        "explanation": "Song of Songs 3:10 records: 'He used silver to make the posts for it. He used gold to make its back. Its seat has valuable purple cloth to cover it. The young women of Jerusalem made it beautiful inside, to show their love.'."
+        "correctAnswer": "A royal wedding",
+        "reference": "Song of Songs 3:6–11",
+        "explanation": "Following the young woman:, the chapter moves to a royal wedding."
       }
     ],
     "4": [
       {
         "id": "sng-4-q1",
         "questionNumber": 1,
-        "question": "According to Song of Songs 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Song of Songs Chapter 4 begin?",
         "options": [
-          "It records: “My dear friend, how beautiful you are! Yes, you are very beautifu...”",
-          "It begins with a prayer of thanksgiving for deliverance in Song of Songs",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The priests and Levites praise God with music",
+          "The young man",
+          "Japheth's descendants",
+          "God shows Daniel the meaning of the king's dream"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “My dear friend, how beautiful you are! Yes, you are very beautifu...”",
-        "reference": "Song of Songs 4:1",
-        "explanation": "The chapter begins directly with the statement: 'My dear friend, how beautiful you are! Yes, you are very beautiful! Your eyes behind your veil are like doves. Your hair is like a group of goats that are coming down from Mount Gilead.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The young man",
+        "reference": "Song of Songs 4:1–15",
+        "explanation": "Song of Songs Chapter 4 opens with \"The young man:\"."
       },
       {
         "id": "sng-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Song of Songs 4:2?",
+        "question": "In Song of Songs 4:1 (The young man:), what truth or reflection is expressed?",
         "options": [
-          "“Your breasts are perfect, like two young gazelles that...”",
-          "“Your teeth are very white like a group of sheep. They...”",
-          "“I love you so much that I never want...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Yes, you are very beautiful!",
+          "You are like a spring or a fountain that other people may not drink water from",
+          "Kilion married a woman called Orpah",
+          "After Joshua had died, the Israelites asked the Lord"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Your teeth are very white like a group of sheep. They...”",
-        "reference": "Song of Songs 4:2",
-        "explanation": "Song of Songs 4:2 records: 'Your teeth are very white like a group of sheep. They are like sheep after someone has cut off their dirty wool and they are coming from the pool of water. Each tooth is one of a pair. Not one of them is alone.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Yes, you are very beautiful!",
+        "reference": "Song of Songs 4:1",
+        "explanation": "Song of Songs 4:1 notes: yes, you are very beautiful!."
       },
       {
         "id": "sng-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Song of Songs 4:3?",
+        "question": "In Song of Songs 4:2 (The young man:), what truth or reflection is expressed?",
         "options": [
-          "“I will go to the mountain of myrrh and...”",
-          "“Your love for me is wonderful, my sister and...”",
-          "“Your lips are like bright red strings. Your mouth is lovely....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I gave her grain, wine and olive oil",
+          "Each tooth is one of a pair",
+          "Elimelech died while they were living in Moab",
+          "Because of this trouble, I will cry aloud and I will weep"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Your lips are like bright red strings. Your mouth is lovely....”",
-        "reference": "Song of Songs 4:3",
-        "explanation": "Song of Songs 4:3 records: 'Your lips are like bright red strings. Your mouth is lovely. The sides of your face are beautiful, like the halves of a pomegranate. I see them through your veil.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Each tooth is one of a pair",
+        "reference": "Song of Songs 4:2",
+        "explanation": "Song of Songs 4:2 notes: each tooth is one of a pair."
       },
       {
         "id": "sng-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Song of Songs 4:4?",
+        "question": "In Song of Songs 4:3 (The young man:), what truth or reflection is expressed?",
         "options": [
-          "“You are completely beautiful, my dear friend. Your body...”",
-          "“Your lips taste very sweet to me, my bride....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Your neck is like the great tower of King David. It...”"
+          "I would like it if you were my brother who drank milk from my mother's breasts!",
+          "When Nebuchadnezzar had been king for two years, he had many dreams",
+          "The sides of your face are beautiful, like the halves of a pomegranate",
+          "I pray that their God will be with them"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Your neck is like the great tower of King David. It...”",
-        "reference": "Song of Songs 4:4",
-        "explanation": "Song of Songs 4:4 records: 'Your neck is like the great tower of King David. It is round and strong. Your necklace is like the shields of 1,000 brave soldiers that hang from the stones of the tower.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The sides of your face are beautiful, like the halves of a pomegranate",
+        "reference": "Song of Songs 4:3",
+        "explanation": "Song of Songs 4:3 notes: the sides of your face are beautiful, like the halves of a pomegranate."
       },
       {
         "id": "sng-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Song of Songs 4:5?",
+        "question": "In Song of Songs Chapter 4, what happens after \"The young man:\"?",
         "options": [
-          "“Your breasts are perfect, like two young gazelles that are twins....”",
-          "“Come with me from Lebanon, my bride. Yes, come...”",
-          "“My sister and my bride, you are like a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The young woman",
+          "A funeral song about Israel's leaders",
+          "Judah's people have turned against God",
+          "Judah's people anoint David as their king"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Your breasts are perfect, like two young gazelles that are twins....”",
-        "reference": "Song of Songs 4:5",
-        "explanation": "Song of Songs 4:5 records: 'Your breasts are perfect, like two young gazelles that are twins. They feed themselves among the lilies.'."
-      },
-      {
-        "id": "sng-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Song of Songs 4:6?",
-        "options": [
-          "“I love you so much that I never want...”",
-          "“I will go to the mountain of myrrh and the hill...”",
-          "“Your body is like a special garden. It is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I will go to the mountain of myrrh and the hill...”",
-        "reference": "Song of Songs 4:6",
-        "explanation": "Song of Songs 4:6 records: 'I will go to the mountain of myrrh and the hill of frankincense. I will stay among them until the dawn comes and the shadows go away.'."
-      },
-      {
-        "id": "sng-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Song of Songs 4:7?",
-        "options": [
-          "“Your love for me is wonderful, my sister and...”",
-          "“There are nard, saffron, calamus, cinnamon and many different...”",
-          "“You are completely beautiful, my dear friend. Your body is perfect...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“You are completely beautiful, my dear friend. Your body is perfect...”",
-        "reference": "Song of Songs 4:7",
-        "explanation": "Song of Songs 4:7 records: 'You are completely beautiful, my dear friend. Your body is perfect in every way.'."
-      },
-      {
-        "id": "sng-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Song of Songs 4:8?",
-        "options": [
-          "“Your lips taste very sweet to me, my bride....”",
-          "“You are like a spring of water in a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Come with me from Lebanon, my bride. Yes, come with me...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Come with me from Lebanon, my bride. Yes, come with me...”",
-        "reference": "Song of Songs 4:8",
-        "explanation": "Song of Songs 4:8 records: 'Come with me from Lebanon, my bride. Yes, come with me from Lebanon. Come down from the top of Amana, from the top of Senir. Come down from the highest part of Hermon. Come away from those mountains where lions live, and where there are leopards.'."
-      },
-      {
-        "id": "sng-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Song of Songs 4:9?",
-        "options": [
-          "“I love you so much that I never want to leave...”",
-          "“My sister and my bride, you are like a...”",
-          "“My dear friend, how beautiful you are! Yes, you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I love you so much that I never want to leave...”",
-        "reference": "Song of Songs 4:9",
-        "explanation": "Song of Songs 4:9 records: 'I love you so much that I never want to leave you, my sister and my bride. When you looked at me only once and I saw one jewel in your necklace, I knew that I could never leave you.'."
-      },
-      {
-        "id": "sng-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Song of Songs 4:10?",
-        "options": [
-          "“Your body is like a special garden. It is...”",
-          "“Your love for me is wonderful, my sister and my bride....”",
-          "“My dear friend, how beautiful you are! Yes, you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Your love for me is wonderful, my sister and my bride....”",
-        "reference": "Song of Songs 4:10",
-        "explanation": "Song of Songs 4:10 records: 'Your love for me is wonderful, my sister and my bride. I enjoy your love even more than I enjoy wine. Your perfume has a smell that is more lovely than any spice!'."
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 4:16–16",
+        "explanation": "Following the young man:, the chapter moves to the young woman:."
       }
     ],
     "5": [
       {
         "id": "sng-5-q1",
         "questionNumber": 1,
-        "question": "According to Song of Songs 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Song of Songs Chapter 5 begin?",
         "options": [
-          "It records: “I have come into my garden, my sister, my bride. I have taken my ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Song of Songs",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The young man",
+          "King Xerxes gives great honour to Mordecai",
+          "People from all nations will worship God",
+          "Wisdom is a blessing"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I have come into my garden, my sister, my bride. I have taken my ...”",
-        "reference": "Song of Songs 5:1",
-        "explanation": "The chapter begins directly with the statement: 'I have come into my garden, my sister, my bride. I have taken my myrrh with my spice. I have eaten my honeycomb and my honey. I have drunk my wine and my milk. Eat, friends, and drink, you who love each other! Drink until you can drink no more!'."
+        "correctAnswer": "The young man",
+        "reference": "Song of Songs 5:1–1",
+        "explanation": "Song of Songs Chapter 5 opens with \"The young man:\"."
       },
       {
         "id": "sng-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Song of Songs 5:2?",
+        "question": "In Song of Songs Chapter 5, what happens right after \"The young man:\"?",
         "options": [
-          "“I got up to open the door for my...”",
-          "“I slept but my mind was awake. Listen! My lover is...”",
-          "“Tell us this, most beautiful of all women. Why...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Other things that Solomon did",
+          "God sends deep water to cover the earth",
+          "Jerusalem will be great again",
+          "The young woman"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I slept but my mind was awake. Listen! My lover is...”",
-        "reference": "Song of Songs 5:2",
-        "explanation": "Song of Songs 5:2 records: 'I slept but my mind was awake. Listen! My lover is knocking on my door! He said, ‘Open the door for me, my dear friend. You are my sister, the perfect one that I love. To me, you are like a beautiful dove. Dew from the night air covers my head. My hair is very wet.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 5:2–8",
+        "explanation": "After the young man:, the narrative moves to the young woman:."
       },
       {
         "id": "sng-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Song of Songs 5:3?",
+        "question": "In Song of Songs 5:5 (The young woman:), what truth or reflection is expressed?",
         "options": [
-          "“I opened the door for my lover, but he...”",
-          "“My lover is very handsome and healthy. He is...”",
-          "“I said, ‘I have taken off my day clothes. I do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Israelites were in the Sinai Desert",
+          "Then Hannah would weep",
+          "All Jerusalem's people cry as they look for a bit of food to eat",
+          "I got up to open the door for my lover"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I said, ‘I have taken off my day clothes. I do...”",
-        "reference": "Song of Songs 5:3",
-        "explanation": "Song of Songs 5:3 records: 'I said, ‘I have taken off my day clothes. I do not want to dress myself again. I have washed my feet. I do not want them to get dirty again.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "I got up to open the door for my lover",
+        "reference": "Song of Songs 5:5",
+        "explanation": "Song of Songs 5:5 notes: I got up to open the door for my lover."
       },
       {
         "id": "sng-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Song of Songs 5:4?",
+        "question": "In Song of Songs Chapter 5, what happens right after \"The young woman:\"?",
         "options": [
-          "“The city guards found me as they walked in...”",
-          "“His head is like very pure gold. The hairs...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“My lover pushed his hand through the hole in the door....”"
+          "God leads his people through the desert",
+          "The young women of Jerusalem",
+          "A servant of God warns Jeroboam about his sins",
+          "Rules about mould on clothes"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“My lover pushed his hand through the hole in the door....”",
-        "reference": "Song of Songs 5:4",
-        "explanation": "Song of Songs 5:4 records: 'My lover pushed his hand through the hole in the door. My heart began to beat faster because he was near.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The young women of Jerusalem",
+        "reference": "Song of Songs 5:9–9",
+        "explanation": "After the young woman:, the narrative moves to the young women of Jerusalem:."
       },
       {
         "id": "sng-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Song of Songs 5:5?",
+        "question": "Which event brings Song of Songs Chapter 5 to a close?",
         "options": [
-          "“I got up to open the door for my lover. My...”",
-          "“Young women of Jerusalem, please find my lover! Promise...”",
-          "“His eyes are like doves beside streams of water....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I got up to open the door for my lover. My...”",
-        "reference": "Song of Songs 5:5",
-        "explanation": "Song of Songs 5:5 records: 'I got up to open the door for my lover. My hands were wet with myrrh. Myrrh dropped from my fingers onto the handle of the door.'."
-      },
-      {
-        "id": "sng-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Song of Songs 5:6?",
-        "options": [
-          "“Tell us this, most beautiful of all women. Why...”",
-          "“I opened the door for my lover, but he had already...”",
-          "“The sides of his face are like a garden...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I opened the door for my lover, but he had already...”",
-        "reference": "Song of Songs 5:6",
-        "explanation": "Song of Songs 5:6 records: 'I opened the door for my lover, but he had already turned away. He had gone! I was very upset that he had gone away. I looked for him but I did not find him. I called to him but he did not answer me.'."
-      },
-      {
-        "id": "sng-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Song of Songs 5:7?",
-        "options": [
-          "“My lover is very handsome and healthy. He is...”",
-          "“His arms are like bars of gold with jewels...”",
-          "“The city guards found me as they walked in the streets...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The city guards found me as they walked in the streets...”",
-        "reference": "Song of Songs 5:7",
-        "explanation": "Song of Songs 5:7 records: 'The city guards found me as they walked in the streets of the city. They beat me and they hurt my body. Those guards on the city walls took away my robe.'."
-      },
-      {
-        "id": "sng-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Song of Songs 5:8?",
-        "options": [
-          "“His head is like very pure gold. The hairs...”",
-          "“His legs are like pillars of beautiful stone. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Young women of Jerusalem, please find my lover! Promise me to...”"
+          "Isaiah's vision and message",
+          "Offerings that poor people may give",
+          "God promises to send a messenger to his people",
+          "The young woman"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Young women of Jerusalem, please find my lover! Promise me to...”",
-        "reference": "Song of Songs 5:8",
-        "explanation": "Song of Songs 5:8 records: 'Young women of Jerusalem, please find my lover! Promise me to tell him this, if you find him. Tell him that my love for him has made me weak!'."
-      },
-      {
-        "id": "sng-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Song of Songs 5:9?",
-        "options": [
-          "“Tell us this, most beautiful of all women. Why do you...”",
-          "“His eyes are like doves beside streams of water....”",
-          "“I have come into my garden, my sister, my...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Tell us this, most beautiful of all women. Why do you...”",
-        "reference": "Song of Songs 5:9",
-        "explanation": "Song of Songs 5:9 records: 'Tell us this, most beautiful of all women. Why do you think that your lover is better than other men? Why must we promise to do this for you?'."
-      },
-      {
-        "id": "sng-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Song of Songs 5:10?",
-        "options": [
-          "“The sides of his face are like a garden...”",
-          "“My lover is very handsome and healthy. He is the greatest...”",
-          "“I have come into my garden, my sister, my...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“My lover is very handsome and healthy. He is the greatest...”",
-        "reference": "Song of Songs 5:10",
-        "explanation": "Song of Songs 5:10 records: 'My lover is very handsome and healthy. He is the greatest man among 10,000 men.'."
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 5:10–16",
+        "explanation": "The final section of Song of Songs Chapter 5 covers the young woman:."
       }
     ],
     "6": [
       {
         "id": "sng-6-q1",
         "questionNumber": 1,
-        "question": "According to Song of Songs 6:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Song of Songs Chapter 6 begin?",
         "options": [
-          "It records: “Tell us this, most beautiful of all women. Where has your lover g...”",
-          "It begins with a prayer of thanksgiving for deliverance in Song of Songs",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God refused to let Moses go into Canaan",
+          "Jephthah's message to the Ammonites",
+          "The young women of Jerusalem",
+          "King Ahaziah rules Judah"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Tell us this, most beautiful of all women. Where has your lover g...”",
-        "reference": "Song of Songs 6:1",
-        "explanation": "The chapter begins directly with the statement: 'Tell us this, most beautiful of all women. Where has your lover gone? Which way did he go? Tell us, so that we can look for him with you.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The young women of Jerusalem",
+        "reference": "Song of Songs 6:1–1",
+        "explanation": "Song of Songs Chapter 6 opens with \"The young women of Jerusalem:\"."
       },
       {
         "id": "sng-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Song of Songs 6:2?",
+        "question": "In Song of Songs Chapter 6, what happens right after \"The young women of Jerusalem:\"?",
         "options": [
-          "“Turn your eyes away from me. They give me...”",
-          "“My lover has gone down to his garden. He has gone...”",
-          "“But there is only one woman that I want....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The young woman",
+          "The Israelites destroy Ai",
+          "TheLordis the only true God",
+          "Joshua reads God's Law to the people"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“My lover has gone down to his garden. He has gone...”",
-        "reference": "Song of Songs 6:2",
-        "explanation": "Song of Songs 6:2 records: 'My lover has gone down to his garden. He has gone to his garden of spice trees. He has gone there to walk in the gardens and to pick lilies.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 6:2–3",
+        "explanation": "After the young women of Jerusalem:, the narrative moves to the young woman:."
       },
       {
         "id": "sng-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Song of Songs 6:3?",
+        "question": "In Song of Songs Chapter 6, what happens right after \"The young woman:\"?",
         "options": [
-          "“Your teeth are very white like a group of...”",
-          "“They said, ‘She is like the light that appears...”",
-          "“My lover belongs to me, and I belong to him. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God warns Eli about his sons",
+          "The prophet speaks about Jerusalem's punishment",
+          "The young man",
+          "Return to theLord!"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“My lover belongs to me, and I belong to him. He...”",
-        "reference": "Song of Songs 6:3",
-        "explanation": "Song of Songs 6:3 records: 'My lover belongs to me, and I belong to him. He moves among the lilies with his sheep.'."
+        "correctAnswer": "The young man",
+        "reference": "Song of Songs 6:4–12",
+        "explanation": "After the young woman:, the narrative moves to the young man:."
       },
       {
         "id": "sng-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Song of Songs 6:4?",
+        "question": "In Song of Songs 6:5 (The young man:), what truth or reflection is expressed?",
         "options": [
-          "“The sides of your face are beautiful, like the...”",
-          "“I went down to the garden of walnut trees....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“My dear friend, you are as beautiful as Tirzah. You are...”"
+          "Turn your eyes away from me",
+          "If I drink a lot of wine, I thought that might make me happy",
+          "You are like a spring of water in a garden",
+          "Love burns like a hot fire"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“My dear friend, you are as beautiful as Tirzah. You are...”",
-        "reference": "Song of Songs 6:4",
-        "explanation": "Song of Songs 6:4 records: 'My dear friend, you are as beautiful as Tirzah. You are as lovely as Jerusalem. You are as wonderful as an army that is waving its flags.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Turn your eyes away from me",
+        "reference": "Song of Songs 6:5",
+        "explanation": "Song of Songs 6:5 notes: turn your eyes away from me."
       },
       {
         "id": "sng-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Song of Songs 6:5?",
+        "question": "Which event brings Song of Songs Chapter 6 to a close?",
         "options": [
-          "“Turn your eyes away from me. They give me pleasure that...”",
-          "“A king may have 60 queens. He may have...”",
-          "“I became so happy that I did not understand...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Turn your eyes away from me. They give me pleasure that...”",
-        "reference": "Song of Songs 6:5",
-        "explanation": "Song of Songs 6:5 records: 'Turn your eyes away from me. They give me pleasure that is too strong for me! Your hair is like a group of goats that are coming down from Mount Gilead.'."
-      },
-      {
-        "id": "sng-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Song of Songs 6:6?",
-        "options": [
-          "“But there is only one woman that I want....”",
-          "“Your teeth are very white like a group of clean sheep...”",
-          "“Tell us this, most beautiful of all women. Where...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "David's baby son dies",
+          "The young women of Jerusalem",
+          "A prayer to trust God in times of trouble",
+          "Assyria's army will destroy Damascus and Samaria"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Your teeth are very white like a group of clean sheep...”",
-        "reference": "Song of Songs 6:6",
-        "explanation": "Song of Songs 6:6 records: 'Your teeth are very white like a group of clean sheep that is coming from the pool of water. Each tooth is one of a pair. Not one of them is alone.'."
-      },
-      {
-        "id": "sng-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Song of Songs 6:7?",
-        "options": [
-          "“They said, ‘She is like the light that appears...”",
-          "“Tell us this, most beautiful of all women. Where...”",
-          "“The sides of your face are beautiful, like the halves of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The sides of your face are beautiful, like the halves of...”",
-        "reference": "Song of Songs 6:7",
-        "explanation": "Song of Songs 6:7 records: 'The sides of your face are beautiful, like the halves of a pomegranate. I see them through your veil.'."
-      },
-      {
-        "id": "sng-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Song of Songs 6:8?",
-        "options": [
-          "“I went down to the garden of walnut trees....”",
-          "“My lover has gone down to his garden. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“A king may have 60 queens. He may have 80 slave...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“A king may have 60 queens. He may have 80 slave...”",
-        "reference": "Song of Songs 6:8",
-        "explanation": "Song of Songs 6:8 records: 'A king may have 60 queens. He may have 80 slave wives. He may have many other young women too. There may be too many for him to count!'."
-      },
-      {
-        "id": "sng-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Song of Songs 6:9?",
-        "options": [
-          "“But there is only one woman that I want. Nobody is...”",
-          "“I became so happy that I did not understand...”",
-          "“My lover belongs to me, and I belong to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But there is only one woman that I want. Nobody is...”",
-        "reference": "Song of Songs 6:9",
-        "explanation": "Song of Songs 6:9 records: 'But there is only one woman that I want. Nobody is like her in any way. She is my perfect one, as lovely as a dove. She is the special daughter of her mother. Her mother loves her best among all her children. The young women saw her and they praised her. The queens and the slave wives also praised her.'."
-      },
-      {
-        "id": "sng-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Song of Songs 6:10?",
-        "options": [
-          "“Tell us this, most beautiful of all women. Where...”",
-          "“They said, ‘She is like the light that appears at dawn....”",
-          "“My dear friend, you are as beautiful as Tirzah....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They said, ‘She is like the light that appears at dawn....”",
-        "reference": "Song of Songs 6:10",
-        "explanation": "Song of Songs 6:10 records: 'They said, ‘She is like the light that appears at dawn. She is as beautiful as the moon. She is as bright as the sun. She is as wonderful as the stars that shine brightly in their places.’'."
+        "correctAnswer": "The young women of Jerusalem",
+        "reference": "Song of Songs 6:13–13",
+        "explanation": "The final section of Song of Songs Chapter 6 covers the young women of Jerusalem:."
       }
     ],
     "7": [
       {
         "id": "sng-7-q1",
         "questionNumber": 1,
-        "question": "According to Song of Songs 7:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Song of Songs Chapter 7 begin?",
         "options": [
-          "It records: “Your feet are very beautiful in sandals, my princess! Your round ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Song of Songs",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Aaron's sons work as priests",
+          "Satan talks to God about Job",
+          "The young man",
+          "Solomon dies"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Your feet are very beautiful in sandals, my princess! Your round ...”",
-        "reference": "Song of Songs 7:1",
-        "explanation": "The chapter begins directly with the statement: 'Your feet are very beautiful in sandals, my princess! Your round hips are as beautiful as jewels that a clever worker has made.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The young man",
+        "reference": "Song of Songs 7:1–9",
+        "explanation": "Song of Songs Chapter 7 opens with \"The young man:\"."
       },
       {
         "id": "sng-7-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Song of Songs 7:2?",
+        "question": "In Song of Songs 7:6 (The young man:), what truth or reflection is expressed?",
         "options": [
-          "“Your head stands tall on you, like Mount Carmel....”",
-          "“Your navel is like a round bowl that is always full...”",
-          "“For me, your mouth has the taste of the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You will have all the land of the Hittite people",
+          "You are very beautiful, my dear friend, and I love you",
+          "I sent you away in every direction, north, south, east and west",
+          "Nathan said to Bathsheba, Solomon's mother"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Your navel is like a round bowl that is always full...”",
-        "reference": "Song of Songs 7:2",
-        "explanation": "Song of Songs 7:2 records: 'Your navel is like a round bowl that is always full of good wine. Your stomach is like a round heap of wheat with lilies around the edge.'."
+        "correctAnswer": "You are very beautiful, my dear friend, and I love you",
+        "reference": "Song of Songs 7:6",
+        "explanation": "Song of Songs 7:6 notes: you are very beautiful, my dear friend, and I love you."
       },
       {
         "id": "sng-7-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Song of Songs 7:3?",
+        "question": "In Song of Songs 7:7 (The young man:), what truth or reflection is expressed?",
         "options": [
-          "“You are very beautiful, my dear friend, and I...”",
-          "“I belong to my lover, and he wants to...”",
-          "“Your breasts are like two young gazelles that are twins.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The flowers of Lebanon die too",
+          "The name of one son was Peleg",
+          "I wanted to learn if it was better than someone who only does foolish things",
+          "You stand like a tall palm tree"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Your breasts are like two young gazelles that are twins.”",
-        "reference": "Song of Songs 7:3",
-        "explanation": "Song of Songs 7:3 records: 'Your breasts are like two young gazelles that are twins.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "You stand like a tall palm tree",
+        "reference": "Song of Songs 7:7",
+        "explanation": "Song of Songs 7:7 notes: you stand like a tall palm tree."
       },
       {
         "id": "sng-7-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Song of Songs 7:4?",
+        "question": "In Song of Songs 7:9 (The young man:), what truth or reflection is expressed?",
         "options": [
-          "“You stand like a tall palm tree. Your breasts...”",
-          "“Come with me now, my lover! Let us go...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Your neck is like an ivory tower. Your eyes shine like...”"
+          "For me, your mouth has the taste of the best wine",
+          "The Lord says, When that happens, you will know that the Lord Almighty has sent me to you",
+          "But the earth continues and it never changes",
+          "God will continue to punish you"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Your neck is like an ivory tower. Your eyes shine like...”",
-        "reference": "Song of Songs 7:4",
-        "explanation": "Song of Songs 7:4 records: 'Your neck is like an ivory tower. Your eyes shine like the pools in Heshbon that are near the Bath Rabbim gate. Your nose is like the tower of Lebanon that looks towards Damascus.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "For me, your mouth has the taste of the best wine",
+        "reference": "Song of Songs 7:9",
+        "explanation": "Song of Songs 7:9 notes: for me, your mouth has the taste of the best wine."
       },
       {
         "id": "sng-7-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Song of Songs 7:5?",
+        "question": "In Song of Songs Chapter 7, what happens after \"The young man:\"?",
         "options": [
-          "“Your head stands tall on you, like Mount Carmel. Your long...”",
-          "“I said, ‘I will climb the palm tree. I...”",
-          "“We can get up early in the morning and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Your head stands tall on you, like Mount Carmel. Your long...”",
-        "reference": "Song of Songs 7:5",
-        "explanation": "Song of Songs 7:5 records: 'Your head stands tall on you, like Mount Carmel. Your long hair hangs down like a royal cloth. It is so beautiful that it can make the king its prisoner!'."
-      },
-      {
-        "id": "sng-7-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Song of Songs 7:6?",
-        "options": [
-          "“For me, your mouth has the taste of the...”",
-          "“You are very beautiful, my dear friend, and I love you....”",
-          "“Your feet are very beautiful in sandals, my princess!...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You are very beautiful, my dear friend, and I love you....”",
-        "reference": "Song of Songs 7:6",
-        "explanation": "Song of Songs 7:6 records: 'You are very beautiful, my dear friend, and I love you. You give a lot of pleasure to me.'."
-      },
-      {
-        "id": "sng-7-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Song of Songs 7:7?",
-        "options": [
-          "“I belong to my lover, and he wants to...”",
-          "“Your feet are very beautiful in sandals, my princess!...”",
-          "“You stand like a tall palm tree. Your breasts are like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The people of Judah must not copy Israel's sins",
+          "Moab's people fight against the Israelites",
+          "The young woman",
+          "Moses gave land to three Israelite tribes"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“You stand like a tall palm tree. Your breasts are like...”",
-        "reference": "Song of Songs 7:7",
-        "explanation": "Song of Songs 7:7 records: 'You stand like a tall palm tree. Your breasts are like bunches of fruit that hang from the tree.'."
-      },
-      {
-        "id": "sng-7-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Song of Songs 7:8?",
-        "options": [
-          "“Come with me now, my lover! Let us go...”",
-          "“Your navel is like a round bowl that is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I said, ‘I will climb the palm tree. I will take...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I said, ‘I will climb the palm tree. I will take...”",
-        "reference": "Song of Songs 7:8",
-        "explanation": "Song of Songs 7:8 records: 'I said, ‘I will climb the palm tree. I will take hold of its fruit.’ For me, your breasts are like bunches of grapes. Your breath is like the sweet smell of apples.'."
-      },
-      {
-        "id": "sng-7-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Song of Songs 7:9?",
-        "options": [
-          "“For me, your mouth has the taste of the best wine....”",
-          "“We can get up early in the morning and...”",
-          "“Your breasts are like two young gazelles that are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“For me, your mouth has the taste of the best wine....”",
-        "reference": "Song of Songs 7:9",
-        "explanation": "Song of Songs 7:9 records: 'For me, your mouth has the taste of the best wine. May the wine pour out for my lover. May it pour over his lips and his teeth.'."
-      },
-      {
-        "id": "sng-7-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Song of Songs 7:10?",
-        "options": [
-          "“Your feet are very beautiful in sandals, my princess!...”",
-          "“I belong to my lover, and he wants to be with me!”",
-          "“Your neck is like an ivory tower. Your eyes...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I belong to my lover, and he wants to be with me!”",
-        "reference": "Song of Songs 7:10",
-        "explanation": "Song of Songs 7:10 records: 'I belong to my lover, and he wants to be with me!'."
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 7:10–13",
+        "explanation": "Following the young man:, the chapter moves to the young woman:."
       }
     ],
     "8": [
       {
         "id": "sng-8-q1",
         "questionNumber": 1,
-        "question": "According to Song of Songs 8:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Song of Songs Chapter 8 begin?",
         "options": [
-          "It records: “I would like it if you were my brother who drank milk from my mot...”",
-          "It begins with a prayer of thanksgiving for deliverance in Song of Songs",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The young woman",
+          "Moses chose three safe cities",
+          "How the priests will bless the people",
+          "God makes a covenant with Noah"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I would like it if you were my brother who drank milk from my mot...”",
-        "reference": "Song of Songs 8:1",
-        "explanation": "The chapter begins directly with the statement: 'I would like it if you were my brother who drank milk from my mother's breasts! If you were my brother, if I met you outside, I could kiss you. Nobody would think that I was doing something wrong.'."
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 8:1–4",
+        "explanation": "Song of Songs Chapter 8 opens with \"The young woman:\"."
       },
       {
         "id": "sng-8-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Song of Songs 8:2?",
+        "question": "In Song of Songs 8:2 (The young woman:), what truth or reflection is expressed?",
         "options": [
-          "“Who is this who is coming from the desert?...”",
-          "“I would lead you to my mother's house. She is the...”",
-          "“If she is a wall, we will use silver...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Which way did he go?",
+          "I would lead you to my mother's house",
+          "The king's message was written down",
+          "But now they do not respect her"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“I would lead you to my mother's house. She is the...”",
+        "correctAnswer": "I would lead you to my mother's house",
         "reference": "Song of Songs 8:2",
-        "explanation": "Song of Songs 8:2 records: 'I would lead you to my mother's house. She is the one who has taught me. I would give you wine with spices to drink, the juice from my pomegranates.'."
+        "explanation": "Song of Songs 8:2 notes: I would lead you to my mother's house."
       },
       {
         "id": "sng-8-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Song of Songs 8:3?",
+        "question": "In Song of Songs Chapter 8, what happens right after \"The young woman:\"?",
         "options": [
-          "“Keep me near to you, like a seal over...”",
-          "“I am a wall. My breasts are like strong...”",
-          "“His left hand is under my head. His right hand brings...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God's bright glory leaves the temple",
+          "Punishment for Lebanon",
+          "The young women of Jerusalem",
+          "King Darius throws Daniel into the lions' cave"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“His left hand is under my head. His right hand brings...”",
-        "reference": "Song of Songs 8:3",
-        "explanation": "Song of Songs 8:3 records: 'His left hand is under my head. His right hand brings me near to him.'."
+        "correctAnswer": "The young women of Jerusalem",
+        "reference": "Song of Songs 8:5–5",
+        "explanation": "After the young woman:, the narrative moves to the young women of Jerusalem:."
       },
       {
         "id": "sng-8-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Song of Songs 8:4?",
+        "question": "In Song of Songs Chapter 8, what happens right after \"The young women of Jerusalem:\"?",
         "options": [
-          "“Even a flood of water cannot stop the flames....”",
-          "“King Solomon had a vineyard in Baal Hamon. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Promise this to me, young women of Jerusalem: Do not cause...”"
+          "Abram and his wife Sarai go to Egypt",
+          "The young woman",
+          "God promises to bless Jerusalem",
+          "Moses explains about leaders for the people"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Promise this to me, young women of Jerusalem: Do not cause...”",
-        "reference": "Song of Songs 8:4",
-        "explanation": "Song of Songs 8:4 records: 'Promise this to me, young women of Jerusalem: Do not cause our love to wake up. Do not cause it to become too strong until the time is right.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 8:6–7",
+        "explanation": "After the young women of Jerusalem:, the narrative moves to the young woman:."
       },
       {
         "id": "sng-8-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Song of Songs 8:5?",
+        "question": "Which event brings Song of Songs Chapter 8 to a close?",
         "options": [
-          "“Who is this who is coming from the desert? Her head...”",
-          "“We have a younger sister. Her breasts have not...”",
-          "“But my own vineyard belongs to me alone. I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The young woman",
+          "God will certainly punish the people of Judah",
+          "Land for half of Manasseh's tribe",
+          "Worship God and obey him"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Who is this who is coming from the desert? Her head...”",
-        "reference": "Song of Songs 8:5",
-        "explanation": "Song of Songs 8:5 records: 'Who is this who is coming from the desert? Her head is on her lover's shoulder. Under the apple tree, I caused your love to wake. That is the place where your mother became pregnant. In that place too, your mother gave birth to you in pain.'."
-      },
-      {
-        "id": "sng-8-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Song of Songs 8:6?",
-        "options": [
-          "“If she is a wall, we will use silver...”",
-          "“Keep me near to you, like a seal over your heart....”",
-          "“You have been staying in the garden with your...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Keep me near to you, like a seal over your heart....”",
-        "reference": "Song of Songs 8:6",
-        "explanation": "Song of Songs 8:6 records: 'Keep me near to you, like a seal over your heart. Keep me like a seal on your arm. Keep me there always, because love is as powerful as death. It keeps hold of people as strongly as the grave does. Love burns like a hot fire. It burns with bright flames.'."
-      },
-      {
-        "id": "sng-8-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Song of Songs 8:7?",
-        "options": [
-          "“I am a wall. My breasts are like strong...”",
-          "“I would like it if you were my brother...”",
-          "“Even a flood of water cannot stop the flames. Rivers of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Even a flood of water cannot stop the flames. Rivers of...”",
-        "reference": "Song of Songs 8:7",
-        "explanation": "Song of Songs 8:7 records: 'Even a flood of water cannot stop the flames. Rivers of water cannot carry it away. A man might try to give all his riches to buy a woman's love. But she would refuse to accept what he offers to her.'."
-      },
-      {
-        "id": "sng-8-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Song of Songs 8:8?",
-        "options": [
-          "“King Solomon had a vineyard in Baal Hamon. He...”",
-          "“I would like it if you were my brother...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We have a younger sister. Her breasts have not yet grown....”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“We have a younger sister. Her breasts have not yet grown....”",
-        "reference": "Song of Songs 8:8",
-        "explanation": "Song of Songs 8:8 records: 'We have a younger sister. Her breasts have not yet grown. What will we do to help her when it is the time for her to marry?'."
-      },
-      {
-        "id": "sng-8-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Song of Songs 8:9?",
-        "options": [
-          "“If she is a wall, we will use silver to build...”",
-          "“But my own vineyard belongs to me alone. I...”",
-          "“I would lead you to my mother's house. She...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“If she is a wall, we will use silver to build...”",
-        "reference": "Song of Songs 8:9",
-        "explanation": "Song of Songs 8:9 records: 'If she is a wall, we will use silver to build towers on her. But if she is a door, we will use boards of cedar wood to keep the door shut.'."
-      },
-      {
-        "id": "sng-8-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Song of Songs 8:10?",
-        "options": [
-          "“You have been staying in the garden with your...”",
-          "“I am a wall. My breasts are like strong towers. So...”",
-          "“His left hand is under my head. His right...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I am a wall. My breasts are like strong towers. So...”",
-        "reference": "Song of Songs 8:10",
-        "explanation": "Song of Songs 8:10 records: 'I am a wall. My breasts are like strong towers. So my lover is happy when he looks at me.'."
+        "correctAnswer": "The young woman",
+        "reference": "Song of Songs 8:14–14",
+        "explanation": "The final section of Song of Songs Chapter 8 covers the young woman:."
       }
     ]
   }

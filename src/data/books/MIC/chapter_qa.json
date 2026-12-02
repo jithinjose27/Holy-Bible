@@ -1,1069 +1,547 @@
 {
+  "book": "Micah",
   "bookId": "MIC",
-  "bookName": "Micah",
+  "totalChapters": 7,
+  "totalQuestions": 35,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "mic-1-q1",
         "questionNumber": 1,
-        "question": "According to Micah 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Micah Chapter 1 begin?",
         "options": [
-          "It records: “This is the message that the Lord gave to Micah, who was born in ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Micah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God will destroy the city of Samaria",
+          "Hosea's wife and their children",
+          "Jonah is angry when God forgives Nineveh's people",
+          "Jerusalem's people agree that they are wrong"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is the message that the Lord gave to Micah, who was born in ...”",
-        "reference": "Micah 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This is the message that the Lord gave to Micah, who was born in Moresheth. Micah told this message to the people when Jotham, Ahaz and Hezekiah ruled Judah as kings. God showed Micah what would happen to the cities of Samaria and Jerusalem.'."
+        "correctAnswer": "God will destroy the city of Samaria",
+        "reference": "Micah 1:1–7",
+        "explanation": "Micah Chapter 1 opens with \"God will destroy the city of Samaria\"."
       },
       {
         "id": "mic-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Micah 1:2?",
+        "question": "During \"God will destroy the city of Samaria\" (Micah 1:2), what takes place?",
         "options": [
-          "“All these things will happen because Jacob's descendants have...”",
-          "“Hear this, all you people of the world! Listen carefully, everyone...”",
-          "“Samaria has bad wounds that will not get better....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Today Adonijah has killed many cows, fat calves and sheep as sacrifices",
+          "Hear this, all you people of the world!",
+          "There were 5,400 things made from gold and silver",
+          "I will not show love to her children, because she became pregnant with them as a prostitute"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Hear this, all you people of the world! Listen carefully, everyone...”",
+        "correctAnswer": "Hear this, all you people of the world!",
         "reference": "Micah 1:2",
-        "explanation": "Micah 1:2 records: 'Hear this, all you people of the world! Listen carefully, everyone who lives on the earth! The Lord God will speak against you. From his home in heaven he will accuse you.'."
+        "explanation": "Micah 1:2 notes: hear this, all you people of the world!."
       },
       {
         "id": "mic-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Micah 1:3?",
+        "question": "During \"God will destroy the city of Samaria\" (Micah 1:3), what takes place?",
         "options": [
-          "“So the Lord says: ‘I will destroy Samaria so...”",
-          "“Do not let our enemies in Gath know about...”",
-          "“Look! The Lord is leaving his home! He is coming down...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "King Nebuchadnezzar had said that the young men must study for three years",
+          "Some people told the king of Jericho",
+          "The Lord is leaving his home!",
+          "We are like sheep that live alone in a forest, with fields of grass all around us"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Look! The Lord is leaving his home! He is coming down...”",
+        "correctAnswer": "The Lord is leaving his home!",
         "reference": "Micah 1:3",
-        "explanation": "Micah 1:3 records: 'Look! The Lord is leaving his home! He is coming down to march across the earth's high mountains.'."
+        "explanation": "Micah 1:3 notes: the Lord is leaving his home!."
       },
       {
         "id": "mic-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Micah 1:4?",
+        "question": "In Micah 1:5, why will all these things happen?",
         "options": [
-          "“I will break all Samaria's idols into pieces. Fire...”",
-          "“You people who live in Shaphir, your enemies will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The mountains will melt under his feet, like wax melts near...”"
+          "Jacob's descendants have refused to obey God",
+          "The Lord has done great things",
+          "I will be with you",
+          "The men are just as guilty"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The mountains will melt under his feet, like wax melts near...”",
-        "reference": "Micah 1:4",
-        "explanation": "Micah 1:4 records: 'The mountains will melt under his feet, like wax melts near a fire. The valleys will break apart. Rocks will pour down the hills like water.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Jacob's descendants have refused to obey God",
+        "reference": "Micah 1:5",
+        "explanation": "Micah 1:5 explains that all these things will happen because Jacob's descendants have refused to obey God."
       },
       {
         "id": "mic-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Micah 1:5?",
+        "question": "In Micah Chapter 1, what happens after \"God will destroy the city of Samaria\"?",
         "options": [
-          "“All these things will happen because Jacob's descendants have refused to...”",
-          "“Because of this trouble, I will cry aloud and...”",
-          "“The people of Maroth hope for something good to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“All these things will happen because Jacob's descendants have refused to...”",
-        "reference": "Micah 1:5",
-        "explanation": "Micah 1:5 records: 'All these things will happen because Jacob's descendants have refused to obey God. Yes, it is because of the sins of Israel's people. Who has caused Israel's people to turn against God? It is their leaders in the city of Samaria! Where are the places that Judah's people worship false gods? They are in the city of Jerusalem!'."
-      },
-      {
-        "id": "mic-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Micah 1:6?",
-        "options": [
-          "“Samaria has bad wounds that will not get better....”",
-          "“So the Lord says: ‘I will destroy Samaria so that it...”",
-          "“You people of Lachish, get your horses and chariots...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So the Lord says: ‘I will destroy Samaria so that it...”",
-        "reference": "Micah 1:6",
-        "explanation": "Micah 1:6 records: 'So the Lord says: ‘I will destroy Samaria so that it becomes a heap of stones in a field. People will plant vineyards there! I will throw the stones from the city walls down into the valley. I will completely destroy all the buildings.'."
-      },
-      {
-        "id": "mic-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Micah 1:7?",
-        "options": [
-          "“Do not let our enemies in Gath know about...”",
-          "“You will have to say ‘goodbye’ to the people...”",
-          "“I will break all Samaria's idols into pieces. Fire will destroy...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God will punish the Israelites for their sins",
+          "Solomon brings God's Covenant Box to the temple",
+          "God will also punish Judah's people",
+          "Job says that his friends are not helping him"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“I will break all Samaria's idols into pieces. Fire will destroy...”",
-        "reference": "Micah 1:7",
-        "explanation": "Micah 1:7 records: 'I will break all Samaria's idols into pieces. Fire will destroy all the gifts that the people offered to their false gods. I will destroy all the images of the gods that they worshipped. Samaria's people paid prostitutes at those places. Now enemies will come and they will take away this money. They will use the money to pay prostitutes in other places.’'."
-      },
-      {
-        "id": "mic-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Micah 1:8?",
-        "options": [
-          "“You people who live in Shaphir, your enemies will...”",
-          "“People of Mareshah, the Lord will send an army...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Because of this trouble, I will cry aloud and I will...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Because of this trouble, I will cry aloud and I will...”",
-        "reference": "Micah 1:8",
-        "explanation": "Micah 1:8 records: 'Because of this trouble, I will cry aloud and I will weep. I will walk about without shoes or clothes. I will cry aloud like a wild dog. I will scream like an owl.'."
-      },
-      {
-        "id": "mic-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Micah 1:9?",
-        "options": [
-          "“Samaria has bad wounds that will not get better. Now the...”",
-          "“The people of Maroth hope for something good to...”",
-          "“This is the message that the Lord gave to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Samaria has bad wounds that will not get better. Now the...”",
-        "reference": "Micah 1:9",
-        "explanation": "Micah 1:9 records: 'Samaria has bad wounds that will not get better. Now the same trouble will happen to Judah! It has reached the gates of Jerusalem, the place where my people live.'."
-      },
-      {
-        "id": "mic-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Micah 1:10?",
-        "options": [
-          "“You people of Lachish, get your horses and chariots...”",
-          "“Do not let our enemies in Gath know about our trouble!...”",
-          "“This is the message that the Lord gave to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Do not let our enemies in Gath know about our trouble!...”",
-        "reference": "Micah 1:10",
-        "explanation": "Micah 1:10 records: 'Do not let our enemies in Gath know about our trouble! Do not show that you are sad! But you people in Beth-Leaphrah, roll in the dirt to show that you are upset.'."
+        "correctAnswer": "God will also punish Judah's people",
+        "reference": "Micah 1:8–16",
+        "explanation": "Following God will destroy the city of Samaria, the chapter moves to God will also punish Judah's people."
       }
     ],
     "2": [
       {
         "id": "mic-2-q1",
         "questionNumber": 1,
-        "question": "According to Micah 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Micah Chapter 2 begin?",
         "options": [
-          "It records: “Terrible trouble will happen to people who do wicked things. They...”",
-          "It begins with a prayer of thanksgiving for deliverance in Micah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Everyone will die",
+          "Do not listen to false messages",
+          "The prophet remembers that God is always faithful",
+          "God will punish wicked people"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Terrible trouble will happen to people who do wicked things. They...”",
-        "reference": "Micah 2:1",
-        "explanation": "The chapter begins directly with the statement: 'Terrible trouble will happen to people who do wicked things. They lie awake at night as they make evil plans. When morning comes, they do those wicked things. They have the power to do what they want.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God will punish wicked people",
+        "reference": "Micah 2:1–5",
+        "explanation": "Micah Chapter 2 opens with \"God will punish wicked people\"."
       },
       {
         "id": "mic-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Micah 2:2?",
+        "question": "During \"God will punish wicked people\" (Micah 2:3), what takes place?",
         "options": [
-          "“A time will come when the Lord's people receive...”",
-          "“They take from other people the fields that they want for...”",
-          "“You take for yourselves the beautiful homes of my...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Those people had iron chariots to help them fight",
+          "I do not like your incense",
+          "Issachar: 54,400 men",
+          "You will not be able to escape"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They take from other people the fields that they want for...”",
-        "reference": "Micah 2:2",
-        "explanation": "Micah 2:2 records: 'They take from other people the fields that they want for themselves. They also take the houses that they want. They cheat people to take their homes and their land. It is land that belongs to those people's families.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "You will not be able to escape",
+        "reference": "Micah 2:3",
+        "explanation": "Micah 2:3 notes: you will not be able to escape."
       },
       {
         "id": "mic-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Micah 2:3?",
+        "question": "During \"God will punish wicked people\" (Micah 2:4), what takes place?",
         "options": [
-          "“The people answered me, ‘Do not prophesy such bad...”",
-          "“Get up and go away! You can no longer...”",
-          "“So the Lord says this: ‘I am preparing to bring great...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Canaan's firstborn son was Sidon",
+          "Weep, you people who live near Jerusalem's market!",
+          "Nebuchadnezzar wanted young men who were strong and handsome",
+          "At that time, your enemies will laugh at you"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So the Lord says this: ‘I am preparing to bring great...”",
-        "reference": "Micah 2:3",
-        "explanation": "Micah 2:3 records: 'So the Lord says this: ‘I am preparing to bring great trouble to you. You will not be able to escape. It will be a time when you suffer very much. So you will no longer live as proud people.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "At that time, your enemies will laugh at you",
+        "reference": "Micah 2:4",
+        "explanation": "Micah 2:4 notes: at that time, your enemies will laugh at you."
       },
       {
         "id": "mic-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Micah 2:4?",
+        "question": "In Micah Chapter 2, what happens right after \"God will punish wicked people\"?",
         "options": [
-          "“You descendants of Jacob should not talk like that!...”",
-          "“A prophet might come to you and deceive you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“At that time, your enemies will laugh at you. They will...”"
+          "The people do not want to hear God's true message",
+          "Moses had given land to some of Israel's tribes",
+          "Hiram of Tyre makes things for the temple",
+          "Judah's people deserve punishment"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“At that time, your enemies will laugh at you. They will...”",
-        "reference": "Micah 2:4",
-        "explanation": "Micah 2:4 records: 'At that time, your enemies will laugh at you. They will sing this funeral song to insult you: “Great trouble has completely destroyed us! God is taking our land away from us. He has divided our land into pieces and he is giving it to our enemies.” ’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "The people do not want to hear God's true message",
+        "reference": "Micah 2:6–11",
+        "explanation": "After God will punish wicked people, the narrative moves to the people do not want to hear God's true message."
       },
       {
         "id": "mic-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Micah 2:5?",
+        "question": "Which event brings Micah Chapter 2 to a close?",
         "options": [
-          "“A time will come when the Lord's people receive their land...”",
-          "“The Lord says: ‘You have become like enemies among...”",
-          "“Descendants of Jacob, I will bring you all together...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“A time will come when the Lord's people receive their land...”",
-        "reference": "Micah 2:5",
-        "explanation": "Micah 2:5 records: 'A time will come when the Lord's people receive their land again. But you will not receive any part for yourselves.'."
-      },
-      {
-        "id": "mic-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Micah 2:6?",
-        "options": [
-          "“You take for yourselves the beautiful homes of my...”",
-          "“The people answered me, ‘Do not prophesy such bad things against...”",
-          "“Terrible trouble will happen to people who do wicked...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The people answered me, ‘Do not prophesy such bad things against...”",
-        "reference": "Micah 2:6",
-        "explanation": "Micah 2:6 records: 'The people answered me, ‘Do not prophesy such bad things against us! Do not say that the Lord will cause trouble for us and make us ashamed!’'."
-      },
-      {
-        "id": "mic-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Micah 2:7?",
-        "options": [
-          "“Get up and go away! You can no longer...”",
-          "“Terrible trouble will happen to people who do wicked...”",
-          "“You descendants of Jacob should not talk like that! Do you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "7: A storm of hail destroys many things",
+          "Jerusalem will be great again",
+          "God promises to bring his people back together",
+          "Job thinks about life after death"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“You descendants of Jacob should not talk like that! Do you...”",
-        "reference": "Micah 2:7",
-        "explanation": "Micah 2:7 records: 'You descendants of Jacob should not talk like that! Do you think that the Lord will always be patient with you? But people who do things that are right will be happy when they hear my message.'."
-      },
-      {
-        "id": "mic-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Micah 2:8?",
-        "options": [
-          "“A prophet might come to you and deceive you...”",
-          "“They take from other people the fields that they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord says: ‘You have become like enemies among my people....”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord says: ‘You have become like enemies among my people....”",
-        "reference": "Micah 2:8",
-        "explanation": "Micah 2:8 records: 'The Lord says: ‘You have become like enemies among my people. You take shirts from people who think they are safe. You rob soldiers who are returning home from war.'."
-      },
-      {
-        "id": "mic-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Micah 2:9?",
-        "options": [
-          "“You take for yourselves the beautiful homes of my people's women....”",
-          "“Descendants of Jacob, I will bring you all together...”",
-          "“So the Lord says this: ‘I am preparing to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You take for yourselves the beautiful homes of my people's women....”",
-        "reference": "Micah 2:9",
-        "explanation": "Micah 2:9 records: 'You take for yourselves the beautiful homes of my people's women. You cheat their children and you take away the good things that I have given to them.'."
-      },
-      {
-        "id": "mic-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Micah 2:10?",
-        "options": [
-          "“Terrible trouble will happen to people who do wicked...”",
-          "“Get up and go away! You can no longer live safely...”",
-          "“At that time, your enemies will laugh at you....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Get up and go away! You can no longer live safely...”",
-        "reference": "Micah 2:10",
-        "explanation": "Micah 2:10 records: 'Get up and go away! You can no longer live safely in this place. You have caused it to become an unclean place and that will completely destroy it.'."
+        "correctAnswer": "God promises to bring his people back together",
+        "reference": "Micah 2:12–13",
+        "explanation": "The final section of Micah Chapter 2 covers God promises to bring his people back together."
       }
     ],
     "3": [
       {
         "id": "mic-3-q1",
         "questionNumber": 1,
-        "question": "According to Micah 3:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Micah Chapter 3?",
         "options": [
-          "It records: “Then I said, ‘Listen to me, leaders of Jacob's people! You are th...”",
-          "It begins with a prayer of thanksgiving for deliverance in Micah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Rules about diseases in a person's skin",
+          "Micah warns Israel's wicked leaders",
+          "Samuel speaks to the Israelites for the last time",
+          "The list of the Jews who returned to Jerusalem"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Then I said, ‘Listen to me, leaders of Jacob's people! You are th...”",
-        "reference": "Micah 3:1",
-        "explanation": "The chapter begins directly with the statement: 'Then I said, ‘Listen to me, leaders of Jacob's people! You are the rulers of Israel. You ought to know what is right and what is wrong.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Micah warns Israel's wicked leaders",
+        "reference": "Micah 3:1–12",
+        "explanation": "Micah Chapter 3 centers on micah warns Israel's wicked leaders."
       },
       {
         "id": "mic-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Micah 3:2?",
+        "question": "During \"Micah warns Israel's wicked leaders\" (Micah 3:1), what takes place?",
         "options": [
-          "“The Lord says, ‘I say this about the false...”",
-          "“But you hate what is good, and you love what is...”",
-          "“So listen to this, you leaders of Jacob's people....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Nebuchadnezzar wanted young men who were strong and handsome",
+          "You are the rulers of Israel",
+          "But they all say that they trust the Lord",
+          "And the people will die"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“But you hate what is good, and you love what is...”",
-        "reference": "Micah 3:2",
-        "explanation": "Micah 3:2 records: 'But you hate what is good, and you love what is evil. You are cruel to my people, as if you are tearing the skin off their bones.'."
+        "correctAnswer": "You are the rulers of Israel",
+        "reference": "Micah 3:1",
+        "explanation": "Micah 3:1 notes: you are the rulers of Israel."
       },
       {
         "id": "mic-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Micah 3:3?",
+        "question": "During \"Micah warns Israel's wicked leaders\" (Micah 3:2), what takes place?",
         "options": [
-          "“Because of that, it will become like night for...”",
-          "“You use murder and violence to build Jerusalem, the...”",
-          "“You are like butchers who think that my people are meat....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But you hate what is good, and you love what is evil",
+          "There was as much wood from cedar trees as there were fig trees that grew in the low hills",
+          "As a result, people have done disgusting things in Jerusalem and in all Israel",
+          "Then the Lord touched my mouth with his hand"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“You are like butchers who think that my people are meat....”",
-        "reference": "Micah 3:3",
-        "explanation": "Micah 3:3 records: 'You are like butchers who think that my people are meat. You want to remove their skin and break their bones. You cut them into pieces like meat, so that you can cook it in a pot.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "But you hate what is good, and you love what is evil",
+        "reference": "Micah 3:2",
+        "explanation": "Micah 3:2 notes: but you hate what is good, and you love what is evil."
       },
       {
         "id": "mic-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Micah 3:4?",
+        "question": "During \"Micah warns Israel's wicked leaders\" (Micah 3:3), what takes place?",
         "options": [
-          "“Then the prophets and diviners will all be ashamed....”",
-          "“Jerusalem's leaders accept bribes when they judge people in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“One day, the wicked people will call to the Lord for...”"
+          "A messenger is coming with good news for you",
+          "You are like butchers who think that my people are meat",
+          "I will take away the wool and the linen",
+          "You caused Jerusalem's people to turn against God"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“One day, the wicked people will call to the Lord for...”",
-        "reference": "Micah 3:4",
-        "explanation": "Micah 3:4 records: 'One day, the wicked people will call to the Lord for help, but he will not answer them. He will not listen to their prayers, because of the evil things that they have done.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "You are like butchers who think that my people are meat",
+        "reference": "Micah 3:3",
+        "explanation": "Micah 3:3 notes: you are like butchers who think that my people are meat."
       },
       {
         "id": "mic-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Micah 3:5?",
+        "question": "During \"Micah warns Israel's wicked leaders\" (Micah 3:4), what takes place?",
         "options": [
-          "“The Lord says, ‘I say this about the false prophets who...”",
-          "“But as for me, the Lord's Spirit fills me...”",
-          "“Then I said, ‘Listen to me, leaders of Jacob's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord says, ‘I say this about the false prophets who...”",
-        "reference": "Micah 3:5",
-        "explanation": "Micah 3:5 records: 'The Lord says, ‘I say this about the false prophets who are deceiving my people: If someone gives them food, they promise that person will have peace. But if someone does not feed them, they say that war will bring trouble to that person.'."
-      },
-      {
-        "id": "mic-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Micah 3:6?",
-        "options": [
-          "“So listen to this, you leaders of Jacob's people....”",
-          "“Because of that, it will become like night for you prophets....”",
-          "“Then I said, ‘Listen to me, leaders of Jacob's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Because of that, it will become like night for you prophets....”",
-        "reference": "Micah 3:6",
-        "explanation": "Micah 3:6 records: 'Because of that, it will become like night for you prophets. You will not receive any more visions. You will be completely in the dark. You will no longer see signs about future times. The sun will no longer shine on you. Even in the daytime, you will be in the dark.'."
-      },
-      {
-        "id": "mic-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Micah 3:7?",
-        "options": [
-          "“You use murder and violence to build Jerusalem, the...”",
-          "“But you hate what is good, and you love...”",
-          "“Then the prophets and diviners will all be ashamed. They will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Then the prophets and diviners will all be ashamed. They will...”",
-        "reference": "Micah 3:7",
-        "explanation": "Micah 3:7 records: 'Then the prophets and diviners will all be ashamed. They will shut their mouths because they have no message from me.’'."
-      },
-      {
-        "id": "mic-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Micah 3:8?",
-        "options": [
-          "“Jerusalem's leaders accept bribes when they judge people in...”",
-          "“You are like butchers who think that my people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But as for me, the Lord's Spirit fills me with power....”"
+          "You are the rulers of Israel",
+          "I will punish your descendants",
+          "Yes, I will destroy all your images of false gods",
+          "One day, the wicked people will call to the Lord for help, but he will not answer them"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“But as for me, the Lord's Spirit fills me with power....”",
-        "reference": "Micah 3:8",
-        "explanation": "Micah 3:8 records: 'But as for me, the Lord's Spirit fills me with power. He helps me to know what is right. So I am brave enough to warn Israel's people about their sins. Jacob's descendants have turned against the Lord.'."
-      },
-      {
-        "id": "mic-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Micah 3:9?",
-        "options": [
-          "“So listen to this, you leaders of Jacob's people. You are...”",
-          "“Then I said, ‘Listen to me, leaders of Jacob's...”",
-          "“One day, the wicked people will call to the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So listen to this, you leaders of Jacob's people. You are...”",
-        "reference": "Micah 3:9",
-        "explanation": "Micah 3:9 records: 'So listen to this, you leaders of Jacob's people. You are the rulers of Israel. But you hate justice. You take what is right and you make it seem wrong.'."
-      },
-      {
-        "id": "mic-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Micah 3:10?",
-        "options": [
-          "“Then I said, ‘Listen to me, leaders of Jacob's...”",
-          "“You use murder and violence to build Jerusalem, the city of Zion.”",
-          "“The Lord says, ‘I say this about the false...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You use murder and violence to build Jerusalem, the city of Zion.”",
-        "reference": "Micah 3:10",
-        "explanation": "Micah 3:10 records: 'You use murder and violence to build Jerusalem, the city of Zion.'."
+        "correctAnswer": "One day, the wicked people will call to the Lord for help, but he will not answer them",
+        "reference": "Micah 3:4",
+        "explanation": "Micah 3:4 notes: one day, the wicked people will call to the Lord for help, but he will not answer them."
       }
     ],
     "4": [
       {
         "id": "mic-4-q1",
         "questionNumber": 1,
-        "question": "According to Micah 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Micah Chapter 4 begin?",
         "options": [
-          "It records: “In the last days, the mountain of the Lord's temple will be great...”",
-          "It begins with a prayer of thanksgiving for deliverance in Micah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Money does not make people happy",
+          "A royal wedding",
+          "Micah warns Israel's wicked leaders",
+          "In the future many people will worship God"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “In the last days, the mountain of the Lord's temple will be great...”",
-        "reference": "Micah 4:1",
-        "explanation": "The chapter begins directly with the statement: 'In the last days, the mountain of the Lord's temple will be great. It will stand higher than all other mountains. It will stand above all the hills. Crowds of people will go there all the time.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "In the future many people will worship God",
+        "reference": "Micah 4:1–5",
+        "explanation": "Micah Chapter 4 opens with \"In the future many people will worship God\"."
       },
       {
         "id": "mic-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Micah 4:2?",
+        "question": "From where will the Lord's message go out in Micah 4:2?",
         "options": [
-          "“People of other nations serve their own gods. But...”",
-          "“As they come, people from many nations will say, ‘Come! We...”",
-          "“Jerusalem, it seems that you are shouting loudly because...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jerusalem",
+          "Jericho",
+          "Bethel",
+          "Hebron"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“As they come, people from many nations will say, ‘Come! We...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Jerusalem",
         "reference": "Micah 4:2",
-        "explanation": "Micah 4:2 records: 'As they come, people from many nations will say, ‘Come! We will go up to the mountain of the Lord, Jacob's God. We will go to worship him at his temple. He will teach us his laws. Then we can live in a way that pleases him.’ Zion will be the place where people learn about God. The Lord's message will go out from Jerusalem.'."
+        "explanation": "Micah 4:2 places this event in/at Jerusalem."
       },
       {
         "id": "mic-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Micah 4:3?",
+        "question": "During \"In the future many people will worship God\" (Micah 4:3), what takes place?",
         "options": [
-          "“The Lord says, ‘At that time, I will bring...”",
-          "“Yes, you people of Zion should shake and scream,...”",
-          "“The Lord will judge between the people of many nations. When...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "When you offer an animal as a sacrifice at your festivals",
+          "The Lord will judge between the people of many nations",
+          "The living things went wherever the spirit wanted them to go",
+          "There were 5,400 things made from gold and silver"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The Lord will judge between the people of many nations. When...”",
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The Lord will judge between the people of many nations",
         "reference": "Micah 4:3",
-        "explanation": "Micah 4:3 records: 'The Lord will judge between the people of many nations. When they argue together, he will decide who is right. They will take their swords and they will make them into ploughs. Their spears will become knives to cut their vines. Nations will no longer need weapons to attack other nations. They will not prepare to fight wars any more.'."
+        "explanation": "Micah 4:3 notes: the Lord will judge between the people of many nations."
       },
       {
         "id": "mic-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Micah 4:4?",
+        "question": "During \"In the future many people will worship God\" (Micah 4:4), what takes place?",
         "options": [
-          "“They are like weak people who cannot walk properly....”",
-          "“Many nations have now come together to attack your...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Everyone will sit under their own vine and under their own...”"
+          "You always continue to love your people, as you have promised to do",
+          "Everyone will sit under their own vine and under their own fig tree",
+          "I have stopped the rain, so that your fields and the hills have become dry",
+          "You will no longer worship those things that you yourselves have made"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Everyone will sit under their own vine and under their own...”",
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Everyone will sit under their own vine and under their own fig tree",
         "reference": "Micah 4:4",
-        "explanation": "Micah 4:4 records: 'Everyone will sit under their own vine and under their own fig tree. Nobody will make them afraid any more. The Lord Almighty has promised that this will happen.'."
+        "explanation": "Micah 4:4 notes: everyone will sit under their own vine and under their own fig tree."
       },
       {
         "id": "mic-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Micah 4:5?",
+        "question": "In Micah Chapter 4, what happens after \"In the future many people will worship God\"?",
         "options": [
-          "“People of other nations serve their own gods. But we will...”",
-          "“And as for you, Jerusalem, you have been a...”",
-          "“But they do not know the Lord's thoughts. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God will bring his people home again",
+          "Amos has a vision of a wall that God measures",
+          "More of Solomon's proverbs",
+          "Nahum warns Nineveh's people that God will destroy them"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“People of other nations serve their own gods. But we will...”",
-        "reference": "Micah 4:5",
-        "explanation": "Micah 4:5 records: 'People of other nations serve their own gods. But we will serve the Lord our God for ever.'."
-      },
-      {
-        "id": "mic-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Micah 4:6?",
-        "options": [
-          "“Jerusalem, it seems that you are shouting loudly because...”",
-          "“The Lord says, ‘At that time, I will bring back together...”",
-          "“In the last days, the mountain of the Lord's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord says, ‘At that time, I will bring back together...”",
-        "reference": "Micah 4:6",
-        "explanation": "Micah 4:6 records: 'The Lord says, ‘At that time, I will bring back together the people that I have punished. I caused them to suffer in other countries, but I will bring them back together.'."
-      },
-      {
-        "id": "mic-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Micah 4:7?",
-        "options": [
-          "“Yes, you people of Zion should shake and scream,...”",
-          "“In the last days, the mountain of the Lord's...”",
-          "“They are like weak people who cannot walk properly. But I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“They are like weak people who cannot walk properly. But I...”",
-        "reference": "Micah 4:7",
-        "explanation": "Micah 4:7 records: 'They are like weak people who cannot walk properly. But I will cause those weak people to become strong again. My people who have gone away will become a great nation. Then I, the Lord, will rule from Mount Zion. I will be their king from that time and for ever.'."
-      },
-      {
-        "id": "mic-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Micah 4:8?",
-        "options": [
-          "“Many nations have now come together to attack your...”",
-          "“As they come, people from many nations will say,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“And as for you, Jerusalem, you have been a strong place...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“And as for you, Jerusalem, you have been a strong place...”",
-        "reference": "Micah 4:8",
-        "explanation": "Micah 4:8 records: 'And as for you, Jerusalem, you have been a strong place for Zion's people to live in. You have taken care of your people as a shepherd takes care of his sheep. At that time, you will again be an important place where a king rules with authority.’'."
-      },
-      {
-        "id": "mic-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Micah 4:9?",
-        "options": [
-          "“Jerusalem, it seems that you are shouting loudly because you have...”",
-          "“But they do not know the Lord's thoughts. They...”",
-          "“The Lord will judge between the people of many...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Jerusalem, it seems that you are shouting loudly because you have...”",
-        "reference": "Micah 4:9",
-        "explanation": "Micah 4:9 records: 'Jerusalem, it seems that you are shouting loudly because you have no king to lead you. You are crying like people who have no wise leader. You sound like a pregnant woman who has great pain because she is giving birth to a baby.'."
-      },
-      {
-        "id": "mic-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Micah 4:10?",
-        "options": [
-          "“In the last days, the mountain of the Lord's...”",
-          "“Yes, you people of Zion should shake and scream, like a...”",
-          "“Everyone will sit under their own vine and under...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Yes, you people of Zion should shake and scream, like a...”",
-        "reference": "Micah 4:10",
-        "explanation": "Micah 4:10 records: 'Yes, you people of Zion should shake and scream, like a woman who is giving birth. Soon you will have to leave your city. You will live out in the fields. You will have to go and live in Babylon. But there the Lord will rescue you. He will save you from the power of your enemies.'."
+        "correctAnswer": "God will bring his people home again",
+        "reference": "Micah 4:6–13",
+        "explanation": "Following in the future many people will worship God, the chapter moves to God will bring his people home again."
       }
     ],
     "5": [
       {
         "id": "mic-5-q1",
         "questionNumber": 1,
-        "question": "According to Micah 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Micah Chapter 5 begin?",
         "options": [
-          "It records: “People of Jerusalem, prepare your soldiers to fight! Our enemies ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Micah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Life is short so enjoy it",
+          "The Philistines send God's Covenant Box back to Israel",
+          "God will choose a ruler who will be born in Bethlehem",
+          "1: Moses causes water to become blood"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “People of Jerusalem, prepare your soldiers to fight! Our enemies ...”",
-        "reference": "Micah 5:1",
-        "explanation": "The chapter begins directly with the statement: 'People of Jerusalem, prepare your soldiers to fight! Our enemies are all around the city. They are ready to attack us. They will use a stick to hit Israel's ruler on his face.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God will choose a ruler who will be born in Bethlehem",
+        "reference": "Micah 5:1–6",
+        "explanation": "Micah Chapter 5 opens with \"God will choose a ruler who will be born in Bethlehem\"."
       },
       {
         "id": "mic-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Micah 5:2?",
+        "question": "During \"God will choose a ruler who will be born in Bethlehem\" (Micah 5:3), what takes place?",
         "options": [
-          "“He is the one who will give peace to...”",
-          "“‘I speak to you, Bethlehem Ephrathah. You are only a very...”",
-          "“Israel's people, you will win against your enemies. You...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You fill your homes with valuable things that you have taken from other people",
+          "Then they will throw you away with all the other dirty bits",
+          "Esau's descendants in Edom may say, But the Lord Almighty says",
+          "So the Lord will put Israel's people under the power of their enemies"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“‘I speak to you, Bethlehem Ephrathah. You are only a very...”",
-        "reference": "Micah 5:2",
-        "explanation": "Micah 5:2 records: '‘I speak to you, Bethlehem Ephrathah. You are only a very small town among all the towns of Judah. But I will cause someone to be born in you who will rule Israel on my behalf. He will be someone whose family started a very long time ago.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "So the Lord will put Israel's people under the power of their enemies",
+        "reference": "Micah 5:3",
+        "explanation": "Micah 5:3 notes: so the Lord will put Israel's people under the power of their enemies."
       },
       {
         "id": "mic-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Micah 5:3?",
+        "question": "During \"God will choose a ruler who will be born in Bethlehem\" (Micah 5:4), what takes place?",
         "options": [
-          "“These leaders will use their weapons to take power...”",
-          "“The Lord says, ‘At that time, I will remove...”",
-          "“So the Lord will put Israel's people under the power of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "There was a man whose name was Elkanah",
+          "So I will destroy those people too",
+          "The Lord his God will give him royal authority to rule",
+          "Listen to the Lord as he calls to the city of Jerusalem!"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“So the Lord will put Israel's people under the power of...”",
-        "reference": "Micah 5:3",
-        "explanation": "Micah 5:3 records: 'So the Lord will put Israel's people under the power of their enemies. That will continue until the time when the pregnant woman gives birth. Then the ruler's own people will return. They will join again with their relatives, Israel's people.'."
+        "correctAnswer": "The Lord his God will give him royal authority to rule",
+        "reference": "Micah 5:4",
+        "explanation": "Micah 5:4 notes: the Lord his God will give him royal authority to rule."
       },
       {
         "id": "mic-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Micah 5:4?",
+        "question": "In Micah Chapter 5, what happens right after \"God will choose a ruler who will be born in Bethlehem\"?",
         "options": [
-          "“Jacob's descendants who remain will live among many nations....”",
-          "“I will destroy the cities in your land. I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“This ruler will take his place as king. He will take...”"
+          "False prophets have deceived God's people",
+          "The descendants of Terah",
+          "Abram and his nephew Lot go different ways",
+          "God's people will win against their enemies"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“This ruler will take his place as king. He will take...”",
-        "reference": "Micah 5:4",
-        "explanation": "Micah 5:4 records: 'This ruler will take his place as king. He will take care of his people, as a shepherd takes care of his sheep. He will rule with the strength of the Lord. The Lord his God will give him royal authority to rule. His people will live safely because all people will give him honour. People everywhere in the whole earth will know that he is great.'."
+        "correctAnswer": "God's people will win against their enemies",
+        "reference": "Micah 5:7–9",
+        "explanation": "After God will choose a ruler who will be born in Bethlehem, the narrative moves to God's people will win against their enemies."
       },
       {
         "id": "mic-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Micah 5:5?",
+        "question": "Which event brings Micah Chapter 5 to a close?",
         "options": [
-          "“He is the one who will give peace to his people....”",
-          "“Jacob's descendants who remain will live among other people...”",
-          "“I will remove the magic things that you use....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“He is the one who will give peace to his people....”",
-        "reference": "Micah 5:5",
-        "explanation": "Micah 5:5 records: 'He is the one who will give peace to his people. If Assyria's army attacks our country, they may try to destroy our strong buildings. But we will choose our best leaders to fight against them, seven or eight leaders, as many as we need.'."
-      },
-      {
-        "id": "mic-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Micah 5:6?",
-        "options": [
-          "“Israel's people, you will win against your enemies. You...”",
-          "“These leaders will use their weapons to take power over Assyria,...”",
-          "“I will remove the idols and the stone pillars...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“These leaders will use their weapons to take power over Assyria,...”",
-        "reference": "Micah 5:6",
-        "explanation": "Micah 5:6 records: 'These leaders will use their weapons to take power over Assyria, Nimrod's land. Assyria's soldiers may march into our land and try to attack us. But our ruler will save us from them.'."
-      },
-      {
-        "id": "mic-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Micah 5:7?",
-        "options": [
-          "“The Lord says, ‘At that time, I will remove...”",
-          "“I will pull out the Asherah poles that you...”",
-          "“Jacob's descendants who remain will live among many nations. The Lord...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God tells Moses to speak to Pharaoh",
+          "God will punish the people of Moab",
+          "God wants people to obey him",
+          "King Joash rules Judah"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Jacob's descendants who remain will live among many nations. The Lord...”",
-        "reference": "Micah 5:7",
-        "explanation": "Micah 5:7 records: 'Jacob's descendants who remain will live among many nations. The Lord will cause them to bless other people. They will be like dew or rain which helps plants to grow. They will not hope for other people to help them. Instead, they will trust in the Lord.'."
-      },
-      {
-        "id": "mic-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Micah 5:8?",
-        "options": [
-          "“I will destroy the cities in your land. I...”",
-          "“People of Jerusalem, prepare your soldiers to fight! Our...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Jacob's descendants who remain will live among other people in many...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Jacob's descendants who remain will live among other people in many...”",
-        "reference": "Micah 5:8",
-        "explanation": "Micah 5:8 records: 'Jacob's descendants who remain will live among other people in many different nations. They will be like a lion that lives among other animals in the forest. They will be like a strong young lion that is in a field of sheep. It catches the sheep and it tears them in pieces. Nobody can save those sheep.'."
-      },
-      {
-        "id": "mic-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Micah 5:9?",
-        "options": [
-          "“Israel's people, you will win against your enemies. You will remove...”",
-          "“I will remove the magic things that you use....”",
-          "“People of Jerusalem, prepare your soldiers to fight! Our...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Israel's people, you will win against your enemies. You will remove...”",
-        "reference": "Micah 5:9",
-        "explanation": "Micah 5:9 records: 'Israel's people, you will win against your enemies. You will remove them from the earth!'."
-      },
-      {
-        "id": "mic-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Micah 5:10?",
-        "options": [
-          "“I will remove the idols and the stone pillars...”",
-          "“The Lord says, ‘At that time, I will remove your horses...”",
-          "“‘I speak to you, Bethlehem Ephrathah. You are only...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord says, ‘At that time, I will remove your horses...”",
-        "reference": "Micah 5:10",
-        "explanation": "Micah 5:10 records: 'The Lord says, ‘At that time, I will remove your horses from you. I will also destroy your chariots.'."
+        "correctAnswer": "God wants people to obey him",
+        "reference": "Micah 5:10–15",
+        "explanation": "The final section of Micah Chapter 5 covers God wants people to obey him."
       }
     ],
     "6": [
       {
         "id": "mic-6-q1",
         "questionNumber": 1,
-        "question": "According to Micah 6:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Micah Chapter 6 begin?",
         "options": [
-          "It records: “Listen to what the Lord says: ‘Stand up! Explain why you think yo...”",
-          "It begins with a prayer of thanksgiving for deliverance in Micah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Ammonites fight against Israel",
+          "God accuses his people",
+          "Only God knows what will happen in the future",
+          "Daniel sees a vision of a sheep and a goat"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Listen to what the Lord says: ‘Stand up! Explain why you think yo...”",
-        "reference": "Micah 6:1",
-        "explanation": "The chapter begins directly with the statement: 'Listen to what the Lord says: ‘Stand up! Explain why you think you are not guilty. Let the mountains and the hills hear what you have to say.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God accuses his people",
+        "reference": "Micah 6:1–5",
+        "explanation": "Micah Chapter 6 opens with \"God accuses his people\"."
       },
       {
         "id": "mic-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Micah 6:2?",
+        "question": "During \"God accuses his people\" (Micah 6:2), what takes place?",
         "options": [
-          "“My people, remember how King Balak of Moab wanted...”",
-          "“Mountains and strong foundations of the earth, you should also listen...”",
-          "“Listen to the Lord as he calls to the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Ham's sons were: Cush, Mizraim, Put and Canaan",
+          "The soldiers wave their spears in the air",
+          "Mountains and strong foundations of the earth, you should also listen to me",
+          "On the first day of the next month, the Lord told Haggai to speak to Zerubbabel, Judah's ruler"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Mountains and strong foundations of the earth, you should also listen...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Mountains and strong foundations of the earth, you should also listen to me",
         "reference": "Micah 6:2",
-        "explanation": "Micah 6:2 records: 'Mountains and strong foundations of the earth, you should also listen to me. I, the Lord, am accusing my people. Israel's people have turned against me. That is why I argue against them.'."
+        "explanation": "Micah 6:2 notes: mountains and strong foundations of the earth, you should also listen to me."
       },
       {
         "id": "mic-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Micah 6:3?",
+        "question": "During \"God accuses his people\" (Micah 6:3), what takes place?",
         "options": [
-          "“When I come to meet the Lord, what offering...”",
-          "“I will not forget the wicked things that you...”",
-          "“My people, what bad things have I done to you? How...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Instead, you love us with a faithful love",
+          "If you bake your grain in an oven before you offer it, this is what you must do",
+          "I shout aloud to you, but you do nothing to make us safe",
+          "How have I given you trouble?"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“My people, what bad things have I done to you? How...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "How have I given you trouble?",
         "reference": "Micah 6:3",
-        "explanation": "Micah 6:3 records: 'My people, what bad things have I done to you? How have I given you trouble? Answer me!'."
+        "explanation": "Micah 6:3 notes: how have I given you trouble?."
       },
       {
         "id": "mic-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Micah 6:4?",
+        "question": "In Micah Chapter 6, what happens right after \"God accuses his people\"?",
         "options": [
-          "“Perhaps he will accept a gift of a thousand...”",
-          "“I will not forgive you when you use false...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I brought you out of Egypt. I rescued you from that...”"
+          "God's message for King Ahaz",
+          "God always does what is right",
+          "The descendants of Ram",
+          "How God wants his people to please him"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“I brought you out of Egypt. I rescued you from that...”",
-        "reference": "Micah 6:4",
-        "explanation": "Micah 6:4 records: 'I brought you out of Egypt. I rescued you from that place where you had been slaves. I sent Moses to lead you, as well as Aaron and Miriam.'."
+        "correctAnswer": "How God wants his people to please him",
+        "reference": "Micah 6:6–8",
+        "explanation": "After God accuses his people, the narrative moves to how God wants his people to please him."
       },
       {
         "id": "mic-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Micah 6:5?",
+        "question": "Which event brings Micah Chapter 6 to a close?",
         "options": [
-          "“My people, remember how King Balak of Moab wanted to hurt...”",
-          "“No! The Lord has told each of you what...”",
-          "“The rich people among you use violence to get...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God will punish wicked people",
+          "God commands his people to build the temple",
+          "God will take care of his people in Judah",
+          "Jerusalem will be great again"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“My people, remember how King Balak of Moab wanted to hurt...”",
-        "reference": "Micah 6:5",
-        "explanation": "Micah 6:5 records: 'My people, remember how King Balak of Moab wanted to hurt you. And remember how Beor's son Balaam answered him. Remember also how you travelled from Shittim to Gilgal. If you think about these things, you will agree that I, the Lord, have done good things for you.’'."
-      },
-      {
-        "id": "mic-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Micah 6:6?",
-        "options": [
-          "“Listen to the Lord as he calls to the...”",
-          "“When I come to meet the Lord, what offering should I...”",
-          "“So I will punish you with pain because of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“When I come to meet the Lord, what offering should I...”",
-        "reference": "Micah 6:6",
-        "explanation": "Micah 6:6 records: 'When I come to meet the Lord, what offering should I bring with me? I bend down low to worship him, the mighty God. Should I bring calves that are one year old to make burnt offerings to him?'."
-      },
-      {
-        "id": "mic-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Micah 6:7?",
-        "options": [
-          "“I will not forget the wicked things that you...”",
-          "“You will eat, but you will not have enough....”",
-          "“Perhaps he will accept a gift of a thousand male sheep,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Perhaps he will accept a gift of a thousand male sheep,...”",
-        "reference": "Micah 6:7",
-        "explanation": "Micah 6:7 records: 'Perhaps he will accept a gift of a thousand male sheep, or ten thousand rivers of olive oil. I have turned against God. Should I offer to God my firstborn son to pay for my sin? If I give my own child to him as a sacrifice, will that be enough to pay for my sin?'."
-      },
-      {
-        "id": "mic-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Micah 6:8?",
-        "options": [
-          "“I will not forgive you when you use false...”",
-          "“You will plant seeds for crops, but you will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“No! The Lord has told each of you what is good....”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“No! The Lord has told each of you what is good....”",
-        "reference": "Micah 6:8",
-        "explanation": "Micah 6:8 records: 'No! The Lord has told each of you what is good. He has shown you how he wants you to live. You must do what is right and fair. You must always be kind to other people. And you must be careful to obey your God.'."
-      },
-      {
-        "id": "mic-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Micah 6:9?",
-        "options": [
-          "“Listen to the Lord as he calls to the city of...”",
-          "“The rich people among you use violence to get...”",
-          "“Listen to what the Lord says: ‘Stand up! Explain...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Listen to the Lord as he calls to the city of...”",
-        "reference": "Micah 6:9",
-        "explanation": "Micah 6:9 records: 'Listen to the Lord as he calls to the city of Jerusalem! If you are wise, you will respect his authority. He says, ‘Listen to me, you people who have met together in the city.'."
-      },
-      {
-        "id": "mic-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Micah 6:10?",
-        "options": [
-          "“So I will punish you with pain because of...”",
-          "“I will not forget the wicked things that you do. You...”",
-          "“Listen to what the Lord says: ‘Stand up! Explain...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I will not forget the wicked things that you do. You...”",
-        "reference": "Micah 6:10",
-        "explanation": "Micah 6:10 records: 'I will not forget the wicked things that you do. You fill your homes with valuable things that you have taken from other people. You use false weights to measure the food that you sell. I hate those things.'."
+        "correctAnswer": "God will punish wicked people",
+        "reference": "Micah 6:9–16",
+        "explanation": "The final section of Micah Chapter 6 covers God will punish wicked people."
       }
     ],
     "7": [
       {
         "id": "mic-7-q1",
         "questionNumber": 1,
-        "question": "According to Micah 7:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Micah Chapter 7 begin?",
         "options": [
-          "It records: “I am very sad and upset! I am like someone who is looking for fru...”",
-          "It begins with a prayer of thanksgiving for deliverance in Micah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The people have not obeyed God's covenant with them",
+          "Israel's sin makes Micah very sad",
+          "The people who repaired Jerusalem's walls",
+          "God will punish the Israelites in Samaria"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I am very sad and upset! I am like someone who is looking for fru...”",
-        "reference": "Micah 7:1",
-        "explanation": "The chapter begins directly with the statement: 'I am very sad and upset! I am like someone who is looking for fruit to eat. But other people have picked the fruit already. I would love to find some grapes or some fresh figs that I could eat. But none of them remain on the trees.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Israel's sin makes Micah very sad",
+        "reference": "Micah 7:1–7",
+        "explanation": "Micah Chapter 7 opens with \"Israel's sin makes Micah very sad\"."
       },
       {
         "id": "mic-7-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Micah 7:2?",
+        "question": "In Micah Chapter 7, what happens right after \"Israel's sin makes Micah very sad\"?",
         "options": [
-          "“Do not trust anyone, even your special friend. You...”",
-          "“No faithful people now remain in the land. People who do...”",
-          "“I have not obeyed the Lord, so I must...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Israel's enemies take Daniel and his friends to Babylon",
+          "Ruth meets Boaz when she works in his field",
+          "Israel's enemies will be ashamed",
+          "King Joash of Judah dies"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“No faithful people now remain in the land. People who do...”",
-        "reference": "Micah 7:2",
-        "explanation": "Micah 7:2 records: 'No faithful people now remain in the land. People who do what is right have completely disappeared. Everyone is waiting for a chance to murder someone. They are like hunters who use traps to catch their friends.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Israel's enemies will be ashamed",
+        "reference": "Micah 7:8–10",
+        "explanation": "After Israel's sin makes Micah very sad, the narrative moves to Israel's enemies will be ashamed."
       },
       {
         "id": "mic-7-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Micah 7:4?",
+        "question": "In Micah Chapter 7, what happens right after \"Israel's enemies will be ashamed\"?",
         "options": [
-          "“But as for me, I will continue to hope...”",
-          "“The time will come when you will build again...”",
-          "“Even the best person is as useless as a thorn bush....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The tribe of Ephraim",
+          "The Israelites travelled in the desert for 40 years",
+          "Jerusalem will be great again",
+          "God will bless his people if they obey him"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Even the best person is as useless as a thorn bush....”",
-        "reference": "Micah 7:4",
-        "explanation": "Micah 7:4 records: 'Even the best person is as useless as a thorn bush. The most honest people are worse than thorn bushes. The time will soon be here when the Lord will punish you. The prophets warned you that this time would come. It will cause you to become confused.'."
+        "correctAnswer": "Jerusalem will be great again",
+        "reference": "Micah 7:11–13",
+        "explanation": "After Israel's enemies will be ashamed, the narrative moves to Jerusalem will be great again."
       },
       {
         "id": "mic-7-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Micah 7:6?",
+        "question": "In Micah 7:13, why will but the earth become an empty desert,?",
         "options": [
-          "“I have not obeyed the Lord, so I must...”",
-          "“But the earth will become an empty desert, because...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“At that time, sons will not respect their fathers. Daughters will...”"
+          "Because of all the terrible things that you see",
+          "King Joram was resting there",
+          "You will not go across the Jordan River",
+          "Because of the wicked things that its people have done"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“At that time, sons will not respect their fathers. Daughters will...”",
-        "reference": "Micah 7:6",
-        "explanation": "Micah 7:6 records: 'At that time, sons will not respect their fathers. Daughters will refuse to obey their mothers. Wives will argue with their husbands' mothers. People who live in your house will be your enemies!'."
+        "correctAnswer": "Because of the wicked things that its people have done",
+        "reference": "Micah 7:13",
+        "explanation": "Micah 7:13 explains that this happened because of the wicked things that its people have done."
       },
       {
         "id": "mic-7-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Micah 7:8?",
+        "question": "Which event brings Micah Chapter 7 to a close?",
         "options": [
-          "“My enemies, do not be happy because I am in trouble....”",
-          "“The time will come when you will build again...”",
-          "“The Lord says, ‘I will do miracles to help...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“My enemies, do not be happy because I am in trouble....”",
-        "reference": "Micah 7:8",
-        "explanation": "Micah 7:8 records: 'My enemies, do not be happy because I am in trouble. I have fallen down, but I will get up. I am in the dark, but the Lord will be a light for me.'."
-      },
-      {
-        "id": "mic-7-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Micah 7:10?",
-        "options": [
-          "“But the earth will become an empty desert, because...”",
-          "“When my enemies see this, they will be very ashamed. Now...”",
-          "“They will move low along the ground, like snakes...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The work of Merari's clan",
+          "Micah thanks God for his faithful love",
+          "Ezekiel has a vision of disgusting things in God's temple",
+          "Ezra thanks God for his help"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“When my enemies see this, they will be very ashamed. Now...”",
-        "reference": "Micah 7:10",
-        "explanation": "Micah 7:10 records: 'When my enemies see this, they will be very ashamed. Now they say to me, ‘The Lord your God has not helped you.’ But then I will laugh at them. Other people will stamp on them, as if they are mud in the streets.'."
-      },
-      {
-        "id": "mic-7-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Micah 7:12?",
-        "options": [
-          "“The Lord says, ‘I will do miracles to help...”",
-          "“You will be kind and forgive us once again....”",
-          "“At that time, people of other nations will come to you....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“At that time, people of other nations will come to you....”",
-        "reference": "Micah 7:12",
-        "explanation": "Micah 7:12 records: 'At that time, people of other nations will come to you. They will come from Assyria and from as far as Egypt. They will come from places between Egypt and the Euphrates River. They will come from many places across the seas, and from mountains far away.'."
-      },
-      {
-        "id": "mic-7-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Micah 7:14?",
-        "options": [
-          "“They will move low along the ground, like snakes...”",
-          "“I am very sad and upset! I am like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Lord, we belong to you as your people. Please take care...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Lord, we belong to you as your people. Please take care...”",
-        "reference": "Micah 7:14",
-        "explanation": "Micah 7:14 records: 'Lord, we belong to you as your people. Please take care of us and protect us, as a shepherd takes care of his sheep. We are like sheep that live alone in a forest, with fields of grass all around us. Please lead us out to Bashan and Gilead. We can eat there as we did a long time ago.'."
-      },
-      {
-        "id": "mic-7-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Micah 7:16?",
-        "options": [
-          "“People of other nations will see the Lord help his people....”",
-          "“You will be kind and forgive us once again....”",
-          "“They have learned how to do wicked things with...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“People of other nations will see the Lord help his people....”",
-        "reference": "Micah 7:16",
-        "explanation": "Micah 7:16 records: 'People of other nations will see the Lord help his people. They will be ashamed because their power has finished. They will be very upset. They will not be able to say anything or hear anything.'."
-      },
-      {
-        "id": "mic-7-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Micah 7:18?",
-        "options": [
-          "“I am very sad and upset! I am like...”",
-          "“Lord, there is no God like you. You forgive the sins...”",
-          "“Do not trust anyone, even your special friend. You...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Lord, there is no God like you. You forgive the sins...”",
-        "reference": "Micah 7:18",
-        "explanation": "Micah 7:18 records: 'Lord, there is no God like you. You forgive the sins of your people who remain, the people who belong to you. You do not continue to be angry for ever. Instead, you love us with a faithful love.'."
+        "correctAnswer": "Micah thanks God for his faithful love",
+        "reference": "Micah 7:14–20",
+        "explanation": "The final section of Micah Chapter 7 covers micah thanks God for his faithful love."
       }
     ]
   }

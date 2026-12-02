@@ -1,461 +1,239 @@
 {
+  "book": "Titus",
   "bookId": "TIT",
-  "bookName": "Titus",
+  "totalChapters": 3,
+  "totalQuestions": 15,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "tit-1-q1",
         "questionNumber": 1,
-        "question": "According to Titus 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Titus Chapter 1 begin?",
         "options": [
-          "It records: “This letter is from me, Paul. I am God's servant and an apostle o...”",
-          "It begins with a prayer of thanksgiving for deliverance in Titus",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Michael and his angels throw Satan out of heaven",
+          "Paul writes a letter to Titus",
+          "Paul prays that the Christians will know God more",
+          "A woman and a dragon appear in the sky"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This letter is from me, Paul. I am God's servant and an apostle o...”",
-        "reference": "Titus 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This letter is from me, Paul. I am God's servant and an apostle of Jesus Christ. God has sent me to help the people that he has chosen. I teach them to understand his true message and to trust him. As a result they will live in a way that pleases God.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Paul writes a letter to Titus",
+        "reference": "Titus 1:1–4",
+        "explanation": "Titus Chapter 1 opens with \"Paul writes a letter to Titus\"."
       },
       {
         "id": "tit-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Titus 1:2?",
+        "question": "In Titus 1:2 (Paul writes a letter to Titus), what teaching or encouragement is given?",
         "options": [
-          "“I left you in Crete so that you could...”",
-          "“They will also be sure that they will live with God...”",
-          "“He must continue to believe the true message very...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Before the world began, God promised that his people would have life with him",
+          "I taught him about Jesus while I was in prison",
+          "Now you are suffering because you belong to God's kingdom",
+          "Ruth was his mother"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They will also be sure that they will live with God...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Before the world began, God promised that his people would have life with him",
         "reference": "Titus 1:2",
-        "explanation": "Titus 1:2 records: 'They will also be sure that they will live with God for ever. Before the world began, God promised that his people would have life with him. And God never tells lies.'."
+        "explanation": "Titus 1:2 notes: before the world began, God promised that his people would have life with him."
       },
       {
         "id": "tit-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Titus 1:3?",
+        "question": "In Titus 1:3 (Paul writes a letter to Titus), what teaching or encouragement is given?",
         "options": [
-          "“This is what a leader in the church must...”",
-          "“I say this because there are many people who...”",
-          "“God is the one who saves us. Now, at the proper...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "While Jesus was coming up out of the water, he saw the skies open",
+          "On the day when Jesus Christ returns and appears to everyone, God will praise you",
+          "Then an angel of the Lord appeared to Zechariah",
+          "God is the one who saves us"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God is the one who saves us. Now, at the proper...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God is the one who saves us",
         "reference": "Titus 1:3",
-        "explanation": "Titus 1:3 records: 'God is the one who saves us. Now, at the proper time, he has made his message clear. He has given his message to me so that I can tell it to people. That is what he has told me to do.'."
+        "explanation": "Titus 1:3 notes: God is the one who saves us."
       },
       {
         "id": "tit-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Titus 1:4?",
+        "question": "In Titus Chapter 1, what happens right after \"Paul writes a letter to Titus\"?",
         "options": [
-          "“A leader in the church serves the believers on...”",
-          "“You must stop those people from teaching false things...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I am writing to you, Titus. I told you the message...”"
+          "Jesus makes many people well",
+          "Jesus teaches about marriage",
+          "Teaching about leaders in the church",
+          "Paul will only boast about Jesus' death on the cross"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I am writing to you, Titus. I told you the message...”",
-        "reference": "Titus 1:4",
-        "explanation": "Titus 1:4 records: 'I am writing to you, Titus. I told you the message about Jesus and now we both believe in him. So you are like my own child. I pray that God the Father and Christ Jesus our Saviour will continue to help you. I pray that they will give you peace in your mind.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Teaching about leaders in the church",
+        "reference": "Titus 1:5–9",
+        "explanation": "After Paul writes a letter to Titus, the narrative moves to teaching about leaders in the church."
       },
       {
         "id": "tit-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Titus 1:5?",
+        "question": "Which event brings Titus Chapter 1 to a close?",
         "options": [
-          "“I left you in Crete so that you could finish certain...”",
-          "“Instead, a leader in the church must be happy...”",
-          "“Many years ago, there was a certain man who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The danger of false teachers",
+          "Saul puts many believers in prison",
+          "A picture of two mountains",
+          "Do not believe false teachers"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“I left you in Crete so that you could finish certain...”",
-        "reference": "Titus 1:5",
-        "explanation": "Titus 1:5 records: 'I left you in Crete so that you could finish certain things. You should make right some things that were wrong. And you should choose leaders of the believers in every town, as I told you.'."
-      },
-      {
-        "id": "tit-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Titus 1:6?",
-        "options": [
-          "“He must continue to believe the true message very...”",
-          "“This is what a leader in the church must be like....”",
-          "“What that man said is true. So you must...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“This is what a leader in the church must be like....”",
-        "reference": "Titus 1:6",
-        "explanation": "Titus 1:6 records: 'This is what a leader in the church must be like. Nobody should have a reason to say that he has done something wrong. He must be the husband of only one wife. He must have children who respect him. Nobody should say that they enjoy bad things or that they do not obey their parents.'."
-      },
-      {
-        "id": "tit-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Titus 1:7?",
-        "options": [
-          "“I say this because there are many people who...”",
-          "“They must not listen to Jewish stories or to...”",
-          "“A leader in the church serves the believers on God's behalf....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“A leader in the church serves the believers on God's behalf....”",
-        "reference": "Titus 1:7",
-        "explanation": "Titus 1:7 records: 'A leader in the church serves the believers on God's behalf. Because of that, nobody should have a reason to say that the leader has done anything wrong. A leader must not be proud. He must not become angry easily. He should not like to drink too much wine. He must not be someone who likes to fight. He must not want to get a lot of money for himself.'."
-      },
-      {
-        "id": "tit-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Titus 1:8?",
-        "options": [
-          "“You must stop those people from teaching false things...”",
-          "“If someone is clean and good inside, everything is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Instead, a leader in the church must be happy to have...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Instead, a leader in the church must be happy to have...”",
-        "reference": "Titus 1:8",
-        "explanation": "Titus 1:8 records: 'Instead, a leader in the church must be happy to have visitors in his home. He must want to do good things. He must be careful in how he lives. He must do what is right. He must want to serve God well. He must control himself well.'."
-      },
-      {
-        "id": "tit-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Titus 1:9?",
-        "options": [
-          "“He must continue to believe the true message very well. That...”",
-          "“Many years ago, there was a certain man who...”",
-          "“This letter is from me, Paul. I am God's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“He must continue to believe the true message very well. That...”",
-        "reference": "Titus 1:9",
-        "explanation": "Titus 1:9 records: 'He must continue to believe the true message very well. That is the message which we have taught. Then he will be able to teach people what is true and right. He will also show that people who speak against the true message are wrong.'."
-      },
-      {
-        "id": "tit-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Titus 1:10?",
-        "options": [
-          "“What that man said is true. So you must...”",
-          "“I say this because there are many people who refuse to...”",
-          "“This letter is from me, Paul. I am God's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I say this because there are many people who refuse to...”",
-        "reference": "Titus 1:10",
-        "explanation": "Titus 1:10 records: 'I say this because there are many people who refuse to obey their leaders. They speak about useless things and they deceive people. Many of them want the believers to obey all the Jewish rules.'."
+        "correctAnswer": "The danger of false teachers",
+        "reference": "Titus 1:10–16",
+        "explanation": "The final section of Titus Chapter 1 covers the danger of false teachers."
       }
     ],
     "2": [
       {
         "id": "tit-2-q1",
         "questionNumber": 1,
-        "question": "According to Titus 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Titus Chapter 2 begin?",
         "options": [
-          "It records: “But as for you, Titus, you must teach people to do what is right....”",
-          "It begins with a prayer of thanksgiving for deliverance in Titus",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "People will turn away from God in the last days",
+          "Titus must teach God's true message well",
+          "Jesus talks with teachers in the temple as a young boy",
+          "Jesus prays alone in a quiet place"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “But as for you, Titus, you must teach people to do what is right....”",
-        "reference": "Titus 2:1",
-        "explanation": "The chapter begins directly with the statement: 'But as for you, Titus, you must teach people to do what is right. Teach them only the things that belong to God's true message.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Titus must teach God's true message well",
+        "reference": "Titus 2:1–10",
+        "explanation": "Titus Chapter 2 opens with \"Titus must teach God's true message well\"."
       },
       {
         "id": "tit-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Titus 2:2?",
+        "question": "In Titus 2:2 (Titus must teach God's true message well), what teaching or encouragement is given?",
         "options": [
-          "“The young women will control themselves well and be...”",
-          "“Tell the older men to control themselves properly. They must think...”",
-          "“As for slaves, tell them to obey their masters...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Tell the older men to control themselves properly",
+          "But until now, something has always stopped me",
+          "As a result, God has given you all the things that you need",
+          "When God comforts us, that helps us to comfort you too"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Tell the older men to control themselves properly. They must think...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Tell the older men to control themselves properly",
         "reference": "Titus 2:2",
-        "explanation": "Titus 2:2 records: 'Tell the older men to control themselves properly. They must think carefully about how they live, so that people respect them. They must continue to believe in Christ. They must continue to love other people. They must continue to be patient and strong.'."
+        "explanation": "Titus 2:2 notes: tell the older men to control themselves properly."
       },
       {
         "id": "tit-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Titus 2:3?",
+        "question": "In Titus 2:3 (Titus must teach God's true message well), what teaching or encouragement is given?",
         "options": [
-          "“As for the young men, tell them also to...”",
-          "“Slaves must not take things that belong to their...”",
-          "“Also, tell the older women to live in a good way....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Or they might say that we wrote it in a letter",
+          "We always thank God, the Father of our Lord Jesus Christ, when we pray for you",
+          "As a result, we know that we will receive the good things that God has prepared for us",
+          "Also, tell the older women to live in a good way"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Also, tell the older women to live in a good way....”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Also, tell the older women to live in a good way",
         "reference": "Titus 2:3",
-        "explanation": "Titus 2:3 records: 'Also, tell the older women to live in a good way. Their lives must show that they respect God. They must not say bad things about other people. They must not be drunks. They must teach what is good.'."
+        "explanation": "Titus 2:3 notes: also, tell the older women to live in a good way."
       },
       {
         "id": "tit-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Titus 2:4?",
+        "question": "In Titus 2:8, why is teach a message that correct,?",
         "options": [
-          "“You yourself must always do good things too. In...”",
-          "“God has shown us clearly how very kind he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“In this way, they can teach the young women how they...”"
+          "Nobody can say anything against it",
+          "Because of the crowd",
+          "You ate the loaves",
+          "You are neither cold nor hot, I am ready to throw you away completely"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“In this way, they can teach the young women how they...”",
-        "reference": "Titus 2:4",
-        "explanation": "Titus 2:4 records: 'In this way, they can teach the young women how they should live. As a result, the young women will love their husbands and their children.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Nobody can say anything against it",
+        "reference": "Titus 2:8",
+        "explanation": "In Titus 2:8, this took place so that nobody can say anything against it."
       },
       {
         "id": "tit-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Titus 2:5?",
+        "question": "In Titus Chapter 2, what happens after \"Titus must teach God's true message well\"?",
         "options": [
-          "“The young women will control themselves well and be pure in...”",
-          "“Teach a message that is correct, so that nobody...”",
-          "“Because God is kind, he teaches us to stop...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The young women will control themselves well and be pure in...”",
-        "reference": "Titus 2:5",
-        "explanation": "Titus 2:5 records: 'The young women will control themselves well and be pure in how they live. They will be good housewives who are kind to other people. They will respect their husbands. If they live in a good way like that, nobody will be able to say bad things about God's message.'."
-      },
-      {
-        "id": "tit-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Titus 2:6?",
-        "options": [
-          "“As for slaves, tell them to obey their masters...”",
-          "“As for the young men, tell them also to control themselves...”",
-          "“We are waiting for Jesus Christ to return to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“As for the young men, tell them also to control themselves...”",
-        "reference": "Titus 2:6",
-        "explanation": "Titus 2:6 records: 'As for the young men, tell them also to control themselves wisely in how they live.'."
-      },
-      {
-        "id": "tit-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Titus 2:7?",
-        "options": [
-          "“Slaves must not take things that belong to their...”",
-          "“He gave himself as a sacrifice on our behalf....”",
-          "“You yourself must always do good things too. In that way,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Believers must be careful to do good things",
+          "Jesus helps a man who has a bad disease of his skin",
+          "God gives believers a new life",
+          "Seven angels bring the final troubles"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“You yourself must always do good things too. In that way,...”",
-        "reference": "Titus 2:7",
-        "explanation": "Titus 2:7 records: 'You yourself must always do good things too. In that way, you will show the young men how they should live. When you teach the believers, be honest and serious.'."
-      },
-      {
-        "id": "tit-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Titus 2:8?",
-        "options": [
-          "“God has shown us clearly how very kind he...”",
-          "“But as for you, Titus, you must teach people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Teach a message that is correct, so that nobody can say...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Teach a message that is correct, so that nobody can say...”",
-        "reference": "Titus 2:8",
-        "explanation": "Titus 2:8 records: 'Teach a message that is correct, so that nobody can say anything against it. Then our enemies will be ashamed, because they cannot say anything bad about us.'."
-      },
-      {
-        "id": "tit-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Titus 2:9?",
-        "options": [
-          "“As for slaves, tell them to obey their masters always. They...”",
-          "“Because God is kind, he teaches us to stop...”",
-          "“But as for you, Titus, you must teach people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“As for slaves, tell them to obey their masters always. They...”",
-        "reference": "Titus 2:9",
-        "explanation": "Titus 2:9 records: 'As for slaves, tell them to obey their masters always. They must not argue with their masters. Instead, they should work well to please their masters.'."
-      },
-      {
-        "id": "tit-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Titus 2:10?",
-        "options": [
-          "“We are waiting for Jesus Christ to return to...”",
-          "“Slaves must not take things that belong to their masters. Their...”",
-          "“Tell the older men to control themselves properly. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Slaves must not take things that belong to their masters. Their...”",
-        "reference": "Titus 2:10",
-        "explanation": "Titus 2:10 records: 'Slaves must not take things that belong to their masters. Their masters must be able to trust them completely. Then people will respect the message that we teach about God, our Saviour.'."
+        "correctAnswer": "God gives believers a new life",
+        "reference": "Titus 2:11–15",
+        "explanation": "Following titus must teach God's true message well, the chapter moves to God gives believers a new life."
       }
     ],
     "3": [
       {
         "id": "tit-3-q1",
         "questionNumber": 1,
-        "question": "According to Titus 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Titus Chapter 3 begin?",
         "options": [
-          "It records: “Tell the believers there to respect the government and those who ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Titus",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Believers must be careful to do good things",
+          "Jesus is our priest in heaven",
+          "Jesus' message to the Christians in Laodicea",
+          "People in Nazareth try to kill Jesus"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Tell the believers there to respect the government and those who ...”",
-        "reference": "Titus 3:1",
-        "explanation": "The chapter begins directly with the statement: 'Tell the believers there to respect the government and those who have authority. They must remember to obey their rulers. They must always be ready to help other people.'."
+        "correctAnswer": "Believers must be careful to do good things",
+        "reference": "Titus 3:1–11",
+        "explanation": "Titus Chapter 3 opens with \"Believers must be careful to do good things\"."
       },
       {
         "id": "tit-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Titus 3:2?",
+        "question": "In Titus 3:2 (Believers must be careful to do good things), what teaching or encouragement is given?",
         "options": [
-          "“God did not save us because of any good...”",
-          "“They must not say bad things about anyone. They must not...”",
-          "“But stay away from people who argue about silly...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Instead, they should be kind",
+          "Judas received some money for the bad thing that he did",
+          "Because of that, I want very much to tell God's good news also to you people who live in Rome",
+          "Write about what you see that is happening now"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They must not say bad things about anyone. They must not...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Instead, they should be kind",
         "reference": "Titus 3:2",
-        "explanation": "Titus 3:2 records: 'They must not say bad things about anyone. They must not argue with people. Instead, they should be kind. They should be careful to respect everyone.'."
+        "explanation": "Titus 3:2 notes: instead, they should be kind."
       },
       {
         "id": "tit-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Titus 3:3?",
+        "question": "In Titus 3:3 (Believers must be careful to do good things), what teaching or encouragement is given?",
         "options": [
-          "“Jesus Christ died as a sacrifice to save us....”",
-          "“If someone teaches a false message that causes trouble,...”",
-          "“Before we believed in Christ, we ourselves were fools too. We...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We have taught you the true message about God's good news",
+          "So this is how we know that we belong to God",
+          "Before we believed in Christ, we ourselves were fools too",
+          "People put gold into a hot fire to see if it is really good"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Before we believed in Christ, we ourselves were fools too. We...”",
+        "correctAnswer": "Before we believed in Christ, we ourselves were fools too",
         "reference": "Titus 3:3",
-        "explanation": "Titus 3:3 records: 'Before we believed in Christ, we ourselves were fools too. We did not obey God. We believed a false message. We wanted to do many kinds of bad things to make us happy. We could not stop doing them. Every day we did evil things. We were jealous of other people. People hated us, and we hated each other.'."
+        "explanation": "Titus 3:3 notes: before we believed in Christ, we ourselves were fools too."
       },
       {
         "id": "tit-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Titus 3:4?",
+        "question": "In Titus 3:5, why did God not save us?",
         "options": [
-          "“Because God is very kind, he has accepted us...”",
-          "“You know that a person like that has chosen...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But then God, our Saviour, showed clearly that he is very...”"
+          "I trust you to do what is right",
+          "We believe that God will help us",
+          "We have become God's children, we can live in a good way",
+          "Because of any good things that we ourselves had done"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“But then God, our Saviour, showed clearly that he is very...”",
-        "reference": "Titus 3:4",
-        "explanation": "Titus 3:4 records: 'But then God, our Saviour, showed clearly that he is very kind. He showed that he loves all people.'."
+        "correctAnswer": "Because of any good things that we ourselves had done",
+        "reference": "Titus 3:5",
+        "explanation": "Titus 3:5 explains that this happened because of any good things that we ourselves had done."
       },
       {
         "id": "tit-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Titus 3:5?",
+        "question": "In Titus Chapter 3, what happens after \"Believers must be careful to do good things\"?",
         "options": [
-          "“God did not save us because of any good things that...”",
-          "“That message is certainly true. So you must teach...”",
-          "“I will send either Artemas or Tychicus to you....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul finishes his letter",
+          "Another angel brings a little scroll",
+          "Christians should live in a way that pleases God",
+          "Mary visits her cousin Elizabeth"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“God did not save us because of any good things that...”",
-        "reference": "Titus 3:5",
-        "explanation": "Titus 3:5 records: 'God did not save us because of any good things that we ourselves had done. He saved us because he chose to forgive us. God has washed us so that we are clean inside. We have been born again, so that we live a new life. God's Holy Spirit has done this for us.'."
-      },
-      {
-        "id": "tit-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Titus 3:6?",
-        "options": [
-          "“But stay away from people who argue about silly...”",
-          "“Jesus Christ died as a sacrifice to save us. So now...”",
-          "“Please help Zenas, the lawyer, and Apollos as much...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Jesus Christ died as a sacrifice to save us. So now...”",
-        "reference": "Titus 3:6",
-        "explanation": "Titus 3:6 records: 'Jesus Christ died as a sacrifice to save us. So now God has poured his Holy Spirit into us, to fill us.'."
-      },
-      {
-        "id": "tit-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Titus 3:7?",
-        "options": [
-          "“If someone teaches a false message that causes trouble,...”",
-          "“Our Christian friends there must learn to do good...”",
-          "“Because God is very kind, he has accepted us as right...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Because God is very kind, he has accepted us as right...”",
-        "reference": "Titus 3:7",
-        "explanation": "Titus 3:7 records: 'Because God is very kind, he has accepted us as right with himself. As a result, we know that we will receive the good things that God has prepared for us. We know that we will live with God for ever.'."
-      },
-      {
-        "id": "tit-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Titus 3:8?",
-        "options": [
-          "“You know that a person like that has chosen...”",
-          "“Tell the believers there to respect the government and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“That message is certainly true. So you must teach people the...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“That message is certainly true. So you must teach people the...”",
-        "reference": "Titus 3:8",
-        "explanation": "Titus 3:8 records: 'That message is certainly true. So you must teach people the things that I have said in this letter. Make sure that they understand them well. Then the people who have believed in God will be careful to do good things. Good things like that will help everyone.'."
-      },
-      {
-        "id": "tit-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Titus 3:9?",
-        "options": [
-          "“But stay away from people who argue about silly things. They...”",
-          "“I will send either Artemas or Tychicus to you....”",
-          "“Tell the believers there to respect the government and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But stay away from people who argue about silly things. They...”",
-        "reference": "Titus 3:9",
-        "explanation": "Titus 3:9 records: 'But stay away from people who argue about silly things. They study long lists of their families' names from years ago. Refuse to argue with people like that. Refuse to argue about the rules in God's Law. All those kinds of things have no value and they do not help anyone.'."
-      },
-      {
-        "id": "tit-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Titus 3:10?",
-        "options": [
-          "“Please help Zenas, the lawyer, and Apollos as much...”",
-          "“If someone teaches a false message that causes trouble, warn him....”",
-          "“They must not say bad things about anyone. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If someone teaches a false message that causes trouble, warn him....”",
-        "reference": "Titus 3:10",
-        "explanation": "Titus 3:10 records: 'If someone teaches a false message that causes trouble, warn him. If you warn him twice and he still does not stop, stay away from him.'."
+        "correctAnswer": "Paul finishes his letter",
+        "reference": "Titus 3:12–15",
+        "explanation": "Following believers must be careful to do good things, the chapter moves to Paul finishes his letter."
       }
     ]
   }

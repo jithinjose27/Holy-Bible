@@ -1,2437 +1,1240 @@
 {
+  "book": "Romans",
   "bookId": "ROM",
-  "bookName": "Romans",
+  "totalChapters": 16,
+  "totalQuestions": 80,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "rom-1-q1",
         "questionNumber": 1,
-        "question": "According to Romans 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 1 begin?",
         "options": [
-          "It records: “This letter is from me, Paul. I am a servant of Christ Jesus. God...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Christ's death on the cross shows God's power and wisdom",
+          "Paul writes to the Christians in Rome",
+          "Timothy must always be ready to teach God's message",
+          "Paul thanks God for the Thessalonian Christians"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This letter is from me, Paul. I am a servant of Christ Jesus. God...”",
-        "reference": "Romans 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This letter is from me, Paul. I am a servant of Christ Jesus. God chose me to be his apostle. He sent me to tell his good news to people.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Paul writes to the Christians in Rome",
+        "reference": "Romans 1:1–7",
+        "explanation": "Romans Chapter 1 opens with \"Paul writes to the Christians in Rome\"."
       },
       {
         "id": "rom-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 1:3?",
+        "question": "In Romans 1:2 (Paul writes to the Christians in Rome), what teaching or encouragement is given?",
         "options": [
-          "“You Christians in Rome are also among those people!...”",
-          "“This good news is about God's Son, who is Jesus Christ,...”",
-          "“Every time that I pray for you, I ask...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God's grace now controls your life",
+          "Instead, sin has power in my life",
+          "God promised this good news long ago, before it happened",
+          "God will keep them there for ever"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“This good news is about God's Son, who is Jesus Christ,...”",
-        "reference": "Romans 1:3",
-        "explanation": "Romans 1:3 records: 'This good news is about God's Son, who is Jesus Christ, our Lord. Jesus was born as a human baby, a descendant of King David. But after Jesus died, God's Holy Spirit raised him to make him alive again. In this way God showed clearly that Jesus was his powerful Son.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God promised this good news long ago, before it happened",
+        "reference": "Romans 1:2",
+        "explanation": "Romans 1:2 notes: God promised this good news long ago, before it happened."
       },
       {
         "id": "rom-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 1:6?",
+        "question": "In Romans 1:3 (Paul writes to the Christians in Rome), what teaching or encouragement is given?",
         "options": [
-          "“God is the one that I serve with my...”",
-          "“My Christian friends, I have often tried to visit...”",
-          "“You Christians in Rome are also among those people! God has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But you are only human",
+          "At that time, he will bring everything together so that Christ rules all of them",
+          "Jesus was born as a human baby, a descendant of King David",
+          "Those are the things that he has promised to give to his children"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“You Christians in Rome are also among those people! God has...”",
-        "reference": "Romans 1:6",
-        "explanation": "Romans 1:6 records: 'You Christians in Rome are also among those people! God has chosen you to belong to Jesus Christ.'."
+        "correctAnswer": "Jesus was born as a human baby, a descendant of King David",
+        "reference": "Romans 1:3",
+        "explanation": "Romans 1:3 notes: Jesus was born as a human baby, a descendant of King David."
       },
       {
         "id": "rom-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 1:9?",
+        "question": "In Romans Chapter 1, what happens right after \"Paul writes to the Christians in Rome\"?",
         "options": [
-          "“We can help each other in this way, because...”",
-          "“I am not ashamed to tell people the good...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God is the one that I serve with my spirit. I...”"
+          "Paul wants to visit Rome",
+          "God teaches us good things when we suffer",
+          "Luke explains about his report",
+          "Paul prays for the Ephesian Christians"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“God is the one that I serve with my spirit. I...”",
-        "reference": "Romans 1:9",
-        "explanation": "Romans 1:9 records: 'God is the one that I serve with my spirit. I tell people the message about his Son, which is good news. God himself knows that I pray for you all the time.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Paul wants to visit Rome",
+        "reference": "Romans 1:8–17",
+        "explanation": "After Paul writes to the Christians in Rome, the narrative moves to Paul wants to visit Rome."
       },
       {
         "id": "rom-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 1:12?",
+        "question": "Which event brings Romans Chapter 1 to a close?",
         "options": [
-          "“We can help each other in this way, because both you...”",
-          "“Because of that, I want very much to tell...”",
-          "“They should understand what God is like, because God...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We can help each other in this way, because both you...”",
-        "reference": "Romans 1:12",
-        "explanation": "Romans 1:12 records: 'We can help each other in this way, because both you and I trust Christ.'."
-      },
-      {
-        "id": "rom-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 1:15?",
-        "options": [
-          "“God in heaven shows that he is angry. He...”",
-          "“Because of that, I want very much to tell God's good...”",
-          "“They said that they were wise, but really they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "John the Baptist says that Jesus is God's Son",
+          "God is angry with people who do not respect him",
+          "Jesus' message to the Christians in Ephesus",
+          "Paul asks Philemon to help Onesimus"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Because of that, I want very much to tell God's good...”",
-        "reference": "Romans 1:15",
-        "explanation": "Romans 1:15 records: 'Because of that, I want very much to tell God's good news also to you people who live in Rome.'."
-      },
-      {
-        "id": "rom-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 1:18?",
-        "options": [
-          "“Those people did know about God. But they did...”",
-          "“They refused to believe the true things about God....”",
-          "“God in heaven shows that he is angry. He is angry...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God in heaven shows that he is angry. He is angry...”",
-        "reference": "Romans 1:18",
-        "explanation": "Romans 1:18 records: 'God in heaven shows that he is angry. He is angry because people do not respect him and they do bad things. Because they continue to do those bad things, they refuse to accept God's true message.'."
-      },
-      {
-        "id": "rom-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 1:21?",
-        "options": [
-          "“So God let those people do all the bad...”",
-          "“Those people decided that they did not need to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Those people did know about God. But they did not respect...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Those people did know about God. But they did not respect...”",
-        "reference": "Romans 1:21",
-        "explanation": "Romans 1:21 records: 'Those people did know about God. But they did not respect him as God, and they did not thank him. They did not even think clearly any more. Their minds became confused and they did not understand God's message.'."
-      },
-      {
-        "id": "rom-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 1:24?",
-        "options": [
-          "“So God let those people do all the bad things that...”",
-          "“Also, the men stopped having sex with women. Instead,...”",
-          "“This letter is from me, Paul. I am a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So God let those people do all the bad things that...”",
-        "reference": "Romans 1:24",
-        "explanation": "Romans 1:24 records: 'So God let those people do all the bad things that they wanted to do. God let those disgusting things rule their lives. As a result, they did bad things with each other's bodies. They did things that people should be ashamed to do.'."
-      },
-      {
-        "id": "rom-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 1:27?",
-        "options": [
-          "“They tell lies about people. They hate God. They...”",
-          "“Also, the men stopped having sex with women. Instead, men strongly...”",
-          "“This good news is about God's Son, who is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Also, the men stopped having sex with women. Instead, men strongly...”",
-        "reference": "Romans 1:27",
-        "explanation": "Romans 1:27 records: 'Also, the men stopped having sex with women. Instead, men strongly wanted to have sex with other men. Men did bad things with other men that should make them ashamed. Because they did such wrong things, they received in their own bodies the punishment that was right.'."
+        "correctAnswer": "God is angry with people who do not respect him",
+        "reference": "Romans 1:18–32",
+        "explanation": "The final section of Romans Chapter 1 covers God is angry with people who do not respect him."
       }
     ],
     "2": [
       {
         "id": "rom-2-q1",
         "questionNumber": 1,
-        "question": "According to Romans 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 2 begin?",
         "options": [
-          "It records: “So I say this to each one of you: Do not judge other people. If y...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God has chosen Paul to help the Gentiles",
+          "Peter speaks about Jesus to people in the temple",
+          "Paul gives messages to his friends in Rome",
+          "God judges all people in a fair way"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “So I say this to each one of you: Do not judge other people. If y...”",
-        "reference": "Romans 2:1",
-        "explanation": "The chapter begins directly with the statement: 'So I say this to each one of you: Do not judge other people. If you decide that someone else has done a bad thing, remember that you also do the same bad things. So when you judge someone else you are saying that you are also guilty of the same thing. You deserve the same punishment!'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God judges all people in a fair way",
+        "reference": "Romans 2:1–16",
+        "explanation": "Romans Chapter 2 opens with \"God judges all people in a fair way\"."
       },
       {
         "id": "rom-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 2:2?",
+        "question": "In Romans 2:1 (God judges all people in a fair way), what teaching or encouragement is given?",
         "options": [
-          "“But you refuse to change the way that you...”",
-          "“When God judges people, he does it in a way that...”",
-          "“God will punish everyone who does evil things. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We are not trying to deceive anyone",
+          "God's Spirit has given us love for each other",
+          "So I say this to each one of you: Do not judge other people",
+          "The whole universe that God has made now waits for something great to happen"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“When God judges people, he does it in a way that...”",
-        "reference": "Romans 2:2",
-        "explanation": "Romans 2:2 records: 'When God judges people, he does it in a way that is true. He is right to punish people who do those kinds of bad things.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "So I say this to each one of you: Do not judge other people",
+        "reference": "Romans 2:1",
+        "explanation": "Romans 2:1 notes: so I say this to each one of you: Do not judge other people."
       },
       {
         "id": "rom-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 2:4?",
+        "question": "In Romans 2:2 (God judges all people in a fair way), what teaching or encouragement is given?",
         "options": [
-          "“Some people continue patiently to do good things. They...”",
-          "“God is always fair when he judges people, whoever...”",
-          "“God is very kind and patient with us. He waits a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "When God judges people, he does it in a way that is true",
+          "Yes, do not curse them, but bless them!",
+          "Jesus said to the bad spirit",
+          "We share this life with God the Father and Jesus Christ his Son"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God is very kind and patient with us. He waits a...”",
-        "reference": "Romans 2:4",
-        "explanation": "Romans 2:4 records: 'God is very kind and patient with us. He waits a long time before he punishes us. Do not forget that! You should understand that God is giving you a chance to change. He waits patiently, so that you may turn away from wrong things.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "When God judges people, he does it in a way that is true",
+        "reference": "Romans 2:2",
+        "explanation": "Romans 2:2 notes: when God judges people, he does it in a way that is true."
       },
       {
         "id": "rom-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 2:6?",
+        "question": "In Romans 2:3 (God judges all people in a fair way), what teaching or encouragement is given?",
         "options": [
-          "“God will punish everyone who does evil things. He...”",
-          "“Who does God accept as right with himself? It...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God will give each person what they deserve for the things...”"
+          "Ask God to bless people who cause trouble for you",
+          "Remember that you are only human",
+          "So someone may ask",
+          "If you do that, you will live in a way that is right"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“God will give each person what they deserve for the things...”",
-        "reference": "Romans 2:6",
-        "explanation": "Romans 2:6 records: 'God will give each person what they deserve for the things that they have done.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Remember that you are only human",
+        "reference": "Romans 2:3",
+        "explanation": "Romans 2:3 notes: remember that you are only human."
       },
       {
         "id": "rom-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 2:8?",
+        "question": "In Romans Chapter 2, what happens after \"God judges all people in a fair way\"?",
         "options": [
-          "“But other people think only about themselves. They refuse to obey...”",
-          "“God is always fair when he judges people, whoever...”",
-          "“Those people show that they know what is right....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But other people think only about themselves. They refuse to obey...”",
-        "reference": "Romans 2:8",
-        "explanation": "Romans 2:8 records: 'But other people think only about themselves. They refuse to obey God's true message. Instead, they continue to do things that are wrong. God will show those people that he is very angry with them.'."
-      },
-      {
-        "id": "rom-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 2:10?",
-        "options": [
-          "“Who does God accept as right with himself? It...”",
-          "“But God will praise every person who does good things. They...”",
-          "“Do you say that you are a Jew? Maybe...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But God will praise every person who does good things. They...”",
-        "reference": "Romans 2:10",
-        "explanation": "Romans 2:10 records: 'But God will praise every person who does good things. They will receive honour and they will have peace in their minds. He will do that first for the Jews, and he will do it also for the Gentiles.'."
-      },
-      {
-        "id": "rom-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 2:12?",
-        "options": [
-          "“Those people show that they know what is right....”",
-          "“You are sure that you yourself can teach other...”",
-          "“The Gentiles do not have God's Law that he gave to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lamb opens the last seal on the scroll",
+          "Jesus is greater than Moses",
+          "Paul explains about the Jews and God's Law",
+          "Jesus goes to the Festival of Huts"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The Gentiles do not have God's Law that he gave to...”",
-        "reference": "Romans 2:12",
-        "explanation": "Romans 2:12 records: 'The Gentiles do not have God's Law that he gave to Moses. If Gentiles do wrong things, God will punish them. But he will not use his Law when he judges the Gentiles. But the Jews do have God's Law. So, if Jews do wrong things, God will use his Law to judge them. The Law will show that they have done wrong things.'."
-      },
-      {
-        "id": "rom-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 2:14?",
-        "options": [
-          "“Do you say that you are a Jew? Maybe...”",
-          "“So you teach other people, do you? But do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Gentiles do not have God's Law. But they may still...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Gentiles do not have God's Law. But they may still...”",
-        "reference": "Romans 2:14",
-        "explanation": "Romans 2:14 records: 'The Gentiles do not have God's Law. But they may still do the right things that the Law teaches. They do right things because of what they themselves think is right. In that way they are showing that they have a certain law in their minds, even though they do not know God's Law.'."
-      },
-      {
-        "id": "rom-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 2:16?",
-        "options": [
-          "“That is the message that I tell people. God knows everything...”",
-          "“You are sure that you yourself can teach other...”",
-          "“You are proud that you know God's Law. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“That is the message that I tell people. God knows everything...”",
-        "reference": "Romans 2:16",
-        "explanation": "Romans 2:16 records: 'That is the message that I tell people. God knows everything that people think secretly. One day he will judge everyone. He has given Jesus Christ the authority to do that.'."
-      },
-      {
-        "id": "rom-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 2:18?",
-        "options": [
-          "“So you teach other people, do you? But do...”",
-          "“You know what God wants people to do. His Law teaches...”",
-          "“As a Jewish man, you are proud that someone...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You know what God wants people to do. His Law teaches...”",
-        "reference": "Romans 2:18",
-        "explanation": "Romans 2:18 records: 'You know what God wants people to do. His Law teaches you what is good and right.'."
+        "correctAnswer": "Paul explains about the Jews and God's Law",
+        "reference": "Romans 2:17–29",
+        "explanation": "Following God judges all people in a fair way, the chapter moves to Paul explains about the Jews and God's Law."
       }
     ],
     "3": [
       {
         "id": "rom-3-q1",
         "questionNumber": 1,
-        "question": "According to Romans 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 3 begin?",
         "options": [
-          "It records: “So someone may ask, ‘Does it help a person if they are a Jew, rat...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul warns Christians not to believe in special rules",
+          "Nobody is right with God",
+          "Paul talks about wives and husbands",
+          "Forgive and comfort the wicked person"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “So someone may ask, ‘Does it help a person if they are a Jew, rat...”",
-        "reference": "Romans 3:1",
-        "explanation": "The chapter begins directly with the statement: 'So someone may ask, ‘Does it help a person if they are a Jew, rather than a Gentile? Does it help anyone if someone has circumcised them?’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Nobody is right with God",
+        "reference": "Romans 3:1–8",
+        "explanation": "Romans Chapter 3 opens with \"Nobody is right with God\"."
       },
       {
         "id": "rom-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 3:3?",
+        "question": "In Romans 3:1 (Romans Chapter 3), what teaching or encouragement is given?",
         "options": [
-          "“It is completely wrong! God always decides what is...”",
-          "“But you might say, ‘Some Jews did not believe God's messages...”",
-          "“This is written in the Bible: ‘There is nobody...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Boaz was the father of Obed",
+          "Here is a list of Jesus' ancestors who lived after that time: Jeconiah was the father",
+          "So someone may ask",
+          "So I am very happy because of you"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But you might say, ‘Some Jews did not believe God's messages...”",
-        "reference": "Romans 3:3",
-        "explanation": "Romans 3:3 records: 'But you might say, ‘Some Jews did not believe God's messages as they should have done. Because of that, maybe God will not help them, as he said he would do.’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "So someone may ask",
+        "reference": "Romans 3:1",
+        "explanation": "Romans 3:1 notes: so someone may ask."
       },
       {
         "id": "rom-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 3:6?",
+        "question": "In Romans 3:2 (Romans Chapter 3), what teaching or encouragement is given?",
         "options": [
-          "“So, what do we learn from that? We cannot...”",
-          "“Bad words come out of their mouths, like a...”",
-          "“It is completely wrong! God always decides what is right and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Yes, it helps in many ways",
+          "You think that you can give light to people who are in the dark",
+          "I am writing to the 12 tribes of God's people who live in many different parts of the world",
+          "Do not believe their lies"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“It is completely wrong! God always decides what is right and...”",
-        "reference": "Romans 3:6",
-        "explanation": "Romans 3:6 records: 'It is completely wrong! God always decides what is right and fair. That is why he is able to judge everyone in the world.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Yes, it helps in many ways",
+        "reference": "Romans 3:2",
+        "explanation": "Romans 3:2 notes: yes, it helps in many ways."
       },
       {
         "id": "rom-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 3:9?",
+        "question": "In Romans 3:3 (Romans Chapter 3), what teaching or encouragement is given?",
         "options": [
-          "“Everyone has turned away from God. All people have...”",
-          "“Everywhere they go, they destroy things. They make people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So, what do we learn from that? We cannot say that...”"
+          "Some people continue patiently to do good things",
+          "But you might say",
+          "We need to teach people to love one another with pure thoughts",
+          "Because you know so much, you think that you can be a great teacher!"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So, what do we learn from that? We cannot say that...”",
-        "reference": "Romans 3:9",
-        "explanation": "Romans 3:9 records: 'So, what do we learn from that? We cannot say that we Jews are in less danger than other people. No, certainly we cannot say that! I have said already that sin has power over everyone. That is true for both Jews and Gentiles.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "But you might say",
+        "reference": "Romans 3:3",
+        "explanation": "Romans 3:3 notes: but you might say."
       },
       {
         "id": "rom-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 3:12?",
+        "question": "In Romans Chapter 3, what happens after \"Nobody is right with God\"?",
         "options": [
-          "“Everyone has turned away from God. All people have become completely...”",
-          "“They hurry to kill people.”",
-          "“We know that God's Law belongs to the Jews....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Everyone has turned away from God. All people have become completely...”",
-        "reference": "Romans 3:12",
-        "explanation": "Romans 3:12 records: 'Everyone has turned away from God. All people have become completely bad. Nobody does what is good or kind. There is not even one person who is like that.'."
-      },
-      {
-        "id": "rom-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 3:15?",
-        "options": [
-          "“They refuse to respect God in any way.’”",
-          "“They hurry to kill people.”",
-          "“God accepts people as right with himself because Jesus...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They hurry to kill people.”",
-        "reference": "Romans 3:15",
-        "explanation": "Romans 3:15 records: 'They hurry to kill people.'."
-      },
-      {
-        "id": "rom-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 3:18?",
-        "options": [
-          "“But now we know how to become right with...”",
-          "“God showed clearly that Jesus Christ died on the...”",
-          "“They refuse to respect God in any way.’”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“They refuse to respect God in any way.’”",
-        "reference": "Romans 3:18",
-        "explanation": "Romans 3:18 records: 'They refuse to respect God in any way.’'."
-      },
-      {
-        "id": "rom-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 3:21?",
-        "options": [
-          "“But because God is very kind, he accepts us...”",
-          "“So this is what we are saying: A person...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But now we know how to become right with God. God...”"
+          "Christians should not judge each other",
+          "Jesus starts to speak God's message in Galilee",
+          "Paul explains about his work among the Gentiles",
+          "God accepts everyone who believes in Christ"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“But now we know how to become right with God. God...”",
-        "reference": "Romans 3:21",
-        "explanation": "Romans 3:21 records: 'But now we know how to become right with God. God has shown us the way that he will accept people as right with himself. This is not part of the Law that he gave to Moses. But God's Law and the messages of his prophets have told us about it.'."
-      },
-      {
-        "id": "rom-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 3:24?",
-        "options": [
-          "“But because God is very kind, he accepts us as right...”",
-          "“So nobody should boast about themselves. Nobody becomes right...”",
-          "“So someone may ask, ‘Does it help a person...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But because God is very kind, he accepts us as right...”",
-        "reference": "Romans 3:24",
-        "explanation": "Romans 3:24 records: 'But because God is very kind, he accepts us as right with himself. That is God's gift to us. Jesus Christ has paid for our sins so that we have become free.'."
-      },
-      {
-        "id": "rom-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 3:27?",
-        "options": [
-          "“There is only one God. He will accept Jews...”",
-          "“So nobody should boast about themselves. Nobody becomes right with God...”",
-          "“But you might say, ‘Some Jews did not believe...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So nobody should boast about themselves. Nobody becomes right with God...”",
-        "reference": "Romans 3:27",
-        "explanation": "Romans 3:27 records: 'So nobody should boast about themselves. Nobody becomes right with God because they have done good things. No! God accepts someone only if they believe in Jesus Christ.'."
+        "correctAnswer": "God accepts everyone who believes in Christ",
+        "reference": "Romans 3:9–20",
+        "explanation": "Following nobody is right with God, the chapter moves to God accepts everyone who believes in Christ."
       }
     ],
     "4": [
       {
         "id": "rom-4-q1",
         "questionNumber": 1,
-        "question": "According to Romans 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 4 begin?",
         "options": [
-          "It records: “Abraham was the ancestor of all of us who are Jews. Think about w...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God's kingdom is like seeds that grow into plants",
+          "God is love so Christians must love each other",
+          "Christ is more important than anything",
+          "Abraham believed God and God accepted him"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Abraham was the ancestor of all of us who are Jews. Think about w...”",
-        "reference": "Romans 4:1",
-        "explanation": "The chapter begins directly with the statement: 'Abraham was the ancestor of all of us who are Jews. Think about what he discovered.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Abraham believed God and God accepted him",
+        "reference": "Romans 4:1–12",
+        "explanation": "Romans Chapter 4 opens with \"Abraham believed God and God accepted him\"."
       },
       {
         "id": "rom-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 4:2?",
+        "question": "In Romans 4:2, why did God not accept Abraham as right with him?",
         "options": [
-          "“But someone who believes in God does not work...”",
-          "“God did not accept Abraham as right with him because Abraham...”",
-          "“God does this for all people, both Jews and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Because of what any man decided",
+          "You do believe in Christ",
+          "Abraham had done good things",
+          "Because of what Jesus Christ has done"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God did not accept Abraham as right with him because Abraham...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Abraham had done good things",
         "reference": "Romans 4:2",
-        "explanation": "Romans 4:2 records: 'God did not accept Abraham as right with him because Abraham had done good things. If God had done that, then Abraham would have been able to boast about himself. But he could not boast to God.'."
+        "explanation": "Romans 4:2 explains that God did not accept Abraham as right with him because Abraham had done good things."
       },
       {
         "id": "rom-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 4:4?",
+        "question": "In Romans 4:11, why had God accepted Abraham?",
         "options": [
-          "“David says: ‘The people that God has forgiven are...”",
-          "“Abraham's circumcision was a mark on his body to...”",
-          "“When a person works to get money, that money is not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Abraham believed in him",
+          "Because of what God has done for us",
+          "Because of what Jesus Christ has done for us, I thank my God for all of you",
+          "Because of what Titus told us about you, I was very happy"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“When a person works to get money, that money is not...”",
-        "reference": "Romans 4:4",
-        "explanation": "Romans 4:4 records: 'When a person works to get money, that money is not a gift. It is what that person deserves to receive as a result of his work.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Abraham believed in him",
+        "reference": "Romans 4:11",
+        "explanation": "Romans 4:11 explains that God had accepted Abraham because Abraham believed in him."
       },
       {
         "id": "rom-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 4:6?",
+        "question": "In Romans Chapter 4, what happens after \"Abraham believed God and God accepted him\"?",
         "options": [
-          "“God does this for all people, both Jews and...”",
-          "“God promised Abraham and his descendants that the world...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“David also wrote about the same thing. He describes those people...”"
+          "Jesus feeds 5,000 men and their families",
+          "Everyone who trusts God receives what God promised to Abraham",
+          "Christians should pray for all people",
+          "The fifth and sixth angels with trumpets bring more troubles"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“David also wrote about the same thing. He describes those people...”",
-        "reference": "Romans 4:6",
-        "explanation": "Romans 4:6 records: 'David also wrote about the same thing. He describes those people that God has accepted as right with himself. God has not accepted them because they have done good things. It is his gift to them. David tells us how happy people like that are.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Everyone who trusts God receives what God promised to Abraham",
+        "reference": "Romans 4:13–25",
+        "explanation": "Following Abraham believed God and God accepted him, the chapter moves to everyone who trusts God receives what God promised to Abraham."
       },
       {
         "id": "rom-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 4:8?",
+        "question": "In Romans 4:19, Abraham was how many years old?",
         "options": [
-          "“A person is truly happy when the Lord God accepts him....”",
-          "“Abraham's circumcision was a mark on his body to...”",
-          "“The rules in God's Law say that God will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "100 years",
+          "120 years",
+          "70 years",
+          "12 years"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“A person is truly happy when the Lord God accepts him....”",
-        "reference": "Romans 4:8",
-        "explanation": "Romans 4:8 records: 'A person is truly happy when the Lord God accepts him. The Lord does not think about that person's sin any more.’'."
-      },
-      {
-        "id": "rom-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 4:10?",
-        "options": [
-          "“God promised Abraham and his descendants that the world...”",
-          "“Someone circumcised Abraham to show that he belonged to God's people....”",
-          "“In the Bible, God said to Abraham, ‘I have...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Someone circumcised Abraham to show that he belonged to God's people....”",
-        "reference": "Romans 4:10",
-        "explanation": "Romans 4:10 records: 'Someone circumcised Abraham to show that he belonged to God's people. Think about the time when God accepted Abraham. Did it happen before someone circumcised him, or after that? We know that it was before anyone circumcised him!'."
-      },
-      {
-        "id": "rom-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 4:12?",
-        "options": [
-          "“The rules in God's Law say that God will...”",
-          "“Abraham was about 100 years old. His body was...”",
-          "“But Abraham is also like the father of all Jews who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But Abraham is also like the father of all Jews who...”",
-        "reference": "Romans 4:12",
-        "explanation": "Romans 4:12 records: 'But Abraham is also like the father of all Jews who believe in God. Someone has circumcised those Jews, but they have also copied Abraham's example. They have believed in God, as Abraham believed before anyone had circumcised him.'."
-      },
-      {
-        "id": "rom-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 4:14?",
-        "options": [
-          "“In the Bible, God said to Abraham, ‘I have...”",
-          "“Abraham was sure that God was able to do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“People cannot receive what God has promised because they obey rules....”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“People cannot receive what God has promised because they obey rules....”",
-        "reference": "Romans 4:14",
-        "explanation": "Romans 4:14 records: 'People cannot receive what God has promised because they obey rules. If they could get it like that, faith in God would be worth nothing. And what God has promised would be worth nothing.'."
-      },
-      {
-        "id": "rom-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 4:16?",
-        "options": [
-          "“So God gives us his promise as a gift, because he...”",
-          "“Abraham was about 100 years old. His body was...”",
-          "“Think about those words, ‘God accepted him as right.’...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So God gives us his promise as a gift, because he...”",
-        "reference": "Romans 4:16",
-        "explanation": "Romans 4:16 records: 'So God gives us his promise as a gift, because he is very kind. We receive it when we trust him. If we believe in God like Abraham did, then God accepts us. That is God's promise to all of Abraham's family. If we believe in God, we can call Abraham our ancestor. We can all receive what God has promised. It is not only for those who have Moses' Law to obey.'."
-      },
-      {
-        "id": "rom-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 4:18?",
-        "options": [
-          "“Abraham was sure that God was able to do...”",
-          "“Abraham continued to trust God. He hoped to receive what God...”",
-          "“Abraham was the ancestor of all of us who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Abraham continued to trust God. He hoped to receive what God...”",
-        "reference": "Romans 4:18",
-        "explanation": "Romans 4:18 records: 'Abraham continued to trust God. He hoped to receive what God had promised. He continued to hope even when he had no good reason to hope. That is why he became the ancestor of many nations. It happened just like God had said: ‘You will have very many descendants.’'."
+        "correctAnswer": "100 years",
+        "reference": "Romans 4:19",
+        "explanation": "Romans 4:19 notes 100 years in this passage."
       }
     ],
     "5": [
       {
         "id": "rom-5-q1",
         "questionNumber": 1,
-        "question": "According to Romans 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 5 begin?",
         "options": [
-          "It records: “So we see that God has accepted us as right because we trust him....”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God blesses those who trust in Jesus",
+          "Jesus makes Jairus's dead daughter become alive",
+          "The danger of false teachers",
+          "Ananias baptizes Saul"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “So we see that God has accepted us as right because we trust him....”",
-        "reference": "Romans 5:1",
-        "explanation": "The chapter begins directly with the statement: 'So we see that God has accepted us as right because we trust him. As a result, we have peace with God, because of what our Lord Jesus Christ has done for us.'."
+        "correctAnswer": "God blesses those who trust in Jesus",
+        "reference": "Romans 5:1–11",
+        "explanation": "Romans Chapter 5 opens with \"God blesses those who trust in Jesus\"."
       },
       {
         "id": "rom-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 5:2?",
+        "question": "In Romans 5:1 (God blesses those who trust in Jesus), what teaching or encouragement is given?",
         "options": [
-          "“And when we hope like that, we will not...”",
-          "“Because we trust him, we know that God has blessed us...”",
-          "“Because Christ died on the cross, God has accepted...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Now I am speaking to you who are Gentiles",
+          "So we see that God has accepted us as right because we trust him",
+          "When he taught them, he showed his authority",
+          "You did things that you are ashamed about now"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Because we trust him, we know that God has blessed us...”",
-        "reference": "Romans 5:2",
-        "explanation": "Romans 5:2 records: 'Because we trust him, we know that God has blessed us in a way that we do not deserve. That makes us strong in our lives. We also are sure that we will share God's glory in heaven. So we are very happy.'."
+        "correctAnswer": "So we see that God has accepted us as right because we trust him",
+        "reference": "Romans 5:1",
+        "explanation": "Romans 5:1 notes: so we see that God has accepted us as right because we trust him."
       },
       {
         "id": "rom-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 5:4?",
+        "question": "In Romans 5:2 (God blesses those who trust in Jesus), what teaching or encouragement is given?",
         "options": [
-          "“Nobody will agree to die on behalf of another...”",
-          "“But that is not everything! We are very happy...”",
-          "“And when we remain strong, we show that we trust God....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Because we trust him, we know that God has blessed us in a way that we do not deserve",
+          "Those bad things make them become worse and worse",
+          "Because of that, nobody should have a reason to say that the leader has done anything wrong",
+          "But they refused to worship God himself who made those things!"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“And when we remain strong, we show that we trust God....”",
-        "reference": "Romans 5:4",
-        "explanation": "Romans 5:4 records: 'And when we remain strong, we show that we trust God. When we trust God like that, it causes us to hope for God's help.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Because we trust him, we know that God has blessed us in a way that we do not deserve",
+        "reference": "Romans 5:2",
+        "explanation": "Romans 5:2 notes: because we trust him, we know that God has blessed us in a way that we do not deserve."
       },
       {
         "id": "rom-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 5:6?",
+        "question": "In Romans 5:3 (God blesses those who trust in Jesus), what teaching or encouragement is given?",
         "options": [
-          "“Because Christ died on the cross, God has accepted...”",
-          "“Before God gave his Law to Moses, people did...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“At one time we were weak and we could not help...”"
+          "God will show those people that he is very angry with them",
+          "So we see that it is true: because Abraham believed God, God accepted Abraham as right with him",
+          "We are happy even when we suffer",
+          "I want to tell you many more things, but I do not want to write about them in a letter"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“At one time we were weak and we could not help...”",
-        "reference": "Romans 5:6",
-        "explanation": "Romans 5:6 records: 'At one time we were weak and we could not help ourselves. Then, at the right time, Christ died to save us. He died on behalf of people who have turned away from God.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "We are happy even when we suffer",
+        "reference": "Romans 5:3",
+        "explanation": "Romans 5:3 notes: we are happy even when we suffer."
       },
       {
         "id": "rom-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 5:8?",
+        "question": "In Romans Chapter 5, what happens after \"God blesses those who trust in Jesus\"?",
         "options": [
-          "“But God has shown us how much he loves us. Even...”",
-          "“But that is not everything! We are very happy...”",
-          "“But they are not the same. Adam was the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Adam brought sin and Christ brings new life",
+          "People at Nazareth do not respect Jesus",
+          "The ancestors of Jesus Christ",
+          "Some Jewish leaders take hold of Stephen"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“But God has shown us how much he loves us. Even...”",
-        "reference": "Romans 5:8",
-        "explanation": "Romans 5:8 records: 'But God has shown us how much he loves us. Even when we still did not obey God, Christ died on our behalf.'."
-      },
-      {
-        "id": "rom-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 5:10?",
-        "options": [
-          "“Before God gave his Law to Moses, people did...”",
-          "“While we were still God's enemies, God's Son died on our...”",
-          "“One man, Adam, did not obey God, and death...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“While we were still God's enemies, God's Son died on our...”",
-        "reference": "Romans 5:10",
-        "explanation": "Romans 5:10 records: 'While we were still God's enemies, God's Son died on our behalf. As a result, we became God's friends. So, now that we are God's friends, his Son will certainly save us. Christ will save us because he is alive again.'."
-      },
-      {
-        "id": "rom-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 5:12?",
-        "options": [
-          "“But they are not the same. Adam was the...”",
-          "“One man did not obey God and, as a...”",
-          "“It was because of one man, Adam, that sin came into...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“It was because of one man, Adam, that sin came into...”",
-        "reference": "Romans 5:12",
-        "explanation": "Romans 5:12 records: 'It was because of one man, Adam, that sin came into the world. Death was the result of Adam's sin. Because of that, death came to all people, because everyone failed to obey God.'."
-      },
-      {
-        "id": "rom-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 5:14?",
-        "options": [
-          "“One man, Adam, did not obey God, and death...”",
-          "“So we see that God has accepted us as...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But death still ruled all people, from the time when Adam...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But death still ruled all people, from the time when Adam...”",
-        "reference": "Romans 5:14",
-        "explanation": "Romans 5:14 records: 'But death still ruled all people, from the time when Adam lived until the time when Moses lived. Everyone died, even those who did not fail in the same way that Adam failed. Adam shows us something about God's Messiah who would come at a future time.'."
-      },
-      {
-        "id": "rom-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 5:16?",
-        "options": [
-          "“Also, God's gift is different from the result of Adam's sin....”",
-          "“One man did not obey God and, as a...”",
-          "“Because we trust him, we know that God has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Also, God's gift is different from the result of Adam's sin....”",
-        "reference": "Romans 5:16",
-        "explanation": "Romans 5:16 records: 'Also, God's gift is different from the result of Adam's sin. Adam chose not to obey God once and punishment came as a result. But the result of God's gift is greater. People have done many wrong things, not only one wrong thing. But God accepts them as right with him. That shows how kind God is!'."
-      },
-      {
-        "id": "rom-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 5:18?",
-        "options": [
-          "“So we see that God has accepted us as...”",
-          "“So God's punishment came to all people because of that one...”",
-          "“And when we remain strong, we show that we...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So God's punishment came to all people because of that one...”",
-        "reference": "Romans 5:18",
-        "explanation": "Romans 5:18 records: 'So God's punishment came to all people because of that one wrong thing that Adam did. But the one thing that Christ did makes people free. God accepts all people because of that one good thing that Christ did. Those people receive true life from God.'."
+        "correctAnswer": "Adam brought sin and Christ brings new life",
+        "reference": "Romans 5:12–21",
+        "explanation": "Following God blesses those who trust in Jesus, the chapter moves to adam brought sin and Christ brings new life."
       }
     ],
     "6": [
       {
         "id": "rom-6-q1",
         "questionNumber": 1,
-        "question": "According to Romans 6:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 6 begin?",
         "options": [
-          "It records: “Someone might say, ‘Perhaps we should continue to do wrong things...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus makes Jairus's dead daughter become alive",
+          "Jesus teaches how to help poor people",
+          "Christ's sacrifice is necessary for the new covenant",
+          "Sin has no authority in the lives of Christians"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Someone might say, ‘Perhaps we should continue to do wrong things...”",
-        "reference": "Romans 6:1",
-        "explanation": "The chapter begins directly with the statement: 'Someone might say, ‘Perhaps we should continue to do wrong things. Then God can be kind to us in more and more ways.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Sin has no authority in the lives of Christians",
+        "reference": "Romans 6:1–14",
+        "explanation": "Romans Chapter 6 opens with \"Sin has no authority in the lives of Christians\"."
       },
       {
         "id": "rom-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 6:2?",
+        "question": "In Romans 6:1 (Sin has no authority in the lives of Christians), what teaching or encouragement is given?",
         "options": [
-          "“We have become united with Christ, and we have...”",
-          "“No! Certainly we should not do that! Sin does not rule...”",
-          "“God raised Christ, so that he became alive again...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "As we pray to our Father God, we remember how you live",
+          "God spoke before the boys had done anything either good or bad",
+          "As a result, you will have life with God",
+          "Someone might say"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“No! Certainly we should not do that! Sin does not rule...”",
-        "reference": "Romans 6:2",
-        "explanation": "Romans 6:2 records: 'No! Certainly we should not do that! Sin does not rule our lives any longer. That old life is dead! So it is not right that we should continue to do wrong things.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Someone might say",
+        "reference": "Romans 6:1",
+        "explanation": "Romans 6:1 notes: someone might say."
       },
       {
         "id": "rom-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 6:4?",
+        "question": "In Romans 6:2 (Sin has no authority in the lives of Christians), what teaching or encouragement is given?",
         "options": [
-          "“Sin no longer has any authority over someone who...”",
-          "“So you also should think about yourselves in the...”",
-          "“Our baptism shows that they buried us, just like they buried...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Now Christ has done everything that the Law commanded",
+          "Certainly we should not do that!",
+          "I say to all of you",
+          "I hope that my work among you Gentiles will cause my own Jewish people to be jealous"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Our baptism shows that they buried us, just like they buried...”",
-        "reference": "Romans 6:4",
-        "explanation": "Romans 6:4 records: 'Our baptism shows that they buried us, just like they buried Christ after his death. It is as if we died with him and they buried us with him. Because of that, God will also raise us, just as he raised Christ from death. God the Father is so great and powerful that he raised Christ to a new life. That means that we also can live our lives in a new way.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Certainly we should not do that!",
+        "reference": "Romans 6:2",
+        "explanation": "Romans 6:2 notes: certainly we should not do that!."
       },
       {
         "id": "rom-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 6:6?",
+        "question": "In Romans 6:3 (Sin has no authority in the lives of Christians), what teaching or encouragement is given?",
         "options": [
-          "“God raised Christ, so that he became alive again...”",
-          "“Sin can use your body to do wicked things....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We know that God has caused our old nature to die...”"
+          "I pray that his Holy Spirit will help you to understand what God is like",
+          "Remember what our baptism shows",
+          "Isaac was the father of Jacob",
+          "We have taught you the true message about God's good news"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“We know that God has caused our old nature to die...”",
-        "reference": "Romans 6:6",
-        "explanation": "Romans 6:6 records: 'We know that God has caused our old nature to die with Christ on the cross. This happened so that God could make us free from the power of sin in our lives. We are no longer like slaves who have sin as their master.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Remember what our baptism shows",
+        "reference": "Romans 6:3",
+        "explanation": "Romans 6:3 notes: remember what our baptism shows."
       },
       {
         "id": "rom-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 6:8?",
+        "question": "In Romans Chapter 6, what happens after \"Sin has no authority in the lives of Christians\"?",
         "options": [
-          "“So, if we have died with Christ, we believe that we...”",
-          "“So you also should think about yourselves in the...”",
-          "“Someone might say, ‘So we have a new life...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So, if we have died with Christ, we believe that we...”",
-        "reference": "Romans 6:8",
-        "explanation": "Romans 6:8 records: 'So, if we have died with Christ, we believe that we will also live with him.'."
-      },
-      {
-        "id": "rom-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 6:10?",
-        "options": [
-          "“Sin can use your body to do wicked things....”",
-          "“When Christ died, he died once to destroy the power of...”",
-          "“At one time, you were slaves to sin. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus teaches about where he belongs",
+          "Christians should choose to do what is right",
+          "Jesus starts to speak God's message in Galilee",
+          "Paul teaches about Christian families"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“When Christ died, he died once to destroy the power of...”",
-        "reference": "Romans 6:10",
-        "explanation": "Romans 6:10 records: 'When Christ died, he died once to destroy the power of sin for ever. Now that he is alive again, he lives to serve God.'."
-      },
-      {
-        "id": "rom-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 6:12?",
-        "options": [
-          "“Someone might say, ‘So we have a new life...”",
-          "“It is difficult for you to understand these things,...”",
-          "“So do not let sin rule your life in this world....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So do not let sin rule your life in this world....”",
-        "reference": "Romans 6:12",
-        "explanation": "Romans 6:12 records: 'So do not let sin rule your life in this world. Do not do the wrong things that your body wants to do.'."
-      },
-      {
-        "id": "rom-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 6:14?",
-        "options": [
-          "“At one time, you were slaves to sin. But...”",
-          "“You did things that you are ashamed about now....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Sin will no longer have authority over you. The Law which...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Sin will no longer have authority over you. The Law which...”",
-        "reference": "Romans 6:14",
-        "explanation": "Romans 6:14 records: 'Sin will no longer have authority over you. The Law which God gave to Moses does not control your life. God's grace now controls your life.'."
-      },
-      {
-        "id": "rom-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 6:16?",
-        "options": [
-          "“Remember this: when you agree to serve someone as a slave,...”",
-          "“It is difficult for you to understand these things,...”",
-          "“Someone might say, ‘Perhaps we should continue to do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Remember this: when you agree to serve someone as a slave,...”",
-        "reference": "Romans 6:16",
-        "explanation": "Romans 6:16 records: 'Remember this: when you agree to serve someone as a slave, you have to obey that person as your master. You may choose to serve sin as your master. If you do that, you will die. Or you may choose to obey God. If you do that, you will live in a way that is right.'."
-      },
-      {
-        "id": "rom-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 6:18?",
-        "options": [
-          "“You did things that you are ashamed about now....”",
-          "“As a result, God has made you free from the power...”",
-          "“No! Certainly we should not do that! Sin does...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“As a result, God has made you free from the power...”",
-        "reference": "Romans 6:18",
-        "explanation": "Romans 6:18 records: 'As a result, God has made you free from the power of sin. You are now like slaves who serve everything that is right and good.'."
+        "correctAnswer": "Christians should choose to do what is right",
+        "reference": "Romans 6:15–23",
+        "explanation": "Following sin has no authority in the lives of Christians, the chapter moves to Christians should choose to do what is right."
       }
     ],
     "7": [
       {
         "id": "rom-7-q1",
         "questionNumber": 1,
-        "question": "According to Romans 7:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 7 begin?",
         "options": [
-          "It records: “My Christian friends, you know about laws. You know that we have ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God's Holy Spirit shows us God's true message",
+          "The Jewish leaders warn the apostles again",
+          "Christians are free from the authority of God's Law",
+          "Jesus is much greater than the angels"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “My Christian friends, you know about laws. You know that we have ...”",
-        "reference": "Romans 7:1",
-        "explanation": "The chapter begins directly with the statement: 'My Christian friends, you know about laws. You know that we have to obey them. The laws have authority over someone while they are still alive.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Christians are free from the authority of God's Law",
+        "reference": "Romans 7:1–6",
+        "explanation": "Romans Chapter 7 opens with \"Christians are free from the authority of God's Law\"."
       },
       {
         "id": "rom-7-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 7:2?",
+        "question": "In Romans 7:2 (Christians are free from the authority of God's Law), what teaching or encouragement is given?",
         "options": [
-          "“In our old lives, we did the bad things...”",
-          "“So think about this. A woman who has a husband must...”",
-          "“As for me, there was a time when I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Then they can believe in God and obey him",
+          "When the apostles arrived back in Jerusalem, they went to their room",
+          "So think about this",
+          "Some people think that certain days are special and more important than other days"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So think about this. A woman who has a husband must...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "So think about this",
         "reference": "Romans 7:2",
-        "explanation": "Romans 7:2 records: 'So think about this. A woman who has a husband must stay with him as long as he still lives. That is what the law says. But if her husband dies, she becomes free from that law about her marriage.'."
+        "explanation": "Romans 7:2 notes: so think about this."
       },
       {
         "id": "rom-7-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 7:4?",
+        "question": "In Romans 7:3 (Christians are free from the authority of God's Law), what teaching or encouragement is given?",
         "options": [
-          "“So someone might say, ‘ God's Law must be...”",
-          "“That command gave sin a chance to deceive me....”",
-          "“My friends, it is like that for you too. When Christ's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So praise him and say how great he is!",
+          "But when we live in a right way, it is like living in the light",
+          "I am a believer, as you are",
+          "While her husband is alive, the law has authority over her"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“My friends, it is like that for you too. When Christ's...”",
-        "reference": "Romans 7:4",
-        "explanation": "Romans 7:4 records: 'My friends, it is like that for you too. When Christ's body died on the cross, it is as if you also died with him. Because of that, you are no longer under the authority of God's Law. Now you are free to belong to someone else. You belong to Christ, whom God raised up after his death. As a result, we can live in a good way that will please God.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "While her husband is alive, the law has authority over her",
+        "reference": "Romans 7:3",
+        "explanation": "Romans 7:3 notes: while her husband is alive, the law has authority over her."
       },
       {
         "id": "rom-7-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 7:6?",
+        "question": "In Romans Chapter 7, what happens right after \"Christians are free from the authority of God's Law\"?",
         "options": [
-          "“As for me, there was a time when I...”",
-          "“But someone might say, ‘This means that something good...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But now we have become free from the authority of God's...”"
+          "Christians must live in a good way",
+          "Paul prays for the Ephesian Christians",
+          "God's Law teaches people about sin",
+          "Abraham believed God and God accepted him"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But now we have become free from the authority of God's...”",
-        "reference": "Romans 7:6",
-        "explanation": "Romans 7:6 records: 'But now we have become free from the authority of God's Law. It is as if we have died. So those rules no longer control us. We do not still try to obey rules that someone has written down. That is the old way. Instead, we serve God in a new way. God's Spirit helps us to please him.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God's Law teaches people about sin",
+        "reference": "Romans 7:7–13",
+        "explanation": "After Christians are free from the authority of God's Law, the narrative moves to God's Law teaches people about sin."
       },
       {
         "id": "rom-7-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 7:8?",
+        "question": "Which event brings Romans Chapter 7 to a close?",
         "options": [
-          "“But the command gave sin a chance to come into my...”",
-          "“That command gave sin a chance to deceive me....”",
-          "“I do not understand the things that I do....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But the command gave sin a chance to come into my...”",
-        "reference": "Romans 7:8",
-        "explanation": "Romans 7:8 records: 'But the command gave sin a chance to come into my thoughts. As a result, I started to want all kinds of wrong things. If there is no law to tell us what is wrong, then sin has no power to make us guilty.'."
-      },
-      {
-        "id": "rom-7-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 7:10?",
-        "options": [
-          "“But someone might say, ‘This means that something good...”",
-          "“As a result, I became separate from God, as if I...”",
-          "“So it is not really I myself who am...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“As a result, I became separate from God, as if I...”",
-        "reference": "Romans 7:10",
-        "explanation": "Romans 7:10 records: 'As a result, I became separate from God, as if I had died. So the command that should have brought life to me brought death instead.'."
-      },
-      {
-        "id": "rom-7-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 7:12?",
-        "options": [
-          "“I do not understand the things that I do....”",
-          "“I do not do the good things that I...”",
-          "“So we understand that God's Law and its commands are completely...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So we understand that God's Law and its commands are completely...”",
-        "reference": "Romans 7:12",
-        "explanation": "Romans 7:12 records: 'So we understand that God's Law and its commands are completely good. They are holy, fair and good.'."
-      },
-      {
-        "id": "rom-7-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 7:14?",
-        "options": [
-          "“So it is not really I myself who am...”",
-          "“So I understand what is happening in me. Whenever...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We understand that God's Law is spiritual. But I am weak...”"
+          "Those who belong to Christ become new people",
+          "Peter speaks about Jesus to people in the temple",
+          "John baptizes Jesus and Satan tests Jesus",
+          "Christians fight against sin in their lives"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“We understand that God's Law is spiritual. But I am weak...”",
-        "reference": "Romans 7:14",
-        "explanation": "Romans 7:14 records: 'We understand that God's Law is spiritual. But I am weak and human. I am like a slave that has sin as my master.'."
-      },
-      {
-        "id": "rom-7-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 7:16?",
-        "options": [
-          "“But I do not want to do those wrong things. So...”",
-          "“I do not do the good things that I...”",
-          "“So my mind tells me to obey God's laws....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But I do not want to do those wrong things. So...”",
-        "reference": "Romans 7:16",
-        "explanation": "Romans 7:16 records: 'But I do not want to do those wrong things. So I am agreeing that God's Law is good.'."
-      },
-      {
-        "id": "rom-7-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 7:18?",
-        "options": [
-          "“So I understand what is happening in me. Whenever...”",
-          "“I know that there is nothing good in me. I am...”",
-          "“My Christian friends, you know about laws. You know...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I know that there is nothing good in me. I am...”",
-        "reference": "Romans 7:18",
-        "explanation": "Romans 7:18 records: 'I know that there is nothing good in me. I am weak and human. I want to do what is good. But I am unable to do it.'."
+        "correctAnswer": "Christians fight against sin in their lives",
+        "reference": "Romans 7:14–25",
+        "explanation": "The final section of Romans Chapter 7 covers Christians fight against sin in their lives."
       }
     ],
     "8": [
       {
         "id": "rom-8-q1",
         "questionNumber": 1,
-        "question": "According to Romans 8:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 8 begin?",
         "options": [
-          "It records: “Now we know this: God has forgiven those people who are united wi...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Holy Spirit helps Christians to do what is right",
+          "Some Jewish leaders take hold of Stephen",
+          "Christians must continue to learn from God",
+          "The Thessalonian Christians must continue to trust God"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Now we know this: God has forgiven those people who are united wi...”",
-        "reference": "Romans 8:1",
-        "explanation": "The chapter begins directly with the statement: 'Now we know this: God has forgiven those people who are united with Christ Jesus. God will never say that they are guilty.'."
+        "correctAnswer": "The Holy Spirit helps Christians to do what is right",
+        "reference": "Romans 8:1–17",
+        "explanation": "Romans Chapter 8 opens with \"The Holy Spirit helps Christians to do what is right\"."
       },
       {
         "id": "rom-8-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 8:3?",
+        "question": "In Romans 8:2 (The Holy Spirit helps Christians to do what is right), what teaching or encouragement is given?",
         "options": [
-          "“People who let their human thoughts rule them will...”",
-          "“The Law that God gave to Moses could not make us...”",
-          "“But, if Christ lives in you, you have a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "David tells us how happy people like that are",
+          "God's Spirit has given us a new life",
+          "Jesus said to them",
+          "We are not trying to deceive anyone"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“The Law that God gave to Moses could not make us...”",
-        "reference": "Romans 8:3",
-        "explanation": "Romans 8:3 records: 'The Law that God gave to Moses could not make us free like that. We were too weak to obey his Law because we are human. But God has done what his Law could not do. He sent his own Son to become a person like us. His human body was like the body of people who do wrong things. God's Son died as a sacrifice to take away the punishment for our sins. In that way, God destroyed the power of sin over people who are weak and human.'."
+        "correctAnswer": "God's Spirit has given us a new life",
+        "reference": "Romans 8:2",
+        "explanation": "Romans 8:2 notes: God's Spirit has given us a new life."
       },
       {
         "id": "rom-8-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 8:6?",
+        "question": "In Romans 8:3 (The Holy Spirit helps Christians to do what is right), what teaching or encouragement is given?",
         "options": [
-          "“But you are not people who obey your weak...”",
-          "“If you agree to live in that way, you...”",
-          "“People who let their human thoughts rule them will die. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You have helped me while I have been here in this prison",
+          "The Law that God gave to Moses could not make us free like that",
+          "When you believed in Christ, God gave his Holy Spirit to you",
+          "Abraham was the father of Isaac"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“People who let their human thoughts rule them will die. But...”",
-        "reference": "Romans 8:6",
-        "explanation": "Romans 8:6 records: 'People who let their human thoughts rule them will die. But people who think about what God's Spirit wants will have life with God. They will have peace inside themselves.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The Law that God gave to Moses could not make us free like that",
+        "reference": "Romans 8:3",
+        "explanation": "Romans 8:3 notes: the Law that God gave to Moses could not make us free like that."
       },
       {
         "id": "rom-8-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 8:9?",
+        "question": "In Romans Chapter 8, what happens right after \"The Holy Spirit helps Christians to do what is right\"?",
         "options": [
-          "“So, my Christian friends, we must not obey what...”",
-          "“God's Spirit himself causes us to know that we...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But you are not people who obey your weak human thoughts....”"
+          "Paul writes a letter to Philemon",
+          "Paul gives messages to his friends in Rome",
+          "Christians must help each other",
+          "God has prepared great things for his people"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“But you are not people who obey your weak human thoughts....”",
-        "reference": "Romans 8:9",
-        "explanation": "Romans 8:9 records: 'But you are not people who obey your weak human thoughts. Instead, you obey God's Spirit as your guide. That is true if God's Spirit is really living in you. If anyone does not have Christ's Spirit in them, that person does not belong to Christ.'."
+        "correctAnswer": "God has prepared great things for his people",
+        "reference": "Romans 8:18–30",
+        "explanation": "After the Holy Spirit helps Christians to do what is right, the narrative moves to God has prepared great things for his people."
       },
       {
         "id": "rom-8-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 8:12?",
+        "question": "Which event brings Romans Chapter 8 to a close?",
         "options": [
-          "“So, my Christian friends, we must not obey what our weak...”",
-          "“The Spirit that you have received from God does...”",
-          "“The whole universe that God has made now waits...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So, my Christian friends, we must not obey what our weak...”",
-        "reference": "Romans 8:12",
-        "explanation": "Romans 8:12 records: 'So, my Christian friends, we must not obey what our weak human thoughts tell us to do. We no longer have to live like that.'."
-      },
-      {
-        "id": "rom-8-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 8:15?",
-        "options": [
-          "“During this time now, we suffer. But one day...”",
-          "“The Spirit that you have received from God does not make...”",
-          "“We know that everything in the universe still suffers...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Jewish leaders do not want people to learn about Jesus",
+          "God's love for his people will always continue",
+          "Jude praises God",
+          "Christians should not divide into separate groups"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“The Spirit that you have received from God does not make...”",
-        "reference": "Romans 8:15",
-        "explanation": "Romans 8:15 records: 'The Spirit that you have received from God does not make you serve him like slaves. That would make you afraid again. No. God's Spirit causes you to become God's children. As a result, we call God ‘Abba, our Father.’'."
-      },
-      {
-        "id": "rom-8-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 8:18?",
-        "options": [
-          "“At that time, the universe will not continue to...”",
-          "“But we continue to hope for what we do...”",
-          "“During this time now, we suffer. But one day God will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“During this time now, we suffer. But one day God will...”",
-        "reference": "Romans 8:18",
-        "explanation": "Romans 8:18 records: 'During this time now, we suffer. But one day God will show us all the great things he has prepared for us. That will make the trouble that we have now seem very small.'."
-      },
-      {
-        "id": "rom-8-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 8:21?",
-        "options": [
-          "“Ever since God saved us, we have continued to...”",
-          "“We know that God helps those people who love...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“At that time, the universe will not continue to spoil. It...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“At that time, the universe will not continue to spoil. It...”",
-        "reference": "Romans 8:21",
-        "explanation": "Romans 8:21 records: 'At that time, the universe will not continue to spoil. It will not become worse and worse, as it must do now. Instead, it will become free to enjoy God's great glory. That is the glory that belongs to God's children.'."
-      },
-      {
-        "id": "rom-8-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 8:24?",
-        "options": [
-          "“Ever since God saved us, we have continued to wait for...”",
-          "“God sees deep inside us, and he knows our...”",
-          "“So, because of all the things that God does...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Ever since God saved us, we have continued to wait for...”",
-        "reference": "Romans 8:24",
-        "explanation": "Romans 8:24 records: 'Ever since God saved us, we have continued to wait for this to happen. One day, we will receive what we have hoped for. Then we will not need to hope for it any more. Nobody continues to hope for something that he has already received.'."
-      },
-      {
-        "id": "rom-8-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 8:27?",
-        "options": [
-          "“God had already chosen those people to be his...”",
-          "“God sees deep inside us, and he knows our thoughts. He...”",
-          "“So nobody can say that we are guilty. Christ...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God sees deep inside us, and he knows our thoughts. He...”",
-        "reference": "Romans 8:27",
-        "explanation": "Romans 8:27 records: 'God sees deep inside us, and he knows our thoughts. He also understands what is in the mind of his Spirit. When the Holy Spirit prays on behalf of God's people, he prays as God wants him to pray.'."
+        "correctAnswer": "God's love for his people will always continue",
+        "reference": "Romans 8:31–38",
+        "explanation": "The final section of Romans Chapter 8 covers God's love for his people will always continue."
       }
     ],
     "9": [
       {
         "id": "rom-9-q1",
         "questionNumber": 1,
-        "question": "According to Romans 9:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 9 begin?",
         "options": [
-          "It records: “What I am telling you is true. I speak as someone who belongs to ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus' disciples are like salt and light",
+          "Do not boast about what you will do",
+          "Not all Israelites are God's true people",
+          "Christ's death on the cross was the final sacrifice"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “What I am telling you is true. I speak as someone who belongs to ...”",
-        "reference": "Romans 9:1",
-        "explanation": "The chapter begins directly with the statement: 'What I am telling you is true. I speak as someone who belongs to Christ. I am not telling lies. God's Holy Spirit rules my thoughts and I am sure that I am right.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Not all Israelites are God's true people",
+        "reference": "Romans 9:1–18",
+        "explanation": "Romans Chapter 9 opens with \"Not all Israelites are God's true people\"."
       },
       {
         "id": "rom-9-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 9:3?",
+        "question": "In Romans 9:2 (Not all Israelites are God's true people), what teaching or encouragement is given?",
         "options": [
-          "“God promised good things to Israel's people. But I...”",
-          "“I belong to the same family as they do. They are...”",
-          "“Remember this too: later, Isaac's wife, Rebekah, gave birth...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So those rules no longer control us",
+          "God has blessed you with those gifts as you wait for our Lord Jesus Christ to return",
+          "If God has helped you to share your things with others, do that seriously",
+          "I tell you this"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I belong to the same family as they do. They are...”",
-        "reference": "Romans 9:3",
-        "explanation": "Romans 9:3 records: 'I belong to the same family as they do. They are my own people. I really want them to believe in Christ too. If it would help them, I would even ask God to curse me. I would ask him to make me separate from Christ.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "I tell you this",
+        "reference": "Romans 9:2",
+        "explanation": "Romans 9:2 notes: I tell you this."
       },
       {
         "id": "rom-9-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 9:6?",
+        "question": "In Romans 9:3 (Not all Israelites are God's true people), what teaching or encouragement is given?",
         "options": [
-          "“This is what God promised to Abraham: ‘At this...”",
-          "“This is written in the Bible: ‘I loved Jacob,...”",
-          "“God promised good things to Israel's people. But I am not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Instead, the Bible says, That is the same message that we are teaching to people",
+          "Yes, it is true!",
+          "I belong to the same family as they do",
+          "Even that is not enough for him"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“God promised good things to Israel's people. But I am not...”",
-        "reference": "Romans 9:6",
-        "explanation": "Romans 9:6 records: 'God promised good things to Israel's people. But I am not saying that God's promises failed. It is clear that not all of Israel's people are God's true people.'."
+        "correctAnswer": "I belong to the same family as they do",
+        "reference": "Romans 9:3",
+        "explanation": "Romans 9:3 notes: I belong to the same family as they do."
       },
       {
         "id": "rom-9-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 9:9?",
+        "question": "According to Romans 9:10, how many sons are involved in this account?",
         "options": [
-          "“God said to Rebekah, ‘The older son will serve...”",
-          "“So then, it is God who decides these things....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“This is what God promised to Abraham: ‘At this time next...”"
+          "5 sons",
+          "12 sons",
+          "7 sons",
+          "Two sons"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“This is what God promised to Abraham: ‘At this time next...”",
-        "reference": "Romans 9:9",
-        "explanation": "Romans 9:9 records: 'This is what God promised to Abraham: ‘At this time next year I will come back. Then Sarah, your wife, will have a son.’'."
+        "correctAnswer": "Two sons",
+        "reference": "Romans 9:10",
+        "explanation": "Romans 9:10 notes two sons in this passage."
       },
       {
         "id": "rom-9-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 9:12?",
+        "question": "In Romans Chapter 9, what happens after \"Not all Israelites are God's true people\"?",
         "options": [
-          "“God said to Rebekah, ‘The older son will serve the younger son.’”",
-          "“Remember that God said to Moses, ‘I will be...”",
-          "“One of you might say to me, ‘God always...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God himself decides who will be his people",
+          "Rich Christians should help other people",
+          "Christians should choose to do what is right",
+          "Jesus asks some fishermen to go with him"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“God said to Rebekah, ‘The older son will serve the younger son.’”",
-        "reference": "Romans 9:12",
-        "explanation": "Romans 9:12 records: 'God said to Rebekah, ‘The older son will serve the younger son.’'."
-      },
-      {
-        "id": "rom-9-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 9:15?",
-        "options": [
-          "“So we see this: God is kind to some...”",
-          "“Remember that God said to Moses, ‘I will be kind to...”",
-          "“What does that teach us about God? Some people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Remember that God said to Moses, ‘I will be kind to...”",
-        "reference": "Romans 9:15",
-        "explanation": "Romans 9:15 records: 'Remember that God said to Moses, ‘I will be kind to whoever I choose to be kind to. I will feel sorry for whoever I choose to feel sorry for.’'."
-      },
-      {
-        "id": "rom-9-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 9:18?",
-        "options": [
-          "“A potter can choose to make any kind of...”",
-          "“God says this in the Book of Hosea: ‘I...”",
-          "“So we see this: God is kind to some people and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So we see this: God is kind to some people and...”",
-        "reference": "Romans 9:18",
-        "explanation": "Romans 9:18 records: 'So we see this: God is kind to some people and he forgives them. But he causes some people, like Pharaoh, to turn against him. He chooses what he will do with each person.'."
-      },
-      {
-        "id": "rom-9-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 9:21?",
-        "options": [
-          "“We are those people! God has chosen us to...”",
-          "“The Lord God will finish his work quickly. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“A potter can choose to make any kind of pot. He...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“A potter can choose to make any kind of pot. He...”",
-        "reference": "Romans 9:21",
-        "explanation": "Romans 9:21 records: 'A potter can choose to make any kind of pot. He can use the same piece of clay to make two different pots. One of the pots may be for special parties. The other pot is for dirty things.'."
-      },
-      {
-        "id": "rom-9-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 9:24?",
-        "options": [
-          "“We are those people! God has chosen us to be his...”",
-          "“Also, Isaiah, God's prophet, said this about Israel's people:...”",
-          "“Israel's people tried to find a law that would...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We are those people! God has chosen us to be his...”",
-        "reference": "Romans 9:24",
-        "explanation": "Romans 9:24 records: 'We are those people! God has chosen us to be his people. It is not only Jews that he has chosen. He has also chosen Gentiles.'."
-      },
-      {
-        "id": "rom-9-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 9:27?",
-        "options": [
-          "“So, we must think about what all this means....”",
-          "“Also, Isaiah, God's prophet, said this about Israel's people: ‘There are...”",
-          "“What I am telling you is true. I speak...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Also, Isaiah, God's prophet, said this about Israel's people: ‘There are...”",
-        "reference": "Romans 9:27",
-        "explanation": "Romans 9:27 records: 'Also, Isaiah, God's prophet, said this about Israel's people: ‘There are so many of Israel's people, nobody can count them. They are as many as the bits of sand on the shore of the sea. But God will save only a few of them.'."
+        "correctAnswer": "God himself decides who will be his people",
+        "reference": "Romans 9:19–33",
+        "explanation": "Following not all Israelites are God's true people, the chapter moves to God himself decides who will be his people."
       }
     ],
     "10": [
       {
         "id": "rom-10-q1",
         "questionNumber": 1,
-        "question": "According to Romans 10:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Romans Chapter 10?",
         "options": [
-          "It records: “My Christian friends, I truly want God to save Israel's people. I...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul teaches about men and women in Christian meetings",
+          "The ancestors of Jesus",
+          "God wants everyone to be right with him",
+          "The Jewish leaders kill Stephen"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “My Christian friends, I truly want God to save Israel's people. I...”",
-        "reference": "Romans 10:1",
-        "explanation": "The chapter begins directly with the statement: 'My Christian friends, I truly want God to save Israel's people. I pray to God that he will save them.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God wants everyone to be right with him",
+        "reference": "Romans 10:1–21",
+        "explanation": "Romans Chapter 10 centers on God wants everyone to be right with him."
       },
       {
         "id": "rom-10-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 10:2?",
+        "question": "In Romans 10:1 (Romans Chapter 10), what teaching or encouragement is given?",
         "options": [
-          "“Moses wrote about how God's Law could help people...”",
-          "“I can say this about them: they really want to serve...”",
-          "“The message is this: you must say clearly that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I pray to God that he will save them",
+          "God has prepared a completely dark place for them",
+          "Because of that, we can see that sin is really very bad",
+          "All these things will come to an end"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I can say this about them: they really want to serve...”",
-        "reference": "Romans 10:2",
-        "explanation": "Romans 10:2 records: 'I can say this about them: they really want to serve God well. But they do not understand the right way to do this.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "I pray to God that he will save them",
+        "reference": "Romans 10:1",
+        "explanation": "Romans 10:1 notes: I pray to God that he will save them."
       },
       {
         "id": "rom-10-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 10:4?",
+        "question": "In Romans 10:2 (Romans Chapter 10), what teaching or encouragement is given?",
         "options": [
-          "“‘Do not say to yourself either, “Someone will have...”",
-          "“It says in the Bible, ‘Everyone who believes in...”",
-          "“God gave his Law to Israel's people for a purpose. Now...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Who does God accept as right with himself?",
+          "God the Father already decided that you should be his people",
+          "During this time now, we suffer",
+          "I can say this about them: they really want to serve God well"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God gave his Law to Israel's people for a purpose. Now...”",
-        "reference": "Romans 10:4",
-        "explanation": "Romans 10:4 records: 'God gave his Law to Israel's people for a purpose. Now Christ has done everything that the Law commanded. So every person who believes in Christ becomes right with God.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "I can say this about them: they really want to serve God well",
+        "reference": "Romans 10:2",
+        "explanation": "Romans 10:2 notes: I can say this about them: they really want to serve God well."
       },
       {
         "id": "rom-10-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 10:6?",
+        "question": "In Romans 10:3 (Romans Chapter 10), what teaching or encouragement is given?",
         "options": [
-          "“The message is this: you must say clearly that...”",
-          "“As it says in the Bible: ‘Everyone who calls...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But the Bible also speaks about another way. It shows how...”"
+          "Instead, they have tried to make their own way to become right with God",
+          "We have received God's Spirit as the first of his gifts to us, but we also cry inside ourselves",
+          "Also remember that some angels refused to obey God",
+          "Always remember that God will be very kind to you when Jesus Christ comes again"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But the Bible also speaks about another way. It shows how...”",
-        "reference": "Romans 10:6",
-        "explanation": "Romans 10:6 records: 'But the Bible also speaks about another way. It shows how to become right with God because you trust him. It says: ‘Do not say to yourself, “Someone will have to go up into heaven.” ’ (That means, ‘Someone will have to bring Christ down from up there.’)'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Instead, they have tried to make their own way to become right with God",
+        "reference": "Romans 10:3",
+        "explanation": "Romans 10:3 notes: instead, they have tried to make their own way to become right with God."
       },
       {
         "id": "rom-10-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 10:8?",
+        "question": "In Romans 10:4 (Romans Chapter 10), what teaching or encouragement is given?",
         "options": [
-          "“Instead, the Bible says, ‘God's message is near you. You can...”",
-          "“It says in the Bible, ‘Everyone who believes in...”",
-          "“And nobody can tell God's message to people unless...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Instead, the Bible says, ‘God's message is near you. You can...”",
-        "reference": "Romans 10:8",
-        "explanation": "Romans 10:8 records: 'Instead, the Bible says, ‘God's message is near you. You can talk about it, and you can think about it.’ That is the same message that we are teaching to people. We tell people to believe in Jesus Christ.'."
-      },
-      {
-        "id": "rom-10-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 10:10?",
-        "options": [
-          "“As it says in the Bible: ‘Everyone who calls...”",
-          "“God accepts people as right with him when they believe like...”",
-          "“So, people must hear the message before they can...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God accepts people as right with him when they believe like...”",
-        "reference": "Romans 10:10",
-        "explanation": "Romans 10:10 records: 'God accepts people as right with him when they believe like that, deep inside themselves. And when people say clearly that Jesus is Lord, God saves them.'."
-      },
-      {
-        "id": "rom-10-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 10:12?",
-        "options": [
-          "“And nobody can tell God's message to people unless...”",
-          "“So I ask this too: ‘When Israel's people heard...”",
-          "“It says ‘everyone’. There is no difference between Jews and Gentiles....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“It says ‘everyone’. There is no difference between Jews and Gentiles....”",
-        "reference": "Romans 10:12",
-        "explanation": "Romans 10:12 records: 'It says ‘everyone’. There is no difference between Jews and Gentiles. There is the same Lord for all of us. He blesses everyone who asks him for help.'."
-      },
-      {
-        "id": "rom-10-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 10:14?",
-        "options": [
-          "“So, people must hear the message before they can...”",
-          "“My Christian friends, I truly want God to save...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But people will never ask Christ to help them if they...”"
+          "I am writing to you, God's own people who live in Ephesus",
+          "When you believe in Jesus, that is more valuable even than gold",
+          "God, who lives for ever, has commanded us to tell it to people",
+          "God gave his Law to Israel's people for a purpose"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“But people will never ask Christ to help them if they...”",
-        "reference": "Romans 10:14",
-        "explanation": "Romans 10:14 records: 'But people will never ask Christ to help them if they have not believed in him. And they will never believe in him if they have not heard about him. And they will not hear about him unless somebody tells God's message to them.'."
-      },
-      {
-        "id": "rom-10-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 10:16?",
-        "options": [
-          "“But not everyone who has heard the good news obeys its...”",
-          "“So I ask this too: ‘When Israel's people heard...”",
-          "“I can say this about them: they really want...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But not everyone who has heard the good news obeys its...”",
-        "reference": "Romans 10:16",
-        "explanation": "Romans 10:16 records: 'But not everyone who has heard the good news obeys its message. Isaiah said, ‘Lord God, it seems that nobody has believed our message.’'."
-      },
-      {
-        "id": "rom-10-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 10:18?",
-        "options": [
-          "“My Christian friends, I truly want God to save...”",
-          "“Let me ask you this: ‘Did Israel's people hear that message?’...”",
-          "“God gave his Law to Israel's people for a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Let me ask you this: ‘Did Israel's people hear that message?’...”",
-        "reference": "Romans 10:18",
-        "explanation": "Romans 10:18 records: 'Let me ask you this: ‘Did Israel's people hear that message?’ They certainly did! The Bible says: ‘People have spoken God's message everywhere. People have heard his message in every part of the world.’'."
+        "correctAnswer": "God gave his Law to Israel's people for a purpose",
+        "reference": "Romans 10:4",
+        "explanation": "Romans 10:4 notes: God gave his Law to Israel's people for a purpose."
       }
     ],
     "11": [
       {
         "id": "rom-11-q1",
         "questionNumber": 1,
-        "question": "According to Romans 11:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 11 begin?",
         "options": [
-          "It records: “So I ask this: ‘Has God turned away from his people?’ No, certain...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul finishes his letter",
+          "God has not turned away from Israel's people",
+          "God's Spirit shows Christians how to live",
+          "John the Baptist baptizes Jesus"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “So I ask this: ‘Has God turned away from his people?’ No, certain...”",
-        "reference": "Romans 11:1",
-        "explanation": "The chapter begins directly with the statement: 'So I ask this: ‘Has God turned away from his people?’ No, certainly, he has not done that! I myself belong to Israel's people. I am a descendant of Abraham and I belong to Benjamin's tribe.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God has not turned away from Israel's people",
+        "reference": "Romans 11:1–12",
+        "explanation": "Romans Chapter 11 opens with \"God has not turned away from Israel's people\"."
       },
       {
         "id": "rom-11-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 11:3?",
+        "question": "In Romans 11:2 (God has not turned away from Israel's people), what teaching or encouragement is given?",
         "options": [
-          "“God has not chosen them because of any good...”",
-          "“‘ Lord God, they have killed your prophets. They have destroyed...”",
-          "“Let their eyes become dark so that they cannot...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Everyone will know that he judges people in a right way",
+          "You have troubles now",
+          "As a result, we became God's friends",
+          "God chose who would be his people from the beginning"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“‘ Lord God, they have killed your prophets. They have destroyed...”",
-        "reference": "Romans 11:3",
-        "explanation": "Romans 11:3 records: '‘ Lord God, they have killed your prophets. They have destroyed the altars where people offered sacrifices to you. I am the only person alive who still serves you. And they are trying to kill me.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God chose who would be his people from the beginning",
+        "reference": "Romans 11:2",
+        "explanation": "Romans 11:2 notes: God chose who would be his people from the beginning."
       },
       {
         "id": "rom-11-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 11:6?",
+        "question": "In Romans Chapter 11, what happens right after \"God has not turned away from Israel's people\"?",
         "options": [
-          "“King David said this: ‘I pray that their feasts...”",
-          "“Now I am speaking to you who are Gentiles....”",
-          "“God has not chosen them because of any good things that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus makes a man's hand well on the day of rest",
+          "Be patient until the Lord Jesus comes again",
+          "Jesus makes an officer's son well",
+          "Jews and Gentiles are like branches on an olive tree"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God has not chosen them because of any good things that...”",
-        "reference": "Romans 11:6",
-        "explanation": "Romans 11:6 records: 'God has not chosen them because of any good things that they have done. If that were true, it would not be his gift to them that they do not deserve.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Jews and Gentiles are like branches on an olive tree",
+        "reference": "Romans 11:13–24",
+        "explanation": "After God has not turned away from Israel's people, the narrative moves to jews and Gentiles are like branches on an olive tree."
       },
       {
         "id": "rom-11-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 11:9?",
+        "question": "In Romans Chapter 11, what happens right after \"Jews and Gentiles are like branches on an olive tree\"?",
         "options": [
-          "“Because of their mistake, God has blessed everyone in...”",
-          "“If you offer the first piece of bread to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“King David said this: ‘I pray that their feasts will become...”"
+          "Jesus makes a man able to walk at Bethesda pool",
+          "True disciples and false disciples",
+          "Jesus talks with teachers in the temple as a young boy",
+          "God will save Israel's people"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“King David said this: ‘I pray that their feasts will become...”",
-        "reference": "Romans 11:9",
-        "explanation": "Romans 11:9 records: 'King David said this: ‘I pray that their feasts will become a trap for them. Let their feasts bring them trouble and punishment.'."
+        "correctAnswer": "God will save Israel's people",
+        "reference": "Romans 11:25–32",
+        "explanation": "After jews and Gentiles are like branches on an olive tree, the narrative moves to God will save Israel's people."
       },
       {
         "id": "rom-11-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 11:12?",
+        "question": "Which event brings Romans Chapter 11 to a close?",
         "options": [
-          "“Because of their mistake, God has blessed everyone in the world....”",
-          "“When God turned away from Israel's people, he then...”",
-          "“You might say, ‘God broke off the branches so...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Because of their mistake, God has blessed everyone in the world....”",
-        "reference": "Romans 11:12",
-        "explanation": "Romans 11:12 records: 'Because of their mistake, God has blessed everyone in the world. Israel's people failed to receive what God wanted to give them. As a result, God has blessed the Gentiles with many good things. So, when the complete number of Israel's people do turn to God, the result will be even better!'."
-      },
-      {
-        "id": "rom-11-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 11:15?",
-        "options": [
-          "“Israel's people are like the branches that God broke...”",
-          "“When God turned away from Israel's people, he then accepted other...”",
-          "“So you should think about what God is like....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul's advice to Timothy about how to lead the church",
+          "God is great and we should praise him",
+          "Jesus tells a story about a tree and its fruit",
+          "Christians will suffer as they serve Christ"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“When God turned away from Israel's people, he then accepted other...”",
-        "reference": "Romans 11:15",
-        "explanation": "Romans 11:15 records: 'When God turned away from Israel's people, he then accepted other people in the world as his friends. So, when God does accept Israel's people, the result will be even better! It will seem that dead people have become alive again!'."
-      },
-      {
-        "id": "rom-11-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 11:18?",
-        "options": [
-          "“God broke off the proper branches and he did...”",
-          "“My Christian friends, I want to help you to...”",
-          "“Israel's people are like the branches that God broke off. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Israel's people are like the branches that God broke off. But...”",
-        "reference": "Romans 11:18",
-        "explanation": "Romans 11:18 records: 'Israel's people are like the branches that God broke off. But you Gentiles must not think that you are better than those branches. Remember that you are still only a branch. You do not make the root strong. No, it is the root that holds you up and makes you strong.'."
-      },
-      {
-        "id": "rom-11-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 11:21?",
-        "options": [
-          "“God cut you like branches from a wild olive...”",
-          "“Israel's people have become God's enemies, because they have...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God broke off the proper branches and he did not let...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“God broke off the proper branches and he did not let...”",
-        "reference": "Romans 11:21",
-        "explanation": "Romans 11:21 records: 'God broke off the proper branches and he did not let them stay in the tree. So, if you no longer trust him, he may not let you stay either.'."
-      },
-      {
-        "id": "rom-11-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 11:24?",
-        "options": [
-          "“God cut you like branches from a wild olive tree. Then...”",
-          "“And I will make this covenant with them. I...”",
-          "“Even now, they do not obey God. As a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“God cut you like branches from a wild olive tree. Then...”",
-        "reference": "Romans 11:24",
-        "explanation": "Romans 11:24 records: 'God cut you like branches from a wild olive tree. Then he put you into the farmer's olive tree so that you became part of it. He could do that even though that was not your own tree. So God will be able to do that for Israel's people. He can easily put them back into their own tree that they were part of before.'."
-      },
-      {
-        "id": "rom-11-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 11:27?",
-        "options": [
-          "“In past times, you Gentiles did not obey God....”",
-          "“And I will make this covenant with them. I will forgive...”",
-          "“The Bible says this: ‘Nobody knows the thoughts of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“And I will make this covenant with them. I will forgive...”",
-        "reference": "Romans 11:27",
-        "explanation": "Romans 11:27 records: 'And I will make this covenant with them. I will forgive them for their sins.’'."
+        "correctAnswer": "God is great and we should praise him",
+        "reference": "Romans 11:33–36",
+        "explanation": "The final section of Romans Chapter 11 covers God is great and we should praise him."
       }
     ],
     "12": [
       {
         "id": "rom-12-q1",
         "questionNumber": 1,
-        "question": "According to Romans 12:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 12 begin?",
         "options": [
-          "It records: “My Christian friends, God has been very kind to us. Because of th...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "John hopes to visit the believers",
+          "The Jewish leaders kill Stephen",
+          "Paul explains about true worship",
+          "The Jewish leaders do not want people to learn about Jesus"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “My Christian friends, God has been very kind to us. Because of th...”",
-        "reference": "Romans 12:1",
-        "explanation": "The chapter begins directly with the statement: 'My Christian friends, God has been very kind to us. Because of that, I really want you to serve God with your whole life. Offer your bodies to him like a sacrifice that continues to live. Serve him with everything that you have, and that will please him. That is the true way to worship God.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Paul explains about true worship",
+        "reference": "Romans 12:1–2",
+        "explanation": "Romans Chapter 12 opens with \"Paul explains about true worship\"."
       },
       {
         "id": "rom-12-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 12:2?",
+        "question": "In Romans 12:2 (Paul explains about true worship), what teaching or encouragement is given?",
         "options": [
-          "“In the same way, we are many people, but...”",
-          "“Do not become like the people who belong to this world....”",
-          "“Love other people in a true way, not like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Then you will live in a good way that pleases God",
+          "God promised Abraham and his descendants that the world would belong to them one day",
+          "Do not become like the people who belong to this world",
+          "But now we have become free from the authority of God's Law"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Do not become like the people who belong to this world....”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Do not become like the people who belong to this world",
         "reference": "Romans 12:2",
-        "explanation": "Romans 12:2 records: 'Do not become like the people who belong to this world. But let God completely change the way that you think, so that you live differently. Then you will understand what God wants you to do. You will know what is good. You will know what pleases God. You will know what is completely right.'."
+        "explanation": "Romans 12:2 notes: do not become like the people who belong to this world."
       },
       {
         "id": "rom-12-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 12:4?",
+        "question": "In Romans Chapter 12, what happens right after \"Paul explains about true worship\"?",
         "options": [
-          "“God helps some people to serve others. They should...”",
-          "“Do not be lazy, but always work hard. Serve...”",
-          "“Each part of our body works in a different way. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The good news about Christ brings new life to people",
+          "The devil tests Jesus in the wilderness",
+          "God gives Christians different gifts to serve him",
+          "Herod kills John the Baptist"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Each part of our body works in a different way. But...”",
-        "reference": "Romans 12:4",
-        "explanation": "Romans 12:4 records: 'Each part of our body works in a different way. But all the parts belong to our one body.'."
+        "correctAnswer": "God gives Christians different gifts to serve him",
+        "reference": "Romans 12:3–8",
+        "explanation": "After Paul explains about true worship, the narrative moves to God gives Christians different gifts to serve him."
       },
       {
         "id": "rom-12-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 12:6?",
+        "question": "In Romans 12:4 (God gives Christians different gifts to serve him), what teaching or encouragement is given?",
         "options": [
-          "“Love other people in a true way, not like...”",
-          "“When God's people need anything, share what you have...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God has been kind to us. He has given each of...”"
+          "Each part of our body works in a different way",
+          "But we know that God will also comfort you, as he comforts us",
+          "The Lord God says",
+          "After he had done that, he returned to heaven"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“God has been kind to us. He has given each of...”",
-        "reference": "Romans 12:6",
-        "explanation": "Romans 12:6 records: 'God has been kind to us. He has given each of us different gifts so that we can serve him. God helps some people to speak his messages clearly. Those people should trust God to tell them what to say.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Each part of our body works in a different way",
+        "reference": "Romans 12:4",
+        "explanation": "Romans 12:4 notes: each part of our body works in a different way."
       },
       {
         "id": "rom-12-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 12:8?",
+        "question": "Which event brings Romans Chapter 12 to a close?",
         "options": [
-          "“If God has helped you to make others feel strong, then...”",
-          "“Do not be lazy, but always work hard. Serve...”",
-          "“If you are with someone who is happy, you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul explains about true love for other people",
+          "Paul teaches about Christian marriage",
+          "Paul teaches about church meetings",
+          "Christians have their home in heaven"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“If God has helped you to make others feel strong, then...”",
-        "reference": "Romans 12:8",
-        "explanation": "Romans 12:8 records: 'If God has helped you to make others feel strong, then you should do that. If God has helped you to share your things with others, do that seriously. If God has helped you to be a leader, do that carefully. If God has helped you to be kind to others, do that happily.'."
-      },
-      {
-        "id": "rom-12-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 12:10?",
-        "options": [
-          "“When God's people need anything, share what you have...”",
-          "“Love each other truly like brothers and sisters. Be happy to...”",
-          "“If someone has done bad things against you, do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Love each other truly like brothers and sisters. Be happy to...”",
-        "reference": "Romans 12:10",
-        "explanation": "Romans 12:10 records: 'Love each other truly like brothers and sisters. Be happy to give honour to other Christians.'."
-      },
-      {
-        "id": "rom-12-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 12:12?",
-        "options": [
-          "“If you are with someone who is happy, you...”",
-          "“My friends, if someone has done bad things to...”",
-          "“Be happy, because you can trust God to do what he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Be happy, because you can trust God to do what he...”",
-        "reference": "Romans 12:12",
-        "explanation": "Romans 12:12 records: 'Be happy, because you can trust God to do what he says. Be patient when you suffer. Always continue to pray.'."
-      },
-      {
-        "id": "rom-12-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 12:14?",
-        "options": [
-          "“If someone has done bad things against you, do...”",
-          "“My Christian friends, God has been very kind to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Ask God to bless people who cause trouble for you. Yes,...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Ask God to bless people who cause trouble for you. Yes,...”",
-        "reference": "Romans 12:14",
-        "explanation": "Romans 12:14 records: 'Ask God to bless people who cause trouble for you. Yes, do not curse them, but bless them!'."
-      },
-      {
-        "id": "rom-12-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 12:16?",
-        "options": [
-          "“Always try to be friends with other people. Do not be...”",
-          "“My friends, if someone has done bad things to...”",
-          "“Do not become like the people who belong to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Always try to be friends with other people. Do not be...”",
-        "reference": "Romans 12:16",
-        "explanation": "Romans 12:16 records: 'Always try to be friends with other people. Do not be proud. Agree to help people who are not important. Do not think that you know everything.'."
-      },
-      {
-        "id": "rom-12-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 12:18?",
-        "options": [
-          "“My Christian friends, God has been very kind to...”",
-          "“If it is possible, always try to live in peace with...”",
-          "“Each part of our body works in a different...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If it is possible, always try to live in peace with...”",
-        "reference": "Romans 12:18",
-        "explanation": "Romans 12:18 records: 'If it is possible, always try to live in peace with other people.'."
+        "correctAnswer": "Paul explains about true love for other people",
+        "reference": "Romans 12:9–21",
+        "explanation": "The final section of Romans Chapter 12 covers Paul explains about true love for other people."
       }
     ],
     "13": [
       {
         "id": "rom-13-q1",
         "questionNumber": 1,
-        "question": "According to Romans 13:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 13 begin?",
         "options": [
-          "It records: “Everyone must obey the government officers. It is God who gives t...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus died so that God could forgive our sins",
+          "God has not turned away from Israel's people",
+          "Christians should obey ruling powers",
+          "The Lamb opens the last seal on the scroll"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Everyone must obey the government officers. It is God who gives t...”",
-        "reference": "Romans 13:1",
-        "explanation": "The chapter begins directly with the statement: 'Everyone must obey the government officers. It is God who gives the authority to rule. The people who rule have received their authority from God.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Christians should obey ruling powers",
+        "reference": "Romans 13:1–7",
+        "explanation": "Romans Chapter 13 opens with \"Christians should obey ruling powers\"."
       },
       {
         "id": "rom-13-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 13:2?",
+        "question": "In Romans 13:2 (Christians should obey ruling powers), what teaching or encouragement is given?",
         "options": [
-          "“So you must obey the authority of rulers. Obey...”",
-          "“So anyone who refuses to obey that authority is refusing to...”",
-          "“The commands in God's Law say this: ‘Do not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "David also wrote about the same thing",
+          "So anyone who refuses to obey that authority is refusing to obey God",
+          "Nobody should have a reason to say that he has done something wrong",
+          "Instead, they worshipped idols that were like people who must die"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“So anyone who refuses to obey that authority is refusing to...”",
+        "correctAnswer": "So anyone who refuses to obey that authority is refusing to obey God",
         "reference": "Romans 13:2",
-        "explanation": "Romans 13:2 records: 'So anyone who refuses to obey that authority is refusing to obey God. That person will receive the proper punishment.'."
+        "explanation": "Romans 13:2 notes: so anyone who refuses to obey that authority is refusing to obey God."
       },
       {
         "id": "rom-13-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 13:3?",
+        "question": "In Romans 13:3 (Christians should obey ruling powers), what teaching or encouragement is given?",
         "options": [
-          "“This is also the reason why you pay taxes...”",
-          "“If you love other people, you will never do...”",
-          "“People who do good things do not need to be afraid...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We tell people to believe in Jesus Christ",
+          "Maybe someone might be brave enough to die on behalf of a person who is very good",
+          "People who do good things do not need to be afraid of the rulers",
+          "God is the one who has saved us"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“People who do good things do not need to be afraid...”",
+        "correctAnswer": "People who do good things do not need to be afraid of the rulers",
         "reference": "Romans 13:3",
-        "explanation": "Romans 13:3 records: 'People who do good things do not need to be afraid of the rulers. Only people who do bad things should be afraid of the rulers. Do you want not to be afraid of the rulers? Then you must do good things and they will praise you.'."
+        "explanation": "Romans 13:3 notes: people who do good things do not need to be afraid of the rulers."
       },
       {
         "id": "rom-13-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 13:4?",
+        "question": "In Romans Chapter 13, what happens right after \"Christians should obey ruling powers\"?",
         "options": [
-          "“So you must give to each person what you...”",
-          "“Live in that way, because you know what is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Rulers are God's servants. They help you to do good things....”"
+          "Wise men come to worship Jesus",
+          "The most important rule is to love other people",
+          "The apostles do many miracles that show God's power",
+          "Paul has suffered as a servant of God"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Rulers are God's servants. They help you to do good things....”",
-        "reference": "Romans 13:4",
-        "explanation": "Romans 13:4 records: 'Rulers are God's servants. They help you to do good things. But if you do bad things, then you should be afraid of them. Their authority to punish people is real. On God's behalf they punish people who do bad things.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The most important rule is to love other people",
+        "reference": "Romans 13:8–10",
+        "explanation": "After Christians should obey ruling powers, the narrative moves to the most important rule is to love other people."
       },
       {
         "id": "rom-13-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 13:5?",
+        "question": "Which event brings Romans Chapter 13 to a close?",
         "options": [
-          "“So you must obey the authority of rulers. Obey them not...”",
-          "“Always pay your debts to other people. The only...”",
-          "“The night has nearly finished and the day is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christians must live in a good way",
+          "Continue to help other believers",
+          "God is great and we should praise him",
+          "Nicodemus goes to talk with Jesus at night"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“So you must obey the authority of rulers. Obey them not...”",
-        "reference": "Romans 13:5",
-        "explanation": "Romans 13:5 records: 'So you must obey the authority of rulers. Obey them not only so that they do not punish you. Do it because you know that it is the right thing to do.'."
-      },
-      {
-        "id": "rom-13-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 13:6?",
-        "options": [
-          "“The commands in God's Law say this: ‘Do not...”",
-          "“This is also the reason why you pay taxes to the...”",
-          "“We should live in a good way, as people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“This is also the reason why you pay taxes to the...”",
-        "reference": "Romans 13:6",
-        "explanation": "Romans 13:6 records: 'This is also the reason why you pay taxes to the government. You should pay them, because the officers are God's servants. They are doing the work that is their duty.'."
-      },
-      {
-        "id": "rom-13-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 13:7?",
-        "options": [
-          "“If you love other people, you will never do...”",
-          "“Everyone must obey the government officers. It is God...”",
-          "“So you must give to each person what you ought to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So you must give to each person what you ought to...”",
-        "reference": "Romans 13:7",
-        "explanation": "Romans 13:7 records: 'So you must give to each person what you ought to give them. Pay taxes to the people who receive taxes. Do that for every kind of tax. Respect those people that you should respect. Praise the people that you should praise.'."
-      },
-      {
-        "id": "rom-13-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 13:8?",
-        "options": [
-          "“Live in that way, because you know what is...”",
-          "“Everyone must obey the government officers. It is God...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Always pay your debts to other people. The only debt that...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Always pay your debts to other people. The only debt that...”",
-        "reference": "Romans 13:8",
-        "explanation": "Romans 13:8 records: 'Always pay your debts to other people. The only debt that you should have is to love each other. Anyone who loves other people has obeyed God's Law completely.'."
-      },
-      {
-        "id": "rom-13-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 13:9?",
-        "options": [
-          "“The commands in God's Law say this: ‘Do not have sex...”",
-          "“The night has nearly finished and the day is...”",
-          "“So anyone who refuses to obey that authority is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The commands in God's Law say this: ‘Do not have sex...”",
-        "reference": "Romans 13:9",
-        "explanation": "Romans 13:9 records: 'The commands in God's Law say this: ‘Do not have sex with anyone that you are not married to. Do not kill anyone. Do not rob anyone. Do not want things that belong to other people.’ All these commands, and all the other rules in God's Law, are included in one rule. That one rule is: ‘Love other people as much as you love yourself.’'."
-      },
-      {
-        "id": "rom-13-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 13:10?",
-        "options": [
-          "“We should live in a good way, as people...”",
-          "“If you love other people, you will never do anything bad...”",
-          "“People who do good things do not need to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If you love other people, you will never do anything bad...”",
-        "reference": "Romans 13:10",
-        "explanation": "Romans 13:10 records: 'If you love other people, you will never do anything bad to them. So anyone who loves other people has obeyed God's Law completely.'."
+        "correctAnswer": "Christians must live in a good way",
+        "reference": "Romans 13:11–14",
+        "explanation": "The final section of Romans Chapter 13 covers Christians must live in a good way."
       }
     ],
     "14": [
       {
         "id": "rom-14-q1",
         "questionNumber": 1,
-        "question": "According to Romans 14:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 14 begin?",
         "options": [
-          "It records: “It is difficult for some Christians to trust God completely about...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Christians should not judge each other",
+          "Jesus teaches about marriage",
+          "Paul writes to Christians in Ephesus",
+          "Jude warns about false teachers"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “It is difficult for some Christians to trust God completely about...”",
-        "reference": "Romans 14:1",
-        "explanation": "The chapter begins directly with the statement: 'It is difficult for some Christians to trust God completely about everything. You should accept people like that as your friends. Do not argue with them about what they think is right or wrong.'."
+        "correctAnswer": "Christians should not judge each other",
+        "reference": "Romans 14:1–12",
+        "explanation": "Romans Chapter 14 opens with \"Christians should not judge each other\"."
       },
       {
         "id": "rom-14-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 14:2?",
+        "question": "In Romans 14:2 (Christians should not judge each other), what teaching or encouragement is given?",
         "options": [
-          "“Some people think that certain days are special and...”",
-          "“Some people believe that they may eat all kinds of food....”",
-          "“Christ died and then he became alive again. This...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Some people believe that they may eat all kinds of food",
+          "We were the first people to trust in Christ, God's Messiah",
+          "Jotham was the father of Ahaz",
+          "Instead, he believed in God more strongly"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Some people believe that they may eat all kinds of food....”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Some people believe that they may eat all kinds of food",
         "reference": "Romans 14:2",
-        "explanation": "Romans 14:2 records: 'Some people believe that they may eat all kinds of food. But other people are not so sure, so they eat only vegetables.'."
+        "explanation": "Romans 14:2 notes: some people believe that they may eat all kinds of food."
       },
       {
         "id": "rom-14-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 14:4?",
+        "question": "In Romans 14:3 (Christians should not judge each other), what teaching or encouragement is given?",
         "options": [
-          "“None of us lives only to please ourselves. And...”",
-          "“This is written in the Bible: ‘The Lord God...”",
-          "“God is the master of all believers and they are his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "And when we hope like that, we will not become disappointed",
+          "People who eat any kind of food must not think that they are better than people who eat only",
+          "Those people cause you to argue with each other",
+          "Because of that, we Christians must help them with the things that they need"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God is the master of all believers and they are his...”",
-        "reference": "Romans 14:4",
-        "explanation": "Romans 14:4 records: 'God is the master of all believers and they are his servants. You do not have authority to judge someone else's servant. The servant's own master will decide if he has done well or if he has done something wrong. And he will serve his master well, because the Lord is able to help him.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "People who eat any kind of food must not think that they are better than people who eat only",
+        "reference": "Romans 14:3",
+        "explanation": "Romans 14:3 notes: people who eat any kind of food must not think that they are better than people who eat only."
       },
       {
         "id": "rom-14-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 14:6?",
+        "question": "In Romans 14:4, why will and he serve his master well,?",
         "options": [
-          "“Christ died and then he became alive again. This...”",
-          "“So we must no longer judge other believers. Instead,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Someone who makes a certain day special does it to respect...”"
+          "The Lord is able to help him",
+          "You could not help me yourselves",
+          "Because of my work, I have never had a chance to visit you",
+          "There was no law for them to obey"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Someone who makes a certain day special does it to respect...”",
-        "reference": "Romans 14:6",
-        "explanation": "Romans 14:6 records: 'Someone who makes a certain day special does it to respect the Lord. Someone who eats all kinds of food does it to respect the Lord. He thanks God for the food that he eats. Someone who refuses to eat certain kinds of food also does it to respect the Lord. And he also thanks God.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "The Lord is able to help him",
+        "reference": "Romans 14:4",
+        "explanation": "Romans 14:4 explains that and he will serve his master well, because the Lord is able to help him."
       },
       {
         "id": "rom-14-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 14:8?",
+        "question": "In Romans Chapter 14, what happens after \"Christians should not judge each other\"?",
         "options": [
-          "“While we live, we want to please the Lord. And when...”",
-          "“This is written in the Bible: ‘The Lord God...”",
-          "“Do not cause another believer to be upset because...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“While we live, we want to please the Lord. And when...”",
-        "reference": "Romans 14:8",
-        "explanation": "Romans 14:8 records: 'While we live, we want to please the Lord. And when we die, we want that to please the Lord too. So, while we live, or if we die, we continue to belong to the Lord.'."
-      },
-      {
-        "id": "rom-14-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 14:10?",
-        "options": [
-          "“So we must no longer judge other believers. Instead,...”",
-          "“So, if you eat only vegetables, do not judge other believers....”",
-          "“We belong to God's kingdom. The things that we...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So, if you eat only vegetables, do not judge other believers....”",
-        "reference": "Romans 14:10",
-        "explanation": "Romans 14:10 records: 'So, if you eat only vegetables, do not judge other believers. And if you eat anything, do not think that you are better than other believers. Remember that all of us will have to stand in front of God. He will decide whether we have done what is right or wrong.'."
-      },
-      {
-        "id": "rom-14-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 14:12?",
-        "options": [
-          "“Do not cause another believer to be upset because...”",
-          "“So we should try to live in a way...”",
-          "“So each of us will have to explain to God about...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lord Jesus will certainly return to this world",
+          "Jesus is greater than Moses",
+          "Christians should not cause trouble for each other",
+          "Paul writes to Christians in Colossae"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“So each of us will have to explain to God about...”",
-        "reference": "Romans 14:12",
-        "explanation": "Romans 14:12 records: 'So each of us will have to explain to God about the things that we have done.'."
-      },
-      {
-        "id": "rom-14-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 14:14?",
-        "options": [
-          "“We belong to God's kingdom. The things that we...”",
-          "“It is better not to eat meat or drink...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“As for me, I am sure that we may eat any...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“As for me, I am sure that we may eat any...”",
-        "reference": "Romans 14:14",
-        "explanation": "Romans 14:14 records: 'As for me, I am sure that we may eat any kind of food. God does not think that any food is unclean. The Lord Jesus has shown me that this is true. But someone else may believe that it is wrong to eat certain kinds of food. For that person, it would be wrong to eat that food.'."
-      },
-      {
-        "id": "rom-14-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 14:16?",
-        "options": [
-          "“You may think that what you do is good. But it...”",
-          "“So we should try to live in a way...”",
-          "“It is difficult for some Christians to trust God...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You may think that what you do is good. But it...”",
-        "reference": "Romans 14:16",
-        "explanation": "Romans 14:16 records: 'You may think that what you do is good. But it is better not to do it, if other people will say that it is wrong.'."
-      },
-      {
-        "id": "rom-14-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 14:18?",
-        "options": [
-          "“It is better not to eat meat or drink...”",
-          "“If anyone serves Christ in this way, they will please God....”",
-          "“Some people believe that they may eat all kinds...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If anyone serves Christ in this way, they will please God....”",
-        "reference": "Romans 14:18",
-        "explanation": "Romans 14:18 records: 'If anyone serves Christ in this way, they will please God. And other people will respect them.'."
+        "correctAnswer": "Christians should not cause trouble for each other",
+        "reference": "Romans 14:13–23",
+        "explanation": "Following Christians should not judge each other, the chapter moves to Christians should not cause trouble for each other."
       }
     ],
     "15": [
       {
         "id": "rom-15-q1",
         "questionNumber": 1,
-        "question": "According to Romans 15:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 15 begin?",
         "options": [
-          "It records: “Some of us trust God with strong faith. We must help those believ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Holy Spirit teaches Christians God's true message",
+          "Paul thanks the Christians in Philippi",
+          "God's kingdom is like a very small seed",
+          "Christians should help each other to trust God"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Some of us trust God with strong faith. We must help those believ...”",
-        "reference": "Romans 15:1",
-        "explanation": "The chapter begins directly with the statement: 'Some of us trust God with strong faith. We must help those believers whose faith is weaker. We must be patient with them. We should not only do things that will please ourselves.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Christians should help each other to trust God",
+        "reference": "Romans 15:1–6",
+        "explanation": "Romans Chapter 15 opens with \"Christians should help each other to trust God\"."
       },
       {
         "id": "rom-15-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 15:3?",
+        "question": "In Romans 15:2 (Christians should help each other to trust God), what teaching or encouragement is given?",
         "options": [
-          "“As a result, all of you will praise God...”",
-          "“Even Christ did not do things to please himself. It is...”",
-          "“It says also in the Bible: ‘Be very happy,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God says that people who have turned away from him are right with him, if they now trust him",
+          "But God has broken off some of that tree's branches",
+          "When I write this to you, I am not giving you a new rule",
+          "Instead, each of us should do things that will please other believers"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Even Christ did not do things to please himself. It is...”",
-        "reference": "Romans 15:3",
-        "explanation": "Romans 15:3 records: 'Even Christ did not do things to please himself. It is written in the Bible that he said this: ‘People have insulted you, God. In that way they have also insulted me.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Instead, each of us should do things that will please other believers",
+        "reference": "Romans 15:2",
+        "explanation": "Romans 15:2 notes: instead, each of us should do things that will please other believers."
       },
       {
         "id": "rom-15-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 15:6?",
+        "question": "In Romans Chapter 15, what happens right after \"Christians should help each other to trust God\"?",
         "options": [
-          "“The Gentiles also praise God because he has been...”",
-          "“God is the one who causes us to hope...”",
-          "“As a result, all of you will praise God together with...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christians must live in a way that pleases God",
+          "Mary sings to praise God",
+          "The Jewish leaders do not want people to learn about Jesus",
+          "Christians must accept each other"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“As a result, all of you will praise God together with...”",
-        "reference": "Romans 15:6",
-        "explanation": "Romans 15:6 records: 'As a result, all of you will praise God together with the same thoughts. You will all agree that God, the Father of our Lord Jesus Christ, is very great.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Christians must accept each other",
+        "reference": "Romans 15:7–13",
+        "explanation": "After Christians should help each other to trust God, the narrative moves to Christians must accept each other."
       },
       {
         "id": "rom-15-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 15:9?",
+        "question": "In Romans Chapter 15, what happens right after \"Christians must accept each other\"?",
         "options": [
-          "“God's prophet Isaiah says this: ‘The root of Jesse...”",
-          "“I am a servant of Christ Jesus among the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Gentiles also praise God because he has been kind to...”"
+          "Paul received his message of good news from God",
+          "Paul explains about his work among the Gentiles",
+          "Jesus talks to a woman at a well in Samaria",
+          "Paul thanks God for the Christians in Colossae"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Gentiles also praise God because he has been kind to...”",
-        "reference": "Romans 15:9",
-        "explanation": "Romans 15:9 records: 'The Gentiles also praise God because he has been kind to them. This is written in the Bible: ‘I will tell the Gentiles about you, God. I will praise you with songs, to show how great you are.’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Paul explains about his work among the Gentiles",
+        "reference": "Romans 15:14–21",
+        "explanation": "After Christians must accept each other, the narrative moves to Paul explains about his work among the Gentiles."
       },
       {
         "id": "rom-15-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 15:12?",
+        "question": "Which event brings Romans Chapter 15 to a close?",
         "options": [
-          "“God's prophet Isaiah says this: ‘The root of Jesse will arrive....”",
-          "“But I still needed to write this letter to...”",
-          "“They have seen miracles and great things as God's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul hopes to visit the Christians in Rome",
+          "The first four angels with trumpets bring many troubles",
+          "Jude writes to God's people",
+          "Do not boast about what you will do"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“God's prophet Isaiah says this: ‘The root of Jesse will arrive....”",
-        "reference": "Romans 15:12",
-        "explanation": "Romans 15:12 records: 'God's prophet Isaiah says this: ‘The root of Jesse will arrive. He will come to rule the Gentiles. The Gentiles will trust him to save them.’'."
-      },
-      {
-        "id": "rom-15-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 15:15?",
-        "options": [
-          "“But I will only speak about the work that...”",
-          "“But I still needed to write this letter to you. I...”",
-          "“Because of my work, I have never had a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But I still needed to write this letter to you. I...”",
-        "reference": "Romans 15:15",
-        "explanation": "Romans 15:15 records: 'But I still needed to write this letter to you. I have written to you strongly about some things, so that you would remember them. God has kindly chosen me to serve him in this way.'."
-      },
-      {
-        "id": "rom-15-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 15:18?",
-        "options": [
-          "“This is written in the Bible about God's Messiah:...”",
-          "“But now, I am ready to go to Jerusalem...”",
-          "“But I will only speak about the work that Christ has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But I will only speak about the work that Christ has...”",
-        "reference": "Romans 15:18",
-        "explanation": "Romans 15:18 records: 'But I will only speak about the work that Christ has let me do. He has used the message that I have spoken and the things that I have done. As a result, the Gentiles have obeyed God.'."
-      },
-      {
-        "id": "rom-15-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 15:21?",
-        "options": [
-          "“So I hope to visit you while I am...”",
-          "“So I must take their gift safely to the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“This is written in the Bible about God's Messiah: ‘The people...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“This is written in the Bible about God's Messiah: ‘The people...”",
-        "reference": "Romans 15:21",
-        "explanation": "Romans 15:21 records: 'This is written in the Bible about God's Messiah: ‘The people who had never been told about him will now see. The people who had never heard about him will now understand.’'."
-      },
-      {
-        "id": "rom-15-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 15:24?",
-        "options": [
-          "“So I hope to visit you while I am travelling to...”",
-          "“The Christians in Macedonia and Achaia chose to share...”",
-          "“Some people in Judea have refused to believe in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So I hope to visit you while I am travelling to...”",
-        "reference": "Romans 15:24",
-        "explanation": "Romans 15:24 records: 'So I hope to visit you while I am travelling to Spain. I will stay with you in Rome for a short time. I will really enjoy some time together with you there. Then you can help me to continue my journey.'."
-      },
-      {
-        "id": "rom-15-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 15:27?",
-        "options": [
-          "“My Christian friends, please pray for me as I...”",
-          "“The Christians in Macedonia and Achaia chose to share what they...”",
-          "“Some of us trust God with strong faith. We...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Christians in Macedonia and Achaia chose to share what they...”",
-        "reference": "Romans 15:27",
-        "explanation": "Romans 15:27 records: 'The Christians in Macedonia and Achaia chose to share what they had. But really, they have a duty to help the Jewish Christians in Jerusalem. It is the Jews who shared good things from God to help the Gentiles in their spiritual lives. So now the Gentiles ought to help the Jewish Christians with the money that they need to live.'."
+        "correctAnswer": "Paul hopes to visit the Christians in Rome",
+        "reference": "Romans 15:22–33",
+        "explanation": "The final section of Romans Chapter 15 covers Paul hopes to visit the Christians in Rome."
       }
     ],
     "16": [
       {
         "id": "rom-16-q1",
         "questionNumber": 1,
-        "question": "According to Romans 16:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Romans Chapter 16 begin?",
         "options": [
-          "It records: “I want you to know that Phoebe, our Christian friend, is a good p...”",
-          "It begins with a prayer of thanksgiving for deliverance in Romans",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Herod kills John the Baptist",
+          "Paul writes to Christians in Thessalonica a second time",
+          "God accepts everyone who believes in Christ",
+          "Paul gives messages to his friends in Rome"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I want you to know that Phoebe, our Christian friend, is a good p...”",
-        "reference": "Romans 16:1",
-        "explanation": "The chapter begins directly with the statement: 'I want you to know that Phoebe, our Christian friend, is a good person. She is a servant of the church at Cenchrea.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Paul gives messages to his friends in Rome",
+        "reference": "Romans 16:1–16",
+        "explanation": "Romans Chapter 16 opens with \"Paul gives messages to his friends in Rome\"."
       },
       {
         "id": "rom-16-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Romans 16:2?",
+        "question": "In Romans 16:2 (Paul gives messages to his friends in Rome), what teaching or encouragement is given?",
         "options": [
-          "“Also say ‘hello’ for me to the group of...”",
-          "“Please be kind to her when she comes to you, because...”",
-          "“Say ‘hello’ to Urbanus, who works with us to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You know that you will receive those things because he has chosen you to be his people",
+          "But until now, something has always stopped me",
+          "God is very powerful because he is God",
+          "Please be kind to her when she comes to you, because you belong to the Lord"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Please be kind to her when she comes to you, because...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Please be kind to her when she comes to you, because you belong to the Lord",
         "reference": "Romans 16:2",
-        "explanation": "Romans 16:2 records: 'Please be kind to her when she comes to you, because you belong to the Lord. Help her in the way that God's people ought to help one another. Give her the things that she needs. She has worked to help me and many other people also.'."
+        "explanation": "Romans 16:2 notes: please be kind to her when she comes to you, because you belong to the Lord."
       },
       {
         "id": "rom-16-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Romans 16:4?",
+        "question": "In Romans 16:3 (Paul gives messages to his friends in Rome), what teaching or encouragement is given?",
         "options": [
-          "“Say ‘hello’ to my relatives Andronicus and Junia, who...”",
-          "“Say ‘hello’ to my relative Herodion. Say ‘hello’ to...”",
-          "“They were even ready to die so that they could help...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Say on my behalf to Priscilla and Aquila",
+          "And even gold will come to an end one day",
+          "We no longer have to live like that",
+          "The commands in God's Law say this: All these commands, and all the other rules in God's Law"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“They were even ready to die so that they could help...”",
-        "reference": "Romans 16:4",
-        "explanation": "Romans 16:4 records: 'They were even ready to die so that they could help me. So I have a good reason to thank them. All the groups of Gentile believers also have a good reason to thank them.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Say on my behalf to Priscilla and Aquila",
+        "reference": "Romans 16:3",
+        "explanation": "Romans 16:3 notes: say on my behalf to Priscilla and Aquila."
       },
       {
         "id": "rom-16-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Romans 16:6?",
+        "question": "In Romans Chapter 16, what happens right after \"Paul gives messages to his friends in Rome\"?",
         "options": [
-          "“Say ‘hello’ to Urbanus, who works with us to...”",
-          "“Say ‘hello’ to Rufus, a great servant of the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Say ‘hello’ to Mary, who has worked very much on your behalf.”"
+          "Paul talks about wives and husbands",
+          "Paul warns about false teachers",
+          "People in Nazareth try to kill Jesus",
+          "Many disciples go away from Jesus"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Say ‘hello’ to Mary, who has worked very much on your behalf.”",
-        "reference": "Romans 16:6",
-        "explanation": "Romans 16:6 records: 'Say ‘hello’ to Mary, who has worked very much on your behalf.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Paul warns about false teachers",
+        "reference": "Romans 16:17–20",
+        "explanation": "After Paul gives messages to his friends in Rome, the narrative moves to Paul warns about false teachers."
       },
       {
         "id": "rom-16-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Romans 16:8?",
+        "question": "Which event brings Romans Chapter 16 to a close?",
         "options": [
-          "“Say ‘hello’ to Ampliatus on my behalf. He is my very...”",
-          "“Say ‘hello’ to my relative Herodion. Say ‘hello’ to...”",
-          "“Say ‘hello’ to Philologus and Julia, to Nereus and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul finishes his letter and he praises God",
+          "Clear messages from God help the church",
+          "Jesus asks some fishermen to go with him",
+          "The fifth and sixth angels with trumpets bring more troubles"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Say ‘hello’ to Ampliatus on my behalf. He is my very...”",
-        "reference": "Romans 16:8",
-        "explanation": "Romans 16:8 records: 'Say ‘hello’ to Ampliatus on my behalf. He is my very good friend in the Lord's family.'."
-      },
-      {
-        "id": "rom-16-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Romans 16:10?",
-        "options": [
-          "“Say ‘hello’ to Rufus, a great servant of the...”",
-          "“Say ‘hello’ to Apelles. He has shown that he trusts Christ...”",
-          "“My Christian friends, I want to tell you something...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Say ‘hello’ to Apelles. He has shown that he trusts Christ...”",
-        "reference": "Romans 16:10",
-        "explanation": "Romans 16:10 records: 'Say ‘hello’ to Apelles. He has shown that he trusts Christ very well. Say ‘hello’ to those people who belong to Aristobulus's family.'."
-      },
-      {
-        "id": "rom-16-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Romans 16:12?",
-        "options": [
-          "“Say ‘hello’ to Philologus and Julia, to Nereus and...”",
-          "“Everyone knows that you obey God well. So I...”",
-          "“Say ‘hello’ to Tryphena and Tryphosa. They work hard to serve...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Say ‘hello’ to Tryphena and Tryphosa. They work hard to serve...”",
-        "reference": "Romans 16:12",
-        "explanation": "Romans 16:12 records: 'Say ‘hello’ to Tryphena and Tryphosa. They work hard to serve the Lord. Say ‘hello’ to my good friend Persis. She has worked very hard to serve the Lord.'."
-      },
-      {
-        "id": "rom-16-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Romans 16:14?",
-        "options": [
-          "“My Christian friends, I want to tell you something...”",
-          "“Timothy, who is working together with me, says ‘hello’...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Say ‘hello’ to Asyncritus, Phlegon, Hermes, Patrobas and Hermas. Say ‘hello’...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Say ‘hello’ to Asyncritus, Phlegon, Hermes, Patrobas and Hermas. Say ‘hello’...”",
-        "reference": "Romans 16:14",
-        "explanation": "Romans 16:14 records: 'Say ‘hello’ to Asyncritus, Phlegon, Hermes, Patrobas and Hermas. Say ‘hello’ also to all our Christian friends who are there with them.'."
-      },
-      {
-        "id": "rom-16-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Romans 16:16?",
-        "options": [
-          "“When you meet, kiss each other as Christian brothers and sisters....”",
-          "“Everyone knows that you obey God well. So I...”",
-          "“Gaius also says ‘hello’ to you. I, Paul, am...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“When you meet, kiss each other as Christian brothers and sisters....”",
-        "reference": "Romans 16:16",
-        "explanation": "Romans 16:16 records: 'When you meet, kiss each other as Christian brothers and sisters. The people of all the Christian churches here say ‘hello’ to you.'."
-      },
-      {
-        "id": "rom-16-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Romans 16:18?",
-        "options": [
-          "“Timothy, who is working together with me, says ‘hello’...”",
-          "“People who are like that are not servants of our Lord...”",
-          "“We praise God because he is great! He is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“People who are like that are not servants of our Lord...”",
-        "reference": "Romans 16:18",
-        "explanation": "Romans 16:18 records: 'People who are like that are not servants of our Lord Christ. Instead, they are doing the things which please themselves. They speak words that seem very nice, but they deceive people who easily accept a false message.'."
+        "correctAnswer": "Paul finishes his letter and he praises God",
+        "reference": "Romans 16:21–27",
+        "explanation": "The final section of Romans Chapter 16 covers Paul finishes his letter and he praises God."
       }
     ]
   }

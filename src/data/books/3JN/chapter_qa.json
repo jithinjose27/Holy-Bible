@@ -1,157 +1,85 @@
 {
+  "book": "3 John",
   "bookId": "3JN",
-  "bookName": "3 John",
+  "totalChapters": 1,
+  "totalQuestions": 5,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "3jn-1-q1",
         "questionNumber": 1,
-        "question": "According to 3 John 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 3 John Chapter 1 begin?",
         "options": [
-          "It records: “This letter comes from me, the leader of the believers. I am writ...”",
-          "It begins with a prayer of thanksgiving for deliverance in 3 John",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus' message to the Christians in Philadelphia",
+          "Christians should pray for all people",
+          "Paul explains what it means to be God's children",
+          "John writes to his friend Gaius"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This letter comes from me, the leader of the believers. I am writ...”",
-        "reference": "3 John 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This letter comes from me, the leader of the believers. I am writing to you, my friend Gaius. I love you because we believe God's true message.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "John writes to his friend Gaius",
+        "reference": "3 John 1:1–4",
+        "explanation": "3 John Chapter 1 opens with \"John writes to his friend Gaius\"."
       },
       {
         "id": "3jn-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 3 John 1:2?",
+        "question": "In 3 John 1:2 (John writes to his friend Gaius), what teaching or encouragement is given?",
         "options": [
-          "“My friend, you do many things to help other...”",
-          "“My friend, I pray that God will help you to live...”",
-          "“I have already written something to the group of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Some people think that the message about Christ's death on the cross is foolish",
+          "I know that you are well in your spirit",
+          "We ask God that his Spirit will make you truly wise",
+          "If anyone teaches a different message, I pray that God will curse them for ever"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“My friend, I pray that God will help you to live...”",
+        "correctAnswer": "I know that you are well in your spirit",
         "reference": "3 John 1:2",
-        "explanation": "3 John 1:2 records: 'My friend, I pray that God will help you to live well. I know that you are well in your spirit. I pray that your body will also be well.'."
+        "explanation": "3 John 1:2 notes: I know that you are well in your spirit."
       },
       {
         "id": "3jn-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 3 John 1:3?",
+        "question": "In 3 John Chapter 1, what happens right after \"John writes to his friend Gaius\"?",
         "options": [
-          "“These men have spoken to the group of believers...”",
-          "“So, when I arrive there myself, I will speak...”",
-          "“I was very happy when I heard news about you. Some...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul explains the purpose of God's Law",
+          "Continue to help other believers",
+          "Believers must be careful to do good things",
+          "Jude warns about false teachers"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I was very happy when I heard news about you. Some...”",
-        "reference": "3 John 1:3",
-        "explanation": "3 John 1:3 records: 'I was very happy when I heard news about you. Some Christian friends came here to tell me about you. They said that you are living in a good way. That is the way that God's true message tells us to live.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Continue to help other believers",
+        "reference": "3 John 1:5–8",
+        "explanation": "After John writes to his friend Gaius, the narrative moves to continue to help other believers."
       },
       {
         "id": "3jn-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 3 John 1:4?",
+        "question": "In 3 John Chapter 1, what happens right after \"Continue to help other believers\"?",
         "options": [
-          "“They are travelling to different places to tell people...”",
-          "“My friend, do not copy what bad people do....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I am happy when I hear that my children are living...”"
+          "Paul writes to Christians in Ephesus",
+          "Paul is proud of the work that God has given him to do",
+          "Diotrephes is causing problems",
+          "People will turn away from God in the last days"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I am happy when I hear that my children are living...”",
-        "reference": "3 John 1:4",
-        "explanation": "3 John 1:4 records: 'I am happy when I hear that my children are living like that. When they obey God's true message, it makes me very happy.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Diotrephes is causing problems",
+        "reference": "3 John 1:9–10",
+        "explanation": "After continue to help other believers, the narrative moves to diotrephes is causing problems."
       },
       {
         "id": "3jn-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 3 John 1:5?",
+        "question": "Which event brings 3 John Chapter 1 to a close?",
         "options": [
-          "“My friend, you do many things to help other believers. You...”",
-          "“Because of that, we Christians must help them with...”",
-          "“All the believers say that Demetrius is a good...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“My friend, you do many things to help other believers. You...”",
-        "reference": "3 John 1:5",
-        "explanation": "3 John 1:5 records: 'My friend, you do many things to help other believers. You help them even when they are strangers to you. This shows that you are serving God well.'."
-      },
-      {
-        "id": "3jn-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 3 John 1:6?",
-        "options": [
-          "“I have already written something to the group of...”",
-          "“These men have spoken to the group of believers here about...”",
-          "“I would like to tell you many more things....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“These men have spoken to the group of believers here about...”",
-        "reference": "3 John 1:6",
-        "explanation": "3 John 1:6 records: 'These men have spoken to the group of believers here about your love. Please continue to help them when they visit you. Give them the things that they need to continue on their journey. That will make God happy.'."
-      },
-      {
-        "id": "3jn-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 3 John 1:7?",
-        "options": [
-          "“So, when I arrive there myself, I will speak...”",
-          "“Instead, I hope to come and visit you soon....”",
-          "“They are travelling to different places to tell people about Jesus...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“They are travelling to different places to tell people about Jesus...”",
-        "reference": "3 John 1:7",
-        "explanation": "3 John 1:7 records: 'They are travelling to different places to tell people about Jesus Christ. They do not accept any gifts from those people who are not Christians.'."
-      },
-      {
-        "id": "3jn-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 3 John 1:8?",
-        "options": [
-          "“My friend, do not copy what bad people do....”",
-          "“This letter comes from me, the leader of the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Because of that, we Christians must help them with the things...”"
+          "Christians should be like lights in the world",
+          "Paul has served God among the Thessalonian Christians",
+          "Jesus' message to the Christians in Philadelphia",
+          "John hopes to visit Gaius soon"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Because of that, we Christians must help them with the things...”",
-        "reference": "3 John 1:8",
-        "explanation": "3 John 1:8 records: 'Because of that, we Christians must help them with the things that they need. In this way we will be working together with them as they tell people the true message about Christ.'."
-      },
-      {
-        "id": "3jn-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 3 John 1:9?",
-        "options": [
-          "“I have already written something to the group of believers. But...”",
-          "“All the believers say that Demetrius is a good...”",
-          "“This letter comes from me, the leader of the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I have already written something to the group of believers. But...”",
-        "reference": "3 John 1:9",
-        "explanation": "3 John 1:9 records: 'I have already written something to the group of believers. But Diotrephes refuses to accept our authority. He really wants to be the only leader among them.'."
-      },
-      {
-        "id": "3jn-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 3 John 1:10?",
-        "options": [
-          "“I would like to tell you many more things....”",
-          "“So, when I arrive there myself, I will speak to the...”",
-          "“My friend, I pray that God will help you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So, when I arrive there myself, I will speak to the...”",
-        "reference": "3 John 1:10",
-        "explanation": "3 John 1:10 records: 'So, when I arrive there myself, I will speak to the believers about this. I will tell them clearly about the bad things that Diotrephes is doing. He tells other people bad things about us that are not true. Even that is not enough for him. He himself refuses to welcome the believers who are visiting. He also stops anyone else who wants to welcome those visitors. Instead, he sends them away from the group of believers.'."
+        "correctAnswer": "John hopes to visit Gaius soon",
+        "reference": "3 John 1:13–15",
+        "explanation": "The final section of 3 John Chapter 1 covers John hopes to visit Gaius soon."
       }
     ]
   }

@@ -1,461 +1,239 @@
 {
+  "book": "Habakkuk",
   "bookId": "HAB",
-  "bookName": "Habakkuk",
+  "totalChapters": 3,
+  "totalQuestions": 15,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "hab-1-q1",
         "questionNumber": 1,
-        "question": "According to Habakkuk 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Habakkuk Chapter 1 begin?",
         "options": [
-          "It records: “This is the message that God showed to his prophet Habakkuk.”",
-          "It begins with a prayer of thanksgiving for deliverance in Habakkuk",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Gabriel explains Daniel's vision",
+          "God tells Jeremiah how he must live",
+          "Moses had given land to some of Israel's tribes",
+          "Habakkuk complains to God"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is the message that God showed to his prophet Habakkuk.”",
-        "reference": "Habakkuk 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This is the message that God showed to his prophet Habakkuk.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Habakkuk complains to God",
+        "reference": "Habakkuk 1:1–4",
+        "explanation": "Habakkuk Chapter 1 opens with \"Habakkuk complains to God\"."
       },
       {
         "id": "hab-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Habakkuk 1:2?",
+        "question": "During \"Habakkuk complains to God\" (Habakkuk 1:2), what takes place?",
         "options": [
-          "“‘All of you, look carefully at the other nations....”",
-          "“Lord, how long must I call out to you for help?...”",
-          "“Their whole army comes to do violent things. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "What value does an idol have?",
+          "The ship's captain went to Jonah",
+          "Lord, how long must I call out to you for help?",
+          "God has said to them, But at that time, he will say to them"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Lord, how long must I call out to you for help?...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Lord, how long must I call out to you for help?",
         "reference": "Habakkuk 1:2",
-        "explanation": "Habakkuk 1:2 records: 'Lord, how long must I call out to you for help? You do not listen to me! I shout aloud to you, ‘ Violence is everywhere!’ but you do nothing to make us safe.'."
+        "explanation": "Habakkuk 1:2 notes: Lord, how long must I call out to you for help?."
       },
       {
         "id": "hab-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Habakkuk 1:3?",
+        "question": "During \"Habakkuk complains to God\" (Habakkuk 1:3), what takes place?",
         "options": [
-          "“I will give more power to the Babylonians. They...”",
-          "“They insult kings, and they laugh at rulers. They...”",
-          "“You cause me to see many things that are not right....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But their enemies will take away their valuable things",
+          "I give the animals green plants for their food",
+          "You cause me to see many things that are not right",
+          "I cannot carry it any longer!"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“You cause me to see many things that are not right....”",
+        "correctAnswer": "You cause me to see many things that are not right",
         "reference": "Habakkuk 1:3",
-        "explanation": "Habakkuk 1:3 records: 'You cause me to see many things that are not right. You do not punish people who are doing wrong things. Why do you let that happen? People do cruel things and there is violence everywhere. They argue and they fight.'."
+        "explanation": "Habakkuk 1:3 notes: you cause me to see many things that are not right."
       },
       {
         "id": "hab-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Habakkuk 1:4?",
+        "question": "In Habakkuk Chapter 1, what happens right after \"Habakkuk complains to God\"?",
         "options": [
-          "“They cause people to be very afraid. They obey...”",
-          "“Their army quickly moves on to another place, like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The law has no power to make things right. There is...”"
+          "Elisha helps a rich woman who lives in Shunem",
+          "God gives Habakkuk a surprising answer",
+          "God is punishing Jerusalem's people",
+          "Merari's clan"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The law has no power to make things right. There is...”",
-        "reference": "Habakkuk 1:4",
-        "explanation": "Habakkuk 1:4 records: 'The law has no power to make things right. There is no justice in the courts. Instead, wicked people win against good people. The judges decide that bad people are good.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God gives Habakkuk a surprising answer",
+        "reference": "Habakkuk 1:5–11",
+        "explanation": "After habakkuk complains to God, the narrative moves to God gives Habakkuk a surprising answer."
       },
       {
         "id": "hab-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Habakkuk 1:5?",
+        "question": "Which event brings Habakkuk Chapter 1 to a close?",
         "options": [
-          "“‘All of you, look carefully at the other nations. You will...”",
-          "“Their horses run faster than leopards. They are more...”",
-          "“Lord, you have always been God, since the beginning....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Habakkuk complains to God again",
+          "It is better to be wise than to be a fool",
+          "Worship God and obey him",
+          "Hosea's wife and their children"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“‘All of you, look carefully at the other nations. You will...”",
-        "reference": "Habakkuk 1:5",
-        "explanation": "Habakkuk 1:5 records: '‘All of you, look carefully at the other nations. You will be very surprised at what is happening. While you are still alive, I will do a very surprising thing. You would not believe it even if someone told you.'."
-      },
-      {
-        "id": "hab-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Habakkuk 1:6?",
-        "options": [
-          "“Their whole army comes to do violent things. They...”",
-          "“I will give more power to the Babylonians. They are a...”",
-          "“But you are too holy to accept anything that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I will give more power to the Babylonians. They are a...”",
-        "reference": "Habakkuk 1:6",
-        "explanation": "Habakkuk 1:6 records: 'I will give more power to the Babylonians. They are a cruel nation with brave soldiers. They march across the whole earth. They take cities that do not belong to them.'."
-      },
-      {
-        "id": "hab-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Habakkuk 1:7?",
-        "options": [
-          "“They insult kings, and they laugh at rulers. They...”",
-          "“It seems that you have made people like fish...”",
-          "“They cause people to be very afraid. They obey no laws...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“They cause people to be very afraid. They obey no laws...”",
-        "reference": "Habakkuk 1:7",
-        "explanation": "Habakkuk 1:7 records: 'They cause people to be very afraid. They obey no laws except their own rules.'."
-      },
-      {
-        "id": "hab-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Habakkuk 1:8?",
-        "options": [
-          "“Their army quickly moves on to another place, like...”",
-          "“The Babylonians can easily catch them, like people who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Their horses run faster than leopards. They are more cruel than...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Their horses run faster than leopards. They are more cruel than...”",
-        "reference": "Habakkuk 1:8",
-        "explanation": "Habakkuk 1:8 records: 'Their horses run faster than leopards. They are more cruel than wolves that attack in the evening. Their riders come on fast horses from places that are far away. They quickly attack their enemies, like hungry eagles that fly down to catch chickens.'."
-      },
-      {
-        "id": "hab-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Habakkuk 1:9?",
-        "options": [
-          "“Their whole army comes to do violent things. They march forward...”",
-          "“Lord, you have always been God, since the beginning....”",
-          "“Their nets give them everything that they need, so...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Their whole army comes to do violent things. They march forward...”",
-        "reference": "Habakkuk 1:9",
-        "explanation": "Habakkuk 1:9 records: 'Their whole army comes to do violent things. They march forward like a wind from the desert. They make people their prisoners, as easily as if they are picking up sand.'."
-      },
-      {
-        "id": "hab-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Habakkuk 1:10?",
-        "options": [
-          "“But you are too holy to accept anything that...”",
-          "“They insult kings, and they laugh at rulers. They laugh at...”",
-          "“This is the message that God showed to his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They insult kings, and they laugh at rulers. They laugh at...”",
-        "reference": "Habakkuk 1:10",
-        "explanation": "Habakkuk 1:10 records: 'They insult kings, and they laugh at rulers. They laugh at all the strong cities of their enemies. They build heaps of earth against the walls, and they take those cities for themselves.'."
+        "correctAnswer": "Habakkuk complains to God again",
+        "reference": "Habakkuk 1:12–17",
+        "explanation": "The final section of Habakkuk Chapter 1 covers habakkuk complains to God again."
       }
     ],
     "2": [
       {
         "id": "hab-2-q1",
         "questionNumber": 1,
-        "question": "According to Habakkuk 2:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Habakkuk Chapter 2?",
         "options": [
-          "It records: “I will stand at my place on the wall of the city. I will watch fr...”",
-          "It begins with a prayer of thanksgiving for deliverance in Habakkuk",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Mordecai asks Queen Esther to help the Jews",
+          "God tells Habakkuk to be patient",
+          "God rescues Daniel's friends from a hot fire",
+          "The Israelites take the land of Canaan as their home"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I will stand at my place on the wall of the city. I will watch fr...”",
-        "reference": "Habakkuk 2:1",
-        "explanation": "The chapter begins directly with the statement: 'I will stand at my place on the wall of the city. I will watch from there. I will wait to see what God will say to me. I have complained to him and now I will see how he answers me.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God tells Habakkuk to be patient",
+        "reference": "Habakkuk 2:1–20",
+        "explanation": "Habakkuk Chapter 2 centers on God tells Habakkuk to be patient."
       },
       {
         "id": "hab-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Habakkuk 2:2?",
+        "question": "During \"God tells Habakkuk to be patient\" (Habakkuk 2:1), what takes place?",
         "options": [
-          "“Wine will destroy that proud enemy. They do not...”",
-          "“The Lord answered me. He said: ‘Write down what I will...”",
-          "“It will be very bad for anyone who cheats...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The brighter light ruled over the day",
+          "There is no olive oil",
+          "The people will hear their enemies shout",
+          "I will stand at my place on the wall of the city"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord answered me. He said: ‘Write down what I will...”",
-        "reference": "Habakkuk 2:2",
-        "explanation": "Habakkuk 2:2 records: 'The Lord answered me. He said: ‘Write down what I will show you. Make the message very clear on the place where you write it. Then someone can easily read it, and he can tell the message to other people.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "I will stand at my place on the wall of the city",
+        "reference": "Habakkuk 2:1",
+        "explanation": "Habakkuk 2:1 notes: I will stand at my place on the wall of the city."
       },
       {
         "id": "hab-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Habakkuk 2:4?",
+        "question": "During \"God tells Habakkuk to be patient\" (Habakkuk 2:2), what takes place?",
         "options": [
-          "“The people that have lent their riches to you...”",
-          "“The stones in the walls of your houses will...”",
-          "“Look now! The enemy is very proud. They do not want...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "There are no crops to bring home for food",
+          "The Lord answered me",
+          "So the priests who serve the Lord are weeping",
+          "God made humans"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Look now! The enemy is very proud. They do not want...”",
-        "reference": "Habakkuk 2:4",
-        "explanation": "Habakkuk 2:4 records: 'Look now! The enemy is very proud. They do not want to do what is right. But righteous people will live because they are faithful to God.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The Lord answered me",
+        "reference": "Habakkuk 2:2",
+        "explanation": "Habakkuk 2:2 notes: the Lord answered me."
       },
       {
         "id": "hab-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Habakkuk 2:6?",
+        "question": "During \"God tells Habakkuk to be patient\" (Habakkuk 2:3), what takes place?",
         "options": [
-          "“It will be very bad for anyone who cheats...”",
-          "“Listen! The Lord Almighty has commanded this: All the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But one day, their prisoners will laugh at them. The people...”"
+          "Abram's name became Abraham",
+          "What I will show you must happen at the time that I have decided",
+          "Jonah answered them",
+          "I will not use weapons to do this in a battle"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But one day, their prisoners will laugh at them. The people...”",
-        "reference": "Habakkuk 2:6",
-        "explanation": "Habakkuk 2:6 records: 'But one day, their prisoners will laugh at them. The people will insult that proud nation with songs and proverbs. They will say, “You have stored for yourselves many valuable things that do not belong to you. It will be very bad for you! You have robbed other nations so that you can be rich. This will not continue much longer!”'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "What I will show you must happen at the time that I have decided",
+        "reference": "Habakkuk 2:3",
+        "explanation": "Habakkuk 2:3 notes: what I will show you must happen at the time that I have decided."
       },
       {
         "id": "hab-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Habakkuk 2:8?",
+        "question": "During \"God tells Habakkuk to be patient\" (Habakkuk 2:4), what takes place?",
         "options": [
-          "“You have robbed many nations. You have murdered people in many...”",
-          "“The stones in the walls of your houses will...”",
-          "“It will be very bad for you! You cause...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You have robbed many nations. You have murdered people in many...”",
-        "reference": "Habakkuk 2:8",
-        "explanation": "Habakkuk 2:8 records: 'You have robbed many nations. You have murdered people in many lands. You have destroyed towns and the people who live in them. Now the people who remain will come to rob you.'."
-      },
-      {
-        "id": "hab-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Habakkuk 2:10?",
-        "options": [
-          "“Listen! The Lord Almighty has commanded this: All the...”",
-          "“But the cruel things that you have done will bring shame...”",
-          "“You have done cruel things to the people in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But the cruel things that you have done will bring shame...”",
-        "reference": "Habakkuk 2:10",
-        "explanation": "Habakkuk 2:10 records: 'But the cruel things that you have done will bring shame to your family. You decided to destroy people from many countries. Because of that, you will pay with your own life.'."
-      },
-      {
-        "id": "hab-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Habakkuk 2:12?",
-        "options": [
-          "“It will be very bad for you! You cause...”",
-          "“It will be very bad for anyone who says...”",
-          "“It will be very bad for anyone who kills people so...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“It will be very bad for anyone who kills people so...”",
-        "reference": "Habakkuk 2:12",
-        "explanation": "Habakkuk 2:12 records: 'It will be very bad for anyone who kills people so that he can build a city for himself. It will be bad for anyone who does wicked things to make his town great.'."
-      },
-      {
-        "id": "hab-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Habakkuk 2:14?",
-        "options": [
-          "“You have done cruel things to the people in...”",
-          "“I will stand at my place on the wall...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But people everywhere will one day recognize the Lord's great glory....”"
+          "Othniel attacked the city and he took it",
+          "I hate your new moon feasts and your holy meetings",
+          "People will fight and they will shout",
+          "The enemy is very proud"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“But people everywhere will one day recognize the Lord's great glory....”",
-        "reference": "Habakkuk 2:14",
-        "explanation": "Habakkuk 2:14 records: 'But people everywhere will one day recognize the Lord's great glory. Those people will fill the whole earth, as the waters fill the sea.'."
-      },
-      {
-        "id": "hab-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Habakkuk 2:16?",
-        "options": [
-          "“But it is you who will become ashamed, not great. You...”",
-          "“It will be very bad for anyone who says...”",
-          "“What I will show you must happen at the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But it is you who will become ashamed, not great. You...”",
-        "reference": "Habakkuk 2:16",
-        "explanation": "Habakkuk 2:16 records: 'But it is you who will become ashamed, not great. You will become drunk so that people see you with no clothes on! The Lord has a cup of wine in his right hand. He is ready to give it to you as a punishment. You will no longer be great, but you will be ashamed.'."
-      },
-      {
-        "id": "hab-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Habakkuk 2:18?",
-        "options": [
-          "“I will stand at my place on the wall...”",
-          "“What value does an idol have? What help can it give?...”",
-          "“Wine will destroy that proud enemy. They do not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“What value does an idol have? What help can it give?...”",
-        "reference": "Habakkuk 2:18",
-        "explanation": "Habakkuk 2:18 records: 'What value does an idol have? What help can it give? Somebody has made it as the image of a false god. It can only tell false messages. Why should its maker trust it for help? He has used wood or metal to make it and it cannot speak!'."
+        "correctAnswer": "The enemy is very proud",
+        "reference": "Habakkuk 2:4",
+        "explanation": "Habakkuk 2:4 notes: the enemy is very proud."
       }
     ],
     "3": [
       {
         "id": "hab-3-q1",
         "questionNumber": 1,
-        "question": "According to Habakkuk 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Habakkuk Chapter 3 begin?",
         "options": [
-          "It records: “These are the words that the prophet Habakkuk prayed. He used spe...”",
-          "It begins with a prayer of thanksgiving for deliverance in Habakkuk",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Some people do not enjoy a good life",
+          "God accuses the Israelites",
+          "Habakkuk praises God for his great power",
+          "Money does not make people happy"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “These are the words that the prophet Habakkuk prayed. He used spe...”",
-        "reference": "Habakkuk 3:1",
-        "explanation": "The chapter begins directly with the statement: 'These are the words that the prophet Habakkuk prayed. He used special music to sing it.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Habakkuk praises God for his great power",
+        "reference": "Habakkuk 3:1–15",
+        "explanation": "Habakkuk Chapter 3 opens with \"Habakkuk praises God for his great power\"."
       },
       {
         "id": "hab-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Habakkuk 3:2?",
+        "question": "During \"Habakkuk praises God for his great power\" (Habakkuk 3:1), what takes place?",
         "options": [
-          "“As he marches to war, bad disease marches with...”",
-          "“Lord, I have heard the report about you. I see the...”",
-          "“You have prepared your bow. You are ready to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But now she has become a slave",
+          "These are the words that the prophet Habakkuk prayed",
+          "In that way, the Lord gave strength to Zerubbabel",
+          "The Lord also told Haggai to speak his message to all the people who had returned to live"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Lord, I have heard the report about you. I see the...”",
-        "reference": "Habakkuk 3:2",
-        "explanation": "Habakkuk 3:2 records: 'Lord, I have heard the report about you. I see the things that you have done, Lord, and I respect your power. Please do great things like that again. Do them again now for us to see. When you are angry with us, please still remember to be kind!'."
+        "correctAnswer": "These are the words that the prophet Habakkuk prayed",
+        "reference": "Habakkuk 3:1",
+        "explanation": "Habakkuk 3:1 notes: these are the words that the prophet Habakkuk prayed."
       },
       {
         "id": "hab-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Habakkuk 3:3?",
+        "question": "During \"Habakkuk praises God for his great power\" (Habakkuk 3:2), what takes place?",
         "options": [
-          "“God stands ready to fight, and he causes the...”",
-          "“The mountains see you and they shake. Rain pours...”",
-          "“God is coming from Teman! The Holy God is coming from...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "When their enemies took the city for themselves, nobody came to help them",
+          "Caleb had chased out the three clans of Anak who lived there",
+          "Yes, today I have become your father!",
+          "Lord, I have heard the report about you"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God is coming from Teman! The Holy God is coming from...”",
-        "reference": "Habakkuk 3:3",
-        "explanation": "Habakkuk 3:3 records: 'God is coming from Teman! The Holy God is coming from Mount Paran. His beautiful power covers the whole sky! People praise him all over the earth!'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Lord, I have heard the report about you",
+        "reference": "Habakkuk 3:2",
+        "explanation": "Habakkuk 3:2 notes: Lord, I have heard the report about you."
       },
       {
         "id": "hab-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Habakkuk 3:4?",
+        "question": "During \"Habakkuk praises God for his great power\" (Habakkuk 3:3), what takes place?",
         "options": [
-          "“I see the tents where Cushan's people live, and...”",
-          "“You shoot your bright arrows so that the sun...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“He is as bright as the sunrise. His hands throw bright...”"
+          "But the bronze altar that Bezalel had made was in Gibeon, in front of the Lord's tent",
+          "And they sold poor people for only the price of shoes",
+          "You say that the Lord's altar is not special",
+          "God is coming from Teman!"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“He is as bright as the sunrise. His hands throw bright...”",
-        "reference": "Habakkuk 3:4",
-        "explanation": "Habakkuk 3:4 records: 'He is as bright as the sunrise. His hands throw bright lightning! That is where he hides his power.'."
+        "correctAnswer": "God is coming from Teman!",
+        "reference": "Habakkuk 3:3",
+        "explanation": "Habakkuk 3:3 notes: God is coming from Teman!."
       },
       {
         "id": "hab-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Habakkuk 3:5?",
+        "question": "In Habakkuk Chapter 3, what happens after \"Habakkuk praises God for his great power\"?",
         "options": [
-          "“As he marches to war, bad disease marches with him.”",
-          "“Was it the rivers that made you angry, Lord?...”",
-          "“You angrily march across the earth. You knock down...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“As he marches to war, bad disease marches with him.”",
-        "reference": "Habakkuk 3:5",
-        "explanation": "Habakkuk 3:5 records: 'As he marches to war, bad disease marches with him.'."
-      },
-      {
-        "id": "hab-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Habakkuk 3:6?",
-        "options": [
-          "“You have prepared your bow. You are ready to...”",
-          "“God stands ready to fight, and he causes the earth to...”",
-          "“You have marched out to rescue your people, and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God stands ready to fight, and he causes the earth to...”",
-        "reference": "Habakkuk 3:6",
-        "explanation": "Habakkuk 3:6 records: 'God stands ready to fight, and he causes the earth to shake. He looks at the nations and they shake with fear. The very old mountains break into pieces. The old hills fall down flat. He travels on roads that have been there for ever.'."
-      },
-      {
-        "id": "hab-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Habakkuk 3:7?",
-        "options": [
-          "“The mountains see you and they shake. Rain pours...”",
-          "“You threw his own spear into his head, and...”",
-          "“I see the tents where Cushan's people live, and the people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I see the tents where Cushan's people live, and the people...”",
-        "reference": "Habakkuk 3:7",
-        "explanation": "Habakkuk 3:7 records: 'I see the tents where Cushan's people live, and the people are afraid. The people in Midian are shaking with fear.'."
-      },
-      {
-        "id": "hab-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Habakkuk 3:8?",
-        "options": [
-          "“You shoot your bright arrows so that the sun...”",
-          "“But you, Lord, marched across the sea with your...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Was it the rivers that made you angry, Lord? Did the...”"
+          "God's covenant with his people",
+          "A cloud covers the tabernacle",
+          "Daniel has a vision about four animals and a little horn",
+          "Habakkuk says that he will trust God"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Was it the rivers that made you angry, Lord? Did the...”",
-        "reference": "Habakkuk 3:8",
-        "explanation": "Habakkuk 3:8 records: 'Was it the rivers that made you angry, Lord? Did the sea make you so angry? You rode on your chariots as horses pulled them! You rode into battle to win against your enemies.'."
-      },
-      {
-        "id": "hab-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Habakkuk 3:9?",
-        "options": [
-          "“You have prepared your bow. You are ready to shoot your...”",
-          "“You angrily march across the earth. You knock down...”",
-          "“I listened to this and I was very afraid....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You have prepared your bow. You are ready to shoot your...”",
-        "reference": "Habakkuk 3:9",
-        "explanation": "Habakkuk 3:9 records: 'You have prepared your bow. You are ready to shoot your arrows. You send rivers of water to cut the earth into pieces.'."
-      },
-      {
-        "id": "hab-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Habakkuk 3:10?",
-        "options": [
-          "“You have marched out to rescue your people, and...”",
-          "“The mountains see you and they shake. Rain pours down from...”",
-          "“Whatever happens, I will continue to thank the Lord....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The mountains see you and they shake. Rain pours down from...”",
-        "reference": "Habakkuk 3:10",
-        "explanation": "Habakkuk 3:10 records: 'The mountains see you and they shake. Rain pours down from the sky and it causes floods. The deep sea roars and it lifts its waves up high.'."
+        "correctAnswer": "Habakkuk says that he will trust God",
+        "reference": "Habakkuk 3:16–19",
+        "explanation": "Following habakkuk praises God for his great power, the chapter moves to habakkuk says that he will trust God."
       }
     ]
   }

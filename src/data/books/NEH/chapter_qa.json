@@ -1,1981 +1,1009 @@
 {
+  "book": "Nehemiah",
   "bookId": "NEH",
-  "bookName": "Nehemiah",
+  "totalChapters": 13,
+  "totalQuestions": 65,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "neh-1-q1",
         "questionNumber": 1,
-        "question": "According to Nehemiah 1:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Nehemiah Chapter 1?",
         "options": [
-          "It records: “These are the words of Nehemiah, Hacaliah's son. It was the month...”",
-          "It begins with a prayer of thanksgiving for deliverance in Nehemiah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Nehemiah prays for Jerusalem",
+          "Moses is born",
+          "A cloud covers the tabernacle",
+          "Saul fights against the Amalekites"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “These are the words of Nehemiah, Hacaliah's son. It was the month...”",
-        "reference": "Nehemiah 1:1",
-        "explanation": "The chapter begins directly with the statement: 'These are the words of Nehemiah, Hacaliah's son. It was the month Kislev. This was when King Artaxerxes had ruled for 20 years. I was in the big city of Susa.'."
+        "correctAnswer": "Nehemiah prays for Jerusalem",
+        "reference": "Nehemiah 1:1–11",
+        "explanation": "Nehemiah Chapter 1 centers on nehemiah prays for Jerusalem."
       },
       {
         "id": "neh-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Nehemiah 1:2?",
+        "question": "In Nehemiah 1:1, this was when King Artaxerxes had ruled how many years?",
         "options": [
-          "“I prayed, ‘Lord, God of heaven, you are great...”",
-          "“Hanani, my brother, and some other men arrived from Judah. I...”",
-          "“But if they return to me and they obey...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "7 years",
+          "20 years",
+          "14 years",
+          "3 years"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Hanani, my brother, and some other men arrived from Judah. I...”",
-        "reference": "Nehemiah 1:2",
-        "explanation": "Nehemiah 1:2 records: 'Hanani, my brother, and some other men arrived from Judah. I asked them for news of the Jews who had returned there from exile in Babylon. I asked them for news about Jerusalem.'."
+        "correctAnswer": "20 years",
+        "reference": "Nehemiah 1:1",
+        "explanation": "Nehemiah 1:1 notes 20 years in this passage."
       },
       {
         "id": "neh-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Nehemiah 1:3?",
+        "question": "Where had I asked them for news of the Jews who returned there from exile in Nehemiah 1:2?",
         "options": [
-          "“Please listen to my prayer. I am your servant....”",
-          "“Lord, these are your people and your servants. You...”",
-          "“They told me, ‘The Jews who returned to Judah are in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Beersheba",
+          "Nineveh",
+          "Edom",
+          "Babylon"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“They told me, ‘The Jews who returned to Judah are in...”",
-        "reference": "Nehemiah 1:3",
-        "explanation": "Nehemiah 1:3 records: 'They told me, ‘The Jews who returned to Judah are in much trouble. The walls of the city still have lots of holes in them. Fire has burned the city's gates down to the ground. So the people are very ashamed.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Babylon",
+        "reference": "Nehemiah 1:2",
+        "explanation": "Nehemiah 1:2 places this event in/at Babylon."
       },
       {
         "id": "neh-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Nehemiah 1:4?",
+        "question": "During \"Nehemiah prays for Jerusalem\" (Nehemiah 1:4), what takes place?",
         "options": [
-          "“We have done wicked things against you. We have...”",
-          "“These are the words of Nehemiah, Hacaliah's son. It...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“After they told me this, I sat down and I wept....”"
+          "After they told me this, I sat down and I wept",
+          "But when this happened, I was not in Jerusalem",
+          "The gardens had curtains made of expensive white linen and purple material",
+          "But Jonah did not want to obey the Lord's command"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“After they told me this, I sat down and I wept....”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "After they told me this, I sat down and I wept",
         "reference": "Nehemiah 1:4",
-        "explanation": "Nehemiah 1:4 records: 'After they told me this, I sat down and I wept. I was very sad for many days. I did not eat or drink anything and I prayed to God.'."
+        "explanation": "Nehemiah 1:4 notes: after they told me this, I sat down and I wept."
       },
       {
         "id": "neh-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Nehemiah 1:5?",
+        "question": "During \"Nehemiah prays for Jerusalem\" (Nehemiah 1:5), what takes place?",
         "options": [
-          "“I prayed, ‘Lord, God of heaven, you are great and powerful....”",
-          "“Remember what you told your servant, Moses. You told...”",
-          "“These are the words of Nehemiah, Hacaliah's son. It...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I prayed, ‘Lord, God of heaven, you are great and powerful....”",
-        "reference": "Nehemiah 1:5",
-        "explanation": "Nehemiah 1:5 records: 'I prayed, ‘Lord, God of heaven, you are great and powerful. You always continue to love your people, as you have promised to do. You are kind to those people who love you and obey your commands.'."
-      },
-      {
-        "id": "neh-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Nehemiah 1:6?",
-        "options": [
-          "“But if they return to me and they obey...”",
-          "“Please listen to my prayer. I am your servant. I am...”",
-          "“Hanani, my brother, and some other men arrived from...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Please listen to my prayer. I am your servant. I am...”",
-        "reference": "Nehemiah 1:6",
-        "explanation": "Nehemiah 1:6 records: 'Please listen to my prayer. I am your servant. I am praying in the day and in the night on behalf of your servants, the Israelites. I agree that we have all done wrong things. That includes me and my family. We have not obeyed you.'."
-      },
-      {
-        "id": "neh-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Nehemiah 1:7?",
-        "options": [
-          "“Lord, these are your people and your servants. You...”",
-          "“They told me, ‘The Jews who returned to Judah...”",
-          "“We have done wicked things against you. We have not obeyed...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You continue to fight against God",
+          "Then the Lord showed me four workers with hammers",
+          "You always continue to love your people, as you have promised to do",
+          "The workers and the guards who were with me kept their clothes on all the time"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“We have done wicked things against you. We have not obeyed...”",
-        "reference": "Nehemiah 1:7",
-        "explanation": "Nehemiah 1:7 records: 'We have done wicked things against you. We have not obeyed the commands, the laws and the rules that you gave to your servant Moses.'."
-      },
-      {
-        "id": "neh-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Nehemiah 1:8?",
-        "options": [
-          "“These are the words of Nehemiah, Hacaliah's son. It...”",
-          "“After they told me this, I sat down and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Remember what you told your servant, Moses. You told him, “If...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Remember what you told your servant, Moses. You told him, “If...”",
-        "reference": "Nehemiah 1:8",
-        "explanation": "Nehemiah 1:8 records: 'Remember what you told your servant, Moses. You told him, “If the Israelites turn away from me, I will make them live among foreign people in many different places.'."
-      },
-      {
-        "id": "neh-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Nehemiah 1:9?",
-        "options": [
-          "“But if they return to me and they obey my commands,...”",
-          "“These are the words of Nehemiah, Hacaliah's son. It...”",
-          "“I prayed, ‘Lord, God of heaven, you are great...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But if they return to me and they obey my commands,...”",
-        "reference": "Nehemiah 1:9",
-        "explanation": "Nehemiah 1:9 records: 'But if they return to me and they obey my commands, I will be kind to them. I will bring them back together again from all the different places where they are living. Even if they live far away, I will find them. I will bring them to the place that I have chosen to give honour to my name.”'."
-      },
-      {
-        "id": "neh-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Nehemiah 1:10?",
-        "options": [
-          "“Hanani, my brother, and some other men arrived from...”",
-          "“Lord, these are your people and your servants. You used your...”",
-          "“Please listen to my prayer. I am your servant....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Lord, these are your people and your servants. You used your...”",
-        "reference": "Nehemiah 1:10",
-        "explanation": "Nehemiah 1:10 records: 'Lord, these are your people and your servants. You used your great power and strength to rescue them.'."
+        "correctAnswer": "You always continue to love your people, as you have promised to do",
+        "reference": "Nehemiah 1:5",
+        "explanation": "Nehemiah 1:5 notes: you always continue to love your people, as you have promised to do."
       }
     ],
     "2": [
       {
         "id": "neh-2-q1",
         "questionNumber": 1,
-        "question": "According to Nehemiah 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Nehemiah Chapter 2 begin?",
         "options": [
-          "It records: “It was the month of Nisan, when King Artaxerxes had ruled Babylon...”",
-          "It begins with a prayer of thanksgiving for deliverance in Nehemiah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Israelites' firstborn sons belong to God",
+          "Zechariah's vision of a man who wants to measure Jerusalem",
+          "King Artaxerxes sends Nehemiah to Jerusalem",
+          "God will punish the Israelites as they deserve"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “It was the month of Nisan, when King Artaxerxes had ruled Babylon...”",
-        "reference": "Nehemiah 2:1",
-        "explanation": "The chapter begins directly with the statement: 'It was the month of Nisan, when King Artaxerxes had ruled Babylon for 20 years. I had the king's wine ready for him to drink. I took it to give to him. He saw that I was sad. I had not been sad in front of the king before.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "King Artaxerxes sends Nehemiah to Jerusalem",
+        "reference": "Nehemiah 2:1–10",
+        "explanation": "Nehemiah Chapter 2 opens with \"King Artaxerxes sends Nehemiah to Jerusalem\"."
       },
       {
         "id": "neh-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Nehemiah 2:2?",
+        "question": "During \"King Artaxerxes sends Nehemiah to Jerusalem\" (Nehemiah 2:2), what takes place?",
         "options": [
-          "“Then I said to the king, ‘Please sir, if...”",
-          "“The king asked me, ‘Why are you sad? You are not...”",
-          "“The king sent officers of his army to keep...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Even if I did marry a man immediately, when might I give birth to sons?",
+          "The king asked me, I was very frightened",
+          "Daniel was called Belteshazzar",
+          "I will show the letters to your officers who rule the region on the west side of the Euphrates"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“The king asked me, ‘Why are you sad? You are not...”",
+        "correctAnswer": "The king asked me, I was very frightened",
         "reference": "Nehemiah 2:2",
-        "explanation": "Nehemiah 2:2 records: 'The king asked me, ‘Why are you sad? You are not ill. This must mean that you are very upset.’ I was very frightened.'."
+        "explanation": "Nehemiah 2:2 notes: the king asked me, I was very frightened."
       },
       {
         "id": "neh-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Nehemiah 2:4?",
+        "question": "During \"King Artaxerxes sends Nehemiah to Jerusalem\" (Nehemiah 2:3), what takes place?",
         "options": [
-          "“I said to the king, ‘If the king agrees,...”",
-          "“I arrived in the city of Jerusalem. After three...”",
-          "“The king asked me, ‘What do you want me to do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Hannah was praying quietly inside herself",
+          "Hannah became pregnant",
+          "But she used my gifts to worship Baal instead of me",
+          "I replied to the king"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The king asked me, ‘What do you want me to do...”",
-        "reference": "Nehemiah 2:4",
-        "explanation": "Nehemiah 2:4 records: 'The king asked me, ‘What do you want me to do for you?’ So I prayed to our God who rules from heaven.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "I replied to the king",
+        "reference": "Nehemiah 2:3",
+        "explanation": "Nehemiah 2:3 notes: I replied to the king."
       },
       {
         "id": "neh-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Nehemiah 2:6?",
+        "question": "In Nehemiah Chapter 2, what happens after \"King Artaxerxes sends Nehemiah to Jerusalem\"?",
         "options": [
-          "“The king sent officers of his army to keep...”",
-          "“I went through the Valley Gate to the Jackal...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The king was sitting with the queen next to him. The...”"
+          "Advice from wise people",
+          "The Israelites leave the Sinai Desert",
+          "Nehemiah looks at Jerusalem's walls",
+          "It is better to be wise than to be a fool"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The king was sitting with the queen next to him. The...”",
-        "reference": "Nehemiah 2:6",
-        "explanation": "Nehemiah 2:6 records: 'The king was sitting with the queen next to him. The king asked me, ‘How long will you be away? When will you return?’ I told the king how long I would be away. Because the king was happy to send me, I told him when I would leave.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Nehemiah looks at Jerusalem's walls",
+        "reference": "Nehemiah 2:11–20",
+        "explanation": "Following king Artaxerxes sends Nehemiah to Jerusalem, the chapter moves to nehemiah looks at Jerusalem's walls."
       },
       {
         "id": "neh-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Nehemiah 2:8?",
+        "question": "Where had I told the people how God helped me to come in Nehemiah 2:18?",
         "options": [
-          "“Also give me a letter for Asaph, who takes care of...”",
-          "“I arrived in the city of Jerusalem. After three...”",
-          "“So I went along the path in the valley...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Also give me a letter for Asaph, who takes care of...”",
-        "reference": "Nehemiah 2:8",
-        "explanation": "Nehemiah 2:8 records: 'Also give me a letter for Asaph, who takes care of the king's forest there. Tell him to give me wood from the trees. I need to make beams to mend the gates of the strong place near the temple. I also need to mend the city's wall. And I need to build a house for myself to live in.’ The king agreed to do what I asked him, because my God was with me.'."
-      },
-      {
-        "id": "neh-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Nehemiah 2:10?",
-        "options": [
-          "“I went through the Valley Gate to the Jackal...”",
-          "“But two important men were not happy when they heard that...”",
-          "“But then I said to them, ‘We have a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But two important men were not happy when they heard that...”",
-        "reference": "Nehemiah 2:10",
-        "explanation": "Nehemiah 2:10 records: 'But two important men were not happy when they heard that I had come to help the Israelite people. They were Sanballat, who came from Horon, and Tobiah, an Ammonite officer.'."
-      },
-      {
-        "id": "neh-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Nehemiah 2:12?",
-        "options": [
-          "“So I went along the path in the valley...”",
-          "“But Sanballat, Tobiah and an Arab man called Geshem...”",
-          "“I went out at night. I took a few of my...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I went out at night. I took a few of my...”",
-        "reference": "Nehemiah 2:12",
-        "explanation": "Nehemiah 2:12 records: 'I went out at night. I took a few of my friends with me. I was riding on a donkey. That was the only animal that we took with us. I did not tell anyone the idea that God had put in my mind about Jerusalem.'."
-      },
-      {
-        "id": "neh-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Nehemiah 2:14?",
-        "options": [
-          "“But then I said to them, ‘We have a...”",
-          "“It was the month of Nisan, when King Artaxerxes...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I went to the Fountain Gate and then to the King's...”"
+          "Babylon",
+          "Jericho",
+          "Damascus",
+          "Jerusalem"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“I went to the Fountain Gate and then to the King's...”",
-        "reference": "Nehemiah 2:14",
-        "explanation": "Nehemiah 2:14 records: 'I went to the Fountain Gate and then to the King's Pool. The path there was too narrow for my donkey to pass through.'."
-      },
-      {
-        "id": "neh-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Nehemiah 2:16?",
-        "options": [
-          "“The city's officers did not know that I had done this....”",
-          "“But Sanballat, Tobiah and an Arab man called Geshem...”",
-          "“I replied to the king, ‘May the king live...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The city's officers did not know that I had done this....”",
-        "reference": "Nehemiah 2:16",
-        "explanation": "Nehemiah 2:16 records: 'The city's officers did not know that I had done this. I had not told anyone what I had decided to do. I had not told any of the other Jews, their priests, their leaders or the city's officers. I had not told any of the people who would help to do the work on the wall.'."
-      },
-      {
-        "id": "neh-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Nehemiah 2:18?",
-        "options": [
-          "“It was the month of Nisan, when King Artaxerxes...”",
-          "“I told the people how God had helped me to come...”",
-          "“Then I said to the king, ‘Please sir, if...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I told the people how God had helped me to come...”",
+        "correctAnswer": "Jerusalem",
         "reference": "Nehemiah 2:18",
-        "explanation": "Nehemiah 2:18 records: 'I told the people how God had helped me to come to Jerusalem. I told them what the king had said to me. Then the people said, ‘We will start to build now!’ The people prepared to start this good work.'."
+        "explanation": "Nehemiah 2:18 places this event in/at Jerusalem."
       }
     ],
     "3": [
       {
         "id": "neh-3-q1",
         "questionNumber": 1,
-        "question": "According to Nehemiah 3:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Nehemiah Chapter 3?",
         "options": [
-          "It records: “The leader of the priests, Eliashib, and the other priests built ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Nehemiah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "King Solomon was very wise",
+          "The time has come for God to punish Israel",
+          "The people who repaired Jerusalem's walls",
+          "David's men fight against Ish-Bosheth's men"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The leader of the priests, Eliashib, and the other priests built ...”",
-        "reference": "Nehemiah 3:1",
-        "explanation": "The chapter begins directly with the statement: 'The leader of the priests, Eliashib, and the other priests built the Sheep Gate. They fixed the doors in it again. They built the wall as far as the Tower of the Hundred and the Tower of Hananel. They dedicated it all to God.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The people who repaired Jerusalem's walls",
+        "reference": "Nehemiah 3:1–32",
+        "explanation": "Nehemiah Chapter 3 centers on the people who repaired Jerusalem's walls."
       },
       {
         "id": "neh-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Nehemiah 3:3?",
+        "question": "During \"The people who repaired Jerusalem's walls\" (Nehemiah 3:1), what takes place?",
         "options": [
-          "“Paseah's son, Joiada, and Besodeiah's son, Meshullam, worked on...”",
-          "“The clan of Hassenaah built the Fish Gate. They put up...”",
-          "“Harumaph's son, Jedaiah, worked on the next part of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The leader of the priests, Eliashib, and the other priests built the Sheep Gate",
+          "The Spirit of God moved above the water",
+          "Judah's army then attacked Jerusalem",
+          "Do not tell the people in Gath about it"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The clan of Hassenaah built the Fish Gate. They put up...”",
-        "reference": "Nehemiah 3:3",
-        "explanation": "Nehemiah 3:3 records: 'The clan of Hassenaah built the Fish Gate. They put up the beams and they fixed its doors in their place. They made wooden bars and iron bars so that they could lock the doors.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "The leader of the priests, Eliashib, and the other priests built the Sheep Gate",
+        "reference": "Nehemiah 3:1",
+        "explanation": "Nehemiah 3:1 notes: the leader of the priests, Eliashib, and the other priests built the Sheep Gate."
       },
       {
         "id": "neh-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Nehemiah 3:6?",
+        "question": "During \"The people who repaired Jerusalem's walls\" (Nehemiah 3:2), what takes place?",
         "options": [
-          "“Hur's son, Rephaiah, repaired the next part of the...”",
-          "“Hanun and the people who lived in Zanoah repaired...”",
-          "“Paseah's son, Joiada, and Besodeiah's son, Meshullam, worked on the Old...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The men from Jericho built the next part of the city wall",
+          "But a terrible thing happened when enemies destroyed their city",
+          "The men who were carrying materials held them with one hand",
+          "So David sent men to them with a message"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Paseah's son, Joiada, and Besodeiah's son, Meshullam, worked on the Old...”",
-        "reference": "Nehemiah 3:6",
-        "explanation": "Nehemiah 3:6 records: 'Paseah's son, Joiada, and Besodeiah's son, Meshullam, worked on the Old Gate. They put up the beams and they fixed its doors in their place. They made wooden bars and iron bars so that they could lock the doors.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "The men from Jericho built the next part of the city wall",
+        "reference": "Nehemiah 3:2",
+        "explanation": "Nehemiah 3:2 notes: the men from Jericho built the next part of the city wall."
       },
       {
         "id": "neh-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Nehemiah 3:9?",
+        "question": "During \"The people who repaired Jerusalem's walls\" (Nehemiah 3:3), what takes place?",
         "options": [
-          "“Hallohesh's son, Shallum, repaired the next part of the...”",
-          "“Azbuk's son, Nehemiah, worked on another part of the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Hur's son, Rephaiah, repaired the next part of the wall. Rephaiah...”"
+          "Those were the priests",
+          "The clan of Hassenaah built the Fish Gate",
+          "May no crops grow in your fields to make grain offerings",
+          "These people came from Babylon with Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah, Nahamani"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Hur's son, Rephaiah, repaired the next part of the wall. Rephaiah...”",
-        "reference": "Nehemiah 3:9",
-        "explanation": "Nehemiah 3:9 records: 'Hur's son, Rephaiah, repaired the next part of the wall. Rephaiah ruled over part of Jerusalem.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The clan of Hassenaah built the Fish Gate",
+        "reference": "Nehemiah 3:3",
+        "explanation": "Nehemiah 3:3 notes: the clan of Hassenaah built the Fish Gate."
       },
       {
         "id": "neh-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Nehemiah 3:12?",
+        "question": "During \"The people who repaired Jerusalem's walls\" (Nehemiah 3:4), what takes place?",
         "options": [
-          "“Hallohesh's son, Shallum, repaired the next part of the wall. He...”",
-          "“Col-Hozeh's son, Shallun, repaired the Fountain Gate. He was...”",
-          "“Jeshua's son, Ezer, worked on another part of the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Hallohesh's son, Shallum, repaired the next part of the wall. He...”",
-        "reference": "Nehemiah 3:12",
-        "explanation": "Nehemiah 3:12 records: 'Hallohesh's son, Shallum, repaired the next part of the wall. He ruled over part of Jerusalem. Shallum's daughters helped him with the work.'."
-      },
-      {
-        "id": "neh-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Nehemiah 3:15?",
-        "options": [
-          "“More Levites worked on the next part. Henadad's son,...”",
-          "“Col-Hozeh's son, Shallun, repaired the Fountain Gate. He was the ruler...”",
-          "“Priests from the region near Jerusalem repaired the next...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Col-Hozeh's son, Shallun, repaired the Fountain Gate. He was the ruler...”",
-        "reference": "Nehemiah 3:15",
-        "explanation": "Nehemiah 3:15 records: 'Col-Hozeh's son, Shallun, repaired the Fountain Gate. He was the ruler of the region of Mizpah. Shallun built a roof over the Fountain Gate. He fixed its doors in their place, as well as their wooden bars and iron bars. Shallun also repaired the wall of the Pool of Siloam, near the king's garden. He repaired the wall as far as the steps that come down from the City of David.'."
-      },
-      {
-        "id": "neh-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Nehemiah 3:18?",
-        "options": [
-          "“Meremoth, son of Uriah, the son of Hakkoz, repaired...”",
-          "“Uzai's son, Palal, worked near the corner and the...”",
-          "“More Levites worked on the next part. Henadad's son, Binnui, worked...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You saw that the desert was very big and it made you very afraid",
+          "I will also break the strong gates of the city of Damascus",
+          "Meremoth, son of Uriah, the son of Hakkoz, worked on the next part of the wall",
+          "Instead, you were as bad as the foreign enemy"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“More Levites worked on the next part. Henadad's son, Binnui, worked...”",
-        "reference": "Nehemiah 3:18",
-        "explanation": "Nehemiah 3:18 records: 'More Levites worked on the next part. Henadad's son, Binnui, worked there. He also ruled over part of Keilah.'."
-      },
-      {
-        "id": "neh-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Nehemiah 3:21?",
-        "options": [
-          "“Henadad's son, Binnui, repaired from Azariah's house to the...”",
-          "“The priests repaired the wall on the north side...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Meremoth, son of Uriah, the son of Hakkoz, repaired the next...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Meremoth, son of Uriah, the son of Hakkoz, repaired the next...”",
-        "reference": "Nehemiah 3:21",
-        "explanation": "Nehemiah 3:21 records: 'Meremoth, son of Uriah, the son of Hakkoz, repaired the next part, from the door of Eliashib's house to the end of it.'."
-      },
-      {
-        "id": "neh-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Nehemiah 3:24?",
-        "options": [
-          "“Henadad's son, Binnui, repaired from Azariah's house to the corner, where...”",
-          "“The men from Tekoa repaired the wall from the...”",
-          "“Malkijah repaired the wall as far as the temple...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Henadad's son, Binnui, repaired from Azariah's house to the corner, where...”",
-        "reference": "Nehemiah 3:24",
-        "explanation": "Nehemiah 3:24 records: 'Henadad's son, Binnui, repaired from Azariah's house to the corner, where it has a strong point.'."
-      },
-      {
-        "id": "neh-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Nehemiah 3:27?",
-        "options": [
-          "“Next, Shelemiah's son, Hananiah, repaired the wall. Hanun worked...”",
-          "“The men from Tekoa repaired the wall from the place near...”",
-          "“The men from Jericho built the next part of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The men from Tekoa repaired the wall from the place near...”",
-        "reference": "Nehemiah 3:27",
-        "explanation": "Nehemiah 3:27 records: 'The men from Tekoa repaired the wall from the place near the great tower as far as the wall of Ophel.'."
+        "correctAnswer": "Meremoth, son of Uriah, the son of Hakkoz, worked on the next part of the wall",
+        "reference": "Nehemiah 3:4",
+        "explanation": "Nehemiah 3:4 notes: meremoth, son of Uriah, the son of Hakkoz, worked on the next part of the wall."
       }
     ],
     "4": [
       {
         "id": "neh-4-q1",
         "questionNumber": 1,
-        "question": "According to Nehemiah 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Nehemiah Chapter 4 begin?",
         "options": [
-          "It records: “Sanballat heard that we were building the wall. He was very angry...”",
-          "It begins with a prayer of thanksgiving for deliverance in Nehemiah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God chooses Zerubbabel to rule as his servant",
+          "Land that remained for Israel to take",
+          "King Darius gives a command about the temple in Jerusalem",
+          "The Jews' enemies try to stop work on Jerusalem's walls"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Sanballat heard that we were building the wall. He was very angry...”",
-        "reference": "Nehemiah 4:1",
-        "explanation": "The chapter begins directly with the statement: 'Sanballat heard that we were building the wall. He was very angry and upset. He laughed at the Jews.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The Jews' enemies try to stop work on Jerusalem's walls",
+        "reference": "Nehemiah 4:1–14",
+        "explanation": "Nehemiah Chapter 4 opens with \"The Jews' enemies try to stop work on Jerusalem's walls\"."
       },
       {
         "id": "neh-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Nehemiah 4:2?",
+        "question": "During \"The Jews' enemies try to stop work on Jerusalem's walls\" (Nehemiah 4:1), what takes place?",
         "options": [
-          "“Do not forgive their sins. Do not say that...”",
-          "“His officers and Samaria's army were with him. He said to...”",
-          "“So we continued to pray to our God. We...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "King Nebuchadnezzar of Babylon came to Jerusalem with his army",
+          "Peninnah was not kind to Hannah and she made Hannah very upset",
+          "Sanballat heard that we were building the wall",
+          "Then they went to fight against the Canaanites who lived in the hill country"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“His officers and Samaria's army were with him. He said to...”",
-        "reference": "Nehemiah 4:2",
-        "explanation": "Nehemiah 4:2 records: 'His officers and Samaria's army were with him. He said to them, ‘Those Jews have great ideas, but they are weak. How will they ever repair the wall? Will they give sacrifices to their God? Will that help them to repair the wall in one day? They will never build anything from this heap of stones that fire has destroyed!’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Sanballat heard that we were building the wall",
+        "reference": "Nehemiah 4:1",
+        "explanation": "Nehemiah 4:1 notes: sanballat heard that we were building the wall."
       },
       {
         "id": "neh-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Nehemiah 4:4?",
+        "question": "During \"The Jews' enemies try to stop work on Jerusalem's walls\" (Nehemiah 4:3), what takes place?",
         "options": [
-          "“Sanballat, Tobiah, the Arab people, the Ammonites and the...”",
-          "“At the same time, our enemies were boasting, ‘Before...”",
-          "“So I prayed, ‘Hear us, our God. Our enemies think that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lord said to Satan",
+          "Tobiah the Ammonite was with him",
+          "Nebuchadnezzar, king of Babylon, had brought them as prisoners to Babylon",
+          "I will scream like an owl"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So I prayed, ‘Hear us, our God. Our enemies think that...”",
-        "reference": "Nehemiah 4:4",
-        "explanation": "Nehemiah 4:4 records: 'So I prayed, ‘Hear us, our God. Our enemies think that we are fools. Make them seem like fools themselves! Let their enemies take them away as slaves.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Tobiah the Ammonite was with him",
+        "reference": "Nehemiah 4:3",
+        "explanation": "Nehemiah 4:3 notes: tobiah the Ammonite was with him."
       },
       {
         "id": "neh-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Nehemiah 4:6?",
+        "question": "During \"The Jews' enemies try to stop work on Jerusalem's walls\" (Nehemiah 4:4), what takes place?",
         "options": [
-          "“So we continued to pray to our God. We...”",
-          "“So I put some men behind the lowest part...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The people worked hard because they wanted to build the wall....”"
+          "Yes, I called out to you for help from the deep hole of death, and you heard my prayer",
+          "Make them seem like fools themselves!",
+          "So he sent men to the temple of Baal-Zebub, the god of Ekron",
+          "So, my daughters, you must not return to Judah with me"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The people worked hard because they wanted to build the wall....”",
-        "reference": "Nehemiah 4:6",
-        "explanation": "Nehemiah 4:6 records: 'The people worked hard because they wanted to build the wall. As a result, the wall all around the city soon became half as high as the old wall.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Make them seem like fools themselves!",
+        "reference": "Nehemiah 4:4",
+        "explanation": "Nehemiah 4:4 notes: make them seem like fools themselves!."
       },
       {
         "id": "neh-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Nehemiah 4:8?",
+        "question": "In Nehemiah Chapter 4, what happens after \"The Jews' enemies try to stop work on Jerusalem's walls\"?",
         "options": [
-          "“They met together to decide what they should do. They decided...”",
-          "“At the same time, our enemies were boasting, ‘Before...”",
-          "“Our enemies realized that we knew what they had...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Jews continue to repair the walls",
+          "Mordecai asks Queen Esther to help the Jews",
+          "God appears to Solomon again",
+          "David prays to thank God"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“They met together to decide what they should do. They decided...”",
-        "reference": "Nehemiah 4:8",
-        "explanation": "Nehemiah 4:8 records: 'They met together to decide what they should do. They decided to attack Jerusalem so that there would be trouble.'."
-      },
-      {
-        "id": "neh-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Nehemiah 4:10?",
-        "options": [
-          "“So I put some men behind the lowest part...”",
-          "“Then the people in Judah complained, ‘Our workers are becoming weak....”",
-          "“The men who were carrying materials held them with...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then the people in Judah complained, ‘Our workers are becoming weak....”",
-        "reference": "Nehemiah 4:10",
-        "explanation": "Nehemiah 4:10 records: 'Then the people in Judah complained, ‘Our workers are becoming weak. There are so many stones and rubbish! We cannot finish the work on the wall!’'."
-      },
-      {
-        "id": "neh-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Nehemiah 4:12?",
-        "options": [
-          "“Our enemies realized that we knew what they had...”",
-          "“I said to the leaders, the officers and all...”",
-          "“The Jews who lived near our enemies warned us many times....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The Jews who lived near our enemies warned us many times....”",
-        "reference": "Nehemiah 4:12",
-        "explanation": "Nehemiah 4:12 records: 'The Jews who lived near our enemies warned us many times. They told us that our enemies would attack us wherever we went.'."
-      },
-      {
-        "id": "neh-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Nehemiah 4:14?",
-        "options": [
-          "“The men who were carrying materials held them with...”",
-          "“We continued to work on the wall every day,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I went round the city and I looked at everything. I...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I went round the city and I looked at everything. I...”",
-        "reference": "Nehemiah 4:14",
-        "explanation": "Nehemiah 4:14 records: 'I went round the city and I looked at everything. I said to the leaders, the officers and the people, ‘Do not be afraid of our enemies. Remember that our Lord God is great and powerful. Fight on behalf of your brothers, your sons, your daughters and your wives. Fight to keep your homes safe.’'."
-      },
-      {
-        "id": "neh-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Nehemiah 4:16?",
-        "options": [
-          "“After that day, half of my men continued to do the...”",
-          "“I said to the leaders, the officers and all...”",
-          "“Sanballat heard that we were building the wall. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“After that day, half of my men continued to do the...”",
-        "reference": "Nehemiah 4:16",
-        "explanation": "Nehemiah 4:16 records: 'After that day, half of my men continued to do the work on the wall. The other half carried spears, shields and bows. They also wore armour. The officers stood behind the people while they built the wall.'."
-      },
-      {
-        "id": "neh-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Nehemiah 4:18?",
-        "options": [
-          "“We continued to work on the wall every day,...”",
-          "“All the builders had swords tied on their belts while they...”",
-          "“His officers and Samaria's army were with him. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“All the builders had swords tied on their belts while they...”",
-        "reference": "Nehemiah 4:18",
-        "explanation": "Nehemiah 4:18 records: 'All the builders had swords tied on their belts while they were building. There was a man who would make a sound with his trumpet if there was danger. He stayed near me.'."
+        "correctAnswer": "The Jews continue to repair the walls",
+        "reference": "Nehemiah 4:15–23",
+        "explanation": "Following the Jews' enemies try to stop work on Jerusalem's walls, the chapter moves to the Jews continue to repair the walls."
       }
     ],
     "5": [
       {
         "id": "neh-5-q1",
         "questionNumber": 1,
-        "question": "According to Nehemiah 5:1, what is the opening statement or setting of this chapter?",
+        "question": "In Nehemiah 5:1, why were some men and their wives upset,?",
         "options": [
-          "It records: “Some men and their wives were upset, because of the things that s...”",
-          "It begins with a prayer of thanksgiving for deliverance in Nehemiah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Israelites who came from Babylon had not obeyed him",
+          "I did good things",
+          "Daniel was good and honest",
+          "Because of the things that some other Jews were doing"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Some men and their wives were upset, because of the things that s...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Because of the things that some other Jews were doing",
         "reference": "Nehemiah 5:1",
-        "explanation": "The chapter begins directly with the statement: 'Some men and their wives were upset, because of the things that some other Jews were doing.'."
+        "explanation": "Nehemiah 5:1 explains that this happened because of the things that some other Jews were doing."
       },
       {
         "id": "neh-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Nehemiah 5:2?",
+        "question": "What is the main focus of Nehemiah Chapter 5?",
         "options": [
-          "“Now we have to sell our sons and daughters...”",
-          "“Many of them said, ‘We are big families, with many sons...”",
-          "“Then I said to them, ‘You are doing something...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "David's wife Michal argues with him",
+          "Nehemiah helps the people of Judah who are poor",
+          "Absalom kills Amnon",
+          "God warns Jerusalem's women"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Many of them said, ‘We are big families, with many sons...”",
-        "reference": "Nehemiah 5:2",
-        "explanation": "Nehemiah 5:2 records: 'Many of them said, ‘We are big families, with many sons and daughters. We need to have food to eat so that we can stay alive.’'."
+        "correctAnswer": "Nehemiah helps the people of Judah who are poor",
+        "reference": "Nehemiah 5:1–19",
+        "explanation": "Nehemiah Chapter 5 centers on nehemiah helps the people of Judah who are poor."
       },
       {
         "id": "neh-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Nehemiah 5:3?",
+        "question": "In Nehemiah 5:14, for all those how many years , I and my relatives refused to eat the special food?",
         "options": [
-          "“When I heard what they were complaining about, I...”",
-          "“I myself have agreed to lend poor people money...”",
-          "“Other people said, ‘People have to lend us money to buy...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "5 years",
+          "12 years",
+          "70 years",
+          "50 years"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Other people said, ‘People have to lend us money to buy...”",
-        "reference": "Nehemiah 5:3",
-        "explanation": "Nehemiah 5:3 records: 'Other people said, ‘People have to lend us money to buy food. We have to give them our fields, our vineyards and our homes until we can pay them back.’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "12 years",
+        "reference": "Nehemiah 5:14",
+        "explanation": "Nehemiah 5:14 notes 12 years in this passage."
       },
       {
         "id": "neh-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Nehemiah 5:4?",
+        "question": "In Nehemiah 5:15, why did but I not live like them,?",
         "options": [
-          "“I thought carefully about what they had said. Then...”",
-          "“Now you must give back to them their fields,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Some other people said, ‘We have to pay taxes to the...”"
+          "You have done this, I will punish you",
+          "You commanded me to do them",
+          "The Nazirite has done a wrong thing",
+          "I wanted to please God"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Some other people said, ‘We have to pay taxes to the...”",
-        "reference": "Nehemiah 5:4",
-        "explanation": "Nehemiah 5:4 records: 'Some other people said, ‘We have to pay taxes to the king for our fields and our vineyards. People had to lend us money to pay the taxes.'."
+        "correctAnswer": "I wanted to please God",
+        "reference": "Nehemiah 5:15",
+        "explanation": "Nehemiah 5:15 explains that but I did not live like them, because I wanted to please God."
       },
       {
         "id": "neh-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Nehemiah 5:5?",
+        "question": "According to Nehemiah 5:18, how many days are involved in this account?",
         "options": [
-          "“Now we have to sell our sons and daughters as slaves...”",
-          "“I said to them all, ‘When our own Jewish...”",
-          "“The leaders replied, ‘We will give everything back to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Now we have to sell our sons and daughters as slaves...”",
-        "reference": "Nehemiah 5:5",
-        "explanation": "Nehemiah 5:5 records: 'Now we have to sell our sons and daughters as slaves so that we can pay back the money. But we are from the same human family as those other Jews. Our children are not different from their children. Already some of our daughters have become slaves. Our fields and vineyards now belong to other people, so we are helpless to do anything.’'."
-      },
-      {
-        "id": "neh-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Nehemiah 5:6?",
-        "options": [
-          "“Then I said to them, ‘You are doing something...”",
-          "“When I heard what they were complaining about, I was very angry.”",
-          "“I shook my coat so that everything fell out...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“When I heard what they were complaining about, I was very angry.”",
-        "reference": "Nehemiah 5:6",
-        "explanation": "Nehemiah 5:6 records: 'When I heard what they were complaining about, I was very angry.'."
-      },
-      {
-        "id": "neh-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Nehemiah 5:7?",
-        "options": [
-          "“I myself have agreed to lend poor people money...”",
-          "“All the time that I ruled the land of...”",
-          "“I thought carefully about what they had said. Then I said...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "7 days",
+          "120 days",
+          "Ten days",
+          "5 days"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“I thought carefully about what they had said. Then I said...”",
-        "reference": "Nehemiah 5:7",
-        "explanation": "Nehemiah 5:7 records: 'I thought carefully about what they had said. Then I said to the Jewish leaders and officers, ‘You are cheating your own people! You are taking back more money than you have lent to them.’ I told the Jews to come together for a big meeting.'."
-      },
-      {
-        "id": "neh-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Nehemiah 5:8?",
-        "options": [
-          "“Now you must give back to them their fields,...”",
-          "“The officers who ruled there before I came made...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I said to them all, ‘When our own Jewish people have...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I said to them all, ‘When our own Jewish people have...”",
-        "reference": "Nehemiah 5:8",
-        "explanation": "Nehemiah 5:8 records: 'I said to them all, ‘When our own Jewish people have become slaves of foreign people, we have tried hard to buy them back. But now you are making your own people sell their children to you. And you want us to pay you to buy them back again!’ The Jewish leaders kept quiet. They had nothing to say.'."
-      },
-      {
-        "id": "neh-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Nehemiah 5:9?",
-        "options": [
-          "“Then I said to them, ‘You are doing something that is...”",
-          "“The leaders replied, ‘We will give everything back to...”",
-          "“I worked hard to help the work on the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Then I said to them, ‘You are doing something that is...”",
-        "reference": "Nehemiah 5:9",
-        "explanation": "Nehemiah 5:9 records: 'Then I said to them, ‘You are doing something that is completely wrong. Instead, you should obey God and live in a good way. Then the foreign people who are our enemies will not have a chance to insult us.'."
-      },
-      {
-        "id": "neh-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Nehemiah 5:10?",
-        "options": [
-          "“I shook my coat so that everything fell out...”",
-          "“I myself have agreed to lend poor people money and food....”",
-          "“150 Jews and their officers ate meals with me....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I myself have agreed to lend poor people money and food....”",
-        "reference": "Nehemiah 5:10",
-        "explanation": "Nehemiah 5:10 records: 'I myself have agreed to lend poor people money and food. My family and my friends have done the same thing. But we must not make those poor people pay back more to us.'."
+        "correctAnswer": "Ten days",
+        "reference": "Nehemiah 5:18",
+        "explanation": "Nehemiah 5:18 notes ten days in this passage."
       }
     ],
     "6": [
       {
         "id": "neh-6-q1",
         "questionNumber": 1,
-        "question": "According to Nehemiah 6:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Nehemiah Chapter 6 begin?",
         "options": [
-          "It records: “We had finished building the city's wall. There were no holes in ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Nehemiah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Jews' enemies try to frighten Nehemiah",
+          "Habakkuk complains to God again",
+          "God warns his people",
+          "God speaks to Jeremiah"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “We had finished building the city's wall. There were no holes in ...”",
-        "reference": "Nehemiah 6:1",
-        "explanation": "The chapter begins directly with the statement: 'We had finished building the city's wall. There were no holes in it now, but we had not fixed the doors in the gates. Sanballat, Tobiah, Geshem (the Arab) and all our enemies heard that we had finished building the wall.'."
+        "correctAnswer": "The Jews' enemies try to frighten Nehemiah",
+        "reference": "Nehemiah 6:1–14",
+        "explanation": "Nehemiah Chapter 6 opens with \"The Jews' enemies try to frighten Nehemiah\"."
       },
       {
         "id": "neh-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Nehemiah 6:2?",
+        "question": "During \"The Jews' enemies try to frighten Nehemiah\" (Nehemiah 6:1), what takes place?",
         "options": [
-          "“Then Sanballat sent his officer to me with a...”",
-          "“Sanballat and Geshem sent this message to me: ‘Come and meet...”",
-          "“All our enemies wanted to frighten us. They thought,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "945 descendants of Zattu",
+          "Kilion married a woman called Orpah",
+          "You did nothing to help your brothers",
+          "We had finished building the city's wall"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Sanballat and Geshem sent this message to me: ‘Come and meet...”",
-        "reference": "Nehemiah 6:2",
-        "explanation": "Nehemiah 6:2 records: 'Sanballat and Geshem sent this message to me: ‘Come and meet with us in a village on the low land of Ono.’ I realized that they wanted to cause trouble for me.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "We had finished building the city's wall",
+        "reference": "Nehemiah 6:1",
+        "explanation": "Nehemiah 6:1 notes: we had finished building the city's wall."
       },
       {
         "id": "neh-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Nehemiah 6:3?",
+        "question": "During \"The Jews' enemies try to frighten Nehemiah\" (Nehemiah 6:2), what takes place?",
         "options": [
-          "“This is what the letter said: ‘To Nehemiah. Other...”",
-          "“One day I went to Shemaiah's house. He was...”",
-          "“So I sent this message back to them: ‘I am too...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Sanballat and Geshem sent this message to me: I realized that they wanted to cause trouble",
+          "Even after all these things had happened, Job still did not do anything bad",
+          "When a person gives an animal to the Lord, it must be a cow, a sheep or a goat",
+          "God has completely destroyed them"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So I sent this message back to them: ‘I am too...”",
-        "reference": "Nehemiah 6:3",
-        "explanation": "Nehemiah 6:3 records: 'So I sent this message back to them: ‘I am too busy to come and meet you. The work here is too important. I cannot stop the work here to come and meet you.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Sanballat and Geshem sent this message to me: I realized that they wanted to cause trouble",
+        "reference": "Nehemiah 6:2",
+        "explanation": "Nehemiah 6:2 notes: sanballat and Geshem sent this message to me: I realized that they wanted to cause trouble."
       },
       {
         "id": "neh-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Nehemiah 6:4?",
+        "question": "During \"The Jews' enemies try to frighten Nehemiah\" (Nehemiah 6:3), what takes place?",
         "options": [
-          "“You have chosen some prophets to speak your message...”",
-          "“But I said, ‘I am not a man who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“They sent me the same message four times. Each time, I refused.”"
+          "The people of Judah were happy to help the priests and Levites who served God",
+          "I took care of them but now they have turned against me!",
+          "So I sent this message back to them",
+          "Daniel was called Belteshazzar"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“They sent me the same message four times. Each time, I refused.”",
-        "reference": "Nehemiah 6:4",
-        "explanation": "Nehemiah 6:4 records: 'They sent me the same message four times. Each time, I refused.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "So I sent this message back to them",
+        "reference": "Nehemiah 6:3",
+        "explanation": "Nehemiah 6:3 notes: so I sent this message back to them."
       },
       {
         "id": "neh-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Nehemiah 6:5?",
+        "question": "In Nehemiah Chapter 6, what happens after \"The Jews' enemies try to frighten Nehemiah\"?",
         "options": [
-          "“Then Sanballat sent his officer to me with a fifth message....”",
-          "“I sent this reply: ‘What you say is not...”",
-          "“Then I realized that Shemaiah was not telling me...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Then Sanballat sent his officer to me with a fifth message....”",
-        "reference": "Nehemiah 6:5",
-        "explanation": "Nehemiah 6:5 records: 'Then Sanballat sent his officer to me with a fifth message. He carried a letter that was open for anyone to read.'."
-      },
-      {
-        "id": "neh-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Nehemiah 6:6?",
-        "options": [
-          "“All our enemies wanted to frighten us. They thought,...”",
-          "“This is what the letter said: ‘To Nehemiah. Other nations have...”",
-          "“They wanted to frighten me so that I would...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“This is what the letter said: ‘To Nehemiah. Other nations have...”",
-        "reference": "Nehemiah 6:6",
-        "explanation": "Nehemiah 6:6 records: 'This is what the letter said: ‘To Nehemiah. Other nations have heard the news that you and the other Jews have decided to turn against the king. Geshem also says that this is true. This is why you are building the city's wall. People are saying that you want to rule the Jews as their king.'."
-      },
-      {
-        "id": "neh-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Nehemiah 6:7?",
-        "options": [
-          "“One day I went to Shemaiah's house. He was...”",
-          "“My God, please remember all the bad things that...”",
-          "“You have chosen some prophets to speak your message in Jerusalem....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Land for half of Manasseh's tribe",
+          "God shows Jeremiah two visions",
+          "The Jews finish work on Jerusalem's walls",
+          "Nehemiah helps the people of Judah who are poor"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“You have chosen some prophets to speak your message in Jerusalem....”",
-        "reference": "Nehemiah 6:7",
-        "explanation": "Nehemiah 6:7 records: 'You have chosen some prophets to speak your message in Jerusalem. You have told them to say, “There is now a king in Judah!” The king of Persia will surely hear this news. So we must meet together and talk about it.’'."
-      },
-      {
-        "id": "neh-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Nehemiah 6:8?",
-        "options": [
-          "“But I said, ‘I am not a man who...”",
-          "“We finished the city's wall on the 25th day...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I sent this reply: ‘What you say is not true. Nothing...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I sent this reply: ‘What you say is not true. Nothing...”",
-        "reference": "Nehemiah 6:8",
-        "explanation": "Nehemiah 6:8 records: 'I sent this reply: ‘What you say is not true. Nothing like that is happening. You are only speaking your own ideas.’'."
-      },
-      {
-        "id": "neh-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Nehemiah 6:9?",
-        "options": [
-          "“All our enemies wanted to frighten us. They thought, ‘The Jews...”",
-          "“Then I realized that Shemaiah was not telling me...”",
-          "“When our enemies heard this news, they were afraid....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“All our enemies wanted to frighten us. They thought, ‘The Jews...”",
-        "reference": "Nehemiah 6:9",
-        "explanation": "Nehemiah 6:9 records: 'All our enemies wanted to frighten us. They thought, ‘The Jews will be so afraid that they will not be able to work well. They will not finish building the wall.’ So I prayed to God, ‘Give me strength to continue the work.’'."
-      },
-      {
-        "id": "neh-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Nehemiah 6:10?",
-        "options": [
-          "“They wanted to frighten me so that I would...”",
-          "“One day I went to Shemaiah's house. He was the son...”",
-          "“During this time, the leaders in Judah were sending...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“One day I went to Shemaiah's house. He was the son...”",
-        "reference": "Nehemiah 6:10",
-        "explanation": "Nehemiah 6:10 records: 'One day I went to Shemaiah's house. He was the son of Delaiah, Mehetabel's son. He could not go out of his house. He said to me, ‘Meet me inside the temple of God. We will close the temple's doors. Our enemies are coming to kill you. One night soon, they will come to kill you.’'."
+        "correctAnswer": "The Jews finish work on Jerusalem's walls",
+        "reference": "Nehemiah 6:15–19",
+        "explanation": "Following the Jews' enemies try to frighten Nehemiah, the chapter moves to the Jews finish work on Jerusalem's walls."
       }
     ],
     "7": [
       {
         "id": "neh-7-q1",
         "questionNumber": 1,
-        "question": "According to Nehemiah 7:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Nehemiah Chapter 7?",
         "options": [
-          "It records: “When we had built the wall, we fixed the doors in their places. W...”",
-          "It begins with a prayer of thanksgiving for deliverance in Nehemiah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Daniel explains the dream to King Nebuchadnezzar",
+          "A list of the Israelite men with foreign wives",
+          "A list of the Jews who returned to Jerusalem from Babylon",
+          "6: Boils hurt the Egyptians and their animals"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “When we had built the wall, we fixed the doors in their places. W...”",
-        "reference": "Nehemiah 7:1",
-        "explanation": "The chapter begins directly with the statement: 'When we had built the wall, we fixed the doors in their places. We chose men to be guards for the city's gates. We also chose singers and Levites to serve God.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "A list of the Jews who returned to Jerusalem from Babylon",
+        "reference": "Nehemiah 7:1–73",
+        "explanation": "Nehemiah Chapter 7 centers on a list of the Jews who returned to Jerusalem from Babylon."
       },
       {
         "id": "neh-7-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Nehemiah 7:7?",
+        "question": "Where was hananiah the leader of the men in Nehemiah 7:2?",
         "options": [
-          "“The clan of Arah: 652.”",
-          "“These people came from Babylon with Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah,...”",
-          "“The clan of Zaccai: 760.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Bashan",
+          "Beersheba",
+          "Jerusalem",
+          "Canaan"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“These people came from Babylon with Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah,...”",
-        "reference": "Nehemiah 7:7",
-        "explanation": "Nehemiah 7:7 records: 'These people came from Babylon with Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah, Nahamani, Mordecai, Bilshan, Mispereth, Bigvai, Nehum and Baanah. This is a list of the number of men in each Israelite clan who returned:'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Jerusalem",
+        "reference": "Nehemiah 7:2",
+        "explanation": "Nehemiah 7:2 places this event in/at Jerusalem."
       },
       {
         "id": "neh-7-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Nehemiah 7:14?",
+        "question": "During \"A list of the Jews who returned to Jerusalem from Babylon\" (Nehemiah 7:4), what takes place?",
         "options": [
-          "“The clan of Azgad: 2,322.”",
-          "“The clan of Ater (descendants of Hezekiah): 98.”",
-          "“The clan of Zaccai: 760.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I followed them along the top of the wall, with half of the people",
+          "The guard agreed to what they said",
+          "Jerusalem was a large city, but not many people lived in it",
+          "You must send this command to everyone in your great kingdom"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The clan of Zaccai: 760.”",
-        "reference": "Nehemiah 7:14",
-        "explanation": "Nehemiah 7:14 records: 'The clan of Zaccai: 760.'."
+        "correctAnswer": "Jerusalem was a large city, but not many people lived in it",
+        "reference": "Nehemiah 7:4",
+        "explanation": "Nehemiah 7:4 notes: Jerusalem was a large city, but not many people lived in it."
       },
       {
         "id": "neh-7-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Nehemiah 7:21?",
+        "question": "Where had I found the list of those people who first returned in Nehemiah 7:5?",
         "options": [
-          "“The clan of Hariph: 112.”",
-          "“Beth Azmaveth: 42.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The clan of Ater (descendants of Hezekiah): 98.”"
+          "Jerusalem",
+          "Jordan River",
+          "Mount Zion",
+          "Midian"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The clan of Ater (descendants of Hezekiah): 98.”",
-        "reference": "Nehemiah 7:21",
-        "explanation": "Nehemiah 7:21 records: 'The clan of Ater (descendants of Hezekiah): 98.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Jerusalem",
+        "reference": "Nehemiah 7:5",
+        "explanation": "Nehemiah 7:5 places this event in/at Jerusalem."
       },
       {
         "id": "neh-7-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Nehemiah 7:28?",
+        "question": "According to Nehemiah 7:60, how many men are involved in this account?",
         "options": [
-          "“Beth Azmaveth: 42.”",
-          "“Michmash: 122.”",
-          "“Harim: 320.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Beth Azmaveth: 42.”",
-        "reference": "Nehemiah 7:28",
-        "explanation": "Nehemiah 7:28 records: 'Beth Azmaveth: 42.'."
-      },
-      {
-        "id": "neh-7-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Nehemiah 7:35?",
-        "options": [
-          "“Senaah: 3,930.”",
-          "“Harim: 320.”",
-          "“The clan of Harim: 1,017.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Harim: 320.”",
-        "reference": "Nehemiah 7:35",
-        "explanation": "Nehemiah 7:35 records: 'Harim: 320.'."
-      },
-      {
-        "id": "neh-7-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Nehemiah 7:42?",
-        "options": [
-          "“Temple guards who were descendants of Shallum, Ater, Talmon,...”",
-          "“Hanan, Giddel, Gahar,”",
-          "“The clan of Harim: 1,017.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "100 men",
+          "50 men",
+          "392 men",
+          "14 men"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The clan of Harim: 1,017.”",
-        "reference": "Nehemiah 7:42",
-        "explanation": "Nehemiah 7:42 records: 'The clan of Harim: 1,017.'."
-      },
-      {
-        "id": "neh-7-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Nehemiah 7:49?",
-        "options": [
-          "“Besai, Meunim, Nephussim,”",
-          "“Neziah and Hatipha.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Hanan, Giddel, Gahar,”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Hanan, Giddel, Gahar,”",
-        "reference": "Nehemiah 7:49",
-        "explanation": "Nehemiah 7:49 records: 'Hanan, Giddel, Gahar,'."
-      },
-      {
-        "id": "neh-7-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Nehemiah 7:56?",
-        "options": [
-          "“Neziah and Hatipha.”",
-          "“Shephatiah, Hattil, Pokereth-Hazzebaim and Amon.”",
-          "“There were also some priests from the clans of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Neziah and Hatipha.”",
-        "reference": "Nehemiah 7:56",
-        "explanation": "Nehemiah 7:56 records: 'Neziah and Hatipha.'."
-      },
-      {
-        "id": "neh-7-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Nehemiah 7:63?",
-        "options": [
-          "“The number of all the people who returned to...”",
-          "“There were also some priests from the clans of Hobaiah, Hakkoz...”",
-          "“Some of the family leaders gave money to help...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“There were also some priests from the clans of Hobaiah, Hakkoz...”",
-        "reference": "Nehemiah 7:63",
-        "explanation": "Nehemiah 7:63 records: 'There were also some priests from the clans of Hobaiah, Hakkoz and Barzillai. (Barzillai was a man who had married a daughter of Barzillai, who came from Gilead. So he took Barzillai's name for himself.)'."
+        "correctAnswer": "392 men",
+        "reference": "Nehemiah 7:60",
+        "explanation": "Nehemiah 7:60 notes 392 men in this passage."
       }
     ],
     "8": [
       {
         "id": "neh-8-q1",
         "questionNumber": 1,
-        "question": "According to Nehemiah 8:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Nehemiah Chapter 8 begin?",
         "options": [
-          "It records: “All the people met together in the open place near the Water Gate...”",
-          "It begins with a prayer of thanksgiving for deliverance in Nehemiah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God changes Sarai's name to Sarah",
+          "Ezra reads God's Law to the people",
+          "Hosea rescues his wife",
+          "Moses is born"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “All the people met together in the open place near the Water Gate...”",
-        "reference": "Nehemiah 8:1",
-        "explanation": "The chapter begins directly with the statement: 'All the people met together in the open place near the Water Gate. They asked Ezra to bring the book of the Law of Moses. The Lord had given those laws to the Israelites so that they would obey them.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Ezra reads God's Law to the people",
+        "reference": "Nehemiah 8:1–12",
+        "explanation": "Nehemiah Chapter 8 opens with \"Ezra reads God's Law to the people\"."
       },
       {
         "id": "neh-8-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Nehemiah 8:2?",
+        "question": "In Nehemiah 8:3, who read aloud while he stood there, in the open place near the Water Gate?",
         "options": [
-          "“Ezra opened the book. All the people could see...”",
-          "“On the first day of the seventh month, Ezra brought the...”",
-          "“Then Ezra (the priest who studied God's Law), Nehemiah...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Saul",
+          "Jacob",
+          "Ezra",
+          "Naomi"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“On the first day of the seventh month, Ezra brought the...”",
-        "reference": "Nehemiah 8:2",
-        "explanation": "Nehemiah 8:2 records: 'On the first day of the seventh month, Ezra brought the book of the Law to the people. In the crowd, there were men and women, as well as children who were old enough to understand.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Ezra",
+        "reference": "Nehemiah 8:3",
+        "explanation": "Nehemiah 8:3 records that Ezra read aloud while he stood there, in the open place near the Water Gate."
       },
       {
         "id": "neh-8-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Nehemiah 8:3?",
+        "question": "In Nehemiah 8:4, who stood on a tall tower to speak to the people?",
         "options": [
-          "“Ezra praised the Lord, the great God. All the...”",
-          "“Nehemiah said to the people, ‘Go to your homes...”",
-          "“Ezra read aloud while he stood there, in the open place...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Ruth",
+          "Ezra",
+          "Hezekiah",
+          "Pharaoh"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Ezra read aloud while he stood there, in the open place...”",
-        "reference": "Nehemiah 8:3",
-        "explanation": "Nehemiah 8:3 records: 'Ezra read aloud while he stood there, in the open place near the Water Gate. He read to all the men, women and children from dawn until noon. Everyone listened carefully to Ezra while he read the book of the Law.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Ezra",
+        "reference": "Nehemiah 8:4",
+        "explanation": "Nehemiah 8:4 records that Ezra stood on a tall tower to speak to the people."
       },
       {
         "id": "neh-8-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Nehemiah 8:4?",
+        "question": "In Nehemiah Chapter 8, what happens after \"Ezra reads God's Law to the people\"?",
         "options": [
-          "“As the people listened, some Levites taught them the...”",
-          "“The Levites also comforted the people. They said, ‘Do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Ezra stood on a tall tower to speak to the people....”"
+          "Nineveh's people ask God to forgive them",
+          "The people enjoy the Festival of Huts",
+          "Abimelech makes himself king of the Israelites",
+          "Satan destroys everything that Job has"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Ezra stood on a tall tower to speak to the people....”",
-        "reference": "Nehemiah 8:4",
-        "explanation": "Nehemiah 8:4 records: 'Ezra stood on a tall tower to speak to the people. They had built it from wood so that they could hear him. Mattithiah, Shema, Anaiah, Uriah, Hilkiah and Maaseiah stood at his right side. Pedaiah, Mishael, Malkijah, Hashum, Hashbaddanah, Zechariah and Meshullam stood at his left side.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The people enjoy the Festival of Huts",
+        "reference": "Nehemiah 8:13–18",
+        "explanation": "Following ezra reads God's Law to the people, the chapter moves to the people enjoy the Festival of Huts."
       },
       {
         "id": "neh-8-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Nehemiah 8:5?",
+        "question": "Where had everyone who returned from exile in Nehemiah 8:17?",
         "options": [
-          "“Ezra opened the book. All the people could see him because...”",
-          "“They read the book of the Law and they...”",
-          "“Then the people went away to eat and to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Ezra opened the book. All the people could see him because...”",
-        "reference": "Nehemiah 8:5",
-        "explanation": "Nehemiah 8:5 records: 'Ezra opened the book. All the people could see him because he was high above them. When he opened the book, the crowd all stood up.'."
-      },
-      {
-        "id": "neh-8-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Nehemiah 8:6?",
-        "options": [
-          "“Then Ezra (the priest who studied God's Law), Nehemiah...”",
-          "“Ezra praised the Lord, the great God. All the people lifted...”",
-          "“On the second day of the seventh month, the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Ezra praised the Lord, the great God. All the people lifted...”",
-        "reference": "Nehemiah 8:6",
-        "explanation": "Nehemiah 8:6 records: 'Ezra praised the Lord, the great God. All the people lifted their hands and they shouted, ‘ Amen! Amen!’ They bent their heads to the ground and they worshipped the Lord.'."
-      },
-      {
-        "id": "neh-8-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Nehemiah 8:7?",
-        "options": [
-          "“Nehemiah said to the people, ‘Go to your homes...”",
-          "“They discovered what the Lord had commanded about a...”",
-          "“As the people listened, some Levites taught them the meaning of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“As the people listened, some Levites taught them the meaning of...”",
-        "reference": "Nehemiah 8:7",
-        "explanation": "Nehemiah 8:7 records: 'As the people listened, some Levites taught them the meaning of God's Law. The names of the Levites were: Jeshua, Bani, Sherebiah, Jamin, Akkub, Shabbethai, Hodiah, Maaseiah, Kelita, Azariah, Jozabad, Hanan and Pelaiah.'."
-      },
-      {
-        "id": "neh-8-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Nehemiah 8:8?",
-        "options": [
-          "“The Levites also comforted the people. They said, ‘Do...”",
-          "“They discovered that they must send a message to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“They read the book of the Law and they explained it...”"
+          "Bashan",
+          "Mount Sinai",
+          "Midian",
+          "Babylon"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“They read the book of the Law and they explained it...”",
-        "reference": "Nehemiah 8:8",
-        "explanation": "Nehemiah 8:8 records: 'They read the book of the Law and they explained it to the people. They helped the people to understand what Ezra read to them.'."
-      },
-      {
-        "id": "neh-8-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Nehemiah 8:9?",
-        "options": [
-          "“Then Ezra (the priest who studied God's Law), Nehemiah (the ruler)...”",
-          "“Then the people went away to eat and to...”",
-          "“So the people went out and they brought back...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Then Ezra (the priest who studied God's Law), Nehemiah (the ruler)...”",
-        "reference": "Nehemiah 8:9",
-        "explanation": "Nehemiah 8:9 records: 'Then Ezra (the priest who studied God's Law), Nehemiah (the ruler) and the Levites who were teaching the people said to all the people, ‘Do not cry or weep. Today is a special holy day for the Lord your God.’ They said this because the people were weeping. The words of the Law had made them sad.'."
-      },
-      {
-        "id": "neh-8-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Nehemiah 8:10?",
-        "options": [
-          "“On the second day of the seventh month, the...”",
-          "“Nehemiah said to the people, ‘Go to your homes and eat...”",
-          "“Everyone who had returned from exile in Babylon built...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Nehemiah said to the people, ‘Go to your homes and eat...”",
-        "reference": "Nehemiah 8:10",
-        "explanation": "Nehemiah 8:10 records: 'Nehemiah said to the people, ‘Go to your homes and eat some good food. Drink sweet drinks. Share your food and your drink with people who do not have enough for themselves. This is a holy day for our Lord, so do not be sad. The Lord will give you joy so that you can be strong.’'."
+        "correctAnswer": "Babylon",
+        "reference": "Nehemiah 8:17",
+        "explanation": "Nehemiah 8:17 places this event in/at Babylon."
       }
     ],
     "9": [
       {
         "id": "neh-9-q1",
         "questionNumber": 1,
-        "question": "According to Nehemiah 9:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Nehemiah Chapter 9 begin?",
         "options": [
-          "It records: “On the 24th day of the same month, the Israelite people met toget...”",
-          "It begins with a prayer of thanksgiving for deliverance in Nehemiah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The descendants of Ham",
+          "A song to praise God for his faithful love",
+          "The people pray that God will forgive them",
+          "Zechariah's vision of four chariots"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “On the 24th day of the same month, the Israelite people met toget...”",
-        "reference": "Nehemiah 9:1",
-        "explanation": "The chapter begins directly with the statement: 'On the 24th day of the same month, the Israelite people met together. They did not eat or drink. They wore sackcloth and they put dust on their heads.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The people pray that God will forgive them",
+        "reference": "Nehemiah 9:1–37",
+        "explanation": "Nehemiah Chapter 9 opens with \"The people pray that God will forgive them\"."
       },
       {
         "id": "neh-9-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Nehemiah 9:3?",
+        "question": "During \"The people pray that God will forgive them\" (Nehemiah 9:2), what takes place?",
         "options": [
-          "“Only you are the Lord. You made the sky...”",
-          "“While the Israelites stood there, they read from the book of...”",
-          "“You did great miracles to show your power against...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The temple singers came together from places near Jerusalem",
+          "The day of the Lord will soon come",
+          "The Israelite people made themselves separate from foreign people",
+          "As I was with Moses, I will always be with you"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“While the Israelites stood there, they read from the book of...”",
-        "reference": "Nehemiah 9:3",
-        "explanation": "Nehemiah 9:3 records: 'While the Israelites stood there, they read from the book of God's Law during a quarter of the day. During another quarter of the day they told the Lord their God about their sins and they worshipped him.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The Israelite people made themselves separate from foreign people",
+        "reference": "Nehemiah 9:2",
+        "explanation": "Nehemiah 9:2 notes: the Israelite people made themselves separate from foreign people."
       },
       {
         "id": "neh-9-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Nehemiah 9:6?",
+        "question": "During \"The people pray that God will forgive them\" (Nehemiah 9:3), what takes place?",
         "options": [
-          "“You saw that our ancestors suffered very much in...”",
-          "“At Mount Sinai, you came down from heaven and...”",
-          "“Only you are the Lord. You made the sky and the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The clan of Bezai: 324",
+          "While the Israelites stood there, they read from the book of God's Law during a quarter of",
+          "But now she has become a slave",
+          "Daniel was called Belteshazzar"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Only you are the Lord. You made the sky and the...”",
-        "reference": "Nehemiah 9:6",
-        "explanation": "Nehemiah 9:6 records: 'Only you are the Lord. You made the sky and the heavens above the sky. You made all the stars, the earth and everything on it. You made the seas and everything in them. You give life to everything. The great crowd of angels in heaven bend down low to worship you.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "While the Israelites stood there, they read from the book of God's Law during a quarter of",
+        "reference": "Nehemiah 9:3",
+        "explanation": "Nehemiah 9:3 notes: while the Israelites stood there, they read from the book of God's Law during a quarter of."
       },
       {
         "id": "neh-9-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Nehemiah 9:9?",
+        "question": "According to Nehemiah 9:21, how many years are involved in this account?",
         "options": [
-          "“During the day, you led your people with a...”",
-          "“But our ancestors turned away from you. They would...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You saw that our ancestors suffered very much in Egypt. You...”"
+          "40 years",
+          "14 years",
+          "30 years",
+          "50 years"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“You saw that our ancestors suffered very much in Egypt. You...”",
-        "reference": "Nehemiah 9:9",
-        "explanation": "Nehemiah 9:9 records: 'You saw that our ancestors suffered very much in Egypt. You heard them cry to you for help at the Red Sea.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "40 years",
+        "reference": "Nehemiah 9:21",
+        "explanation": "Nehemiah 9:21 notes 40 years in this passage."
       },
       {
         "id": "neh-9-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Nehemiah 9:12?",
+        "question": "In Nehemiah Chapter 9, what happens after \"The people pray that God will forgive them\"?",
         "options": [
-          "“During the day, you led your people with a pillar of...”",
-          "“You gave your people bread from heaven when they...”",
-          "“You were kind to them while they travelled in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“During the day, you led your people with a pillar of...”",
-        "reference": "Nehemiah 9:12",
-        "explanation": "Nehemiah 9:12 records: 'During the day, you led your people with a pillar of cloud. At night, you led them with a pillar of fire to give them light. You showed them the way that they should travel.'."
-      },
-      {
-        "id": "neh-9-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Nehemiah 9:15?",
-        "options": [
-          "“Our ancestors made an image of a calf to...”",
-          "“You gave your people bread from heaven when they were hungry....”",
-          "“You gave kingdoms and nations to your people. The...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Daniel prays for his people",
+          "The Israelites make an agreement to obey God",
+          "David's wife Michal argues with him",
+          "Abraham's sons and their descendants"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“You gave your people bread from heaven when they were hungry....”",
-        "reference": "Nehemiah 9:15",
-        "explanation": "Nehemiah 9:15 records: 'You gave your people bread from heaven when they were hungry. You gave them water from a rock to drink when they were thirsty. You commanded them to go to the land that you had promised to give them. You told them to take it for themselves.'."
-      },
-      {
-        "id": "neh-9-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Nehemiah 9:18?",
-        "options": [
-          "“During 40 years you took care of them in...”",
-          "“They took their strong cities and their good land...”",
-          "“Our ancestors made an image of a calf to be their...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Our ancestors made an image of a calf to be their...”",
-        "reference": "Nehemiah 9:18",
-        "explanation": "Nehemiah 9:18 records: 'Our ancestors made an image of a calf to be their god. They said to each other, “This is our god who brought us out of Egypt.” They insulted you in that way, but you still did not turn away from your people.'."
-      },
-      {
-        "id": "neh-9-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Nehemiah 9:21?",
-        "options": [
-          "“Their descendants went there and they took the land...”",
-          "“But when your people were living safely again, they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“During 40 years you took care of them in the desert....”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“During 40 years you took care of them in the desert....”",
-        "reference": "Nehemiah 9:21",
-        "explanation": "Nehemiah 9:21 records: 'During 40 years you took care of them in the desert. Their clothes did not spoil. Their feet did not become big with pain.'."
-      },
-      {
-        "id": "neh-9-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Nehemiah 9:24?",
-        "options": [
-          "“Their descendants went there and they took the land for themselves....”",
-          "“So you put them under the power of their...”",
-          "“But because you are very kind, you did not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Their descendants went there and they took the land for themselves....”",
-        "reference": "Nehemiah 9:24",
-        "explanation": "Nehemiah 9:24 records: 'Their descendants went there and they took the land for themselves. You gave them power over the Canaanites and the other kings and nations who lived there. They could do whatever they wanted with those people.'."
-      },
-      {
-        "id": "neh-9-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Nehemiah 9:27?",
-        "options": [
-          "“You continued to help your people for many years....”",
-          "“So you put them under the power of their enemies. And...”",
-          "“Our kings, our leaders, our priests and our ancestors...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So you put them under the power of their enemies. And...”",
-        "reference": "Nehemiah 9:27",
-        "explanation": "Nehemiah 9:27 records: 'So you put them under the power of their enemies. And their enemies were cruel to them. Then your people called to you for help because they were in trouble. You heard them from your home in heaven. Because you are so kind, you gave them strong leaders. And those leaders saved them from their enemies.'."
+        "correctAnswer": "The Israelites make an agreement to obey God",
+        "reference": "Nehemiah 9:38–38",
+        "explanation": "Following the people pray that God will forgive them, the chapter moves to the Israelites make an agreement to obey God."
       }
     ],
     "10": [
       {
         "id": "neh-10-q1",
         "questionNumber": 1,
-        "question": "According to Nehemiah 10:1, what is the opening statement or setting of this chapter?",
+        "question": "During \"Nehemiah Chapter 10\" (Nehemiah 10:1), what takes place?",
         "options": [
-          "It records: “These people put their mark of authority on the agreement that th...”",
-          "It begins with a prayer of thanksgiving for deliverance in Nehemiah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "I am like a wild flower of Sharon",
+          "Then Naomi's sons married women from Moab",
+          "I am very sad about your death",
+          "These people put their mark of authority on the agreement that they had written: Hacaliah's"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “These people put their mark of authority on the agreement that th...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "These people put their mark of authority on the agreement that they had written: Hacaliah's",
         "reference": "Nehemiah 10:1",
-        "explanation": "The chapter begins directly with the statement: 'These people put their mark of authority on the agreement that they had written: Hacaliah's son, Nehemiah (the government officer), and Zedekiah.'."
+        "explanation": "Nehemiah 10:1 notes: these people put their mark of authority on the agreement that they had written: Hacaliah's."
       },
       {
         "id": "neh-10-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Nehemiah 10:3?",
+        "question": "During \"Nehemiah Chapter 10\" (Nehemiah 10:2), what takes place?",
         "options": [
-          "“Daniel, Ginnethon, Baruch,”",
-          "“Pashhur, Amariah, Malkijah,”",
-          "“Their relatives were: Shebaniah, Hodiah, Kelita, Pelaiah, Hanan,”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You cannot count things, if they are not there",
+          "The Lord had told Moses that the Israelites should live in huts during this festival",
+          "Hananiah was the leader of Jeremiah's clan",
+          "Seraiah, Azariah, Jeremiah"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Pashhur, Amariah, Malkijah,”",
-        "reference": "Nehemiah 10:3",
-        "explanation": "Nehemiah 10:3 records: 'Pashhur, Amariah, Malkijah,'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Seraiah, Azariah, Jeremiah",
+        "reference": "Nehemiah 10:2",
+        "explanation": "Nehemiah 10:2 notes: seraiah, Azariah, Jeremiah."
       },
       {
         "id": "neh-10-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Nehemiah 10:6?",
+        "question": "During \"Nehemiah Chapter 10\" (Nehemiah 10:3), what takes place?",
         "options": [
-          "“The Levites were: Azaniah's son, Jeshua, Binnui from the...”",
-          "“Hodiah, Bani and Beninu.”",
-          "“Daniel, Ginnethon, Baruch,”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Instead, they turned against you",
+          "The second group of singers went in the opposite direction",
+          "Pashhur, Amariah, Malkijah",
+          "As I looked, I saw a great storm that was coming from the north"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Daniel, Ginnethon, Baruch,”",
-        "reference": "Nehemiah 10:6",
-        "explanation": "Nehemiah 10:6 records: 'Daniel, Ginnethon, Baruch,'."
+        "correctAnswer": "Pashhur, Amariah, Malkijah",
+        "reference": "Nehemiah 10:3",
+        "explanation": "Nehemiah 10:3 notes: pashhur, Amariah, Malkijah."
       },
       {
         "id": "neh-10-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Nehemiah 10:9?",
+        "question": "During \"Nehemiah Chapter 10\" (Nehemiah 10:4), what takes place?",
         "options": [
-          "“Zaccur, Sherebiah, Shebaniah,”",
-          "“Adonijah, Bigvai, Adin,”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Levites were: Azaniah's son, Jeshua, Binnui from the clan of...”"
+          "I also made sure that people brought wood to the temple for sacrifices on the altar",
+          "The wind blows to the south",
+          "Men from Gibeon and Mizpah repaired the wall next to the Old Gate",
+          "Hattush, Shebaniah, Malluch"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“The Levites were: Azaniah's son, Jeshua, Binnui from the clan of...”",
-        "reference": "Nehemiah 10:9",
-        "explanation": "Nehemiah 10:9 records: 'The Levites were: Azaniah's son, Jeshua, Binnui from the clan of Henadad, Kadmiel.'."
+        "correctAnswer": "Hattush, Shebaniah, Malluch",
+        "reference": "Nehemiah 10:4",
+        "explanation": "Nehemiah 10:4 notes: hattush, Shebaniah, Malluch."
       },
       {
         "id": "neh-10-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Nehemiah 10:12?",
+        "question": "During \"Nehemiah Chapter 10\" (Nehemiah 10:5), what takes place?",
         "options": [
-          "“Zaccur, Sherebiah, Shebaniah,”",
-          "“Bunni, Azgad, Bebai,”",
-          "“Hariph, Anathoth, Nebai,”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Zaccur, Sherebiah, Shebaniah,”",
-        "reference": "Nehemiah 10:12",
-        "explanation": "Nehemiah 10:12 records: 'Zaccur, Sherebiah, Shebaniah,'."
-      },
-      {
-        "id": "neh-10-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Nehemiah 10:15?",
-        "options": [
-          "“Hodiah, Hashum, Bezai,”",
-          "“Bunni, Azgad, Bebai,”",
-          "“Pelatiah, Hanan, Anaiah,”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Gedaliah was the son of Amariah, and Amariah was the son of Hezekiah",
+          "Harim, Meremoth, Obadiah",
+          "Peninnah was not kind to Hannah and she made Hannah very upset",
+          "Then I will be able to travel safely on the journey to Judah"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Bunni, Azgad, Bebai,”",
-        "reference": "Nehemiah 10:15",
-        "explanation": "Nehemiah 10:15 records: 'Bunni, Azgad, Bebai,'."
-      },
-      {
-        "id": "neh-10-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Nehemiah 10:18?",
-        "options": [
-          "“Meshezabel, Zadok, Jaddua,”",
-          "“Rehum, Hashabnah, Maaseiah,”",
-          "“Hodiah, Hashum, Bezai,”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Hodiah, Hashum, Bezai,”",
-        "reference": "Nehemiah 10:18",
-        "explanation": "Nehemiah 10:18 records: 'Hodiah, Hashum, Bezai,'."
-      },
-      {
-        "id": "neh-10-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Nehemiah 10:21?",
-        "options": [
-          "“Hallohesh, Pilha, Shobek,”",
-          "“The other people joined their leaders to make the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Meshezabel, Zadok, Jaddua,”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Meshezabel, Zadok, Jaddua,”",
-        "reference": "Nehemiah 10:21",
-        "explanation": "Nehemiah 10:21 records: 'Meshezabel, Zadok, Jaddua,'."
-      },
-      {
-        "id": "neh-10-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Nehemiah 10:24?",
-        "options": [
-          "“Hallohesh, Pilha, Shobek,”",
-          "“Malluch, Harim and Baanah.”",
-          "“If foreign traders come to us on a Sabbath...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Hallohesh, Pilha, Shobek,”",
-        "reference": "Nehemiah 10:24",
-        "explanation": "Nehemiah 10:24 records: 'Hallohesh, Pilha, Shobek,'."
-      },
-      {
-        "id": "neh-10-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Nehemiah 10:27?",
-        "options": [
-          "“They said, ‘We promise not to let our daughters...”",
-          "“Malluch, Harim and Baanah.”",
-          "“Each year we will throw dice to decide when...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Malluch, Harim and Baanah.”",
-        "reference": "Nehemiah 10:27",
-        "explanation": "Nehemiah 10:27 records: 'Malluch, Harim and Baanah.'."
+        "correctAnswer": "Harim, Meremoth, Obadiah",
+        "reference": "Nehemiah 10:5",
+        "explanation": "Nehemiah 10:5 notes: harim, Meremoth, Obadiah."
       }
     ],
     "11": [
       {
         "id": "neh-11-q1",
         "questionNumber": 1,
-        "question": "According to Nehemiah 11:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Nehemiah Chapter 11 begin?",
         "options": [
-          "It records: “The leaders of the Israelite people lived in Jerusalem. The other...”",
-          "It begins with a prayer of thanksgiving for deliverance in Nehemiah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Job's friends come to help him",
+          "Cain kills his brother Abel",
+          "The people who lived in Jerusalem",
+          "The young man comes to the young woman"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The leaders of the Israelite people lived in Jerusalem. The other...”",
-        "reference": "Nehemiah 11:1",
-        "explanation": "The chapter begins directly with the statement: 'The leaders of the Israelite people lived in Jerusalem. The other people threw lots to choose which other families would live there too. From every group of ten families they chose one family to live in Jerusalem, God's special city. The other families would stay in their own towns.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The people who lived in Jerusalem",
+        "reference": "Nehemiah 11:1–24",
+        "explanation": "Nehemiah Chapter 11 opens with \"The people who lived in Jerusalem\"."
       },
       {
         "id": "neh-11-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Nehemiah 11:3?",
+        "question": "Where are these the leaders of the region of Judah who went to live in Nehemiah 11:3?",
         "options": [
-          "“There were 468 descendants of Perez who went to...”",
-          "“These are the leaders of the region of Judah who went...”",
-          "“From the priests: Joiarib's son, Jedaiah, and Jakin.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Egypt",
+          "Jerusalem",
+          "Samaria",
+          "Mount Carmel"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“These are the leaders of the region of Judah who went...”",
+        "correctAnswer": "Jerusalem",
         "reference": "Nehemiah 11:3",
-        "explanation": "Nehemiah 11:3 records: 'These are the leaders of the region of Judah who went to live in Jerusalem. Other Israelites, priests, Levites, temple servants and descendants of King Solomon's servants lived in the other towns of Judah. Each of them lived in their own homes.'."
+        "explanation": "Nehemiah 11:3 places this event in/at Jerusalem."
       },
       {
         "id": "neh-11-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Nehemiah 11:6?",
+        "question": "In Nehemiah 11:6, there were how many descendants of Perez who went to live in Jerusalem?",
         "options": [
-          "“Zicri's son, Joel, was the officer with authority over...”",
-          "“His relatives were with him. There were 242 men...”",
-          "“There were 468 descendants of Perez who went to live in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "120 descendants",
+          "468 descendants",
+          "5 descendants",
+          "3 descendants"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“There were 468 descendants of Perez who went to live in...”",
+        "correctAnswerIndex": 1,
+        "correctAnswer": "468 descendants",
         "reference": "Nehemiah 11:6",
-        "explanation": "Nehemiah 11:6 records: 'There were 468 descendants of Perez who went to live in Jerusalem. They were all brave men.'."
+        "explanation": "Nehemiah 11:6 notes 468 descendants in this passage."
       },
       {
         "id": "neh-11-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Nehemiah 11:9?",
+        "question": "Where was uzzi the leader of the Levites in Nehemiah 11:22?",
         "options": [
-          "“Their relatives worked with them in the temple. There...”",
-          "“Shabbethai and Jozabad were leaders of the Levites who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Zicri's son, Joel, was the officer with authority over them. Hassenuah's...”"
+          "Haran",
+          "Mount Zion",
+          "Goshen",
+          "Jerusalem"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Zicri's son, Joel, was the officer with authority over them. Hassenuah's...”",
-        "reference": "Nehemiah 11:9",
-        "explanation": "Nehemiah 11:9 records: 'Zicri's son, Joel, was the officer with authority over them. Hassenuah's son, Judah, was the next most important officer in the city.'."
+        "correctAnswer": "Jerusalem",
+        "reference": "Nehemiah 11:22",
+        "explanation": "Nehemiah 11:22 places this event in/at Jerusalem."
       },
       {
         "id": "neh-11-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Nehemiah 11:12?",
+        "question": "In Nehemiah Chapter 11, what happens after \"The people who lived in Jerusalem\"?",
         "options": [
-          "“Their relatives worked with them in the temple. There were 822...”",
-          "“From the Levites: Shemaiah, son of Hasshub and Azrikam's...”",
-          "“The temple guards were: Akkub, Talmon and their relatives....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Their relatives worked with them in the temple. There were 822...”",
-        "reference": "Nehemiah 11:12",
-        "explanation": "Nehemiah 11:12 records: 'Their relatives worked with them in the temple. There were 822 men from that clan. Adaiah, son of Jeroham and Pelaliah's grandson. His other ancestors were: Amzi, Zechariah, Pashhur and Malkijah.'."
-      },
-      {
-        "id": "neh-11-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Nehemiah 11:15?",
-        "options": [
-          "“284 Levites lived in the holy city, Jerusalem.”",
-          "“From the Levites: Shemaiah, son of Hasshub and Azrikam's grandson. Azrikam...”",
-          "“Uzzi was the leader of the Levites in Jerusalem....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“From the Levites: Shemaiah, son of Hasshub and Azrikam's grandson. Azrikam...”",
-        "reference": "Nehemiah 11:15",
-        "explanation": "Nehemiah 11:15 records: 'From the Levites: Shemaiah, son of Hasshub and Azrikam's grandson. Azrikam was the son of Hashabiah, son of Bunni.'."
-      },
-      {
-        "id": "neh-11-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Nehemiah 11:18?",
-        "options": [
-          "“The temple servants lived on Ophel Hill. Ziha and...”",
-          "“Many people of Judah lived in villages with their...”",
-          "“284 Levites lived in the holy city, Jerusalem.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“284 Levites lived in the holy city, Jerusalem.”",
-        "reference": "Nehemiah 11:18",
-        "explanation": "Nehemiah 11:18 records: '284 Levites lived in the holy city, Jerusalem.'."
-      },
-      {
-        "id": "neh-11-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Nehemiah 11:21?",
-        "options": [
-          "“Meshezabel's son, Pethahiah, was one of the king's advisors....”",
-          "“Other people lived in Ziklag and Meconah and the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The temple servants lived on Ophel Hill. Ziha and Gishpa had...”"
+          "God warns the Israelites that he will punish them",
+          "Other things that have no purpose",
+          "A man and a woman who love each other",
+          "The people who lived in other places in Judah"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“The temple servants lived on Ophel Hill. Ziha and Gishpa had...”",
-        "reference": "Nehemiah 11:21",
-        "explanation": "Nehemiah 11:21 records: 'The temple servants lived on Ophel Hill. Ziha and Gishpa had authority over them.'."
-      },
-      {
-        "id": "neh-11-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Nehemiah 11:24?",
-        "options": [
-          "“Meshezabel's son, Pethahiah, was one of the king's advisors. He helped...”",
-          "“and Hazar-Shual, as well as in Beersheba and the...”",
-          "“Some of Benjamin's descendants lived in Geba, Michmash, Aija,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Meshezabel's son, Pethahiah, was one of the king's advisors. He helped...”",
-        "reference": "Nehemiah 11:24",
-        "explanation": "Nehemiah 11:24 records: 'Meshezabel's son, Pethahiah, was one of the king's advisors. He helped the king of Persia to know how to rule the Israelite people. Pethahiah was a descendant of Judah's son, Zerah.'."
-      },
-      {
-        "id": "neh-11-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Nehemiah 11:27?",
-        "options": [
-          "“Zanoah and Adullam and the villages near to those...”",
-          "“and Hazar-Shual, as well as in Beersheba and the villages near it.”",
-          "“They also lived in Hadid, Zeboim Neballat,”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“and Hazar-Shual, as well as in Beersheba and the villages near it.”",
-        "reference": "Nehemiah 11:27",
-        "explanation": "Nehemiah 11:27 records: 'and Hazar-Shual, as well as in Beersheba and the villages near it.'."
+        "correctAnswer": "The people who lived in other places in Judah",
+        "reference": "Nehemiah 11:25–36",
+        "explanation": "Following the people who lived in Jerusalem, the chapter moves to the people who lived in other places in Judah."
       }
     ],
     "12": [
       {
         "id": "neh-12-q1",
         "questionNumber": 1,
-        "question": "According to Nehemiah 12:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Nehemiah Chapter 12 begin?",
         "options": [
-          "It records: “This is a list of the priests and the Levites who returned with Z...”",
-          "It begins with a prayer of thanksgiving for deliverance in Nehemiah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "A list of the priests and Levites",
+          "King Solomon turns away from God",
+          "Rules about unclean people",
+          "God's message about good and bad shepherds"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is a list of the priests and the Levites who returned with Z...”",
-        "reference": "Nehemiah 12:1",
-        "explanation": "The chapter begins directly with the statement: 'This is a list of the priests and the Levites who returned with Zerubbabel, son of Shealtiel, and with Jeshua: Seraiah, Jeremiah, Ezra,'."
+        "correctAnswer": "A list of the priests and Levites",
+        "reference": "Nehemiah 12:1–26",
+        "explanation": "Nehemiah Chapter 12 opens with \"A list of the priests and Levites\"."
       },
       {
         "id": "neh-12-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Nehemiah 12:4?",
+        "question": "During \"A list of the priests and Levites\" (Nehemiah 12:2), what takes place?",
         "options": [
-          "“Sallu, Amok, Hilkiah and Jedaiah. These men were the...”",
-          "“Iddo, Ginnethon, Abijah,”",
-          "“Joiada was the father of Jonathan, and Jonathan was...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I hit some of the men",
+          "Amariah, Malluch, Hattush",
+          "The Lord your God is giving you a place as your home to live safely",
+          "A group of prophets lived in Bethel"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Iddo, Ginnethon, Abijah,”",
-        "reference": "Nehemiah 12:4",
-        "explanation": "Nehemiah 12:4 records: 'Iddo, Ginnethon, Abijah,'."
+        "correctAnswer": "Amariah, Malluch, Hattush",
+        "reference": "Nehemiah 12:2",
+        "explanation": "Nehemiah 12:2 notes: amariah, Malluch, Hattush."
       },
       {
         "id": "neh-12-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Nehemiah 12:8?",
+        "question": "In Nehemiah 12:14, who was the leader of Malluch's clan?",
         "options": [
-          "“Joiada was the father of Jonathan, and Jonathan was...”",
-          "“Adna was the leader of Harim's clan. Helkai was...”",
-          "“The Levites were: Jeshua, Binnui, Kadmiel, Sherebiah, Judah and Mattaniah. Mattaniah...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Sarah",
+          "Josiah",
+          "Daniel",
+          "Jonathan"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The Levites were: Jeshua, Binnui, Kadmiel, Sherebiah, Judah and Mattaniah. Mattaniah...”",
-        "reference": "Nehemiah 12:8",
-        "explanation": "Nehemiah 12:8 records: 'The Levites were: Jeshua, Binnui, Kadmiel, Sherebiah, Judah and Mattaniah. Mattaniah and his relatives had authority for the songs which they sang to thank God in the temple.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Jonathan",
+        "reference": "Nehemiah 12:14",
+        "explanation": "Nehemiah 12:14 records that Jonathan was the leader of Malluch's clan."
       },
       {
         "id": "neh-12-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Nehemiah 12:12?",
+        "question": "In Nehemiah Chapter 12, what happens after \"A list of the priests and Levites\"?",
         "options": [
-          "“Adna was the leader of Harim's clan. Helkai was...”",
-          "“Mattenai was the leader of Joiarib's clan. Uzzi was...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“In the time of Joiakim, these were the priests who were...”"
+          "Elkanah and his family go to Shiloh",
+          "God promises to rescue the Israelites from Egypt",
+          "God makes all kinds of animals and birds",
+          "The people dedicate Jerusalem's wall to God"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“In the time of Joiakim, these were the priests who were...”",
-        "reference": "Nehemiah 12:12",
-        "explanation": "Nehemiah 12:12 records: 'In the time of Joiakim, these were the priests who were leaders of their clans: Meraiah was the leader of Seraiah's clan. Hananiah was the leader of Jeremiah's clan.'."
+        "correctAnswer": "The people dedicate Jerusalem's wall to God",
+        "reference": "Nehemiah 12:27–47",
+        "explanation": "Following a list of the priests and Levites, the chapter moves to the people dedicate Jerusalem's wall to God."
       },
       {
         "id": "neh-12-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Nehemiah 12:16?",
+        "question": "Where had the singers built these villages so that they could live near in Nehemiah 12:29?",
         "options": [
-          "“Zechariah was the leader of Iddo's clan. Meshullam was the leader...”",
-          "“Mattenai was the leader of Joiarib's clan. Uzzi was...”",
-          "“They wrote the names of Levi's descendants who were...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Zechariah was the leader of Iddo's clan. Meshullam was the leader...”",
-        "reference": "Nehemiah 12:16",
-        "explanation": "Nehemiah 12:16 records: 'Zechariah was the leader of Iddo's clan. Meshullam was the leader of Ginnethon's clan.'."
-      },
-      {
-        "id": "neh-12-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Nehemiah 12:20?",
-        "options": [
-          "“They wrote the names of Levi's descendants who were...”",
-          "“Kallai was the leader of Sallu's clan. Eber was the leader...”",
-          "“This is what happened when we dedicated the wall...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Kallai was the leader of Sallu's clan. Eber was the leader...”",
-        "reference": "Nehemiah 12:20",
-        "explanation": "Nehemiah 12:20 records: 'Kallai was the leader of Sallu's clan. Eber was the leader of Amok's clan.'."
-      },
-      {
-        "id": "neh-12-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Nehemiah 12:24?",
-        "options": [
-          "“This is what happened when we dedicated the wall...”",
-          "“I took the leaders of Judah to go and...”",
-          "“The leaders of the Levites were: Hashabiah, Sherebiah, Kadmiel's son, Jeshua,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Moab",
+          "Bethlehem",
+          "Jerusalem",
+          "Edom"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The leaders of the Levites were: Hashabiah, Sherebiah, Kadmiel's son, Jeshua,...”",
-        "reference": "Nehemiah 12:24",
-        "explanation": "Nehemiah 12:24 records: 'The leaders of the Levites were: Hashabiah, Sherebiah, Kadmiel's son, Jeshua, and their relatives. The two groups stood opposite each other to sing and praise and thank God. They did this in the way that God's servant, King David, had commanded.'."
-      },
-      {
-        "id": "neh-12-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Nehemiah 12:28?",
-        "options": [
-          "“I took the leaders of Judah to go and...”",
-          "“Some priests with trumpets went with them. They included...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The temple singers came together from places near Jerusalem. They came...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The temple singers came together from places near Jerusalem. They came...”",
-        "reference": "Nehemiah 12:28",
-        "explanation": "Nehemiah 12:28 records: 'The temple singers came together from places near Jerusalem. They came from villages around Netophah,'."
-      },
-      {
-        "id": "neh-12-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Nehemiah 12:32?",
-        "options": [
-          "“Hoshaiah and half of the leaders of Judah followed this group...”",
-          "“Some priests with trumpets went with them. They included...”",
-          "“Then we went over the Gate of Ephraim and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Hoshaiah and half of the leaders of Judah followed this group...”",
-        "reference": "Nehemiah 12:32",
-        "explanation": "Nehemiah 12:32 records: 'Hoshaiah and half of the leaders of Judah followed this group of singers.'."
-      },
-      {
-        "id": "neh-12-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Nehemiah 12:36?",
-        "options": [
-          "“Then we went over the Gate of Ephraim and...”",
-          "“These other people helped Zechariah: Shemaiah, Azarel, Milalai, Gilalai, Maai, Nethanel,...”",
-          "“On that day, the people offered many sacrifices to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“These other people helped Zechariah: Shemaiah, Azarel, Milalai, Gilalai, Maai, Nethanel,...”",
-        "reference": "Nehemiah 12:36",
-        "explanation": "Nehemiah 12:36 records: 'These other people helped Zechariah: Shemaiah, Azarel, Milalai, Gilalai, Maai, Nethanel, Judah and Hanani. They all had musical instruments, as King David had told them. Ezra, the teacher of God's Law, led this group of people.'."
+        "correctAnswer": "Jerusalem",
+        "reference": "Nehemiah 12:29",
+        "explanation": "Nehemiah 12:29 places this event in/at Jerusalem."
       }
     ],
     "13": [
       {
         "id": "neh-13-q1",
         "questionNumber": 1,
-        "question": "According to Nehemiah 13:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Nehemiah Chapter 13?",
         "options": [
-          "It records: “On that day, we read the book of Moses aloud to the people. One o...”",
-          "It begins with a prayer of thanksgiving for deliverance in Nehemiah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "King Jehu of Israel dies",
+          "Some men in Anathoth want to kill Jeremiah",
+          "Kohath's clan",
+          "Nehemiah tells the Israelites to obey God's Law"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “On that day, we read the book of Moses aloud to the people. One o...”",
-        "reference": "Nehemiah 13:1",
-        "explanation": "The chapter begins directly with the statement: 'On that day, we read the book of Moses aloud to the people. One of the laws said that no descendant of Ammon or Moab should ever join with God's people when they met together.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Nehemiah tells the Israelites to obey God's Law",
+        "reference": "Nehemiah 13:1–31",
+        "explanation": "Nehemiah Chapter 13 centers on nehemiah tells the Israelites to obey God's Law."
       },
       {
         "id": "neh-13-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Nehemiah 13:3?",
+        "question": "During \"Nehemiah tells the Israelites to obey God's Law\" (Nehemiah 13:2), what takes place?",
         "options": [
-          "“But when this happened, I was not in Jerusalem....”",
-          "“When the Israelite people heard this law, they sent away all...”",
-          "“I also discovered that there was no food that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Instead, they had paid Balaam to curse the Israelites",
+          "When they store their fish in special nets, they sing happy songs",
+          "If you do that, I will be happy",
+          "Then Judah's men joined with their cousins, Simeon's men"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“When the Israelite people heard this law, they sent away all...”",
-        "reference": "Nehemiah 13:3",
-        "explanation": "Nehemiah 13:3 records: 'When the Israelite people heard this law, they sent away all the people who had foreign ancestors.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Instead, they had paid Balaam to curse the Israelites",
+        "reference": "Nehemiah 13:2",
+        "explanation": "Nehemiah 13:2 notes: instead, they had paid Balaam to curse the Israelites."
       },
       {
         "id": "neh-13-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Nehemiah 13:6?",
+        "question": "During \"Nehemiah tells the Israelites to obey God's Law\" (Nehemiah 13:3), what takes place?",
         "options": [
-          "“I gave a command that they must make the...”",
-          "“I gave Shelemiah the priest, Zadok, the student of...”",
-          "“But when this happened, I was not in Jerusalem. In the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I gave Shelemiah the priest, Zadok, the student of God's Law, and Pedaiah, a Levite",
+          "When the Israelite people heard this law",
+          "Then the priest will burn the whole animal on the altar",
+          "But I will laugh at you"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But when this happened, I was not in Jerusalem. In the...”",
-        "reference": "Nehemiah 13:6",
-        "explanation": "Nehemiah 13:6 records: 'But when this happened, I was not in Jerusalem. In the 32nd year that King Artaxerxes ruled in Babylon, I had returned to visit him. After I had been there for some time, I asked the king to let me return to Jerusalem.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "When the Israelite people heard this law",
+        "reference": "Nehemiah 13:3",
+        "explanation": "Nehemiah 13:3 notes: when the Israelite people heard this law."
       },
       {
         "id": "neh-13-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Nehemiah 13:9?",
+        "question": "Where had after I been there for some time, I asked the king to let me return in Nehemiah 13:6?",
         "options": [
-          "“After that, all the people in Judah brought their...”",
-          "“People from Tyre who lived in Jerusalem sold fish...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I gave a command that they must make the rooms clean...”"
+          "Jerusalem",
+          "Mount Zion",
+          "Jericho",
+          "Canaan"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I gave a command that they must make the rooms clean...”",
-        "reference": "Nehemiah 13:9",
-        "explanation": "Nehemiah 13:9 records: 'I gave a command that they must make the rooms clean again. Then I put back the special plates and tools that they used in the temple. I also put back the grain offerings and the incense.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Jerusalem",
+        "reference": "Nehemiah 13:6",
+        "explanation": "Nehemiah 13:6 places this event in/at Jerusalem."
       },
       {
         "id": "neh-13-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Nehemiah 13:12?",
+        "question": "Where did when I arrive back in Nehemiah 13:7?",
         "options": [
-          "“After that, all the people in Judah brought their tithes of...”",
-          "“In those days, I saw people in Judah who...”",
-          "“So I gave a command to the guards at...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jerusalem",
+          "Damascus",
+          "Nineveh",
+          "Mount Zion"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“After that, all the people in Judah brought their tithes of...”",
-        "reference": "Nehemiah 13:12",
-        "explanation": "Nehemiah 13:12 records: 'After that, all the people in Judah brought their tithes of grain and wine and olive oil to store in the temple rooms.'."
-      },
-      {
-        "id": "neh-13-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Nehemiah 13:15?",
-        "options": [
-          "“Your ancestors did the same thing. That is why...”",
-          "“In those days, I saw people in Judah who were working...”",
-          "“Then I told the Levites that they must make...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“In those days, I saw people in Judah who were working...”",
-        "reference": "Nehemiah 13:15",
-        "explanation": "Nehemiah 13:15 records: 'In those days, I saw people in Judah who were working on Sabbath days. They were making wine. They were bringing their grain from the fields. They were making their donkeys carry the grain, as well as wine, grapes, figs and other things. They were bringing all those things into Jerusalem when it was a Sabbath day. I warned them that they must not sell things on any Sabbath day.'."
-      },
-      {
-        "id": "neh-13-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Nehemiah 13:18?",
-        "options": [
-          "“I warned them, ‘Do not stay beside the city's...”",
-          "“I was angry with them. I asked God to...”",
-          "“Your ancestors did the same thing. That is why God punished...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Your ancestors did the same thing. That is why God punished...”",
-        "reference": "Nehemiah 13:18",
-        "explanation": "Nehemiah 13:18 records: 'Your ancestors did the same thing. That is why God punished them and he brought trouble on this city. Now you will make God even more angry with us, Israel's people. You are insulting God's Sabbath day.’'."
-      },
-      {
-        "id": "neh-13-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Nehemiah 13:21?",
-        "options": [
-          "“Half of their children spoke the language of Ashdod,...”",
-          "“Joiada was the son of Eliashib, the leader of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I warned them, ‘Do not stay beside the city's wall all...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I warned them, ‘Do not stay beside the city's wall all...”",
-        "reference": "Nehemiah 13:21",
-        "explanation": "Nehemiah 13:21 records: 'I warned them, ‘Do not stay beside the city's wall all night. If you do this again, I will take hold of you.’ After I said that, they did not come again to Jerusalem on a Sabbath day.'."
-      },
-      {
-        "id": "neh-13-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Nehemiah 13:24?",
-        "options": [
-          "“Half of their children spoke the language of Ashdod, or a...”",
-          "“We can never agree to all the evil things...”",
-          "“On that day, we read the book of Moses...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Half of their children spoke the language of Ashdod, or a...”",
-        "reference": "Nehemiah 13:24",
-        "explanation": "Nehemiah 13:24 records: 'Half of their children spoke the language of Ashdod, or a language of the other foreign nations. They did not know how to speak the language of Judah.'."
-      },
-      {
-        "id": "neh-13-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Nehemiah 13:27?",
-        "options": [
-          "“After that, I made the priests and the Levites...”",
-          "“We can never agree to all the evil things that you...”",
-          "“When the Israelite people heard this law, they sent...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“We can never agree to all the evil things that you...”",
-        "reference": "Nehemiah 13:27",
-        "explanation": "Nehemiah 13:27 records: 'We can never agree to all the evil things that you have done. If we all married foreign women, we would not be faithful to our God.’'."
+        "correctAnswer": "Jerusalem",
+        "reference": "Nehemiah 13:7",
+        "explanation": "Nehemiah 13:7 places this event in/at Jerusalem."
       }
     ]
   }

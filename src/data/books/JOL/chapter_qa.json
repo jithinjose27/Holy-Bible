@@ -1,461 +1,239 @@
 {
+  "book": "Joel",
   "bookId": "JOL",
-  "bookName": "Joel",
+  "totalChapters": 3,
+  "totalQuestions": 15,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "jol-1-q1",
         "questionNumber": 1,
-        "question": "According to Joel 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Joel Chapter 1 begin?",
         "options": [
-          "It records: “This is the Lord's message that he gave to Joel, son of Pethuel.”",
-          "It begins with a prayer of thanksgiving for deliverance in Joel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Job's friend Bildad gives him advice",
+          "Rules about regular gifts to God",
+          "Moses starts to teach God's Law to the Israelites",
+          "Locusts eat all the plants in Israel"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is the Lord's message that he gave to Joel, son of Pethuel.”",
-        "reference": "Joel 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This is the Lord's message that he gave to Joel, son of Pethuel.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Locusts eat all the plants in Israel",
+        "reference": "Joel 1:1–7",
+        "explanation": "Joel Chapter 1 opens with \"Locusts eat all the plants in Israel\"."
       },
       {
         "id": "jol-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Joel 1:2?",
+        "question": "During \"Locusts eat all the plants in Israel\" (Joel 1:2), what takes place?",
         "options": [
-          "“Wake up and weep, you people who have drunk...”",
-          "“You leaders of Israel, listen to this! Listen carefully, everyone who...”",
-          "“There is no grain or wine that we can...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You leaders of Israel, listen to this!",
+          "Eli said to Hannah",
+          "When you brought your food home, it quickly disappeared",
+          "All kinds of plants and trees began to grow in the ground"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You leaders of Israel, listen to this! Listen carefully, everyone who...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "You leaders of Israel, listen to this!",
         "reference": "Joel 1:2",
-        "explanation": "Joel 1:2 records: 'You leaders of Israel, listen to this! Listen carefully, everyone who lives in this country. Nothing like this has happened while you have been alive. And it never happened when your ancestors were alive.'."
+        "explanation": "Joel 1:2 notes: you leaders of Israel, listen to this!."
       },
       {
         "id": "jol-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Joel 1:4?",
+        "question": "During \"Locusts eat all the plants in Israel\" (Joel 1:3), what takes place?",
         "options": [
-          "“They have destroyed our vines. They have cut our...”",
-          "“You farmers should be very upset. You people who...”",
-          "“Great armies of locusts have eaten all our crops. Any leaves...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Take me away with you",
+          "Like darkness it covers the mountains",
+          "Tell your children about it",
+          "You people who take care of the vines must cry loudly"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Great armies of locusts have eaten all our crops. Any leaves...”",
-        "reference": "Joel 1:4",
-        "explanation": "Joel 1:4 records: 'Great armies of locusts have eaten all our crops. Any leaves that first army of locusts left, the second army has eaten. And anything that the second army left, the next army has eaten. Another army of locusts has eaten what remains. And finally another army has completely destroyed everything.'."
+        "correctAnswer": "Tell your children about it",
+        "reference": "Joel 1:3",
+        "explanation": "Joel 1:3 notes: tell your children about it."
       },
       {
         "id": "jol-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Joel 1:6?",
+        "question": "In Joel Chapter 1, what happens right after \"Locusts eat all the plants in Israel\"?",
         "options": [
-          "“There is no grain or wine that we can...”",
-          "“You priests, dress yourselves in funeral clothes! Weep as...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“A great army has attacked our land. It has too many...”"
+          "Jeremiah complains to God",
+          "God shows Moses some miracles",
+          "Joel tells the people to be sad and cry",
+          "A man and a woman who love each other"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“A great army has attacked our land. It has too many...”",
-        "reference": "Joel 1:6",
-        "explanation": "Joel 1:6 records: 'A great army has attacked our land. It has too many soldiers for us to count! They have teeth like a lion's teeth. Their teeth are strong and sharp.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Joel tells the people to be sad and cry",
+        "reference": "Joel 1:8–12",
+        "explanation": "After locusts eat all the plants in Israel, the narrative moves to joel tells the people to be sad and cry."
       },
       {
         "id": "jol-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Joel 1:8?",
+        "question": "Which event brings Joel Chapter 1 to a close?",
         "options": [
-          "“Cry loudly, like a young woman who is wearing sackcloth. She...”",
-          "“You farmers should be very upset. You people who...”",
-          "“That will be a terrible day! The day of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Cry loudly, like a young woman who is wearing sackcloth. She...”",
-        "reference": "Joel 1:8",
-        "explanation": "Joel 1:8 records: 'Cry loudly, like a young woman who is wearing sackcloth. She is crying at the funeral of the man that she hoped to marry.'."
-      },
-      {
-        "id": "jol-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Joel 1:10?",
-        "options": [
-          "“You priests, dress yourselves in funeral clothes! Weep as...”",
-          "“The fields have no crops in them. The ground is dry...”",
-          "“The seeds have died in the dry ground. There...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God makes a covenant with Abram",
+          "Joel tells people to turn away from their sins",
+          "King Nebuchadnezzar tells people to worship his statue",
+          "God will punish wicked people"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“The fields have no crops in them. The ground is dry...”",
-        "reference": "Joel 1:10",
-        "explanation": "Joel 1:10 records: 'The fields have no crops in them. The ground is dry and empty. There is no grain. There are no grapes to make new wine. There is no olive oil.'."
-      },
-      {
-        "id": "jol-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Joel 1:12?",
-        "options": [
-          "“That will be a terrible day! The day of...”",
-          "“Lord, I call to you for help. Heat, like...”",
-          "“The vines and the fig trees have no water and they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The vines and the fig trees have no water and they...”",
-        "reference": "Joel 1:12",
-        "explanation": "Joel 1:12 records: 'The vines and the fig trees have no water and they are dying. There are no pomegranates, dates or apples on the trees. None of the trees have any fruit. And none of the people have any joy.'."
-      },
-      {
-        "id": "jol-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Joel 1:14?",
-        "options": [
-          "“The seeds have died in the dry ground. There...”",
-          "“This is the Lord's message that he gave to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Tell people that they must fast. They must meet together to...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Tell people that they must fast. They must meet together to...”",
-        "reference": "Joel 1:14",
-        "explanation": "Joel 1:14 records: 'Tell people that they must fast. They must meet together to worship the Lord. Speak to the leaders and all the people who live in this country. Tell them all to come to the house of the Lord your God They must call to the Lord for help.'."
-      },
-      {
-        "id": "jol-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Joel 1:16?",
-        "options": [
-          "“We stand and we watch as all our food has disappeared!...”",
-          "“Lord, I call to you for help. Heat, like...”",
-          "“Tell your children about it. They must tell it...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We stand and we watch as all our food has disappeared!...”",
-        "reference": "Joel 1:16",
-        "explanation": "Joel 1:16 records: 'We stand and we watch as all our food has disappeared! The temple of our God is no longer a place where we are happy.'."
-      },
-      {
-        "id": "jol-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Joel 1:18?",
-        "options": [
-          "“This is the Lord's message that he gave to...”",
-          "“The cows move around as they look for grass to eat....”",
-          "“Wake up and weep, you people who have drunk...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The cows move around as they look for grass to eat....”",
-        "reference": "Joel 1:18",
-        "explanation": "Joel 1:18 records: 'The cows move around as they look for grass to eat. You can hear them cry because they are so hungry. Even the sheep are suffering.'."
+        "correctAnswer": "Joel tells people to turn away from their sins",
+        "reference": "Joel 1:13–20",
+        "explanation": "The final section of Joel Chapter 1 covers joel tells people to turn away from their sins."
       }
     ],
     "2": [
       {
         "id": "jol-2-q1",
         "questionNumber": 1,
-        "question": "According to Joel 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Joel Chapter 2 begin?",
         "options": [
-          "It records: “Make a loud noise with a trumpet in Zion! Do this on my holy hill...”",
-          "It begins with a prayer of thanksgiving for deliverance in Joel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "A story about two eagles and a vine",
+          "God warns the people about an army of locusts",
+          "Solomon prepares to build God's temple",
+          "The prophet speaks about Jerusalem's punishment"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Make a loud noise with a trumpet in Zion! Do this on my holy hill...”",
-        "reference": "Joel 2:1",
-        "explanation": "The chapter begins directly with the statement: 'Make a loud noise with a trumpet in Zion! Do this on my holy hill to warn people of danger. All the people who live in this country should shake with fear. They should be afraid because the day of the Lord will soon come. Yes, it is very near!'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God warns the people about an army of locusts",
+        "reference": "Joel 2:1–11",
+        "explanation": "Joel Chapter 2 opens with \"God warns the people about an army of locusts\"."
       },
       {
         "id": "jol-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Joel 2:3?",
+        "question": "During \"God warns the people about an army of locusts\" (Joel 2:2), what takes place?",
         "options": [
-          "“Nations are very afraid when they see this army....”",
-          "“As they move, they destroy everything in front of them. It...”",
-          "“The earth shakes as they move forward. Even the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I agree that we have all done wrong things",
+          "I will certainly do what I already promised to you in the name of the Lord, Israel's God",
+          "The men of Judah's tribe said to their cousins, the men of Simeon's tribe",
+          "Black clouds will cover the whole earth"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“As they move, they destroy everything in front of them. It...”",
-        "reference": "Joel 2:3",
-        "explanation": "Joel 2:3 records: 'As they move, they destroy everything in front of them. It is like a fire all around them. The land in front of them is like the Garden of Eden. But behind them, it becomes like an empty desert. Nothing can escape from them.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Black clouds will cover the whole earth",
+        "reference": "Joel 2:2",
+        "explanation": "Joel 2:2 notes: black clouds will cover the whole earth."
       },
       {
         "id": "jol-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Joel 2:6?",
+        "question": "In Joel Chapter 2, what happens right after \"God warns the people about an army of locusts\"?",
         "options": [
-          "“They quickly attack a city and they run over...”",
-          "“Show me that you are really upset. Do not...”",
-          "“Nations are very afraid when they see this army. Everyone's face...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Elisha does some more miracles",
+          "God tells the people to turn back to him",
+          "Rahab helps two Israelite men in Jericho",
+          "The wise words of Agur"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Nations are very afraid when they see this army. Everyone's face...”",
-        "reference": "Joel 2:6",
-        "explanation": "Joel 2:6 records: 'Nations are very afraid when they see this army. Everyone's face becomes white with fear.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God tells the people to turn back to him",
+        "reference": "Joel 2:12–17",
+        "explanation": "After God warns the people about an army of locusts, the narrative moves to God tells the people to turn back to him."
       },
       {
         "id": "jol-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Joel 2:9?",
+        "question": "In Joel Chapter 2, what happens right after \"God tells the people to turn back to him\"?",
         "options": [
-          "“The Lord says, ‘Even now it is not too...”",
-          "“Bring all the people together. Prepare them to worship...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“They quickly attack a city and they run over its walls....”"
+          "God rules the world",
+          "God promises to bless his people",
+          "Rules about mould on clothes",
+          "A few Israelites will return to their land"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“They quickly attack a city and they run over its walls....”",
-        "reference": "Joel 2:9",
-        "explanation": "Joel 2:9 records: 'They quickly attack a city and they run over its walls. They climb into the houses. as they go through the windows like robbers.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God promises to bless his people",
+        "reference": "Joel 2:18–27",
+        "explanation": "After God tells the people to turn back to him, the narrative moves to God promises to bless his people."
       },
       {
         "id": "jol-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Joel 2:12?",
+        "question": "Which event brings Joel Chapter 2 to a close?",
         "options": [
-          "“The Lord says, ‘Even now it is not too late! Show...”",
-          "“Make a loud noise with a trumpet in Zion!...”",
-          "“He answered them, ‘Listen! I will now give you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God promises to send his Spirit on all people",
+          "The wise words of Agur",
+          "Cyrus sends the Jews back to Jerusalem",
+          "God gives visions to Ezekiel"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord says, ‘Even now it is not too late! Show...”",
-        "reference": "Joel 2:12",
-        "explanation": "Joel 2:12 records: 'The Lord says, ‘Even now it is not too late! Show that you are sorry and return to me. Fast, weep and cry to show that you are sad.'."
-      },
-      {
-        "id": "jol-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Joel 2:15?",
-        "options": [
-          "“Then the Lord showed that he loved his land....”",
-          "“Make a loud noise with a trumpet in Zion! Tell the...”",
-          "“Wild animals, do not be afraid! The fields in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Make a loud noise with a trumpet in Zion! Tell the...”",
-        "reference": "Joel 2:15",
-        "explanation": "Joel 2:15 records: 'Make a loud noise with a trumpet in Zion! Tell the people that they must fast. Tell them to meet to worship the Lord.'."
-      },
-      {
-        "id": "jol-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Joel 2:18?",
-        "options": [
-          "“Land, do not be afraid! Instead, be very happy,...”",
-          "“The Lord says, ‘I will give back to you...”",
-          "“Then the Lord showed that he loved his land. He chose...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Then the Lord showed that he loved his land. He chose...”",
-        "reference": "Joel 2:18",
-        "explanation": "Joel 2:18 records: 'Then the Lord showed that he loved his land. He chose to be kind to his people.'."
-      },
-      {
-        "id": "jol-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Joel 2:21?",
-        "options": [
-          "“Now there is plenty of grain on your threshing...”",
-          "“After all that, I will pour out my Spirit...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Land, do not be afraid! Instead, be very happy, because the...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Land, do not be afraid! Instead, be very happy, because the...”",
-        "reference": "Joel 2:21",
-        "explanation": "Joel 2:21 records: 'Land, do not be afraid! Instead, be very happy, because the Lord has done great things.'."
-      },
-      {
-        "id": "jol-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Joel 2:24?",
-        "options": [
-          "“Now there is plenty of grain on your threshing floors. Your...”",
-          "“You will know that I am among my people...”",
-          "“The sun will become dark. The moon will become...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Now there is plenty of grain on your threshing floors. Your...”",
-        "reference": "Joel 2:24",
-        "explanation": "Joel 2:24 records: 'Now there is plenty of grain on your threshing floors. Your jars are full of new wine and olive oil.'."
-      },
-      {
-        "id": "jol-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Joel 2:27?",
-        "options": [
-          "“I will cause strange things to appear in the...”",
-          "“You will know that I am among my people in Israel....”",
-          "“It will be completely dark on that day. Black...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You will know that I am among my people in Israel....”",
-        "reference": "Joel 2:27",
-        "explanation": "Joel 2:27 records: 'You will know that I am among my people in Israel. I am the Lord your God. There is no one else. My people will never again be ashamed.'."
+        "correctAnswer": "God promises to send his Spirit on all people",
+        "reference": "Joel 2:28–32",
+        "explanation": "The final section of Joel Chapter 2 covers God promises to send his Spirit on all people."
       }
     ],
     "3": [
       {
         "id": "jol-3-q1",
         "questionNumber": 1,
-        "question": "According to Joel 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Joel Chapter 3 begin?",
         "options": [
-          "It records: “‘Listen! At that time, I will cause the people of Judah and Jerus...”",
-          "It begins with a prayer of thanksgiving for deliverance in Joel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "People from Gibeon deceive Joshua",
+          "The day when God will judge people",
+          "God will punish Judah's enemies",
+          "Rules for Aaron and his sons"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “‘Listen! At that time, I will cause the people of Judah and Jerus...”",
-        "reference": "Joel 3:1",
-        "explanation": "The chapter begins directly with the statement: '‘Listen! At that time, I will cause the people of Judah and Jerusalem to return. They will have success again.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God will punish Judah's enemies",
+        "reference": "Joel 3:1–16",
+        "explanation": "Joel Chapter 3 opens with \"God will punish Judah's enemies\"."
       },
       {
         "id": "jol-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Joel 3:2?",
+        "question": "During \"God will punish Judah's enemies\" (Joel 3:1), what takes place?",
         "options": [
-          "“You took my silver and my gold. You took...”",
-          "“Then I will bring all the nations together. I will take...”",
-          "“Tell this news to the people of all nations:...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Judah's men also took for themselves the cities of Gaza, Ashkelon and Ekron",
+          "Then they will throw you away with all the other dirty bits",
+          "Now I will make you free from Assyria's power",
+          "At that time, I will cause the people of Judah and Jerusalem to return"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then I will bring all the nations together. I will take...”",
-        "reference": "Joel 3:2",
-        "explanation": "Joel 3:2 records: 'Then I will bring all the nations together. I will take them down to the Valley of Jehoshaphat. There I will judge them. I will punish them because of what they did to my own people, Israel. Those nations took my people away to live among other nations. They divided my land into parts for themselves.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "At that time, I will cause the people of Judah and Jerusalem to return",
+        "reference": "Joel 3:1",
+        "explanation": "Joel 3:1 notes: at that time, I will cause the people of Judah and Jerusalem to return."
       },
       {
         "id": "jol-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Joel 3:4?",
+        "question": "During \"God will punish Judah's enemies\" (Joel 3:2), what takes place?",
         "options": [
-          "“But now I will cause my people to return...”",
-          "“Come quickly, you nations that are all around. Meet...”",
-          "“What are you trying to do, you people of Tyre, Sidon...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Then I will bring all the nations together",
+          "I will now give you plenty of grain, new wine and olive oil",
+          "Zebulun: 57,400 men",
+          "The chariot went between Elijah and Elisha"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“What are you trying to do, you people of Tyre, Sidon...”",
-        "reference": "Joel 3:4",
-        "explanation": "Joel 3:4 records: 'What are you trying to do, you people of Tyre, Sidon and the regions of Philistia? Do you want to pay me back for something that I have done to you? If so, I myself will quickly pay you back with punishment.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Then I will bring all the nations together",
+        "reference": "Joel 3:2",
+        "explanation": "Joel 3:2 notes: then I will bring all the nations together."
       },
       {
         "id": "jol-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Joel 3:6?",
+        "question": "During \"God will punish Judah's enemies\" (Joel 3:4), what takes place?",
         "options": [
-          "“Tell this news to the people of all nations:...”",
-          "“Bring your knives to cut down the crops! They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You sold the people of Judah and Jerusalem to the Greek...”"
+          "Then the sailors said to each other, So they threw dice",
+          "If not, I will punish you",
+          "What are you trying to do, you people of Tyre, Sidon and the regions of Philistia?",
+          "Listen to me as I warn you of danger!"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“You sold the people of Judah and Jerusalem to the Greek...”",
-        "reference": "Joel 3:6",
-        "explanation": "Joel 3:6 records: 'You sold the people of Judah and Jerusalem to the Greek people. You sent them far away from their own country.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "What are you trying to do, you people of Tyre, Sidon and the regions of Philistia?",
+        "reference": "Joel 3:4",
+        "explanation": "Joel 3:4 notes: what are you trying to do, you people of Tyre, Sidon and the regions of Philistia?."
       },
       {
         "id": "jol-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Joel 3:8?",
+        "question": "In Joel Chapter 3, what happens after \"God will punish Judah's enemies\"?",
         "options": [
-          "“I will sell your sons and daughters to the people of...”",
-          "“Come quickly, you nations that are all around. Meet...”",
-          "“The sun and the moon become dark. The stars...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God will keep his people safe",
+          "Obey the king",
+          "David dies",
+          "Jehoiada says that Joash should be king"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“I will sell your sons and daughters to the people of...”",
-        "reference": "Joel 3:8",
-        "explanation": "Joel 3:8 records: 'I will sell your sons and daughters to the people of Judah. And they will sell them to the Sabeans, who live far away. I, the Lord, have spoken.’'."
-      },
-      {
-        "id": "jol-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Joel 3:10?",
-        "options": [
-          "“Bring your knives to cut down the crops! They...”",
-          "“Take your ploughs and make them into swords. Take your knives...”",
-          "“The Lord says, ‘Then you will know that I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Take your ploughs and make them into swords. Take your knives...”",
-        "reference": "Joel 3:10",
-        "explanation": "Joel 3:10 records: 'Take your ploughs and make them into swords. Take your knives that you use to cut your vines and make them into spears. Even weak people must fight like strong soldiers.'."
-      },
-      {
-        "id": "jol-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Joel 3:12?",
-        "options": [
-          "“The sun and the moon become dark. The stars...”",
-          "“But Egypt will be an empty place. Edom will...”",
-          "“‘All the nations must prepare themselves. They must march to the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“‘All the nations must prepare themselves. They must march to the...”",
-        "reference": "Joel 3:12",
-        "explanation": "Joel 3:12 records: '‘All the nations must prepare themselves. They must march to the Valley of Jehoshaphat. That is where I will sit to judge the nations from all around.'."
-      },
-      {
-        "id": "jol-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Joel 3:14?",
-        "options": [
-          "“The Lord says, ‘Then you will know that I...”",
-          "“‘Listen! At that time, I will cause the people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Great crowds of people are in the Valley of Punishment. It...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Great crowds of people are in the Valley of Punishment. It...”",
-        "reference": "Joel 3:14",
-        "explanation": "Joel 3:14 records: 'Great crowds of people are in the Valley of Punishment. It is there that the day of the Lord will soon come.'."
-      },
-      {
-        "id": "jol-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Joel 3:16?",
-        "options": [
-          "“The Lord shouts from Zion. His voice calls loudly from Jerusalem....”",
-          "“But Egypt will be an empty place. Edom will...”",
-          "“Then I will bring all the nations together. I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord shouts from Zion. His voice calls loudly from Jerusalem....”",
-        "reference": "Joel 3:16",
-        "explanation": "Joel 3:16 records: 'The Lord shouts from Zion. His voice calls loudly from Jerusalem. The sky and the earth shake. But the Lord is a place where his people are safe. He is a strong place for Israel's people.'."
-      },
-      {
-        "id": "jol-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Joel 3:18?",
-        "options": [
-          "“‘Listen! At that time, I will cause the people...”",
-          "“On that day, the vines on the mountains will provide plenty...”",
-          "“What are you trying to do, you people of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“On that day, the vines on the mountains will provide plenty...”",
-        "reference": "Joel 3:18",
-        "explanation": "Joel 3:18 records: 'On that day, the vines on the mountains will provide plenty of sweet wine. The cows on the hills will provide plenty of milk. All the streams in Judah will have plenty of water. A spring of water will come from the Lord's temple. It will bring water to the Valley of acacia trees.'."
+        "correctAnswer": "God will keep his people safe",
+        "reference": "Joel 3:17–21",
+        "explanation": "Following God will punish Judah's enemies, the chapter moves to God will keep his people safe."
       }
     ]
   }

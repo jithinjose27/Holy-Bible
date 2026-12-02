@@ -1,1829 +1,932 @@
 {
+  "book": "Daniel",
   "bookId": "DAN",
-  "bookName": "Daniel",
+  "totalChapters": 12,
+  "totalQuestions": 60,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "dan-1-q1",
         "questionNumber": 1,
-        "question": "According to Daniel 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Daniel Chapter 1 begin?",
         "options": [
-          "It records: “King Nebuchadnezzar of Babylon came to Jerusalem with his army. H...”",
-          "It begins with a prayer of thanksgiving for deliverance in Daniel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God will punish Israel's enemies",
+          "Israel's enemies take Daniel and his friends to Babylon",
+          "The Queen of Sheba visits Solomon",
+          "The Israelites refused to obey God"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “King Nebuchadnezzar of Babylon came to Jerusalem with his army. H...”",
-        "reference": "Daniel 1:1",
-        "explanation": "The chapter begins directly with the statement: 'King Nebuchadnezzar of Babylon came to Jerusalem with his army. He put his soldiers around the city to attack it. This happened when Jehoiakim had been king of Judah for nearly three years.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Israel's enemies take Daniel and his friends to Babylon",
+        "reference": "Daniel 1:1–7",
+        "explanation": "Daniel Chapter 1 opens with \"Israel's enemies take Daniel and his friends to Babylon\"."
       },
       {
         "id": "dan-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Daniel 1:2?",
+        "question": "Where did nebuchadnezzar take away some special things that belonged in God's temple in Daniel 1:2?",
         "options": [
-          "“Every day, King Nebuchadnezzar sent special food for these...”",
-          "“The Lord God gave Nebuchadnezzar power over King Jehoiakim. Nebuchadnezzar took...”",
-          "“God had already caused the officer to like Daniel...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Beersheba",
+          "Shiloh",
+          "Jerusalem",
+          "Hebron"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord God gave Nebuchadnezzar power over King Jehoiakim. Nebuchadnezzar took...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Jerusalem",
         "reference": "Daniel 1:2",
-        "explanation": "Daniel 1:2 records: 'The Lord God gave Nebuchadnezzar power over King Jehoiakim. Nebuchadnezzar took away some special things that belonged in God's temple in Jerusalem. He took those things back to Babylon. He put them among the valuable things in the temple of his own god.'."
+        "explanation": "Daniel 1:2 places this event in/at Jerusalem."
       },
       {
         "id": "dan-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Daniel 1:4?",
+        "question": "In Daniel 1:3, who had an officer who was called Ashpenaz?",
         "options": [
-          "“The king's officer gave new names to them. Daniel...”",
-          "“The officer had chosen a guard to watch Daniel,...”",
-          "“Nebuchadnezzar wanted young men who were strong and handsome. They must...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jonathan",
+          "Jeremiah",
+          "Mordecai",
+          "Nebuchadnezzar"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Nebuchadnezzar wanted young men who were strong and handsome. They must...”",
-        "reference": "Daniel 1:4",
-        "explanation": "Daniel 1:4 records: 'Nebuchadnezzar wanted young men who were strong and handsome. They must be clever so that they could learn and understand things quickly. They must be good enough to become King Nebuchadnezzar's servants. They would learn the language of Babylon, and they would read its books.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Nebuchadnezzar",
+        "reference": "Daniel 1:3",
+        "explanation": "Daniel 1:3 records that Nebuchadnezzar had an officer who was called Ashpenaz."
       },
       {
         "id": "dan-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Daniel 1:6?",
+        "question": "In Daniel Chapter 1, what happens right after \"Israel's enemies take Daniel and his friends to Babylon\"?",
         "options": [
-          "“God had already caused the officer to like Daniel...”",
-          "“After ten days, see what our faces and our...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Some of the young men from Judah that Ashpenaz chose were...”"
+          "Amos has a vision of a wall that God measures",
+          "Daniel refuses to eat King Nebuchadnezzar's food",
+          "Judah's people anoint David as their king",
+          "3: Dirt on the ground becomes gnats"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Some of the young men from Judah that Ashpenaz chose were...”",
-        "reference": "Daniel 1:6",
-        "explanation": "Daniel 1:6 records: 'Some of the young men from Judah that Ashpenaz chose were Daniel, Hananiah, Mishael and Azariah.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Daniel refuses to eat King Nebuchadnezzar's food",
+        "reference": "Daniel 1:8–16",
+        "explanation": "After Israel's enemies take Daniel and his friends to Babylon, the narrative moves to Daniel refuses to eat King Nebuchadnezzar's food."
       },
       {
         "id": "dan-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Daniel 1:8?",
+        "question": "Which event brings Daniel Chapter 1 to a close?",
         "options": [
-          "“But Daniel decided that God did not want him to eat...”",
-          "“The officer had chosen a guard to watch Daniel,...”",
-          "“After ten days, their faces seemed more handsome than...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But Daniel decided that God did not want him to eat...”",
-        "reference": "Daniel 1:8",
-        "explanation": "Daniel 1:8 records: 'But Daniel decided that God did not want him to eat the king's food and wine. He knew that it might be against God's rules. So he asked the king's special officer that he might not have to eat the king's food.'."
-      },
-      {
-        "id": "dan-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Daniel 1:10?",
-        "options": [
-          "“After ten days, see what our faces and our...”",
-          "“But the officer said to Daniel, ‘I am afraid of the...”",
-          "“God helped these four young men to become clever...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But the officer said to Daniel, ‘I am afraid of the...”",
-        "reference": "Daniel 1:10",
-        "explanation": "Daniel 1:10 records: 'But the officer said to Daniel, ‘I am afraid of the king, who is my master. He has chosen the food that he wants you to eat. If you eat different food, you might become weaker than the other young men. If the king sees that, he might kill me!’'."
-      },
-      {
-        "id": "dan-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Daniel 1:12?",
-        "options": [
-          "“After ten days, their faces seemed more handsome than...”",
-          "“The king spoke with all the young men. He...”",
-          "“He said, ‘Please sir, watch us for ten days. Give us...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Judah's people have turned against God",
+          "A servant of God warns Jeroboam about his sins",
+          "God makes Daniel and his friends wise",
+          "Jephthah makes a foolish promise to God"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“He said, ‘Please sir, watch us for ten days. Give us...”",
-        "reference": "Daniel 1:12",
-        "explanation": "Daniel 1:12 records: 'He said, ‘Please sir, watch us for ten days. Give us only vegetables to eat and water to drink.'."
-      },
-      {
-        "id": "dan-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Daniel 1:14?",
-        "options": [
-          "“God helped these four young men to become clever...”",
-          "“King Nebuchadnezzar of Babylon came to Jerusalem with his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The guard agreed to what they said. He watched them for...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The guard agreed to what they said. He watched them for...”",
-        "reference": "Daniel 1:14",
-        "explanation": "Daniel 1:14 records: 'The guard agreed to what they said. He watched them for ten days.'."
-      },
-      {
-        "id": "dan-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Daniel 1:16?",
-        "options": [
-          "“So the guard no longer gave them the king's food and...”",
-          "“The king spoke with all the young men. He...”",
-          "“The Lord God gave Nebuchadnezzar power over King Jehoiakim....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So the guard no longer gave them the king's food and...”",
-        "reference": "Daniel 1:16",
-        "explanation": "Daniel 1:16 records: 'So the guard no longer gave them the king's food and wine to eat. He gave vegetables and water to them instead.'."
-      },
-      {
-        "id": "dan-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Daniel 1:18?",
-        "options": [
-          "“King Nebuchadnezzar of Babylon came to Jerusalem with his...”",
-          "“King Nebuchadnezzar had said that the young men must study for...”",
-          "“Nebuchadnezzar wanted young men who were strong and handsome....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“King Nebuchadnezzar had said that the young men must study for...”",
-        "reference": "Daniel 1:18",
-        "explanation": "Daniel 1:18 records: 'King Nebuchadnezzar had said that the young men must study for three years. After that time finished, the king's officer took them to the king.'."
+        "correctAnswer": "God makes Daniel and his friends wise",
+        "reference": "Daniel 1:17–21",
+        "explanation": "The final section of Daniel Chapter 1 covers God makes Daniel and his friends wise."
       }
     ],
     "2": [
       {
         "id": "dan-2-q1",
         "questionNumber": 1,
-        "question": "According to Daniel 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Daniel Chapter 2 begin?",
         "options": [
-          "It records: “When Nebuchadnezzar had been king for two years, he had many drea...”",
-          "It begins with a prayer of thanksgiving for deliverance in Daniel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Job's friend Zophar gives him advice",
+          "God takes Elijah up to heaven",
+          "King Nebuchadnezzar tells his wise men to explain his dream",
+          "King Solomon dies"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “When Nebuchadnezzar had been king for two years, he had many drea...”",
-        "reference": "Daniel 2:1",
-        "explanation": "The chapter begins directly with the statement: 'When Nebuchadnezzar had been king for two years, he had many dreams. He had trouble in his mind and he could not sleep.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "King Nebuchadnezzar tells his wise men to explain his dream",
+        "reference": "Daniel 2:1–16",
+        "explanation": "Daniel Chapter 2 opens with \"King Nebuchadnezzar tells his wise men to explain his dream\"."
       },
       {
         "id": "dan-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Daniel 2:4?",
+        "question": "During \"King Nebuchadnezzar tells his wise men to explain his dream\" (Daniel 2:2), what takes place?",
         "options": [
-          "“They answered the king again, ‘We are your servants,...”",
-          "“Then the wise men answered the king. (This is in the...”",
-          "“You are asking us to do something much too...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "So they came in and they stood in front of the king",
+          "So they will not go free when God judges them",
+          "One day, Job's sons and daughters were at a party in the home of his oldest son",
+          "Samaria's people paid prostitutes at those places"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then the wise men answered the king. (This is in the...”",
-        "reference": "Daniel 2:4",
-        "explanation": "Daniel 2:4 records: 'Then the wise men answered the king. (This is in the Aramaic language.) They said, ‘King, live for ever! We are your servants. Tell us the dream. Then we will tell you what it means.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "So they came in and they stood in front of the king",
+        "reference": "Daniel 2:2",
+        "explanation": "Daniel 2:2 notes: so they came in and they stood in front of the king."
       },
       {
         "id": "dan-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Daniel 2:8?",
+        "question": "In Daniel Chapter 2, what happens right after \"King Nebuchadnezzar tells his wise men to explain his dream\"?",
         "options": [
-          "“You are asking us to do something much too...”",
-          "“Daniel said to Arioch, ‘Why is the king's command...”",
-          "“The king said to them, ‘You know that I will not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God makes the heavens and the earth",
+          "A test when a husband is jealous of his wife",
+          "God shows Daniel the meaning of the king's dream",
+          "Job replies to Eliphaz"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The king said to them, ‘You know that I will not...”",
-        "reference": "Daniel 2:8",
-        "explanation": "Daniel 2:8 records: 'The king said to them, ‘You know that I will not change my mind. So you are just trying to get more time.'."
+        "correctAnswer": "God shows Daniel the meaning of the king's dream",
+        "reference": "Daniel 2:17–30",
+        "explanation": "After king Nebuchadnezzar tells his wise men to explain his dream, the narrative moves to God shows Daniel the meaning of the king's dream."
       },
       {
         "id": "dan-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Daniel 2:12?",
+        "question": "In Daniel Chapter 2, what happens right after \"God shows Daniel the meaning of the king's dream\"?",
         "options": [
-          "“Daniel said to Arioch, ‘Why is the king's command...”",
-          "“During the night, Daniel had a vision. God showed...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“This made the king very angry. So he said to his...”"
+          "An old prophet in Bethel deceives the servant of God",
+          "Israel's enemies take Daniel and his friends to Babylon",
+          "Daniel explains the dream to King Nebuchadnezzar",
+          "God chooses Jeremiah to be a prophet"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“This made the king very angry. So he said to his...”",
-        "reference": "Daniel 2:12",
-        "explanation": "Daniel 2:12 records: 'This made the king very angry. So he said to his soldiers, ‘Kill all the wise men in Babylon.’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Daniel explains the dream to King Nebuchadnezzar",
+        "reference": "Daniel 2:31–45",
+        "explanation": "After God shows Daniel the meaning of the king's dream, the narrative moves to Daniel explains the dream to King Nebuchadnezzar."
       },
       {
         "id": "dan-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Daniel 2:16?",
+        "question": "Which event brings Daniel Chapter 2 to a close?",
         "options": [
-          "“So Daniel went to see the king. He asked the king...”",
-          "“During the night, Daniel had a vision. God showed...”",
-          "“My ancestors' God, I thank you and I praise...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So Daniel went to see the king. He asked the king...”",
-        "reference": "Daniel 2:16",
-        "explanation": "Daniel 2:16 records: 'So Daniel went to see the king. He asked the king for more time. Then he would be able to tell the king what the dream meant.'."
-      },
-      {
-        "id": "dan-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Daniel 2:20?",
-        "options": [
-          "“My ancestors' God, I thank you and I praise...”",
-          "“He said, ‘Praise God's great name for ever! He has great...”",
-          "“Daniel answered the king, ‘Sir, your dream is a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“He said, ‘Praise God's great name for ever! He has great...”",
-        "reference": "Daniel 2:20",
-        "explanation": "Daniel 2:20 records: 'He said, ‘Praise God's great name for ever! He has great wisdom and great power.'."
-      },
-      {
-        "id": "dan-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Daniel 2:24?",
-        "options": [
-          "“Daniel answered the king, ‘Sir, your dream is a...”",
-          "“Daniel said, ‘In your dream, you saw in front...”",
-          "“So Daniel went to see Arioch, the king's officer. The king...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So Daniel went to see Arioch, the king's officer. The king...”",
-        "reference": "Daniel 2:24",
-        "explanation": "Daniel 2:24 records: 'So Daniel went to see Arioch, the king's officer. The king had told Arioch to kill all the wise men of Babylon. But Daniel said to him, ‘Do not kill Babylon's wise men. Take me to the king. Then I will tell the king what his dream means.’'."
-      },
-      {
-        "id": "dan-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Daniel 2:28?",
-        "options": [
-          "“Daniel said, ‘In your dream, you saw in front...”",
-          "“Then the iron, the clay, the bronze, the silver...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But there is a God in heaven. He explains secret things....”"
+          "Wise people know what is right",
+          "The people of Judah and Israel are guilty",
+          "God promises never to destroy everything again",
+          "King Nebuchadnezzar gives honour to Daniel"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“But there is a God in heaven. He explains secret things....”",
-        "reference": "Daniel 2:28",
-        "explanation": "Daniel 2:28 records: 'But there is a God in heaven. He explains secret things. In your dream, he has shown you what will happen in future years. Now I will tell you the dream and the visions that you had while you lay on your bed.'."
-      },
-      {
-        "id": "dan-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Daniel 2:32?",
-        "options": [
-          "“Its head was made from pure gold. The top of its...”",
-          "“Then the iron, the clay, the bronze, the silver...”",
-          "“After you, there will be another kingdom. It will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Its head was made from pure gold. The top of its...”",
-        "reference": "Daniel 2:32",
-        "explanation": "Daniel 2:32 records: 'Its head was made from pure gold. The top of its body and its arms were made from silver. Its lower body was made from bronze.'."
-      },
-      {
-        "id": "dan-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Daniel 2:36?",
-        "options": [
-          "“After you, there will be another kingdom. It will...”",
-          "“That was your dream, King Nebuchadnezzar. Now we will tell you...”",
-          "“You saw iron and clay that were mixed together....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“That was your dream, King Nebuchadnezzar. Now we will tell you...”",
-        "reference": "Daniel 2:36",
-        "explanation": "Daniel 2:36 records: 'That was your dream, King Nebuchadnezzar. Now we will tell you what it means.'."
+        "correctAnswer": "King Nebuchadnezzar gives honour to Daniel",
+        "reference": "Daniel 2:46–49",
+        "explanation": "The final section of Daniel Chapter 2 covers king Nebuchadnezzar gives honour to Daniel."
       }
     ],
     "3": [
       {
         "id": "dan-3-q1",
         "questionNumber": 1,
-        "question": "According to Daniel 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Daniel Chapter 3 begin?",
         "options": [
-          "It records: “King Nebuchadnezzar caused his workers to make a gold statue. It ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Daniel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The tribe of Judah",
+          "Work has no purpose",
+          "King Nebuchadnezzar tells people to worship his statue",
+          "God warns the people about an army of locusts"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “King Nebuchadnezzar caused his workers to make a gold statue. It ...”",
-        "reference": "Daniel 3:1",
-        "explanation": "The chapter begins directly with the statement: 'King Nebuchadnezzar caused his workers to make a gold statue. It was 27 metres high and almost 3 metres wide. He built it on the flat land called Dura, in the Babylon region.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "King Nebuchadnezzar tells people to worship his statue",
+        "reference": "Daniel 3:1–7",
+        "explanation": "Daniel Chapter 3 opens with \"King Nebuchadnezzar tells people to worship his statue\"."
       },
       {
         "id": "dan-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Daniel 3:3?",
+        "question": "In Daniel Chapter 3, what happens right after \"King Nebuchadnezzar tells people to worship his statue\"?",
         "options": [
-          "“The king will punish anyone who does not do...”",
-          "“So all the officers came. Those were the rulers, the judges,...”",
-          "“You made a rule. You said that everyone must...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jephthah makes a foolish promise to God",
+          "Esau's sons and their descendants",
+          "Daniel's friends refuse to worship the king's statue",
+          "Boaz makes an agreement to marry Ruth"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So all the officers came. Those were the rulers, the judges,...”",
-        "reference": "Daniel 3:3",
-        "explanation": "Daniel 3:3 records: 'So all the officers came. Those were the rulers, the judges, the wise people, and all the leaders in the different regions of the Babylon nation. They all came together to give honour to the statue that King Nebuchadnezzar had built.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Daniel's friends refuse to worship the king's statue",
+        "reference": "Daniel 3:8–18",
+        "explanation": "After king Nebuchadnezzar tells people to worship his statue, the narrative moves to Daniel's friends refuse to worship the king's statue."
       },
       {
         "id": "dan-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Daniel 3:6?",
+        "question": "In Daniel Chapter 3, what happens right after \"Daniel's friends refuse to worship the king's statue\"?",
         "options": [
-          "“They said to the king, ‘King, live for ever!”",
-          "“When King Nebuchadnezzar heard this, he was very angry....”",
-          "“The king will punish anyone who does not do that. His...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Learn about life and death",
+          "King Xerxes gives great authority to Mordecai",
+          "A story about two eagles and a vine",
+          "God rescues Daniel's friends from a hot fire"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The king will punish anyone who does not do that. His...”",
-        "reference": "Daniel 3:6",
-        "explanation": "Daniel 3:6 records: 'The king will punish anyone who does not do that. His soldiers will throw them immediately into a very hot fire.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God rescues Daniel's friends from a hot fire",
+        "reference": "Daniel 3:19–27",
+        "explanation": "After Daniel's friends refuse to worship the king's statue, the narrative moves to God rescues Daniel's friends from a hot fire."
       },
       {
         "id": "dan-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Daniel 3:9?",
+        "question": "According to Daniel 3:23, how many men are involved in this account?",
         "options": [
-          "“But there are some Jewish men who do not...”",
-          "“Shadrach, Meshach and Abednego answered the king, ‘King Nebuchadnezzar,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“They said to the king, ‘King, live for ever!”"
+          "100 men",
+          "12 men",
+          "7 men",
+          "Three men"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“They said to the king, ‘King, live for ever!”",
-        "reference": "Daniel 3:9",
-        "explanation": "Daniel 3:9 records: 'They said to the king, ‘King, live for ever!'."
+        "correctAnswer": "Three men",
+        "reference": "Daniel 3:23",
+        "explanation": "Daniel 3:23 notes three men in this passage."
       },
       {
         "id": "dan-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Daniel 3:12?",
+        "question": "Which event brings Daniel Chapter 3 to a close?",
         "options": [
-          "“But there are some Jewish men who do not obey you....”",
-          "“Next time you hear the sound of the special...”",
-          "“Then Nebuchadnezzar was even more angry with Shadrach, Meshach...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But there are some Jewish men who do not obey you....”",
-        "reference": "Daniel 3:12",
-        "explanation": "Daniel 3:12 records: 'But there are some Jewish men who do not obey you. They are Shadrach, Meshach and Abednego. You gave them authority to take care of everything in Babylon region. Those men do not respect your authority. They do not give honour to your gods. They do not worship your gold statue.’'."
-      },
-      {
-        "id": "dan-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Daniel 3:15?",
-        "options": [
-          "“But even if he does not save us, we...”",
-          "“Next time you hear the sound of the special music, you...”",
-          "“The soldiers needed to obey the king in a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "King Solomon turns away from God",
+          "Nebuchadnezzar commands all people to give honour to God",
+          "Moses starts to teach God's Law to the Israelites",
+          "Judah's priests do not respect God"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Next time you hear the sound of the special music, you...”",
-        "reference": "Daniel 3:15",
-        "explanation": "Daniel 3:15 records: 'Next time you hear the sound of the special music, you must obey my rule. You must bend down and you must worship the statue that I have built. If you do not worship the statue, my servants will throw you immediately into the middle of a very hot fire. There is no god who can save you from my power.’'."
-      },
-      {
-        "id": "dan-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Daniel 3:18?",
-        "options": [
-          "“So the soldiers tied up Shadrach, Meshach and Abednego...”",
-          "“The king said, ‘But I see four men walking...”",
-          "“But even if he does not save us, we still would...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But even if he does not save us, we still would...”",
-        "reference": "Daniel 3:18",
-        "explanation": "Daniel 3:18 records: 'But even if he does not save us, we still would not serve your gods. And we will not worship the gold statue that you have built. We want you to understand that very clearly, sir.’'."
-      },
-      {
-        "id": "dan-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Daniel 3:21?",
-        "options": [
-          "“What King Nebuchadnezzar saw next surprised him very much....”",
-          "“Then King Nebuchadnezzar said, ‘ Praise the God that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So the soldiers tied up Shadrach, Meshach and Abednego with ropes....”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So the soldiers tied up Shadrach, Meshach and Abednego with ropes....”",
-        "reference": "Daniel 3:21",
-        "explanation": "Daniel 3:21 records: 'So the soldiers tied up Shadrach, Meshach and Abednego with ropes. They were still wearing their coats, their hats and their other clothes when the soldiers took hold of them. The soldiers threw them into the middle of the hot fire with all their clothes on.'."
-      },
-      {
-        "id": "dan-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Daniel 3:24?",
-        "options": [
-          "“What King Nebuchadnezzar saw next surprised him very much. He jumped...”",
-          "“Then the king's officers, his wise men and the...”",
-          "“King Nebuchadnezzar caused his workers to make a gold...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“What King Nebuchadnezzar saw next surprised him very much. He jumped...”",
-        "reference": "Daniel 3:24",
-        "explanation": "Daniel 3:24 records: 'What King Nebuchadnezzar saw next surprised him very much. He jumped up and he shouted to his officers, ‘We tied up three men and we threw them into the fire. Isn't that right?’ The officers answered the king, ‘Yes, sir, we certainly did that.’'."
-      },
-      {
-        "id": "dan-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Daniel 3:27?",
-        "options": [
-          "“King Nebuchadnezzar caused his workers to make a gold...”",
-          "“Then the king's officers, his wise men and the government rulers...”",
-          "“Then an officer shouted aloud, ‘Listen to me, you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then the king's officers, his wise men and the government rulers...”",
-        "reference": "Daniel 3:27",
-        "explanation": "Daniel 3:27 records: 'Then the king's officers, his wise men and the government rulers and leaders came near to the three men. They saw that the fire had not hurt Shadrach, Meshach or Abednego. The fire had not even burnt their hair or their clothes. They did not even have any smell from the fire.'."
+        "correctAnswer": "Nebuchadnezzar commands all people to give honour to God",
+        "reference": "Daniel 3:28–30",
+        "explanation": "The final section of Daniel Chapter 3 covers nebuchadnezzar commands all people to give honour to God."
       }
     ],
     "4": [
       {
         "id": "dan-4-q1",
         "questionNumber": 1,
-        "question": "According to Daniel 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Daniel Chapter 4 begin?",
         "options": [
-          "It records: “This is a message from King Nebuchadnezzar. I am sending this mes...”",
-          "It begins with a prayer of thanksgiving for deliverance in Daniel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The work of Gershon's clan",
+          "2: Frogs appear everywhere",
+          "Nebuchadnezzar commands all people to give honour to God",
+          "King Nebuchadnezzar writes a letter to praise God"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is a message from King Nebuchadnezzar. I am sending this mes...”",
-        "reference": "Daniel 4:1",
-        "explanation": "The chapter begins directly with the statement: 'This is a message from King Nebuchadnezzar. I am sending this message to everyone in the world, the people in every nation, who speak every language. I hope that you all may have good and happy lives.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "King Nebuchadnezzar writes a letter to praise God",
+        "reference": "Daniel 4:1–3",
+        "explanation": "Daniel Chapter 4 opens with \"King Nebuchadnezzar writes a letter to praise God\"."
       },
       {
         "id": "dan-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Daniel 4:3?",
+        "question": "In Daniel Chapter 4, what happens right after \"King Nebuchadnezzar writes a letter to praise God\"?",
         "options": [
-          "“So I told all the wise men in Babylon...”",
-          "“His miracles show his great strength. They are very powerful. His...”",
-          "“This is the vision that I saw in my...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "King Nebuchadnezzar writes about his dream",
+          "Judah's people anoint David as their king",
+          "Ibzan, Elon and Abdon lead the Israelites",
+          "Choose what is good and right"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“His miracles show his great strength. They are very powerful. His...”",
-        "reference": "Daniel 4:3",
-        "explanation": "Daniel 4:3 records: 'His miracles show his great strength. They are very powerful. His kingdom will continue for ever. He will always rule.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "King Nebuchadnezzar writes about his dream",
+        "reference": "Daniel 4:4–18",
+        "explanation": "After king Nebuchadnezzar writes a letter to praise God, the narrative moves to king Nebuchadnezzar writes about his dream."
       },
       {
         "id": "dan-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Daniel 4:6?",
+        "question": "In Daniel Chapter 4, what happens right after \"King Nebuchadnezzar writes about his dream\"?",
         "options": [
-          "“I said to him, ‘Belteshazzar, you are the leader...”",
-          "“The vision in my mind continued while I lay...”",
-          "“So I told all the wise men in Babylon to come...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The musicians for the temple",
+          "Daniel explains the meaning of the king's dream",
+          "Joab murders Abner",
+          "The tribe of Simeon"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So I told all the wise men in Babylon to come...”",
-        "reference": "Daniel 4:6",
-        "explanation": "Daniel 4:6 records: 'So I told all the wise men in Babylon to come to me. I wanted them to tell me what the dream meant.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Daniel explains the meaning of the king's dream",
+        "reference": "Daniel 4:19–27",
+        "explanation": "After king Nebuchadnezzar writes about his dream, the narrative moves to Daniel explains the meaning of the king's dream."
       },
       {
         "id": "dan-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Daniel 4:9?",
+        "question": "In Daniel 4:25, why will people chase you away from the city,?",
         "options": [
-          "“It had beautiful leaves and lots of fruits. There...”",
-          "“Take his human mind away from him. Instead, give...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I said to him, ‘Belteshazzar, you are the leader of my...”"
+          "All the people who live there have done violent things",
+          "Because of your good name, lead me and be my guide",
+          "Those dishes are holy",
+          "You have to live with the wild animals"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“I said to him, ‘Belteshazzar, you are the leader of my...”",
-        "reference": "Daniel 4:9",
-        "explanation": "Daniel 4:9 records: 'I said to him, ‘Belteshazzar, you are the leader of my wise men. I know that the spirit of the holy gods is in you. I know that no secret is too difficult for you to explain. Here is the dream that I saw. Tell me what it means.'."
+        "correctAnswer": "You have to live with the wild animals",
+        "reference": "Daniel 4:25",
+        "explanation": "In Daniel 4:25, this took place so that you have to live with the wild animals."
       },
       {
         "id": "dan-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Daniel 4:12?",
+        "question": "In Daniel 4:32, why will people chase you away from the city?",
         "options": [
-          "“It had beautiful leaves and lots of fruits. There was enough...”",
-          "“But leave the base of the tree and its...”",
-          "“Daniel, whose other name was Belteshazzar, was upset for...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“It had beautiful leaves and lots of fruits. There was enough...”",
-        "reference": "Daniel 4:12",
-        "explanation": "Daniel 4:12 records: 'It had beautiful leaves and lots of fruits. There was enough food on it for everyone. Wild animals could live in its shade. Birds lived in its branches. It gave food for every living thing.'."
-      },
-      {
-        "id": "dan-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Daniel 4:15?",
-        "options": [
-          "“Then I said to Belteshazzar, ‘This is the dream...”",
-          "“But leave the base of the tree and its roots in...”",
-          "“You, the king, are like that tree. You have...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But leave the base of the tree and its roots in...”",
-        "reference": "Daniel 4:15",
-        "explanation": "Daniel 4:15 records: 'But leave the base of the tree and its roots in the ground. Tie iron and bronze round it. Then leave it there in the grass. Make him wet with dew from the sky. Cause him to live with the animals in the fields of grass.'."
-      },
-      {
-        "id": "dan-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Daniel 4:18?",
-        "options": [
-          "“It had beautiful leaves and lots of fruits. There...”",
-          "“People will chase you away from the city, so...”",
-          "“Then I said to Belteshazzar, ‘This is the dream that I,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lord was with him",
+          "Because of the cloud and the bright glory of the Lord",
+          "You live with the wild animals",
+          "Because of the things that he says"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Then I said to Belteshazzar, ‘This is the dream that I,...”",
-        "reference": "Daniel 4:18",
-        "explanation": "Daniel 4:18 records: 'Then I said to Belteshazzar, ‘This is the dream that I, King Nebuchadnezzar, had. Now, you must tell me what it means. None of the wise men in any region of my kingdom can tell me what it means. But you can tell me, because the spirit of the holy gods is in you.’'."
-      },
-      {
-        "id": "dan-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Daniel 4:21?",
-        "options": [
-          "“Now sir, this is what the dream means. The...”",
-          "“All this happened to King Nebuchadnezzar.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“It had beautiful leaves and lots of fruits. There was enough...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“It had beautiful leaves and lots of fruits. There was enough...”",
-        "reference": "Daniel 4:21",
-        "explanation": "Daniel 4:21 records: 'It had beautiful leaves and lots of fruits. There was enough food on it for everyone. The wild animals lived under its shade. The birds built their nests in its branches.'."
-      },
-      {
-        "id": "dan-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Daniel 4:24?",
-        "options": [
-          "“Now sir, this is what the dream means. The powerful God...”",
-          "“So, King Nebuchadnezzar, please do as I suggest. Stop...”",
-          "“While King Nebuchadnezzar was still boasting about his power,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Now sir, this is what the dream means. The powerful God...”",
-        "reference": "Daniel 4:24",
-        "explanation": "Daniel 4:24 records: 'Now sir, this is what the dream means. The powerful God above has decided what he will do to my lord, the king.'."
-      },
-      {
-        "id": "dan-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Daniel 4:27?",
-        "options": [
-          "“The king said, ‘Look how great Babylon is! It...”",
-          "“So, King Nebuchadnezzar, please do as I suggest. Stop doing bad...”",
-          "“‘At the end of that time, I, Nebuchadnezzar, looked...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So, King Nebuchadnezzar, please do as I suggest. Stop doing bad...”",
-        "reference": "Daniel 4:27",
-        "explanation": "Daniel 4:27 records: 'So, King Nebuchadnezzar, please do as I suggest. Stop doing bad things. Start to do things that are right. Turn away from your sins. Instead, be kind to poor people. Then, perhaps, you will continue to be comfortable and happy.’'."
+        "correctAnswer": "You live with the wild animals",
+        "reference": "Daniel 4:32",
+        "explanation": "In Daniel 4:32, this took place so that you live with the wild animals."
       }
     ],
     "5": [
       {
         "id": "dan-5-q1",
         "questionNumber": 1,
-        "question": "According to Daniel 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Daniel Chapter 5 begin?",
         "options": [
-          "It records: “King Belshazzar prepared a big party for 1,000 important people i...”",
-          "It begins with a prayer of thanksgiving for deliverance in Daniel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God promises that Israel's people will turn back to him",
+          "David fights against the Philistines",
+          "The wise words of Agur",
+          "King Belshazzar has a big party"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “King Belshazzar prepared a big party for 1,000 important people i...”",
-        "reference": "Daniel 5:1",
-        "explanation": "The chapter begins directly with the statement: 'King Belshazzar prepared a big party for 1,000 important people in his country. He drank wine with all of them.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "King Belshazzar has a big party",
+        "reference": "Daniel 5:1–4",
+        "explanation": "Daniel Chapter 5 opens with \"King Belshazzar has a big party\"."
       },
       {
         "id": "dan-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Daniel 5:3?",
+        "question": "During \"King Belshazzar has a big party\" (Daniel 5:2), what takes place?",
         "options": [
-          "“When he saw it, his face became white. He...”",
-          "“So his servants brought the gold and silver cups that had...”",
-          "“The king's mother heard the voices of the king...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "When it was nearly time to close the gate of the city for the night, they left",
+          "The law has no power to make things right",
+          "When he had drunk a lot of wine, he spoke to his servants",
+          "You, the king, are like that tree"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So his servants brought the gold and silver cups that had...”",
-        "reference": "Daniel 5:3",
-        "explanation": "Daniel 5:3 records: 'So his servants brought the gold and silver cups that had come from God's temple in Jerusalem. Then the king, his wives, his other women and all the important people drank wine from those cups.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "When he had drunk a lot of wine, he spoke to his servants",
+        "reference": "Daniel 5:2",
+        "explanation": "Daniel 5:2 notes: when he had drunk a lot of wine, he spoke to his servants."
       },
       {
         "id": "dan-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Daniel 5:6?",
+        "question": "During \"King Belshazzar has a big party\" (Daniel 5:3), what takes place?",
         "options": [
-          "“So King Belshazzar became even more afraid. His face...”",
-          "“So they brought Daniel to stand in front of...”",
-          "“When he saw it, his face became white. He was very...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God did that two years before the earthquake came",
+          "Those parts will be in all directions",
+          "There will be no people who weigh silver coins for you",
+          "So his servants brought the gold and silver cups that had come from God's temple in Jerusalem"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“When he saw it, his face became white. He was very...”",
-        "reference": "Daniel 5:6",
-        "explanation": "Daniel 5:6 records: 'When he saw it, his face became white. He was very afraid. His knees shook and his legs became weak.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "So his servants brought the gold and silver cups that had come from God's temple in Jerusalem",
+        "reference": "Daniel 5:3",
+        "explanation": "Daniel 5:3 notes: so his servants brought the gold and silver cups that had come from God's temple in Jerusalem."
       },
       {
         "id": "dan-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Daniel 5:9?",
+        "question": "In Daniel Chapter 5, what happens right after \"King Belshazzar has a big party\"?",
         "options": [
-          "“His name was Daniel, but the king called him...”",
-          "“I have heard that you can tell people what...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So King Belshazzar became even more afraid. His face became even...”"
+          "God always does what is right",
+          "Absalom runs away to Geshur",
+          "Jael kills Sisera",
+          "A hand writes a message on the palace wall"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“So King Belshazzar became even more afraid. His face became even...”",
-        "reference": "Daniel 5:9",
-        "explanation": "Daniel 5:9 records: 'So King Belshazzar became even more afraid. His face became even whiter. His officers did not know what to do.'."
+        "correctAnswer": "A hand writes a message on the palace wall",
+        "reference": "Daniel 5:5–12",
+        "explanation": "After king Belshazzar has a big party, the narrative moves to a hand writes a message on the palace wall."
       },
       {
         "id": "dan-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Daniel 5:12?",
+        "question": "Which event brings Daniel Chapter 5 to a close?",
         "options": [
-          "“His name was Daniel, but the king called him Belteshazzar. He...”",
-          "“I told my wise men and enchanters to read...”",
-          "“Because God made him so great, the people in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“His name was Daniel, but the king called him Belteshazzar. He...”",
-        "reference": "Daniel 5:12",
-        "explanation": "Daniel 5:12 records: 'His name was Daniel, but the king called him Belteshazzar. He was very clever and he knew many things. He could explain what dreams mean. He could find the answer to difficult problems. Send somebody to bring Daniel here. He will tell you what these words mean.’'."
-      },
-      {
-        "id": "dan-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Daniel 5:15?",
-        "options": [
-          "“I tell you this, King Belshazzar. The powerful God...”",
-          "“I told my wise men and enchanters to read these words....”",
-          "“King Belshazzar, you are Nebuchadnezzar's son, and you knew...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I told my wise men and enchanters to read these words....”",
-        "reference": "Daniel 5:15",
-        "explanation": "Daniel 5:15 records: 'I told my wise men and enchanters to read these words. I asked them to tell me what the words mean. But they could not explain the message to me.'."
-      },
-      {
-        "id": "dan-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Daniel 5:18?",
-        "options": [
-          "“They chased him away from his home. His mind...”",
-          "“These are the words: Mene, Mene, Tekel and Parsin.”",
-          "“I tell you this, King Belshazzar. The powerful God who rules...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I tell you this, King Belshazzar. The powerful God who rules...”",
-        "reference": "Daniel 5:18",
-        "explanation": "Daniel 5:18 records: 'I tell you this, King Belshazzar. The powerful God who rules over everything gave authority to your father, Nebuchadnezzar, to rule as king. God made him very great and very famous, so that he ruled with power. People respected him as a great king.'."
-      },
-      {
-        "id": "dan-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Daniel 5:21?",
-        "options": [
-          "“Because of that, God sent the hand that wrote...”",
-          "“Peres means “separate”. It shows that God has cut...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“They chased him away from his home. His mind became like...”"
+          "Hosea's message to the Israelites",
+          "God chooses Jehu to become king of Israel",
+          "God will punish Jerusalem",
+          "Belshazzar asks Daniel to explain the message"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“They chased him away from his home. His mind became like...”",
-        "reference": "Daniel 5:21",
-        "explanation": "Daniel 5:21 records: 'They chased him away from his home. His mind became like an animal's mind. He lived with the wild donkeys. He ate grass like cows do. Dew from the sky made his body wet. He lived in that way until he understood that the powerful God above rules over human kingdoms. He learned that God gives authority to rule to anyone that he chooses.'."
-      },
-      {
-        "id": "dan-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Daniel 5:24?",
-        "options": [
-          "“Because of that, God sent the hand that wrote this message.”",
-          "“Tekel means “weighed”. It shows that God has weighed...”",
-          "“King Belshazzar prepared a big party for 1,000 important...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Because of that, God sent the hand that wrote this message.”",
-        "reference": "Daniel 5:24",
-        "explanation": "Daniel 5:24 records: 'Because of that, God sent the hand that wrote this message.'."
-      },
-      {
-        "id": "dan-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Daniel 5:27?",
-        "options": [
-          "“That same night, Belshazzar, the king of the Babylonians,...”",
-          "“Tekel means “weighed”. It shows that God has weighed you. But...”",
-          "“So his servants brought the gold and silver cups...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Tekel means “weighed”. It shows that God has weighed you. But...”",
-        "reference": "Daniel 5:27",
-        "explanation": "Daniel 5:27 records: 'Tekel means “weighed”. It shows that God has weighed you. But the scales show that you are too light.'."
+        "correctAnswer": "Belshazzar asks Daniel to explain the message",
+        "reference": "Daniel 5:13–31",
+        "explanation": "The final section of Daniel Chapter 5 covers belshazzar asks Daniel to explain the message."
       }
     ],
     "6": [
       {
         "id": "dan-6-q1",
         "questionNumber": 1,
-        "question": "According to Daniel 6:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Daniel Chapter 6 begin?",
         "options": [
-          "It records: “King Darius decided to choose 120 men to rule the regions of his ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Daniel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "A list of the Jews who returned to Jerusalem from Babylon",
+          "King Darius makes a new law",
+          "The good results of wise teaching",
+          "Daniel learns about the end of time"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “King Darius decided to choose 120 men to rule the regions of his ...”",
-        "reference": "Daniel 6:1",
-        "explanation": "The chapter begins directly with the statement: 'King Darius decided to choose 120 men to rule the regions of his nation. Together, they would rule the whole kingdom.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "King Darius makes a new law",
+        "reference": "Daniel 6:1–9",
+        "explanation": "Daniel Chapter 6 opens with \"King Darius makes a new law\"."
       },
       {
         "id": "dan-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Daniel 6:2?",
+        "question": "In Daniel 6:2, who was one of the three officers?",
         "options": [
-          "“Then these men said to each other, ‘We cannot...”",
-          "“He also chose three other men to be his officers. He...”",
-          "“King Darius agreed. He wrote his name on this...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Pharaoh",
+          "Rebekah",
+          "Daniel",
+          "Joseph"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“He also chose three other men to be his officers. He...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Daniel",
         "reference": "Daniel 6:2",
-        "explanation": "Daniel 6:2 records: 'He also chose three other men to be his officers. He gave them authority over the 120 rulers. The king wanted to be sure that they were working well. Daniel was one of the three officers.'."
+        "explanation": "Daniel 6:2 records that Daniel was one of the three officers."
       },
       {
         "id": "dan-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Daniel 6:4?",
+        "question": "In Daniel Chapter 6, what happens right after \"King Darius makes a new law\"?",
         "options": [
-          "“All the officers in the kingdom have decided on...”",
-          "“Then the officers and rulers who were jealous of...”",
-          "“The other officers and rulers were jealous. They wanted to find...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Tattenai writes to King Darius about the Jews",
+          "People are happy when God forgives their sins",
+          "Daniel refuses to obey the king's new law",
+          "Abraham's sons and their descendants"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The other officers and rulers were jealous. They wanted to find...”",
-        "reference": "Daniel 6:4",
-        "explanation": "Daniel 6:4 records: 'The other officers and rulers were jealous. They wanted to find something bad about Daniel so that they could tell the king. They watched how Daniel worked to serve the king. But they could not find that he did any wrong thing. That was because Daniel was good and honest. He always did everything properly.'."
+        "correctAnswer": "Daniel refuses to obey the king's new law",
+        "reference": "Daniel 6:10–15",
+        "explanation": "After king Darius makes a new law, the narrative moves to Daniel refuses to obey the king's new law."
       },
       {
         "id": "dan-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Daniel 6:6?",
+        "question": "In Daniel Chapter 6, what happens right after \"Daniel refuses to obey the king's new law\"?",
         "options": [
-          "“King Darius agreed. He wrote his name on this...”",
-          "“Then the officers said to the king, ‘But Daniel...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So the officers and rulers agreed together what they would do....”"
+          "God will destroy Babylon",
+          "King Darius throws Daniel into the lions' cave",
+          "God will punish Nineveh for her sins",
+          "Abimelech makes himself king of the Israelites"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So the officers and rulers agreed together what they would do....”",
-        "reference": "Daniel 6:6",
-        "explanation": "Daniel 6:6 records: 'So the officers and rulers agreed together what they would do. They went to the king and they said, ‘King Darius, live for ever!'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "King Darius throws Daniel into the lions' cave",
+        "reference": "Daniel 6:16–18",
+        "explanation": "After Daniel refuses to obey the king's new law, the narrative moves to king Darius throws Daniel into the lions' cave."
       },
       {
         "id": "dan-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Daniel 6:8?",
+        "question": "Which event brings Daniel Chapter 6 to a close?",
         "options": [
-          "“You should write down this law and then you should write...”",
-          "“Then the officers and rulers who were jealous of...”",
-          "“Then the officers agreed together and they went back...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You should write down this law and then you should write...”",
-        "reference": "Daniel 6:8",
-        "explanation": "Daniel 6:8 records: 'You should write down this law and then you should write your name on it, as king. Then it will be a law of the Medes and the Persians which nobody can change.’'."
-      },
-      {
-        "id": "dan-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Daniel 6:10?",
-        "options": [
-          "“Then the officers said to the king, ‘But Daniel...”",
-          "“Daniel heard that the king had written this new law. Then...”",
-          "“They took a big stone and they covered the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Daniel heard that the king had written this new law. Then...”",
-        "reference": "Daniel 6:10",
-        "explanation": "Daniel 6:10 records: 'Daniel heard that the king had written this new law. Then he went home. He went upstairs to his room where the windows opened in the direction of Jerusalem. He bent down on his knees and he prayed to God, and he thanked God. He did that three times every day, in the same way that he had always done before.'."
-      },
-      {
-        "id": "dan-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Daniel 6:12?",
-        "options": [
-          "“Then the officers agreed together and they went back...”",
-          "“The king got up very early in the morning,...”",
-          "“So they went to tell the king about this. They said,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So they went to tell the king about this. They said,...”",
-        "reference": "Daniel 6:12",
-        "explanation": "Daniel 6:12 records: 'So they went to tell the king about this. They said, ‘Remember that you wrote a new law. You commanded that for 30 days, nobody must pray to any god or person, except to you, the king. If anyone prays to someone else, your servants must throw them into the cave where your lions live.’ The king answered them, ‘It is true. It is a law of the Medes and the Persians and nobody can change it.’'."
-      },
-      {
-        "id": "dan-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Daniel 6:14?",
-        "options": [
-          "“They took a big stone and they covered the...”",
-          "“Then Daniel said to the king, ‘King, live for...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“When the king heard this, he was very sad. He tried...”"
+          "God will punish the Israelites for their sins",
+          "Deborah and Barak's song to thank God",
+          "Levi's tribe take care of the tabernacle",
+          "King Darius punishes the men who spoke against Daniel"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“When the king heard this, he was very sad. He tried...”",
-        "reference": "Daniel 6:14",
-        "explanation": "Daniel 6:14 records: 'When the king heard this, he was very sad. He tried to think of a way to save Daniel. Until sunset, the king thought about what he could do to save Daniel.'."
-      },
-      {
-        "id": "dan-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Daniel 6:16?",
-        "options": [
-          "“So the king commanded his men to take hold of Daniel....”",
-          "“The king got up very early in the morning,...”",
-          "“The king was very happy when he heard Daniel's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So the king commanded his men to take hold of Daniel....”",
-        "reference": "Daniel 6:16",
-        "explanation": "Daniel 6:16 records: 'So the king commanded his men to take hold of Daniel. They threw Daniel into the cave where the lions lived. The king said to Daniel, ‘You have always continued to serve your God. I am sure that he will save you.’'."
-      },
-      {
-        "id": "dan-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Daniel 6:18?",
-        "options": [
-          "“Then Daniel said to the king, ‘King, live for...”",
-          "“Then the king returned to his palace. He ate no food....”",
-          "“After that, King Darius wrote to all the people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then the king returned to his palace. He ate no food....”",
-        "reference": "Daniel 6:18",
-        "explanation": "Daniel 6:18 records: 'Then the king returned to his palace. He ate no food. Nobody brought anything to him to give him pleasure. He was unable to sleep.'."
+        "correctAnswer": "King Darius punishes the men who spoke against Daniel",
+        "reference": "Daniel 6:24–28",
+        "explanation": "The final section of Daniel Chapter 6 covers king Darius punishes the men who spoke against Daniel."
       }
     ],
     "7": [
       {
         "id": "dan-7-q1",
         "questionNumber": 1,
-        "question": "According to Daniel 7:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Daniel Chapter 7 begin?",
         "options": [
-          "It records: “In the first year that King Belshazzar ruled Babylon, Daniel had ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Daniel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Daniel has a vision about four animals and a little horn",
+          "Rules about special promises to God",
+          "Nothing has a purpose",
+          "The people who repaired Jerusalem's walls"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “In the first year that King Belshazzar ruled Babylon, Daniel had ...”",
-        "reference": "Daniel 7:1",
-        "explanation": "The chapter begins directly with the statement: 'In the first year that King Belshazzar ruled Babylon, Daniel had a dream. He saw visions in his head while he lay on his bed. He wrote down what he saw in the dream.'."
+        "correctAnswer": "Daniel has a vision about four animals and a little horn",
+        "reference": "Daniel 7:1–8",
+        "explanation": "Daniel Chapter 7 opens with \"Daniel has a vision about four animals and a little horn\"."
       },
       {
         "id": "dan-7-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Daniel 7:2?",
+        "question": "During \"Daniel has a vision about four animals and a little horn\" (Daniel 7:2), what takes place?",
         "options": [
-          "“Then I saw a second animal. It seemed like...”",
-          "“Daniel wrote, ‘I had a vision at night. I saw the...”",
-          "“While I looked, people put some thrones in their...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I saw the four winds of the sky",
+          "I prayed to him and I fasted",
+          "From his home in heaven he will accuse you",
+          "These are the words of Nehemiah, Hacaliah's son"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Daniel wrote, ‘I had a vision at night. I saw the...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "I saw the four winds of the sky",
         "reference": "Daniel 7:2",
-        "explanation": "Daniel 7:2 records: 'Daniel wrote, ‘I had a vision at night. I saw the four winds of the sky. They caused big waves in the great sea.'."
+        "explanation": "Daniel 7:2 notes: I saw the four winds of the sky."
       },
       {
         "id": "dan-7-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Daniel 7:4?",
+        "question": "In Daniel Chapter 7, what happens right after \"Daniel has a vision about four animals and a little horn\"?",
         "options": [
-          "“Then, while I looked, I saw a fourth animal...”",
-          "“I continued to watch as the little horn was...”",
-          "“The first animal seemed like a lion, but it had the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God makes all kinds of animals and birds",
+          "God takes care of his people",
+          "The tribe of Levi",
+          "Daniel sees a vision of God's court in heaven"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The first animal seemed like a lion, but it had the...”",
-        "reference": "Daniel 7:4",
-        "explanation": "Daniel 7:4 records: 'The first animal seemed like a lion, but it had the wings of an eagle. As I watched, someone pulled its wings off. They lifted it up and it stood on two feet like a man. They gave a man's mind to it.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Daniel sees a vision of God's court in heaven",
+        "reference": "Daniel 7:9–14",
+        "explanation": "After Daniel has a vision about four animals and a little horn, the narrative moves to Daniel sees a vision of God's court in heaven."
       },
       {
         "id": "dan-7-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Daniel 7:6?",
+        "question": "Which event brings Daniel Chapter 7 to a close?",
         "options": [
-          "“While I looked, people put some thrones in their...”",
-          "“I continued to watch in my vision at night...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Then I saw another animal. It seemed like a leopard, but...”"
+          "Solomon builds the temple",
+          "The Jews continue to repair the walls",
+          "Daniel learns the meaning of his vision",
+          "Do not listen to false messages"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Then I saw another animal. It seemed like a leopard, but...”",
-        "reference": "Daniel 7:6",
-        "explanation": "Daniel 7:6 records: 'Then I saw another animal. It seemed like a leopard, but it had four wings on its back. They were like a bird's wings. This animal had four heads. It received authority to rule.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Daniel learns the meaning of his vision",
+        "reference": "Daniel 7:15–28",
+        "explanation": "The final section of Daniel Chapter 7 covers Daniel learns the meaning of his vision."
       },
       {
         "id": "dan-7-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Daniel 7:8?",
+        "question": "In Daniel 7:24, the ten horns show that how many kings will rule that kingdom?",
         "options": [
-          "“I was thinking about the horns and what they might mean....”",
-          "“I continued to watch as the little horn was...”",
-          "“I, Daniel, had much trouble in my mind. The...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I was thinking about the horns and what they might mean....”",
-        "reference": "Daniel 7:8",
-        "explanation": "Daniel 7:8 records: 'I was thinking about the horns and what they might mean. Then I saw another little horn that came up among the other ten horns. It pulled out three of those other horns to make room for itself. This little horn had eyes that looked like a man's eyes. It had a mouth that spoke proud words.'."
-      },
-      {
-        "id": "dan-7-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Daniel 7:10?",
-        "options": [
-          "“I continued to watch in my vision at night...”",
-          "“A river of fire poured out from the place where he...”",
-          "“He said, “The four large animals are four kings....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "5 kings",
+          "Ten kings",
+          "30 kings",
+          "70 kings"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“A river of fire poured out from the place where he...”",
-        "reference": "Daniel 7:10",
-        "explanation": "Daniel 7:10 records: 'A river of fire poured out from the place where he was sitting. Thousands of servants were ready to do whatever he wanted. Many more thousands stood around, ready to serve him. Then the meeting of the court began. Someone opened the books to see what was in them.'."
-      },
-      {
-        "id": "dan-7-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Daniel 7:12?",
-        "options": [
-          "“I, Daniel, had much trouble in my mind. The...”",
-          "“Then I wanted to know about the fourth animal....”",
-          "“The other animals also lost their power to rule, but they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The other animals also lost their power to rule, but they...”",
-        "reference": "Daniel 7:12",
-        "explanation": "Daniel 7:12 records: 'The other animals also lost their power to rule, but they could continue to live for a certain time.'."
-      },
-      {
-        "id": "dan-7-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Daniel 7:14?",
-        "options": [
-          "“He said, “The four large animals are four kings....”",
-          "“While I was watching, the little horn attacked God's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God gave him great honour and authority to rule as king....”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“God gave him great honour and authority to rule as king....”",
-        "reference": "Daniel 7:14",
-        "explanation": "Daniel 7:14 records: 'God gave him great honour and authority to rule as king. The people of all nations and those who spoke every language agreed to serve him. He has authority to rule for ever. He will never stop being king. Nobody will be able to destroy his kingdom.'."
-      },
-      {
-        "id": "dan-7-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Daniel 7:16?",
-        "options": [
-          "“So I spoke to someone who was standing near God's throne....”",
-          "“Then I wanted to know about the fourth animal....”",
-          "“The person that I had asked told me this:...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So I spoke to someone who was standing near God's throne....”",
-        "reference": "Daniel 7:16",
-        "explanation": "Daniel 7:16 records: 'So I spoke to someone who was standing near God's throne. I asked him to explain what all these things meant. He told me the meaning of my vision.'."
-      },
-      {
-        "id": "dan-7-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Daniel 7:18?",
-        "options": [
-          "“While I was watching, the little horn attacked God's...”",
-          "“But the holy people of the Most High God will receive...”",
-          "“He will insult the Most High God. He will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But the holy people of the Most High God will receive...”",
-        "reference": "Daniel 7:18",
-        "explanation": "Daniel 7:18 records: 'But the holy people of the Most High God will receive authority to rule as kings. God's kingdom will belong to them for ever.”'."
+        "correctAnswer": "Ten kings",
+        "reference": "Daniel 7:24",
+        "explanation": "Daniel 7:24 notes ten kings in this passage."
       }
     ],
     "8": [
       {
         "id": "dan-8-q1",
         "questionNumber": 1,
-        "question": "According to Daniel 8:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Daniel Chapter 8 begin?",
         "options": [
-          "It records: “In the third year that King Belshazzar ruled Babylonia, I, Daniel...”",
-          "It begins with a prayer of thanksgiving for deliverance in Daniel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Daniel sees a vision of a sheep and a goat",
+          "God sends birds for the Israelites to eat",
+          "God leads his people through the desert",
+          "God appears again to Solomon"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “In the third year that King Belshazzar ruled Babylonia, I, Daniel...”",
-        "reference": "Daniel 8:1",
-        "explanation": "The chapter begins directly with the statement: 'In the third year that King Belshazzar ruled Babylonia, I, Daniel, had another vision. That was after the vision that I had seen before.'."
+        "correctAnswer": "Daniel sees a vision of a sheep and a goat",
+        "reference": "Daniel 8:1–14",
+        "explanation": "Daniel Chapter 8 opens with \"Daniel sees a vision of a sheep and a goat\"."
       },
       {
         "id": "dan-8-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Daniel 8:2?",
+        "question": "During \"Daniel sees a vision of a sheep and a goat\" (Daniel 8:1), what takes place?",
         "options": [
-          "“While I was thinking about this, I saw a...”",
-          "“In this vision, I saw that I was in the strong...”",
-          "“Then a little horn grew out of one of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "In the third year that King Belshazzar ruled Babylonia, I, Daniel, had another vision",
+          "We will send them quickly to their graves",
+          "The more you learn, the more you suffer",
+          "Solomon brought together many chariots and horses for his soldiers to ride"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“In this vision, I saw that I was in the strong...”",
-        "reference": "Daniel 8:2",
-        "explanation": "Daniel 8:2 records: 'In this vision, I saw that I was in the strong city of Susa, in Elam region. I was standing near the Ulai River.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "In the third year that King Belshazzar ruled Babylonia, I, Daniel, had another vision",
+        "reference": "Daniel 8:1",
+        "explanation": "Daniel 8:1 notes: in the third year that King Belshazzar ruled Babylonia, I, Daniel, had another vision."
       },
       {
         "id": "dan-8-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Daniel 8:4?",
+        "question": "During \"Daniel sees a vision of a sheep and a goat\" (Daniel 8:2), what takes place?",
         "options": [
-          "“I saw it as it attacked the sheep. It...”",
-          "“It boasted that it was more powerful than the...”",
-          "“The sheep ran towards the west, the north and the south....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Wild animals could live in its shade",
+          "I asked them to tell me what the words mean",
+          "In this vision, I saw that I was in the strong city of Susa, in Elam region",
+          "Those men could fight in the army"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The sheep ran towards the west, the north and the south....”",
-        "reference": "Daniel 8:4",
-        "explanation": "Daniel 8:4 records: 'The sheep ran towards the west, the north and the south. He used his horns to push away all other animals. No other animal could stop him. Nobody could save them from his power. He did whatever he wanted to do. He boasted about his great strength.'."
+        "correctAnswer": "In this vision, I saw that I was in the strong city of Susa, in Elam region",
+        "reference": "Daniel 8:2",
+        "explanation": "Daniel 8:2 notes: in this vision, I saw that I was in the strong city of Susa, in Elam region."
       },
       {
         "id": "dan-8-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Daniel 8:6?",
+        "question": "During \"Daniel sees a vision of a sheep and a goat\" (Daniel 8:3), what takes place?",
         "options": [
-          "“Then a little horn grew out of one of...”",
-          "“Then I heard two angels as they talked to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“It came towards the male sheep that had two horns. I...”"
+          "I looked up and I saw a male sheep that had two long horns",
+          "So they lifted him out",
+          "But then the horn broke",
+          "Suddenly there was a strong storm that came from the desert"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“It came towards the male sheep that had two horns. I...”",
-        "reference": "Daniel 8:6",
-        "explanation": "Daniel 8:6 records: 'It came towards the male sheep that had two horns. I had seen that sheep as it stood beside the river. The goat was very angry. It ran to attack the sheep with all its strength.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "I looked up and I saw a male sheep that had two long horns",
+        "reference": "Daniel 8:3",
+        "explanation": "Daniel 8:3 notes: I looked up and I saw a male sheep that had two long horns."
       },
       {
         "id": "dan-8-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Daniel 8:8?",
+        "question": "In Daniel Chapter 8, what happens after \"Daniel sees a vision of a sheep and a goat\"?",
         "options": [
-          "“The male goat boasted even more about its power. Its large...”",
-          "“It boasted that it was more powerful than the...”",
-          "“When I, Daniel, had seen the vision, I tried...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The male goat boasted even more about its power. Its large...”",
-        "reference": "Daniel 8:8",
-        "explanation": "Daniel 8:8 records: 'The male goat boasted even more about its power. Its large horn became very strong. But then the horn broke. Four other large horns came up in its place. Each of these horns pointed in a different direction.'."
-      },
-      {
-        "id": "dan-8-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Daniel 8:10?",
-        "options": [
-          "“Then I heard two angels as they talked to...”",
-          "“Its power became so great that it reached up into heaven....”",
-          "“So Gabriel came towards me, where I was standing....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Its power became so great that it reached up into heaven....”",
-        "reference": "Daniel 8:10",
-        "explanation": "Daniel 8:10 records: 'Its power became so great that it reached up into heaven. It attacked heaven's army and the stars in the sky. It threw some of them down to the ground and it stamped on them.'."
-      },
-      {
-        "id": "dan-8-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Daniel 8:12?",
-        "options": [
-          "“When I, Daniel, had seen the vision, I tried...”",
-          "“Then he said to me, ‘I will tell you...”",
-          "“God's people accepted the rule of the horn, because they had...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God's people accepted the rule of the horn, because they had...”",
-        "reference": "Daniel 8:12",
-        "explanation": "Daniel 8:12 records: 'God's people accepted the rule of the horn, because they had turned against God. They offered their sacrifices to the horn, instead of to God. The horn stopped people from believing the truth. It was able to do everything that it wanted to do.'."
-      },
-      {
-        "id": "dan-8-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Daniel 8:14?",
-        "options": [
-          "“So Gabriel came towards me, where I was standing....”",
-          "“The male goat means the kingdom of Greece. The...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The other angel answered, ‘It will continue for 2,300 evenings and...”"
+          "The Philistines take God's Covenant Box",
+          "Isaiah tells his disciples that he will trust God",
+          "God warns the Israelites that he will punish them",
+          "Gabriel explains Daniel's vision"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“The other angel answered, ‘It will continue for 2,300 evenings and...”",
-        "reference": "Daniel 8:14",
-        "explanation": "Daniel 8:14 records: 'The other angel answered, ‘It will continue for 2,300 evenings and mornings. After that, God's temple will be clean again.’'."
-      },
-      {
-        "id": "dan-8-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Daniel 8:16?",
-        "options": [
-          "“I heard a person's voice. It was coming across the Ulai...”",
-          "“Then he said to me, ‘I will tell you...”",
-          "“Near the end of the time when those kings...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I heard a person's voice. It was coming across the Ulai...”",
-        "reference": "Daniel 8:16",
-        "explanation": "Daniel 8:16 records: 'I heard a person's voice. It was coming across the Ulai River. The voice said, ‘Gabriel, help this man to understand the vision.’'."
-      },
-      {
-        "id": "dan-8-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Daniel 8:18?",
-        "options": [
-          "“The male goat means the kingdom of Greece. The...”",
-          "“While Gabriel spoke to me, I was lying with my face...”",
-          "“Because he is clever, he will completely deceive people....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“While Gabriel spoke to me, I was lying with my face...”",
-        "reference": "Daniel 8:18",
-        "explanation": "Daniel 8:18 records: 'While Gabriel spoke to me, I was lying with my face on the ground. I was asleep. But he touched me and he caused me to stand up.'."
+        "correctAnswer": "Gabriel explains Daniel's vision",
+        "reference": "Daniel 8:15–27",
+        "explanation": "Following Daniel sees a vision of a sheep and a goat, the chapter moves to gabriel explains Daniel's vision."
       }
     ],
     "9": [
       {
         "id": "dan-9-q1",
         "questionNumber": 1,
-        "question": "According to Daniel 9:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Daniel Chapter 9 begin?",
         "options": [
-          "It records: “This is what happened in the first year that Darius ruled Babylon...”",
-          "It begins with a prayer of thanksgiving for deliverance in Daniel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Saul meets Samuel",
+          "Haman prepares to kill Mordecai",
+          "What happens to wicked people",
+          "Daniel prays for his people"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is what happened in the first year that Darius ruled Babylon...”",
-        "reference": "Daniel 9:1",
-        "explanation": "The chapter begins directly with the statement: 'This is what happened in the first year that Darius ruled Babylonia. He was the son of Xerxes, a descendant of the Medes. He became the king of Babylonia.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Daniel prays for his people",
+        "reference": "Daniel 9:1–19",
+        "explanation": "Daniel Chapter 9 opens with \"Daniel prays for his people\"."
       },
       {
         "id": "dan-9-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Daniel 9:2?",
+        "question": "During \"Daniel prays for his people\" (Daniel 9:2), what takes place?",
         "options": [
-          "“We have done bad things that are wicked and...”",
-          "“In the first year that Darius was king, I, Daniel, was...”",
-          "“Our Lord God, we have turned against you. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "In the first year that Darius was king, I, Daniel, was reading God's book",
+          "50 men who belonged to the group of prophets went and they stood near the Jordan River",
+          "The people suffer as slaves of cruel enemies",
+          "These wicked men hide to attack someone"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“In the first year that Darius was king, I, Daniel, was...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "In the first year that Darius was king, I, Daniel, was reading God's book",
         "reference": "Daniel 9:2",
-        "explanation": "Daniel 9:2 records: 'In the first year that Darius was king, I, Daniel, was reading God's book. I read the message that the Lord had given to his prophet, Jeremiah. He told Jeremiah that Jerusalem would continue to be a heap of stones for 70 years.'."
+        "explanation": "Daniel 9:2 notes: in the first year that Darius was king, I, Daniel, was reading God's book."
       },
       {
         "id": "dan-9-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Daniel 9:4?",
+        "question": "In Daniel Chapter 9, what happens after \"Daniel prays for his people\"?",
         "options": [
-          "“Our Lord, you always do what is right. Today...”",
-          "“All the people of Israel have turned away from...”",
-          "“I prayed to the Lord my God. I agreed that we...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "David's baby son dies",
+          "Zechariah tells the people to turn back to God",
+          "Zechariah's vision of a woman in a basket",
+          "Gabriel tells Daniel about 70 weeks of punishment"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I prayed to the Lord my God. I agreed that we...”",
-        "reference": "Daniel 9:4",
-        "explanation": "Daniel 9:4 records: 'I prayed to the Lord my God. I agreed that we were guilty and I prayed this prayer: ‘Our Lord, you are a great God and we give you honour. In your covenant, you have promised to love your people. You continue to be faithful to those people who love you and obey your commands.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Gabriel tells Daniel about 70 weeks of punishment",
+        "reference": "Daniel 9:20–27",
+        "explanation": "Following Daniel prays for his people, the chapter moves to gabriel tells Daniel about 70 weeks of punishment."
       },
       {
         "id": "dan-9-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Daniel 9:6?",
+        "question": "According to Daniel 9:25, how many weeks are involved in this account?",
         "options": [
-          "“Our Lord God, we have turned against you. But...”",
-          "“All this trouble has come to us in the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We did not listen to your servants, the prophets. They spoke...”"
+          "20 weeks",
+          "120 weeks",
+          "7 weeks",
+          "2 weeks"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“We did not listen to your servants, the prophets. They spoke...”",
-        "reference": "Daniel 9:6",
-        "explanation": "Daniel 9:6 records: 'We did not listen to your servants, the prophets. They spoke your message to our kings, to our rulers and to our ancestors. They spoke to all the people of our nation.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "7 weeks",
+        "reference": "Daniel 9:25",
+        "explanation": "Daniel 9:25 notes 7 weeks in this passage."
       },
       {
         "id": "dan-9-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Daniel 9:8?",
+        "question": "In Daniel 9:26, after the how many weeks , people will kill the ruler that God had chosen?",
         "options": [
-          "“Our kings, our leaders and our ancestors have turned away from...”",
-          "“All the people of Israel have turned away from...”",
-          "“Our Lord God, you used your great power to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Our kings, our leaders and our ancestors have turned away from...”",
-        "reference": "Daniel 9:8",
-        "explanation": "Daniel 9:8 records: 'Our kings, our leaders and our ancestors have turned away from you, Lord. So we are very ashamed.'."
-      },
-      {
-        "id": "dan-9-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Daniel 9:10?",
-        "options": [
-          "“All this trouble has come to us in the...”",
-          "“We have not obeyed the Lord our God. You sent your...”",
-          "“Our God, please accept my prayer. Please do what...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“We have not obeyed the Lord our God. You sent your...”",
-        "reference": "Daniel 9:10",
-        "explanation": "Daniel 9:10 records: 'We have not obeyed the Lord our God. You sent your servants, the prophets, to give us your laws. But we have not lived in the way that your laws taught us.'."
-      },
-      {
-        "id": "dan-9-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Daniel 9:12?",
-        "options": [
-          "“Our Lord God, you used your great power to...”",
-          "“Lord, please listen! Lord, please forgive us. Lord, please...”",
-          "“So you have done what you promised to do to us...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "3 weeks",
+          "10 weeks",
+          "62 weeks",
+          "50 weeks"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“So you have done what you promised to do to us...”",
-        "reference": "Daniel 9:12",
-        "explanation": "Daniel 9:12 records: 'So you have done what you promised to do to us and to our rulers. You have caused us to have terrible trouble. You have punished Jerusalem with more trouble than has ever happened to any other city.'."
-      },
-      {
-        "id": "dan-9-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Daniel 9:14?",
-        "options": [
-          "“Our God, please accept my prayer. Please do what...”",
-          "“While I was praying, Gabriel came towards me. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So you were ready to punish us with this trouble. You...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So you were ready to punish us with this trouble. You...”",
-        "reference": "Daniel 9:14",
-        "explanation": "Daniel 9:14 records: 'So you were ready to punish us with this trouble. You are always right in everything that you do. You are right to punish us because we have not obeyed you.'."
-      },
-      {
-        "id": "dan-9-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Daniel 9:16?",
-        "options": [
-          "“Our Lord, please stop being angry with us. Stop punishing your...”",
-          "“Lord, please listen! Lord, please forgive us. Lord, please...”",
-          "“As soon as you started to pray, God sent...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Our Lord, please stop being angry with us. Stop punishing your...”",
-        "reference": "Daniel 9:16",
-        "explanation": "Daniel 9:16 records: 'Our Lord, please stop being angry with us. Stop punishing your own city, Jerusalem, your holy mountain. Because of our sins and the evil things that our ancestors did, other people insult us. All the people who live near us laugh at Jerusalem and your people. So please do what is right, as you always do.'."
-      },
-      {
-        "id": "dan-9-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Daniel 9:18?",
-        "options": [
-          "“While I was praying, Gabriel came towards me. He...”",
-          "“Listen to us, my God. Our towns have become heaps of...”",
-          "“I want you, Daniel, to understand this properly. There...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Listen to us, my God. Our towns have become heaps of...”",
-        "reference": "Daniel 9:18",
-        "explanation": "Daniel 9:18 records: 'Listen to us, my God. Our towns have become heaps of stones. See what has happened to the city that belongs to you. We do not ask you to do this because we are righteous people. We ask you because you are very kind.'."
+        "correctAnswer": "62 weeks",
+        "reference": "Daniel 9:26",
+        "explanation": "Daniel 9:26 notes 62 weeks in this passage."
       }
     ],
     "10": [
       {
         "id": "dan-10-q1",
         "questionNumber": 1,
-        "question": "According to Daniel 10:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Daniel Chapter 10?",
         "options": [
-          "It records: “In the third year that King Cyrus ruled Persia, God gave a messag...”",
-          "It begins with a prayer of thanksgiving for deliverance in Daniel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Daniel learns the meaning of his vision",
+          "Another angel appears to Daniel",
+          "Samuel anoints David to be king of Israel",
+          "The work of Gershon's clan"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “In the third year that King Cyrus ruled Persia, God gave a messag...”",
-        "reference": "Daniel 10:1",
-        "explanation": "The chapter begins directly with the statement: 'In the third year that King Cyrus ruled Persia, God gave a message to Daniel. (Daniel's other name was Belteshazzar.) The message was true. It was about a great war. Daniel had a vision which helped him to understand the message.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Another angel appears to Daniel",
+        "reference": "Daniel 10:1–20",
+        "explanation": "Daniel Chapter 10 centers on another angel appears to Daniel."
       },
       {
         "id": "dan-10-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Daniel 10:2?",
+        "question": "In Daniel 10:2, at that time I, Daniel, was very sad how many weeks?",
         "options": [
-          "“I looked up. I saw a man who was...”",
-          "“At that time I, Daniel, was very sad for three weeks.”",
-          "“I listened to the man's voice. When I heard...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Three weeks",
+          "5 weeks",
+          "100 weeks",
+          "120 weeks"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“At that time I, Daniel, was very sad for three weeks.”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Three weeks",
         "reference": "Daniel 10:2",
-        "explanation": "Daniel 10:2 records: 'At that time I, Daniel, was very sad for three weeks.'."
+        "explanation": "Daniel 10:2 notes three weeks in this passage."
       },
       {
         "id": "dan-10-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Daniel 10:4?",
+        "question": "In Daniel 10:3, I did not put any sweet oil on my skin or my hair until the how many weeks had finished?",
         "options": [
-          "“Only I, Daniel, saw this vision. The people who...”",
-          "“The man said, ‘Daniel, God loves you very much....”",
-          "“On the 24th day of the first month, I was standing...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "20 weeks",
+          "10 weeks",
+          "Three weeks",
+          "120 weeks"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“On the 24th day of the first month, I was standing...”",
-        "reference": "Daniel 10:4",
-        "explanation": "Daniel 10:4 records: 'On the 24th day of the first month, I was standing beside the great Tigris River.'."
+        "correctAnswer": "Three weeks",
+        "reference": "Daniel 10:3",
+        "explanation": "Daniel 10:3 notes three weeks in this passage."
       },
       {
         "id": "dan-10-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Daniel 10:6?",
+        "question": "During \"Another angel appears to Daniel\" (Daniel 10:4), what takes place?",
         "options": [
-          "“I listened to the man's voice. When I heard...”",
-          "“But the ruler of the kingdom of Persia stood...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“His body was bright like a jewel. His face shone like...”"
+          "Then King Nebuchadnezzar sent a message to all his government officers",
+          "Then the iron, the clay, the bronze, the silver and the gold all broke into pieces",
+          "On the 24th day of the first month, I was standing beside the great Tigris River",
+          "Turn away from your sins"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“His body was bright like a jewel. His face shone like...”",
-        "reference": "Daniel 10:6",
-        "explanation": "Daniel 10:6 records: 'His body was bright like a jewel. His face shone like lightning. His eyes were like flames of fire. His arms and his feet shone like bright bronze. When he spoke, his voice was very loud, like the sound of many people's voices.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "On the 24th day of the first month, I was standing beside the great Tigris River",
+        "reference": "Daniel 10:4",
+        "explanation": "Daniel 10:4 notes: on the 24th day of the first month, I was standing beside the great Tigris River."
       },
       {
         "id": "dan-10-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Daniel 10:8?",
+        "question": "During \"Another angel appears to Daniel\" (Daniel 10:5), what takes place?",
         "options": [
-          "“So I was there alone to see this great vision. All...”",
-          "“The man said, ‘Daniel, God loves you very much....”",
-          "“While he was saying this to me, I was...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So I was there alone to see this great vision. All...”",
-        "reference": "Daniel 10:8",
-        "explanation": "Daniel 10:8 records: 'So I was there alone to see this great vision. All my strength disappeared. My face became very white. I was very weak.'."
-      },
-      {
-        "id": "dan-10-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Daniel 10:10?",
-        "options": [
-          "“But the ruler of the kingdom of Persia stood...”",
-          "“Then a hand touched me. It helped me to get up...”",
-          "“I am your servant, sir. I am too weak...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The enemy army with its horses and chariots were getting very near to him",
+          "I saw a man who was wearing good linen clothes",
+          "In your covenant, you have promised to love your people",
+          "The king from the north will also have a large army"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Then a hand touched me. It helped me to get up...”",
-        "reference": "Daniel 10:10",
-        "explanation": "Daniel 10:10 records: 'Then a hand touched me. It helped me to get up on my hands and knees.'."
-      },
-      {
-        "id": "dan-10-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Daniel 10:12?",
-        "options": [
-          "“While he was saying this to me, I was...”",
-          "“He said to me, ‘Do not be afraid. God...”",
-          "“Then he said to me, ‘Daniel, do not be afraid. God...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Then he said to me, ‘Daniel, do not be afraid. God...”",
-        "reference": "Daniel 10:12",
-        "explanation": "Daniel 10:12 records: 'Then he said to me, ‘Daniel, do not be afraid. God has listened to your prayers since the time that you first turned to him. You wanted to understand about God. You put yourself under his authority. So I have come to bring the answer to your prayers.'."
-      },
-      {
-        "id": "dan-10-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Daniel 10:14?",
-        "options": [
-          "“I am your servant, sir. I am too weak...”",
-          "“In the third year that King Cyrus ruled Persia,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Now I have come to explain what will happen to your...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Now I have come to explain what will happen to your...”",
-        "reference": "Daniel 10:14",
-        "explanation": "Daniel 10:14 records: 'Now I have come to explain what will happen to your people in the future. The vision is about a future time.’'."
-      },
-      {
-        "id": "dan-10-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Daniel 10:16?",
-        "options": [
-          "“Then someone who looked like a man touched my lips. I...”",
-          "“He said to me, ‘Do not be afraid. God...”",
-          "“I did not eat any special food. I ate...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Then someone who looked like a man touched my lips. I...”",
-        "reference": "Daniel 10:16",
-        "explanation": "Daniel 10:16 records: 'Then someone who looked like a man touched my lips. I opened my mouth and I was able to speak again. So I said to the person who stood in front of me, ‘Sir, the vision makes me very afraid. My strength has disappeared.'."
-      },
-      {
-        "id": "dan-10-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Daniel 10:18?",
-        "options": [
-          "“In the third year that King Cyrus ruled Persia,...”",
-          "“The angel who looked like a man touched me again. That...”",
-          "“I looked up. I saw a man who was...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The angel who looked like a man touched me again. That...”",
-        "reference": "Daniel 10:18",
-        "explanation": "Daniel 10:18 records: 'The angel who looked like a man touched me again. That made me stronger.'."
+        "correctAnswer": "I saw a man who was wearing good linen clothes",
+        "reference": "Daniel 10:5",
+        "explanation": "Daniel 10:5 notes: I saw a man who was wearing good linen clothes."
       }
     ],
     "11": [
       {
         "id": "dan-11-q1",
         "questionNumber": 1,
-        "question": "According to Daniel 11:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Daniel Chapter 11 begin?",
         "options": [
-          "It records: “I myself helped Michael in the first year that Darius ruled as ki...”",
-          "It begins with a prayer of thanksgiving for deliverance in Daniel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God divides people from one another at Babel",
+          "God gives visions to Ezekiel",
+          "Daniel learns about future kings",
+          "Abimelech makes himself king of the Israelites"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I myself helped Michael in the first year that Darius ruled as ki...”",
-        "reference": "Daniel 11:1",
-        "explanation": "The chapter begins directly with the statement: 'I myself helped Michael in the first year that Darius ruled as king. I fought with Michael against his enemies.’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Daniel learns about future kings",
+        "reference": "Daniel 11:1–1",
+        "explanation": "Daniel Chapter 11 opens with \"Daniel learns about future kings\"."
       },
       {
         "id": "dan-11-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Daniel 11:4?",
+        "question": "In Daniel Chapter 11, what happens after \"Daniel learns about future kings\"?",
         "options": [
-          "“Later, someone from her family will become king of...”",
-          "“While he rules powerfully like that, his kingdom will quickly break...”",
-          "“Then the king of the south will be very...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God's people are guilty of many sins",
+          "Jehu kills all Ahab's descendants",
+          "The evil king of the north",
+          "Abram rescues Lot"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“While he rules powerfully like that, his kingdom will quickly break...”",
-        "reference": "Daniel 11:4",
-        "explanation": "Daniel 11:4 records: 'While he rules powerfully like that, his kingdom will quickly break into four parts. Those parts will be in all directions. His descendants will not rule his kingdom. Instead, other people will rule as kings, but their kingdoms will not be as powerful.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The evil king of the north",
+        "reference": "Daniel 11:2–20",
+        "explanation": "Following Daniel learns about future kings, the chapter moves to the evil king of the north."
       },
       {
         "id": "dan-11-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Daniel 11:8?",
+        "question": "During \"Daniel learns about future kings\" (Daniel 11:3), what takes place?",
         "options": [
-          "“Then the king of the south will be very...”",
-          "“Then the king from the north will march south...”",
-          "“He will take the images of their gods back to Egypt...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Nimrod became the first brave soldier in the world",
+          "You are very wise and clever",
+          "Then a great king will appear",
+          "I know that no secret is too difficult for you to explain"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“He will take the images of their gods back to Egypt...”",
-        "reference": "Daniel 11:8",
-        "explanation": "Daniel 11:8 records: 'He will take the images of their gods back to Egypt with him. He will also take away valuable things that they had made from gold and silver. Then for several years, he will not attack the king of the north again.'."
+        "correctAnswer": "Then a great king will appear",
+        "reference": "Daniel 11:3",
+        "explanation": "Daniel 11:3 notes: then a great king will appear."
       },
       {
         "id": "dan-11-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Daniel 11:12?",
+        "question": "In Daniel 11:20, why will this not happen in a battle or?",
         "options": [
-          "“Then the king from the north will march south...”",
-          "“So the king of the north will return to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The king of the south will boast that he has destroyed...”"
+          "Because of what his ears hear about them",
+          "Because of our sins you have caused foreign kings to rule over us",
+          "People are angry with him",
+          "Because of my own strength"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The king of the south will boast that he has destroyed...”",
-        "reference": "Daniel 11:12",
-        "explanation": "Daniel 11:12 records: 'The king of the south will boast that he has destroyed this large army. He will be proud that he has killed thousands of people. But he will not continue to win battles.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "People are angry with him",
+        "reference": "Daniel 11:20",
+        "explanation": "Daniel 11:20 explains that this will not happen in a battle or because people are angry with him."
       },
       {
         "id": "dan-11-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Daniel 11:16?",
+        "question": "According to Daniel 11:27, how many kings are involved in this account?",
         "options": [
-          "“The king who attacked from the north will do whatever he...”",
-          "“So the king of the north will return to...”",
-          "“He will agree to be friends with other leaders....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The king who attacked from the north will do whatever he...”",
-        "reference": "Daniel 11:16",
-        "explanation": "Daniel 11:16 records: 'The king who attacked from the north will do whatever he wants to do. Nobody will be able to stop him. He will march into the Beautiful Land. He will have the power to destroy it.'."
-      },
-      {
-        "id": "dan-11-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Daniel 11:20?",
-        "options": [
-          "“He will agree to be friends with other leaders....”",
-          "“Then another king will rule in the north. He will try...”",
-          "“These two kings will sit at the same table...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then another king will rule in the north. He will try...”",
-        "reference": "Daniel 11:20",
-        "explanation": "Daniel 11:20 records: 'Then another king will rule in the north. He will try to make his kingdom even greater. He will send out a cruel man to take taxes from people. But that king will soon die. This will not happen in a battle or because people are angry with him.'."
-      },
-      {
-        "id": "dan-11-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Daniel 11:24?",
-        "options": [
-          "“These two kings will sit at the same table...”",
-          "“He will send his soldiers to attack Jerusalem's strong...”",
-          "“His army will suddenly attack a region that is very rich....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“His army will suddenly attack a region that is very rich....”",
-        "reference": "Daniel 11:24",
-        "explanation": "Daniel 11:24 records: 'His army will suddenly attack a region that is very rich. The king will do things that none of his ancestors did. He will take valuable things from his enemies when he fights against them. He will share those things with the men who help him. He will make plans to attack strong cities. But he will only be able to do this for a short time.'."
-      },
-      {
-        "id": "dan-11-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Daniel 11:28?",
-        "options": [
-          "“He will send his soldiers to attack Jerusalem's strong...”",
-          "“Some of the wise leaders will suffer. As a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Then the king of the north will return to his own...”"
+          "50 kings",
+          "100 kings",
+          "7 kings",
+          "Two kings"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Then the king of the north will return to his own...”",
-        "reference": "Daniel 11:28",
-        "explanation": "Daniel 11:28 records: 'Then the king of the north will return to his own country. He will take many valuable things with him. As he returns, he will cause trouble for the people who obey God's covenant. He will do whatever he wants to do against them. Then he will continue his journey back to his own country.'."
-      },
-      {
-        "id": "dan-11-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Daniel 11:32?",
-        "options": [
-          "“The king will deceive the people who are no longer faithful...”",
-          "“Some of the wise leaders will suffer. As a...”",
-          "“He will ask a foreign god to help him...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The king will deceive the people who are no longer faithful...”",
-        "reference": "Daniel 11:32",
-        "explanation": "Daniel 11:32 records: 'The king will deceive the people who are no longer faithful to God. He will make them help him. But the people who are still faithful to God will work hard to stop him.'."
-      },
-      {
-        "id": "dan-11-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Daniel 11:36?",
-        "options": [
-          "“He will ask a foreign god to help him...”",
-          "“The king will do whatever he wants to do. He will...”",
-          "“He will take away from Egypt the gold, silver...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The king will do whatever he wants to do. He will...”",
-        "reference": "Daniel 11:36",
-        "explanation": "Daniel 11:36 records: 'The king will do whatever he wants to do. He will say that he is greater than any god. He will even say proud things to insult the God who rules all other gods. He will be successful until the time when God's anger finishes. God will finish doing what he has decided to do.'."
+        "correctAnswer": "Two kings",
+        "reference": "Daniel 11:27",
+        "explanation": "Daniel 11:27 notes two kings in this passage."
       }
     ],
     "12": [
       {
         "id": "dan-12-q1",
         "questionNumber": 1,
-        "question": "According to Daniel 12:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Daniel Chapter 12?",
         "options": [
-          "It records: “Then the angel said to me, ‘At that time God's great angel Michae...”",
-          "It begins with a prayer of thanksgiving for deliverance in Daniel",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "TheLordis the only true God",
+          "Daniel learns about the end of time",
+          "Miriam and Aaron speak against Moses",
+          "God is punishing Jerusalem's people"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Then the angel said to me, ‘At that time God's great angel Michae...”",
-        "reference": "Daniel 12:1",
-        "explanation": "The chapter begins directly with the statement: 'Then the angel said to me, ‘At that time God's great angel Michael will come. He is the leader who takes care of your people. There will be a time of great trouble. It will be worse than any trouble that has happened since God first made your nation. But many of your own people will escape from that trouble. Those are all the people whose names are written in the book.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Daniel learns about the end of time",
+        "reference": "Daniel 12:1–13",
+        "explanation": "Daniel Chapter 12 centers on Daniel learns about the end of time."
       },
       {
         "id": "dan-12-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Daniel 12:2?",
+        "question": "During \"Daniel learns about the end of time\" (Daniel 12:2), what takes place?",
         "options": [
-          "“After the angel said this, I, Daniel, looked up....”",
-          "“Many dead people who lie under the ground will become alive...”",
-          "“He said to me, ‘You must go now, Daniel....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You must break the cake into pieces and then pour olive oil on it",
+          "The Lord said to Moses",
+          "Many dead people who lie under the ground will become alive again",
+          "Did I ask you to march round the temple yards with all your animals?"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Many dead people who lie under the ground will become alive...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Many dead people who lie under the ground will become alive again",
         "reference": "Daniel 12:2",
-        "explanation": "Daniel 12:2 records: 'Many dead people who lie under the ground will become alive again. Some of them will receive life that continues for ever with God. But other people will receive shame that continues for ever.'."
+        "explanation": "Daniel 12:2 notes: many dead people who lie under the ground will become alive again."
       },
       {
         "id": "dan-12-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Daniel 12:3?",
+        "question": "During \"Daniel learns about the end of time\" (Daniel 12:3), what takes place?",
         "options": [
-          "“One of them spoke to the man who wore...”",
-          "“The time of trouble will cause many people to...”",
-          "“People who are wise will shine like the bright sky. Those...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "People who are wise will shine like the bright sky",
+          "The men of Judah's tribe said to their cousins, the men of Simeon's tribe",
+          "But they could never chase the Canaanites away completely",
+          "When the magicians, enchanters, wise men and diviners came to me, I told them the dream"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“People who are wise will shine like the bright sky. Those...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "People who are wise will shine like the bright sky",
         "reference": "Daniel 12:3",
-        "explanation": "Daniel 12:3 records: 'People who are wise will shine like the bright sky. Those who help many people to do what is right will also shine brightly for ever. They will shine like the stars in the sky at night.'."
+        "explanation": "Daniel 12:3 notes: people who are wise will shine like the bright sky."
       },
       {
         "id": "dan-12-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Daniel 12:4?",
+        "question": "In Daniel 12:11, people will suffer for 1, how many days during that time of trouble?",
         "options": [
-          "“The man who wore linen clothes lifted up both...”",
-          "“People will suffer for 1,290 days during that time...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Daniel, you must now close this message. Put seals on the...”"
+          "7 days",
+          "2 days",
+          "30 days",
+          "290 days"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Daniel, you must now close this message. Put seals on the...”",
-        "reference": "Daniel 12:4",
-        "explanation": "Daniel 12:4 records: 'Daniel, you must now close this message. Put seals on the book so that nobody can open it until it is time for the end of this world. Many people will try to understand about these things. They will travel everywhere to get more knowledge.’'."
+        "correctAnswer": "290 days",
+        "reference": "Daniel 12:11",
+        "explanation": "Daniel 12:11 notes 290 days in this passage."
       },
       {
         "id": "dan-12-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Daniel 12:5?",
+        "question": "According to Daniel 12:12, how many days are involved in this account?",
         "options": [
-          "“After the angel said this, I, Daniel, looked up. I saw...”",
-          "“I heard the man's words, but I did not...”",
-          "“But God will bless all those people who remain...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“After the angel said this, I, Daniel, looked up. I saw...”",
-        "reference": "Daniel 12:5",
-        "explanation": "Daniel 12:5 records: 'After the angel said this, I, Daniel, looked up. I saw two other people. One of them stood on the same side of the river as me. The other one stood on the other side of the river.'."
-      },
-      {
-        "id": "dan-12-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Daniel 12:6?",
-        "options": [
-          "“He said to me, ‘You must go now, Daniel....”",
-          "“One of them spoke to the man who wore linen clothes...”",
-          "“Then the angel said to me, ‘At that time...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“One of them spoke to the man who wore linen clothes...”",
-        "reference": "Daniel 12:6",
-        "explanation": "Daniel 12:6 records: 'One of them spoke to the man who wore linen clothes and who now stood above the river. He asked that man, ‘How long will it be until these wonderful things finish?’'."
-      },
-      {
-        "id": "dan-12-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Daniel 12:7?",
-        "options": [
-          "“The time of trouble will cause many people to...”",
-          "“Then the angel said to me, ‘At that time...”",
-          "“The man who wore linen clothes lifted up both his hands...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "20 days",
+          "40 days",
+          "335 days",
+          "120 days"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The man who wore linen clothes lifted up both his hands...”",
-        "reference": "Daniel 12:7",
-        "explanation": "Daniel 12:7 records: 'The man who wore linen clothes lifted up both his hands towards the sky. I heard him make a strong promise with the authority of God, who lives for ever. He said, ‘It will continue for three and a half times. Then the enemies of God's holy people will finally lose their power. That will be the end of all these events.’'."
-      },
-      {
-        "id": "dan-12-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Daniel 12:8?",
-        "options": [
-          "“People will suffer for 1,290 days during that time...”",
-          "“Many dead people who lie under the ground will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I heard the man's words, but I did not understand. So...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I heard the man's words, but I did not understand. So...”",
-        "reference": "Daniel 12:8",
-        "explanation": "Daniel 12:8 records: 'I heard the man's words, but I did not understand. So I said, ‘Sir, how will all these things finally finish?’'."
-      },
-      {
-        "id": "dan-12-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Daniel 12:9?",
-        "options": [
-          "“He said to me, ‘You must go now, Daniel. This message...”",
-          "“But God will bless all those people who remain...”",
-          "“People who are wise will shine like the bright...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“He said to me, ‘You must go now, Daniel. This message...”",
-        "reference": "Daniel 12:9",
-        "explanation": "Daniel 12:9 records: 'He said to me, ‘You must go now, Daniel. This message will remain secret until it is time for the end of this world. The seals will keep the book closed.'."
-      },
-      {
-        "id": "dan-12-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Daniel 12:10?",
-        "options": [
-          "“Then the angel said to me, ‘At that time...”",
-          "“The time of trouble will cause many people to become clean...”",
-          "“Daniel, you must now close this message. Put seals...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The time of trouble will cause many people to become clean...”",
-        "reference": "Daniel 12:10",
-        "explanation": "Daniel 12:10 records: 'The time of trouble will cause many people to become clean and pure. But wicked people will continue to do evil things. No wicked people will understand what God is doing. But wise people will understand.'."
+        "correctAnswer": "335 days",
+        "reference": "Daniel 12:12",
+        "explanation": "Daniel 12:12 notes 335 days in this passage."
       }
     ]
   }

@@ -1,765 +1,393 @@
 {
+  "book": "1 Peter",
   "bookId": "1PE",
-  "bookName": "1 Peter",
+  "totalChapters": 5,
+  "totalQuestions": 25,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "1pe-1-q1",
         "questionNumber": 1,
-        "question": "According to 1 Peter 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Peter Chapter 1 begin?",
         "options": [
-          "It records: “This letter is from me, Peter. I am an apostle of Jesus Christ. I...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Peter",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus will bring justice when he returns",
+          "John hopes to visit the believers",
+          "Peter writes to Christians in many different places",
+          "Christ is more important than anything"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This letter is from me, Peter. I am an apostle of Jesus Christ. I...”",
-        "reference": "1 Peter 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This letter is from me, Peter. I am an apostle of Jesus Christ. I am writing to you, God's own people that he has chosen. You are now living in many different places, in the regions called Pontus, Galatia, Cappadocia, Asia and Bithynia. You are living in these foreign places as strangers.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Peter writes to Christians in many different places",
+        "reference": "1 Peter 1:1–2",
+        "explanation": "1 Peter Chapter 1 opens with \"Peter writes to Christians in many different places\"."
       },
       {
         "id": "1pe-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Peter 1:2?",
+        "question": "In 1 Peter 1:2 (Peter writes to Christians in many different places), what teaching or encouragement is given?",
         "options": [
-          "“God is using his great power to keep you...”",
-          "“God the Father already decided that you should be his people....”",
-          "“You are happy now because God is saving you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "During this time, Satan tried to cause him to do wrong things",
+          "God the Father already decided that you should be his people",
+          "You do not belong here",
+          "The Lord has made them brave, so that they are not afraid to speak God's message to people"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“God the Father already decided that you should be his people....”",
+        "correctAnswer": "God the Father already decided that you should be his people",
         "reference": "1 Peter 1:2",
-        "explanation": "1 Peter 1:2 records: 'God the Father already decided that you should be his people. God's Spirit has made you special people who would obey Jesus Christ. God chose you so that Jesus Christ's blood would make you really clean. I pray that God will help you and give you peace in your minds more and more.'."
+        "explanation": "1 Peter 1:2 notes: God the Father already decided that you should be his people."
       },
       {
         "id": "1pe-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Peter 1:4?",
+        "question": "In 1 Peter 1:3, why is this possible?",
         "options": [
-          "“The purpose of these troubles is to show whether...”",
-          "“They wanted to know when God's Messiah would come...”",
-          "“We wait to receive all the good things that he has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You had obeyed the rules of God's Law",
+          "Other people did something to them",
+          "Christ's human body died on the cross",
+          "God raised Jesus Christ to new life after his death"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We wait to receive all the good things that he has...”",
-        "reference": "1 Peter 1:4",
-        "explanation": "1 Peter 1:4 records: 'We wait to receive all the good things that he has prepared for us. Nobody can ever destroy those things. Nothing can spoil them. They will never become old or less beautiful. God is keeping those things in heaven for you.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God raised Jesus Christ to new life after his death",
+        "reference": "1 Peter 1:3",
+        "explanation": "1 Peter 1:3 explains that this is possible because God raised Jesus Christ to new life after his death."
       },
       {
         "id": "1pe-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Peter 1:6?",
+        "question": "In 1 Peter Chapter 1, what happens right after \"Peter writes to Christians in many different places\"?",
         "options": [
-          "“You are happy now because God is saving you...”",
-          "“So now, prepare your minds, so that you are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“All this causes you to be very happy, even when you...”"
+          "Forgive and comfort the wicked person",
+          "Christians have a new life as they trust God",
+          "Jesus is like the most important stone in God's house",
+          "Three angels bring three messages from God"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“All this causes you to be very happy, even when you...”",
-        "reference": "1 Peter 1:6",
-        "explanation": "1 Peter 1:6 records: 'All this causes you to be very happy, even when you have troubles. For a short time now, different kinds of troubles may make you sad.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Christians have a new life as they trust God",
+        "reference": "1 Peter 1:3–12",
+        "explanation": "After Peter writes to Christians in many different places, the narrative moves to Christians have a new life as they trust God."
       },
       {
         "id": "1pe-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Peter 1:8?",
+        "question": "Which event brings 1 Peter Chapter 1 to a close?",
         "options": [
-          "“You have never seen Jesus, but still you love him. You...”",
-          "“They wanted to know when God's Messiah would come...”",
-          "“God has chosen you to be his own people....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christians should live as God's holy people",
+          "Jesus makes a man able to walk at Bethesda pool",
+          "Jesus feeds 5,000 men and their families",
+          "Christians receive a prize that will never spoil"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“You have never seen Jesus, but still you love him. You...”",
-        "reference": "1 Peter 1:8",
-        "explanation": "1 Peter 1:8 records: 'You have never seen Jesus, but still you love him. You do not see him now, but you believe in him. As a result, you are very happy. There are no words to describe how happy you are.'."
-      },
-      {
-        "id": "1pe-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Peter 1:10?",
-        "options": [
-          "“So now, prepare your minds, so that you are...”",
-          "“A long time ago, God's prophets spoke about this. They said...”",
-          "“God knows what each person has done, and he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“A long time ago, God's prophets spoke about this. They said...”",
-        "reference": "1 Peter 1:10",
-        "explanation": "1 Peter 1:10 records: 'A long time ago, God's prophets spoke about this. They said that God would be very kind to you, his people. They studied carefully to learn how God would save people.'."
-      },
-      {
-        "id": "1pe-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Peter 1:12?",
-        "options": [
-          "“God has chosen you to be his own people....”",
-          "“Instead, he bought you with the very valuable blood...”",
-          "“God showed his prophets that his messages about these things were...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God showed his prophets that his messages about these things were...”",
-        "reference": "1 Peter 1:12",
-        "explanation": "1 Peter 1:12 records: 'God showed his prophets that his messages about these things were not really to help them. Instead, God sent his message to the prophets to help you. That message is the good news about Jesus Christ which you have now heard. God sent his Holy Spirit from heaven to help people to tell the good news to you. Even the angels would like to understand more about these things.'."
-      },
-      {
-        "id": "1pe-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Peter 1:14?",
-        "options": [
-          "“God knows what each person has done, and he...”",
-          "“Yes, it is because of Christ that you now...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Obey God, like good children who obey their father. Before you...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Obey God, like good children who obey their father. Before you...”",
-        "reference": "1 Peter 1:14",
-        "explanation": "1 Peter 1:14 records: 'Obey God, like good children who obey their father. Before you knew the true message about Christ, you very much wanted to do bad things. But now you should not agree to live in that bad way.'."
-      },
-      {
-        "id": "1pe-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Peter 1:16?",
-        "options": [
-          "“In the Bible God says this: ‘You must be holy, because...”",
-          "“Instead, he bought you with the very valuable blood...”",
-          "“You now have a new life! It is not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“In the Bible God says this: ‘You must be holy, because...”",
-        "reference": "1 Peter 1:16",
-        "explanation": "1 Peter 1:16 records: 'In the Bible God says this: ‘You must be holy, because I am holy.’'."
-      },
-      {
-        "id": "1pe-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Peter 1:18?",
-        "options": [
-          "“Yes, it is because of Christ that you now...”",
-          "“Your ancestors lived in a way that did not make them...”",
-          "“This letter is from me, Peter. I am an...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Your ancestors lived in a way that did not make them...”",
-        "reference": "1 Peter 1:18",
-        "explanation": "1 Peter 1:18 records: 'Your ancestors lived in a way that did not make them truly happy. That is the way that you learned to live as well. But now God has saved you from that way of life. You know that he has bought you for himself. He did not buy you with things that do not continue for ever, like silver or gold.'."
+        "correctAnswer": "Christians should live as God's holy people",
+        "reference": "1 Peter 1:13–25",
+        "explanation": "The final section of 1 Peter Chapter 1 covers Christians should live as God's holy people."
       }
     ],
     "2": [
       {
         "id": "1pe-2-q1",
         "questionNumber": 1,
-        "question": "According to 1 Peter 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Peter Chapter 2 begin?",
         "options": [
-          "It records: “So you must refuse to do any evil things. Do not tell lies to dec...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Peter",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "John the Baptist prepares people to meet Jesus",
+          "Everyone who trusts God receives what God promised to Abraham",
+          "God's message is like good food that helps you to grow",
+          "John sees God on his throne in heaven"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “So you must refuse to do any evil things. Do not tell lies to dec...”",
-        "reference": "1 Peter 2:1",
-        "explanation": "The chapter begins directly with the statement: 'So you must refuse to do any evil things. Do not tell lies to deceive people. Do not be hypocrites. Do not be jealous of other people. Do not say bad things against other people.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God's message is like good food that helps you to grow",
+        "reference": "1 Peter 2:1–3",
+        "explanation": "1 Peter Chapter 2 opens with \"God's message is like good food that helps you to grow\"."
       },
       {
         "id": "1pe-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Peter 2:2?",
+        "question": "In 1 Peter 2:2 (God's message is like good food that helps you to grow), what teaching or encouragement is given?",
         "options": [
-          "“You yourselves are also like stones that are alive....”",
-          "“Instead, you should want to learn about God more and more....”",
-          "“But you are not like that. You are a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Instead, you should want to learn about God more and more",
+          "Ruth was his mother",
+          "God has chosen us to be his people because he is very great and very good",
+          "Trust God completely"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Instead, you should want to learn about God more and more....”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Instead, you should want to learn about God more and more",
         "reference": "1 Peter 2:2",
-        "explanation": "1 Peter 2:2 records: 'Instead, you should want to learn about God more and more. New babies always want their mothers' milk, which makes them grow strong. God's message is like good food that will make you strong in your spirits. Then you will continue to grow as believers so that God saves you.'."
+        "explanation": "1 Peter 2:2 notes: instead, you should want to learn about God more and more."
       },
       {
         "id": "1pe-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Peter 2:4?",
+        "question": "In 1 Peter Chapter 2, what happens right after \"God's message is like good food that helps you to grow\"?",
         "options": [
-          "“This stone is very valuable to you who believe...”",
-          "“My friends, remember that you are really strangers in...”",
-          "“So come to the Lord Jesus. He is like a strong...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "John the Baptist is not the Messiah",
+          "Jesus is like the most important stone in God's house",
+          "The Holy Spirit comes to believers in Samaria",
+          "Peter finishes his letter"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So come to the Lord Jesus. He is like a strong...”",
-        "reference": "1 Peter 2:4",
-        "explanation": "1 Peter 2:4 records: 'So come to the Lord Jesus. He is like a strong stone that a builder uses to build a house. But he is alive. People decided that he was not important. So they refused to accept him. But God had chosen him. To God, Jesus is very valuable.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Jesus is like the most important stone in God's house",
+        "reference": "1 Peter 2:4–12",
+        "explanation": "After God's message is like good food that helps you to grow, the narrative moves to Jesus is like the most important stone in God's house."
       },
       {
         "id": "1pe-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Peter 2:6?",
+        "question": "In 1 Peter 2:5, why will God be happy with the spiritual offerings that you give to him,?",
         "options": [
-          "“But you are not like that. You are a...”",
-          "“Obey all people who have authority in this world....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“In the Bible, God says this: ‘Look, I have chosen a...”"
+          "You are my disciples",
+          "Those men are weak, they often do wrong things",
+          "You belong to Jesus Christ",
+          "We also forgive everyone who has done wrong things to us"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“In the Bible, God says this: ‘Look, I have chosen a...”",
-        "reference": "1 Peter 2:6",
-        "explanation": "1 Peter 2:6 records: 'In the Bible, God says this: ‘Look, I have chosen a stone that is very valuable. I have chosen this stone as the most important stone, for the corner of my house in Zion. Anyone who believes in him will never become disappointed.’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "You belong to Jesus Christ",
+        "reference": "1 Peter 2:5",
+        "explanation": "1 Peter 2:5 explains that God will be happy with the spiritual offerings that you give to him, because you belong to Jesus Christ."
       },
       {
         "id": "1pe-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Peter 2:8?",
+        "question": "Which event brings 1 Peter Chapter 2 to a close?",
         "options": [
-          "“The Bible also says this: ‘This stone will cause people to...”",
-          "“My friends, remember that you are really strangers in...”",
-          "“God wants you to do only what is good....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Bible also says this: ‘This stone will cause people to...”",
-        "reference": "1 Peter 2:8",
-        "explanation": "1 Peter 2:8 records: 'The Bible also says this: ‘This stone will cause people to fall to the ground. It is a rock that will make them fall down.’ They fall down like that because they refuse to obey God's message. God already decided that this would happen to them.'."
-      },
-      {
-        "id": "1pe-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Peter 2:10?",
-        "options": [
-          "“Obey all people who have authority in this world....”",
-          "“In past times, you were not people who knew God. But...”",
-          "“Respect all people. Love the believers as you would...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“In past times, you were not people who knew God. But...”",
-        "reference": "1 Peter 2:10",
-        "explanation": "1 Peter 2:10 records: 'In past times, you were not people who knew God. But now you are God's people. In past times, God did not forgive you. But now he has been very kind to you and he has forgiven you.'."
-      },
-      {
-        "id": "1pe-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Peter 2:12?",
-        "options": [
-          "“God wants you to do only what is good....”",
-          "“This makes God happy. Maybe your master will punish...”",
-          "“You are living among people who do not know God. So...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Peter finishes his letter",
+          "Jesus causes a bad spirit to leave a man",
+          "Christians should obey people who have authority",
+          "Paul thanks God for the Christians in Colossae"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“You are living among people who do not know God. So...”",
-        "reference": "1 Peter 2:12",
-        "explanation": "1 Peter 2:12 records: 'You are living among people who do not know God. So be very careful that you always live in a good way. Sometimes these people may wrongly say that you do bad things. But if you continue to live in a good way, they will see that you really do good things. As a result, on the day when God comes as judge, they will give honour to him.'."
-      },
-      {
-        "id": "1pe-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Peter 2:14?",
-        "options": [
-          "“Respect all people. Love the believers as you would...”",
-          "“When God chose you to be his servants, he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Also obey the officers that serve the king. He has sent...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Also obey the officers that serve the king. He has sent...”",
-        "reference": "1 Peter 2:14",
-        "explanation": "1 Peter 2:14 records: 'Also obey the officers that serve the king. He has sent them to punish people who do bad things. And they praise people who do good things.'."
-      },
-      {
-        "id": "1pe-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Peter 2:16?",
-        "options": [
-          "“You are free people. But you are servants of God. So...”",
-          "“This makes God happy. Maybe your master will punish...”",
-          "“People insulted Christ, but he did not say any...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You are free people. But you are servants of God. So...”",
-        "reference": "1 Peter 2:16",
-        "explanation": "1 Peter 2:16 records: 'You are free people. But you are servants of God. So do not think, ‘Because I am free, I can do any bad thing that I want to do.’'."
-      },
-      {
-        "id": "1pe-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Peter 2:18?",
-        "options": [
-          "“When God chose you to be his servants, he...”",
-          "“You who are slaves must obey your masters. Always respect them....”",
-          "“So you must refuse to do any evil things....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You who are slaves must obey your masters. Always respect them....”",
-        "reference": "1 Peter 2:18",
-        "explanation": "1 Peter 2:18 records: 'You who are slaves must obey your masters. Always respect them. Do that to every kind of master. Obey those who are good and kind. But also obey masters who are not fair to you.'."
+        "correctAnswer": "Christians should obey people who have authority",
+        "reference": "1 Peter 2:13–25",
+        "explanation": "The final section of 1 Peter Chapter 2 covers Christians should obey people who have authority."
       }
     ],
     "3": [
       {
         "id": "1pe-3-q1",
         "questionNumber": 1,
-        "question": "According to 1 Peter 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Peter Chapter 3 begin?",
         "options": [
-          "It records: “I need to speak to you wives. You should each respect the authori...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Peter",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Peter writes to Christians in many different places",
+          "The danger of false teachers",
+          "Peter's advice to wives and husbands",
+          "Paul thanks God for Philemon's love and faith"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I need to speak to you wives. You should each respect the authori...”",
-        "reference": "1 Peter 3:1",
-        "explanation": "The chapter begins directly with the statement: 'I need to speak to you wives. You should each respect the authority of your own husband. Even if your husband does not believe God's message about Jesus Christ, you should still respect him. If you do that, he may then turn to God and believe his message. You will not need to tell him what is true. He will see the good way that you live.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Peter's advice to wives and husbands",
+        "reference": "1 Peter 3:1–7",
+        "explanation": "1 Peter Chapter 3 opens with \"Peter's advice to wives and husbands\"."
       },
       {
         "id": "1pe-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Peter 3:2?",
+        "question": "In 1 Peter 3:3 (Peter's advice to wives and husbands), what teaching or encouragement is given?",
         "options": [
-          "“That was how holy women made themselves beautiful many...”",
-          "“He will see that you obey God and that you do...”",
-          "“If people do bad things to you, do not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Now listen to me",
+          "Think about what makes you beautiful",
+          "A leader in the church serves the believers on God's behalf",
+          "Those are the things that Jesus did before God took him up into heaven"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“He will see that you obey God and that you do...”",
-        "reference": "1 Peter 3:2",
-        "explanation": "1 Peter 3:2 records: 'He will see that you obey God and that you do things that are completely good.'."
+        "correctAnswer": "Think about what makes you beautiful",
+        "reference": "1 Peter 3:3",
+        "explanation": "1 Peter 3:3 notes: think about what makes you beautiful."
       },
       {
         "id": "1pe-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Peter 3:4?",
+        "question": "In 1 Peter Chapter 3, what happens after \"Peter's advice to wives and husbands\"?",
         "options": [
-          "“You husbands must also respect your wives. Be kind...”",
-          "“Stop doing evil things. Instead, do things that are...”",
-          "“Do not only think about your body, but think about what...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christians may suffer even when they do what is right",
+          "Paul prays that the Christians will know God more",
+          "Timothy has brought news from Thessalonica to Paul",
+          "God's new covenant is possible because of Jesus"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Do not only think about your body, but think about what...”",
-        "reference": "1 Peter 3:4",
-        "explanation": "1 Peter 3:4 records: 'Do not only think about your body, but think about what you are really like inside yourself. Be patient and do not become angry easily. Then you will always continue to be beautiful. If you are beautiful in your spirit, God likes that very much.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Christians may suffer even when they do what is right",
+        "reference": "1 Peter 3:8–22",
+        "explanation": "Following Peter's advice to wives and husbands, the chapter moves to Christians may suffer even when they do what is right."
       },
       {
         "id": "1pe-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Peter 3:6?",
+        "question": "In 1 Peter 3:17, why is but that better than if you suffer?",
         "options": [
-          "“If people do bad things to you, do not...”",
-          "“If you always try to do good things, then...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Sarah was a woman like that. She obeyed her husband, Abraham....”"
+          "You have done bad things",
+          "Because of what they themselves think is right",
+          "We both belong to the Lord",
+          "You do not believe in me, God will take his kingdom away from you"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Sarah was a woman like that. She obeyed her husband, Abraham....”",
-        "reference": "1 Peter 3:6",
-        "explanation": "1 Peter 3:6 records: 'Sarah was a woman like that. She obeyed her husband, Abraham. She called him, ‘My master’. So you wives also should do what is right. Do not let anything make you afraid. Then you will be like true daughters of Sarah.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "You have done bad things",
+        "reference": "1 Peter 3:17",
+        "explanation": "1 Peter 3:17 explains that but that is better than if you suffer because you have done bad things."
       },
       {
         "id": "1pe-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Peter 3:8?",
+        "question": "In 1 Peter 3:20, God saved only how many people when the ship sailed on the deep water?",
         "options": [
-          "“Now I want to say this to you before I finish...”",
-          "“Stop doing evil things. Instead, do things that are...”",
-          "“Instead, always remember that Christ is your Lord. Let...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Eight people",
+          "5 people",
+          "100 people",
+          "7 people"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Now I want to say this to you before I finish...”",
-        "reference": "1 Peter 3:8",
-        "explanation": "1 Peter 3:8 records: 'Now I want to say this to you before I finish my letter. All of you should agree with each other in what you think. You should try to understand how other people are feeling. Love each other as brothers and sisters. Be kind to each other. Do not think that you are more important than other people.'."
-      },
-      {
-        "id": "1pe-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Peter 3:10?",
-        "options": [
-          "“If you always try to do good things, then...”",
-          "“The Bible says this: ‘Do you want to enjoy your life?...”",
-          "“God may allow you to suffer even when you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Bible says this: ‘Do you want to enjoy your life?...”",
-        "reference": "1 Peter 3:10",
-        "explanation": "1 Peter 3:10 records: 'The Bible says this: ‘Do you want to enjoy your life? Do you want to be happy? Then you must be careful not to say evil things. Do not tell any lies.'."
-      },
-      {
-        "id": "1pe-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Peter 3:12?",
-        "options": [
-          "“Instead, always remember that Christ is your Lord. Let...”",
-          "“Like this, Jesus went to the spirits who were...”",
-          "“Remember that the Lord God sees what everyone does. He takes...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Remember that the Lord God sees what everyone does. He takes...”",
-        "reference": "1 Peter 3:12",
-        "explanation": "1 Peter 3:12 records: 'Remember that the Lord God sees what everyone does. He takes care of people who do what is right. When they pray, he listens to them. But the Lord God turns against people who do evil things.’'."
-      },
-      {
-        "id": "1pe-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Peter 3:14?",
-        "options": [
-          "“God may allow you to suffer even when you...”",
-          "“That shows how God now saves you. It is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But you may suffer, even when you do what is right....”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But you may suffer, even when you do what is right....”",
-        "reference": "1 Peter 3:14",
-        "explanation": "1 Peter 3:14 records: 'But you may suffer, even when you do what is right. If that happens, God will bless you. So do not be afraid of what people may do to you. Do not worry about it.'."
-      },
-      {
-        "id": "1pe-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Peter 3:16?",
-        "options": [
-          "“But when you tell them, be kind and respect them. Do...”",
-          "“Like this, Jesus went to the spirits who were...”",
-          "“I need to speak to you wives. You should...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But when you tell them, be kind and respect them. Do...”",
-        "reference": "1 Peter 3:16",
-        "explanation": "1 Peter 3:16 records: 'But when you tell them, be kind and respect them. Do only what you know is right. Then those people will see that you live in a good way because you believe in Christ. When they say bad things against you, they will become ashamed.'."
-      },
-      {
-        "id": "1pe-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Peter 3:18?",
-        "options": [
-          "“That shows how God now saves you. It is...”",
-          "“Christ himself always did what was right. But he suffered on...”",
-          "“Think about what makes you beautiful. The way that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Christ himself always did what was right. But he suffered on...”",
-        "reference": "1 Peter 3:18",
-        "explanation": "1 Peter 3:18 records: 'Christ himself always did what was right. But he suffered on behalf of people who do what is wrong. He died once to take away all those wrong things. He did that to bring you near to God. People killed Christ's body, but God's Spirit made him alive again.'."
+        "correctAnswer": "Eight people",
+        "reference": "1 Peter 3:20",
+        "explanation": "1 Peter 3:20 notes eight people in this passage."
       }
     ],
     "4": [
       {
         "id": "1pe-4-q1",
         "questionNumber": 1,
-        "question": "According to 1 Peter 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Peter Chapter 4 begin?",
         "options": [
-          "It records: “Christ suffered while he lived in his human body. So you should p...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Peter",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus changes water into wine at a marriage party",
+          "Jesus starts to speak God's message in Galilee",
+          "The Thessalonian Christians must continue to trust God",
+          "Christians should live in a way that pleases God"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Christ suffered while he lived in his human body. So you should p...”",
-        "reference": "1 Peter 4:1",
-        "explanation": "The chapter begins directly with the statement: 'Christ suffered while he lived in his human body. So you should prepare yourselves to suffer too. Think about it in the same way that Christ did. If someone suffers in his body, he has finished with sin.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Christians should live in a way that pleases God",
+        "reference": "1 Peter 4:1–6",
+        "explanation": "1 Peter Chapter 4 opens with \"Christians should live in a way that pleases God\"."
       },
       {
         "id": "1pe-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Peter 4:2?",
+        "question": "In 1 Peter 4:2 (Christians should live in a way that pleases God), what teaching or encouragement is given?",
         "options": [
-          "“But those people will have to explain to God...”",
-          "“As a result, that person will want to do what God...”",
-          "“Always be happy to have other believers as visitors...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesse was the father of King David",
+          "As a result, that person will want to do what God wants him to do",
+          "Also, tell the older women to live in a good way",
+          "You do not belong here"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“As a result, that person will want to do what God...”",
+        "correctAnswer": "As a result, that person will want to do what God wants him to do",
         "reference": "1 Peter 4:2",
-        "explanation": "1 Peter 4:2 records: 'As a result, that person will want to do what God wants him to do. In his life in this world, he will not want to do the bad things that people think are good.'."
+        "explanation": "1 Peter 4:2 notes: as a result, that person will want to do what God wants him to do."
       },
       {
         "id": "1pe-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Peter 4:3?",
+        "question": "In 1 Peter 4:3 (Christians should live in a way that pleases God), what teaching or encouragement is given?",
         "options": [
-          "“That is why even people who have already died...”",
-          "“God has helped each of you with a certain...”",
-          "“You have already had enough time in your life to do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I taught him about Jesus while I was in prison",
+          "Amminadab was the father of Nahshon",
+          "You have already had enough time in your life to do bad things",
+          "Maybe your master will punish you when you have done nothing wrong"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“You have already had enough time in your life to do...”",
+        "correctAnswer": "You have already had enough time in your life to do bad things",
         "reference": "1 Peter 4:3",
-        "explanation": "1 Peter 4:3 records: 'You have already had enough time in your life to do bad things. Those are the kinds of things that people who do not know God like to do. You did many evil things that your bodies wanted to do. You had sex in a wrong way. You often became drunk. You went to wild parties where you drank too much alcohol. You also worshipped useless idols.'."
+        "explanation": "1 Peter 4:3 notes: you have already had enough time in your life to do bad things."
       },
       {
         "id": "1pe-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Peter 4:4?",
+        "question": "In 1 Peter Chapter 4, what happens right after \"Christians should live in a way that pleases God\"?",
         "options": [
-          "“All things in this world will soon come to...”",
-          "“Has God helped you to speak well? Then speak...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But now you no longer live in the same wicked way...”"
+          "Three angels bring three messages from God",
+          "Christians should use God's gifts to help others",
+          "Mary visits her cousin Elizabeth",
+          "The Thessalonian Christians must continue to trust God"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But now you no longer live in the same wicked way...”",
-        "reference": "1 Peter 4:4",
-        "explanation": "1 Peter 4:4 records: 'But now you no longer live in the same wicked way as those people do. They continue to enjoy those wrong things all the time. But you do not join with them. So they insult you.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Christians should use God's gifts to help others",
+        "reference": "1 Peter 4:7–11",
+        "explanation": "After Christians should live in a way that pleases God, the narrative moves to Christians should use God's gifts to help others."
       },
       {
         "id": "1pe-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Peter 4:5?",
+        "question": "Which event brings 1 Peter Chapter 4 to a close?",
         "options": [
-          "“But those people will have to explain to God what they...”",
-          "“Continue to love each other very much. That is...”",
-          "“My friends, I know that people are causing you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But those people will have to explain to God what they...”",
-        "reference": "1 Peter 4:5",
-        "explanation": "1 Peter 4:5 records: 'But those people will have to explain to God what they have done. He is ready to judge every person, whether they are alive now or they have already died.'."
-      },
-      {
-        "id": "1pe-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Peter 4:6?",
-        "options": [
-          "“Always be happy to have other believers as visitors...”",
-          "“That is why even people who have already died needed to...”",
-          "“Instead, be happy when you have trouble. Remember that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "John the Baptist is born",
+          "Christians must be ready to suffer",
+          "Paul thanks God for the lives of the Thessalonian Christians",
+          "Paul thanks God for the Christians in Colossae"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“That is why even people who have already died needed to...”",
-        "reference": "1 Peter 4:6",
-        "explanation": "1 Peter 4:6 records: 'That is why even people who have already died needed to hear the good news about Christ. Their bodies had to die, as all people must die. But they heard the good news so that their spirits could live, as God wants them to live.'."
-      },
-      {
-        "id": "1pe-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Peter 4:7?",
-        "options": [
-          "“God has helped each of you with a certain...”",
-          "“People may insult you because you belong to Christ....”",
-          "“All things in this world will soon come to an end....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“All things in this world will soon come to an end....”",
-        "reference": "1 Peter 4:7",
-        "explanation": "1 Peter 4:7 records: 'All things in this world will soon come to an end. So you must think clearly. Then you will be able to pray in a serious way.'."
-      },
-      {
-        "id": "1pe-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Peter 4:8?",
-        "options": [
-          "“Has God helped you to speak well? Then speak...”",
-          "“Do not murder anyone. Do not rob anyone. Do...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Continue to love each other very much. That is more important...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Continue to love each other very much. That is more important...”",
-        "reference": "1 Peter 4:8",
-        "explanation": "1 Peter 4:8 records: 'Continue to love each other very much. That is more important than anything else. If you love people, you will forgive them for any wrong things that they have done.'."
-      },
-      {
-        "id": "1pe-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Peter 4:9?",
-        "options": [
-          "“Always be happy to have other believers as visitors in your homes.”",
-          "“My friends, I know that people are causing you...”",
-          "“But if you receive trouble because you are a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Always be happy to have other believers as visitors in your homes.”",
-        "reference": "1 Peter 4:9",
-        "explanation": "1 Peter 4:9 records: 'Always be happy to have other believers as visitors in your homes.'."
-      },
-      {
-        "id": "1pe-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Peter 4:10?",
-        "options": [
-          "“Instead, be happy when you have trouble. Remember that...”",
-          "“God has helped each of you with a certain gift. Think...”",
-          "“The time has come when God will start to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God has helped each of you with a certain gift. Think...”",
-        "reference": "1 Peter 4:10",
-        "explanation": "1 Peter 4:10 records: 'God has helped each of you with a certain gift. Think carefully about how to use that gift from God well. Remember that God has given many different gifts to his people so that they can help each other.'."
+        "correctAnswer": "Christians must be ready to suffer",
+        "reference": "1 Peter 4:12–19",
+        "explanation": "The final section of 1 Peter Chapter 4 covers Christians must be ready to suffer."
       }
     ],
     "5": [
       {
         "id": "1pe-5-q1",
         "questionNumber": 1,
-        "question": "According to 1 Peter 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 Peter Chapter 5 begin?",
         "options": [
-          "It records: “Now I want to say something to you who are leaders of the groups ...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 Peter",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "People from many places come to Jesus",
+          "Peter writes to church leaders and young men",
+          "Herod kills John the Baptist",
+          "Paul explains how he taught God's message"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Now I want to say something to you who are leaders of the groups ...”",
-        "reference": "1 Peter 5:1",
-        "explanation": "The chapter begins directly with the statement: 'Now I want to say something to you who are leaders of the groups of believers. Like you, I am also a leader. I myself saw how people caused Christ to have great pain so that he died. One day people will see how great he really is. Then I will be among those people who join with him in heaven. So I say this to you who are leaders:'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Peter writes to church leaders and young men",
+        "reference": "1 Peter 5:1–11",
+        "explanation": "1 Peter Chapter 5 opens with \"Peter writes to church leaders and young men\"."
       },
       {
         "id": "1pe-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 Peter 5:2?",
+        "question": "In 1 Peter 5:1 (Peter writes to church leaders and young men), what teaching or encouragement is given?",
         "options": [
-          "“I want to say the same thing to you...”",
-          "“Watch over the group of believers that God has given to...”",
-          "“But you must be strong to fight against him....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Now I want to say something to you who are leaders of the groups of believers",
+          "But you are not like that",
+          "Instead, they need to understand God's purpose for us",
+          "So God will destroy them"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Watch over the group of believers that God has given to...”",
-        "reference": "1 Peter 5:2",
-        "explanation": "1 Peter 5:2 records: 'Watch over the group of believers that God has given to you. Be like a shepherd that takes care of his sheep. Lead them well because you want to do it. Do not do it only because you have to do it. Do it in the way that God wants for you. Do not be a leader because you want to receive money for yourself. Instead, do it because you want to help people.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Now I want to say something to you who are leaders of the groups of believers",
+        "reference": "1 Peter 5:1",
+        "explanation": "1 Peter 5:1 notes: now I want to say something to you who are leaders of the groups of believers."
       },
       {
         "id": "1pe-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 Peter 5:3?",
+        "question": "In 1 Peter 5:2 (Peter writes to church leaders and young men), what teaching or encouragement is given?",
         "options": [
-          "“Remember that God is strong and powerful. So be...”",
-          "“Yes, you will have trouble like this for a...”",
-          "“God has given you a group of believers to take care...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Watch over the group of believers that God has given to you",
+          "Every time that we pray, we pray for you",
+          "Long ago, Michael argued with the devil about who should have Moses' dead body",
+          "You had sex in a wrong way"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God has given you a group of believers to take care...”",
-        "reference": "1 Peter 5:3",
-        "explanation": "1 Peter 5:3 records: 'God has given you a group of believers to take care of them. Do not try to rule over them with power. Instead, show them how to live in a good way, so that they can copy you.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Watch over the group of believers that God has given to you",
+        "reference": "1 Peter 5:2",
+        "explanation": "1 Peter 5:2 notes: watch over the group of believers that God has given to you."
       },
       {
         "id": "1pe-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 Peter 5:4?",
+        "question": "In 1 Peter 5:3 (Peter writes to church leaders and young men), what teaching or encouragement is given?",
         "options": [
-          "“If you have any kind of trouble in your...”",
-          "“Yes, God rules with power for ever! Amen.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Then our master, Christ, will give you a beautiful crown when...”"
+          "God promised this good news long ago, before it happened",
+          "God has given you a group of believers to take care of them",
+          "So I could tell you strongly what you should do",
+          "The Word is full of everything that we need"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Then our master, Christ, will give you a beautiful crown when...”",
-        "reference": "1 Peter 5:4",
-        "explanation": "1 Peter 5:4 records: 'Then our master, Christ, will give you a beautiful crown when he appears. That is a great gift that will never become old or less beautiful. He is the great Shepherd who takes care of us.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God has given you a group of believers to take care of them",
+        "reference": "1 Peter 5:3",
+        "explanation": "1 Peter 5:3 notes: God has given you a group of believers to take care of them."
       },
       {
         "id": "1pe-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 Peter 5:5?",
+        "question": "In 1 Peter Chapter 5, what happens after \"Peter writes to church leaders and young men\"?",
         "options": [
-          "“I want to say the same thing to you who are...”",
-          "“Think seriously about how you live. Watch carefully for...”",
-          "“Silas has helped me to write this short letter...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Peter finishes his letter",
+          "Christians must not judge one another",
+          "John's message that comes from God",
+          "Ananias baptizes Saul"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“I want to say the same thing to you who are...”",
-        "reference": "1 Peter 5:5",
-        "explanation": "1 Peter 5:5 records: 'I want to say the same thing to you who are young men. You must respect the authority of the leaders. All of you who are believers must respect one another. Do not think that you are more important than other people. The Bible says: ‘God is against proud people. But he is kind to humble people.’'."
-      },
-      {
-        "id": "1pe-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 Peter 5:6?",
-        "options": [
-          "“But you must be strong to fight against him....”",
-          "“Remember that God is strong and powerful. So be humble in...”",
-          "“The believers here in Babylon say ‘hello’ to you....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Remember that God is strong and powerful. So be humble in...”",
-        "reference": "1 Peter 5:6",
-        "explanation": "1 Peter 5:6 records: 'Remember that God is strong and powerful. So be humble in front of him. Then he will lift you up to a good place at the right time.'."
-      },
-      {
-        "id": "1pe-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 Peter 5:7?",
-        "options": [
-          "“Yes, you will have trouble like this for a...”",
-          "“Now I want to say something to you who...”",
-          "“If you have any kind of trouble in your mind, give...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“If you have any kind of trouble in your mind, give...”",
-        "reference": "1 Peter 5:7",
-        "explanation": "1 Peter 5:7 records: 'If you have any kind of trouble in your mind, give it to God. God has promised to take care of you.'."
-      },
-      {
-        "id": "1pe-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 Peter 5:8?",
-        "options": [
-          "“Yes, God rules with power for ever! Amen.”",
-          "“Now I want to say something to you who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Think seriously about how you live. Watch carefully for danger. Remember...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Think seriously about how you live. Watch carefully for danger. Remember...”",
-        "reference": "1 Peter 5:8",
-        "explanation": "1 Peter 5:8 records: 'Think seriously about how you live. Watch carefully for danger. Remember that the devil is your enemy. He wants to hurt you. He walks about like a hungry lion. He is looking for someone to kill and then eat!'."
-      },
-      {
-        "id": "1pe-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 Peter 5:9?",
-        "options": [
-          "“But you must be strong to fight against him. Trust God...”",
-          "“Silas has helped me to write this short letter...”",
-          "“Watch over the group of believers that God has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But you must be strong to fight against him. Trust God...”",
-        "reference": "1 Peter 5:9",
-        "explanation": "1 Peter 5:9 records: 'But you must be strong to fight against him. Trust God completely. Remember this: Believers all over the world are having the same kind of trouble.'."
-      },
-      {
-        "id": "1pe-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 Peter 5:10?",
-        "options": [
-          "“The believers here in Babylon say ‘hello’ to you....”",
-          "“Yes, you will have trouble like this for a short time....”",
-          "“God has given you a group of believers to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Yes, you will have trouble like this for a short time....”",
-        "reference": "1 Peter 5:10",
-        "explanation": "1 Peter 5:10 records: 'Yes, you will have trouble like this for a short time. But after that, God will make everything right. He is completely kind and he will always help you. Because you belong to Christ, God has chosen you to live with him in heaven for ever. You will join him in that beautiful place. Then God will make you well again. He will make you strong in your spirits. You will be able to stand strongly.'."
+        "correctAnswer": "Peter finishes his letter",
+        "reference": "1 Peter 5:12–14",
+        "explanation": "Following Peter writes to church leaders and young men, the chapter moves to Peter finishes his letter."
       }
     ]
   }

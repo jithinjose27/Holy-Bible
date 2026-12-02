@@ -1,1373 +1,701 @@
 {
+  "book": "Amos",
   "bookId": "AMO",
-  "bookName": "Amos",
+  "totalChapters": 9,
+  "totalQuestions": 45,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "amo-1-q1",
         "questionNumber": 1,
-        "question": "According to Amos 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Amos Chapter 1 begin?",
         "options": [
-          "It records: “Amos was one of the shepherds who lived in the town of Tekoa. God...”",
-          "It begins with a prayer of thanksgiving for deliverance in Amos",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God gives a message to Amos",
+          "Daniel sees a vision of a sheep and a goat",
+          "The young man comes to the young woman",
+          "Joshua kills the five Amorite kings"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Amos was one of the shepherds who lived in the town of Tekoa. God...”",
-        "reference": "Amos 1:1",
-        "explanation": "The chapter begins directly with the statement: 'Amos was one of the shepherds who lived in the town of Tekoa. God showed Amos the things that would happen to the people of Israel. God did that two years before the earthquake came. It was during the time that Uzziah was the king of Judah. Joash's son, Jeroboam, was the king of Israel. This is the message that Amos received from God.'."
+        "correctAnswer": "God gives a message to Amos",
+        "reference": "Amos 1:1–2",
+        "explanation": "Amos Chapter 1 opens with \"God gives a message to Amos\"."
       },
       {
         "id": "amo-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Amos 1:2?",
+        "question": "In Amos 1:1, God did that how many years before the earthquake came?",
         "options": [
-          "“I will also break the strong gates of the...”",
-          "“Amos said, ‘The Lord speaks loudly from Zion. Yes, he shouts...”",
-          "“The Lord says, ‘The people of Tyre have done...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Two years",
+          "40 years",
+          "50 years",
+          "100 years"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Amos said, ‘The Lord speaks loudly from Zion. Yes, he shouts...”",
-        "reference": "Amos 1:2",
-        "explanation": "Amos 1:2 records: 'Amos said, ‘The Lord speaks loudly from Zion. Yes, he shouts from Jerusalem. As a result, the green fields will become dry and the grass will die. There will be nothing for the sheep to eat. Even the grass on Mount Carmel will die.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Two years",
+        "reference": "Amos 1:1",
+        "explanation": "Amos 1:1 notes two years in this passage."
       },
       {
         "id": "amo-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Amos 1:3?",
+        "question": "In Amos Chapter 1, what happens after \"God gives a message to Amos\"?",
         "options": [
-          "“The Lord says, ‘The people of Gaza have done...”",
-          "“So I will start a fire on the walls...”",
-          "“The Lord says, ‘The people of Damascus have done more and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Pleasure has no purpose",
+          "Satan talks to God about Job",
+          "David's men fight against Ish-Bosheth's men",
+          "God will punish the nations near Israel"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The Lord says, ‘The people of Damascus have done more and...”",
-        "reference": "Amos 1:3",
-        "explanation": "Amos 1:3 records: 'The Lord says, ‘The people of Damascus have done more and more wrong things. So I will certainly punish them! They have been cruel to the people of Gilead. They used their iron weapons to tear them into pieces.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God will punish the nations near Israel",
+        "reference": "Amos 1:3–15",
+        "explanation": "Following God gives a message to Amos, the chapter moves to God will punish the nations near Israel."
       },
       {
         "id": "amo-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Amos 1:4?",
+        "question": "During \"God will punish the nations near Israel\" (Amos 1:4), what takes place?",
         "options": [
-          "“So I will send a fire to burn the...”",
-          "“The Lord says, ‘The people of Edom have done...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I will send a fire to destroy the palace that King...”"
+          "But only a few plants grew",
+          "All the young women love you!",
+          "I will send a fire to destroy the palace that King Hazael built",
+          "The men of Zebulun's tribe could not chase away the people who lived in Kitron and Nahalol"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I will send a fire to destroy the palace that King...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "I will send a fire to destroy the palace that King Hazael built",
         "reference": "Amos 1:4",
-        "explanation": "Amos 1:4 records: 'I will send a fire to destroy the palace that King Hazael built. It will destroy the strong buildings of King Ben-Hadad.'."
+        "explanation": "Amos 1:4 notes: I will send a fire to destroy the palace that King Hazael built."
       },
       {
         "id": "amo-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Amos 1:5?",
+        "question": "During \"God will punish the nations near Israel\" (Amos 1:5), what takes place?",
         "options": [
-          "“I will also break the strong gates of the city of...”",
-          "“I will remove the king of Ashdod city. And...”",
-          "“So I will start a fire. And the fire...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "There will be the loud noise of trumpets",
+          "I will also break the strong gates of the city of Damascus",
+          "Then Judah's men joined with their cousins, Simeon's men",
+          "One wife was called Hannah and the other wife was called Peninnah"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I will also break the strong gates of the city of...”",
+        "correctAnswerIndex": 1,
+        "correctAnswer": "I will also break the strong gates of the city of Damascus",
         "reference": "Amos 1:5",
-        "explanation": "Amos 1:5 records: 'I will also break the strong gates of the city of Damascus. I will remove all the people who live in the Aven Valley. I will remove the king of Beth-Eden. Their enemies will take the people of Syria far away to Kir as prisoners.’ That is what the Lord says.'."
-      },
-      {
-        "id": "amo-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Amos 1:6?",
-        "options": [
-          "“The Lord says, ‘The people of Tyre have done...”",
-          "“The Lord says, ‘The people of Gaza have done more and...”",
-          "“The Lord says, ‘The people of Ammon have done...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord says, ‘The people of Gaza have done more and...”",
-        "reference": "Amos 1:6",
-        "explanation": "Amos 1:6 records: 'The Lord says, ‘The people of Gaza have done more and more wrong things. So I will certainly punish them. They caught my people and they took them away from their homes. They sold them to the people of Edom.'."
-      },
-      {
-        "id": "amo-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Amos 1:7?",
-        "options": [
-          "“So I will start a fire on the walls...”",
-          "“So I will send fire. And the fire will...”",
-          "“So I will send a fire to burn the walls of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So I will send a fire to burn the walls of...”",
-        "reference": "Amos 1:7",
-        "explanation": "Amos 1:7 records: 'So I will send a fire to burn the walls of Gaza. It will destroy the strong buildings in Gaza.'."
-      },
-      {
-        "id": "amo-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Amos 1:8?",
-        "options": [
-          "“The Lord says, ‘The people of Edom have done...”",
-          "“Amos was one of the shepherds who lived in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I will remove the king of Ashdod city. And I will...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I will remove the king of Ashdod city. And I will...”",
-        "reference": "Amos 1:8",
-        "explanation": "Amos 1:8 records: 'I will remove the king of Ashdod city. And I will remove the king who rules in Ashkelon city. I will punish the people who live in Ekron city. All the Philistines who remain will die.’ That is what the Lord God says.'."
-      },
-      {
-        "id": "amo-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Amos 1:9?",
-        "options": [
-          "“The Lord says, ‘The people of Tyre have done more and...”",
-          "“So I will start a fire. And the fire...”",
-          "“Amos was one of the shepherds who lived in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord says, ‘The people of Tyre have done more and...”",
-        "reference": "Amos 1:9",
-        "explanation": "Amos 1:9 records: 'The Lord says, ‘The people of Tyre have done more and more wrong things. So I will certainly punish them. Before, they had been friends with Israel's people. They had promised the Israelites, “We will be like brothers.” But the people of Tyre did not do what they had promised. They took my people away. They sold my people to the people of Edom and my people became slaves.'."
-      },
-      {
-        "id": "amo-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Amos 1:10?",
-        "options": [
-          "“The Lord says, ‘The people of Ammon have done...”",
-          "“So I will start a fire on the walls of Tyre....”",
-          "“Amos said, ‘The Lord speaks loudly from Zion. Yes,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So I will start a fire on the walls of Tyre....”",
-        "reference": "Amos 1:10",
-        "explanation": "Amos 1:10 records: 'So I will start a fire on the walls of Tyre. And the fire will burn all the strong buildings. It will destroy them completely.’'."
+        "explanation": "Amos 1:5 notes: I will also break the strong gates of the city of Damascus."
       }
     ],
     "2": [
       {
         "id": "amo-2-q1",
         "questionNumber": 1,
-        "question": "According to Amos 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Amos Chapter 2 begin?",
         "options": [
-          "It records: “The Lord says, ‘The people of Moab have done more and more wrong ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Amos",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Famine and wars will destroy Judah",
+          "God will punish the people of Judah",
+          "The 12 sons of Israel",
+          "God promises that his people in Babylon will return home"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The Lord says, ‘The people of Moab have done more and more wrong ...”",
-        "reference": "Amos 2:1",
-        "explanation": "The chapter begins directly with the statement: 'The Lord says, ‘The people of Moab have done more and more wrong things. So I will certainly punish them. They dug up the bones of Edom's king. They burned his bones until they became ashes.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God will punish the people of Judah",
+        "reference": "Amos 2:1–3",
+        "explanation": "Amos Chapter 2 opens with \"God will punish the people of Judah\"."
       },
       {
         "id": "amo-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Amos 2:2?",
+        "question": "During \"Amos Chapter 2\" (Amos 2:2), what takes place?",
         "options": [
-          "“So I will send fire to Judah. The fire...”",
-          "“So I will send fire to the country called Moab. The...”",
-          "“Remember the Amorites. They were big and strong. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Zion is not a beautiful city any more",
+          "The Canaanites who lived there were strong",
+          "The horns of the altar will break off and they will fall to the ground",
+          "So I will send fire to the country called Moab"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So I will send fire to the country called Moab. The...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "So I will send fire to the country called Moab",
         "reference": "Amos 2:2",
-        "explanation": "Amos 2:2 records: 'So I will send fire to the country called Moab. The fire will destroy the strong buildings in Kerioth town. The people will hear their enemies shout. And they will hear the sounds that their enemies' trumpets make. And the people will die.'."
+        "explanation": "Amos 2:2 notes: so I will send fire to the country called Moab."
       },
       {
         "id": "amo-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Amos 2:3?",
+        "question": "During \"Amos Chapter 2\" (Amos 2:3), what takes place?",
         "options": [
-          "“The Lord says, ‘The people of Israel have done...”",
-          "“I brought you out of Egypt. After that, I...”",
-          "“I will let the enemies kill the ruler of Moab. And...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I will let the enemies kill the ruler of Moab",
+          "When you sing songs to worship me, I will not listen",
+          "While you are still alive, I will do a very surprising thing",
+          "The house that I will build for our God will be a great temple"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I will let the enemies kill the ruler of Moab. And...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "I will let the enemies kill the ruler of Moab",
         "reference": "Amos 2:3",
-        "explanation": "Amos 2:3 records: 'I will let the enemies kill the ruler of Moab. And I will let them kill all its leaders too.’ That is what the Lord says.'."
+        "explanation": "Amos 2:3 notes: I will let the enemies kill the ruler of Moab."
       },
       {
         "id": "amo-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Amos 2:4?",
+        "question": "In Amos Chapter 2, what happens after \"God will punish the people of Judah\"?",
         "options": [
-          "“They are not kind to poor people and they...”",
-          "“I chose some men among you to be prophets,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord says, ‘The people of Judah have done more and...”"
+          "God will punish the people of Israel",
+          "Job says that he expects to die soon",
+          "The Jews continue to repair the walls",
+          "A test when a husband is jealous of his wife"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord says, ‘The people of Judah have done more and...”",
-        "reference": "Amos 2:4",
-        "explanation": "Amos 2:4 records: 'The Lord says, ‘The people of Judah have done more and more wrong things. So I will certainly punish them. They refused to obey my laws and my commands. They have listened to their false gods. Those are the same false gods that their ancestors served.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "God will punish the people of Israel",
+        "reference": "Amos 2:4–5",
+        "explanation": "Following God will punish the people of Judah, the chapter moves to God will punish the people of Israel."
       },
       {
         "id": "amo-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Amos 2:5?",
+        "question": "In Amos 2:10, after that, I led you through the wilderness how many years?",
         "options": [
-          "“So I will send fire to Judah. The fire will completely...”",
-          "“When they lend money to poor people, they take...”",
-          "“‘But you told the Nazirites to drink wine, like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So I will send fire to Judah. The fire will completely...”",
-        "reference": "Amos 2:5",
-        "explanation": "Amos 2:5 records: 'So I will send fire to Judah. The fire will completely burn the strong buildings that are in Jerusalem.’'."
-      },
-      {
-        "id": "amo-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Amos 2:6?",
-        "options": [
-          "“Remember the Amorites. They were big and strong. They...”",
-          "“The Lord says, ‘The people of Israel have done more and...”",
-          "“So I will punish you. A cart that has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord says, ‘The people of Israel have done more and...”",
-        "reference": "Amos 2:6",
-        "explanation": "Amos 2:6 records: 'The Lord says, ‘The people of Israel have done more and more wrong things. So I will certainly punish them. They sold righteous people for silver. And they sold poor people for only the price of shoes.'."
-      },
-      {
-        "id": "amo-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Amos 2:7?",
-        "options": [
-          "“I brought you out of Egypt. After that, I...”",
-          "“You might try to run away. But nobody will...”",
-          "“They are not kind to poor people and they do not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "14 years",
+          "20 years",
+          "40 years",
+          "7 years"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“They are not kind to poor people and they do not...”",
-        "reference": "Amos 2:7",
-        "explanation": "Amos 2:7 records: 'They are not kind to poor people and they do not help them. A father and his son have sex with the same woman. They do not respect the holy way that I want them to live.'."
-      },
-      {
-        "id": "amo-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Amos 2:8?",
-        "options": [
-          "“I chose some men among you to be prophets,...”",
-          "“Soldiers who shoot arrows will have to turn back....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“When they lend money to poor people, they take the poor...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“When they lend money to poor people, they take the poor...”",
-        "reference": "Amos 2:8",
-        "explanation": "Amos 2:8 records: 'When they lend money to poor people, they take the poor people's clothes as a guarantee. They do not return the clothes each night, as they should do. Instead, they sleep on the clothes themselves. They do that at the places where they worship their gods. The rich people take money from poor people. They use that money to buy wine for themselves. Then they drink the wine in the temples of their gods.'."
-      },
-      {
-        "id": "amo-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Amos 2:9?",
-        "options": [
-          "“Remember the Amorites. They were big and strong. They were like...”",
-          "“‘But you told the Nazirites to drink wine, like...”",
-          "“The Lord says, ‘The people of Moab have done...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Remember the Amorites. They were big and strong. They were like...”",
-        "reference": "Amos 2:9",
-        "explanation": "Amos 2:9 records: 'Remember the Amorites. They were big and strong. They were like the tallest cedar trees and the strongest oak trees. But I destroyed all of them.'."
-      },
-      {
-        "id": "amo-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Amos 2:10?",
-        "options": [
-          "“So I will punish you. A cart that has...”",
-          "“I brought you out of Egypt. After that, I led you...”",
-          "“The Lord says, ‘The people of Moab have done...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I brought you out of Egypt. After that, I led you...”",
+        "correctAnswer": "40 years",
         "reference": "Amos 2:10",
-        "explanation": "Amos 2:10 records: 'I brought you out of Egypt. After that, I led you through the wilderness for 40 years. Then I took you to the land where the Amorites lived, so that it would belong to you.'."
+        "explanation": "Amos 2:10 notes 40 years in this passage."
       }
     ],
     "3": [
       {
         "id": "amo-3-q1",
         "questionNumber": 1,
-        "question": "According to Amos 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Amos Chapter 3 begin?",
         "options": [
-          "It records: “You Israelites, listen to this message that the Lord speaks again...”",
-          "It begins with a prayer of thanksgiving for deliverance in Amos",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Elisha does some more miracles",
+          "Eliphaz warns Job again",
+          "God warns the Israelites",
+          "Zechariah's vision of four chariots"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “You Israelites, listen to this message that the Lord speaks again...”",
-        "reference": "Amos 3:1",
-        "explanation": "The chapter begins directly with the statement: 'You Israelites, listen to this message that the Lord speaks against you. This message is to all you people that he saved from Egypt.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God warns the Israelites",
+        "reference": "Amos 3:1–8",
+        "explanation": "Amos Chapter 3 opens with \"God warns the Israelites\"."
       },
       {
         "id": "amo-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Amos 3:2?",
+        "question": "According to Amos 3:3, how many people are involved in this account?",
         "options": [
-          "“If there is no food in a trap, a...”",
-          "“He says, ‘There are many nations of people on the earth....”",
-          "“Tell this message now in Ashdod city. Go to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Two people",
+          "20 people",
+          "3 people",
+          "70 people"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“He says, ‘There are many nations of people on the earth....”",
-        "reference": "Amos 3:2",
-        "explanation": "Amos 3:2 records: 'He says, ‘There are many nations of people on the earth. But I chose you alone to belong to me. So I will punish you when you do wrong things.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Two people",
+        "reference": "Amos 3:3",
+        "explanation": "Amos 3:3 notes two people in this passage."
       },
       {
         "id": "amo-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Amos 3:3?",
+        "question": "During \"God warns the Israelites\" (Amos 3:4), what takes place?",
         "options": [
-          "“Also, if the people in a city hear a...”",
-          "“The Lord says, ‘People have forgotten how to be...”",
-          "“If two people travel together, they have first agreed to meet together.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "From his home in heaven he will accuse you",
+          "If a lion roars in the forest, it means that he has killed an animal to eat",
+          "I continued to look at the four living things",
+          "Nothing remains for you to drink!"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“If two people travel together, they have first agreed to meet together.”",
-        "reference": "Amos 3:3",
-        "explanation": "Amos 3:3 records: 'If two people travel together, they have first agreed to meet together.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "If a lion roars in the forest, it means that he has killed an animal to eat",
+        "reference": "Amos 3:4",
+        "explanation": "Amos 3:4 notes: if a lion roars in the forest, it means that he has killed an animal to eat."
       },
       {
         "id": "amo-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Amos 3:4?",
+        "question": "During \"God warns the Israelites\" (Amos 3:5), what takes place?",
         "options": [
-          "“Before the Lord God decides to send trouble, he...”",
-          "“So the Lord God says, ‘Enemies will come to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“If a lion roars in the forest, it means that he...”"
+          "Raamah's sons were: Sheba and Dedan",
+          "The Lord gave me this message",
+          "If there is no food in a trap, a bird will not fly into it",
+          "The horses that pulled it were also burning with fire"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“If a lion roars in the forest, it means that he...”",
-        "reference": "Amos 3:4",
-        "explanation": "Amos 3:4 records: 'If a lion roars in the forest, it means that he has killed an animal to eat. A young lion does not shout unless he has caught something.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "If there is no food in a trap, a bird will not fly into it",
+        "reference": "Amos 3:5",
+        "explanation": "Amos 3:5 notes: if there is no food in a trap, a bird will not fly into it."
       },
       {
         "id": "amo-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Amos 3:5?",
+        "question": "In Amos Chapter 3, what happens after \"God warns the Israelites\"?",
         "options": [
-          "“If there is no food in a trap, a bird will...”",
-          "“So now the lion has roared! Everyone should be...”",
-          "“The Lord says, ‘When a lion catches a young...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“If there is no food in a trap, a bird will...”",
-        "reference": "Amos 3:5",
-        "explanation": "Amos 3:5 records: 'If there is no food in a trap, a bird will not fly into it. If the door of the trap closes, it means that it has caught something.'."
-      },
-      {
-        "id": "amo-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Amos 3:6?",
-        "options": [
-          "“Tell this message now in Ashdod city. Go to...”",
-          "“Also, if the people in a city hear a trumpet's sound,...”",
-          "“The Lord God Almighty said to me, ‘Listen! Go...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Also, if the people in a city hear a trumpet's sound,...”",
-        "reference": "Amos 3:6",
-        "explanation": "Amos 3:6 records: 'Also, if the people in a city hear a trumpet's sound, they become very afraid. If bad trouble comes to a city, it means that the Lord has sent it.'."
-      },
-      {
-        "id": "amo-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Amos 3:7?",
-        "options": [
-          "“The Lord says, ‘People have forgotten how to be...”",
-          "“I will punish them because they have not obeyed...”",
-          "“Before the Lord God decides to send trouble, he first tells...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Before the Lord God decides to send trouble, he first tells...”",
-        "reference": "Amos 3:7",
-        "explanation": "Amos 3:7 records: 'Before the Lord God decides to send trouble, he first tells his prophets about it.'."
-      },
-      {
-        "id": "amo-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Amos 3:8?",
-        "options": [
-          "“So the Lord God says, ‘Enemies will come to...”",
-          "“You Israelites, listen to this message that the Lord...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So now the lion has roared! Everyone should be afraid! The...”"
+          "The tribe of Ephraim",
+          "Rules about guilt offerings",
+          "The Israelites killed Sihon, king of Heshbon",
+          "God will punish the Israelites in Samaria"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“So now the lion has roared! Everyone should be afraid! The...”",
-        "reference": "Amos 3:8",
-        "explanation": "Amos 3:8 records: 'So now the lion has roared! Everyone should be afraid! The Lord God has spoken, so his prophets must tell his message.'."
-      },
-      {
-        "id": "amo-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Amos 3:9?",
-        "options": [
-          "“Tell this message now in Ashdod city. Go to the strong...”",
-          "“The Lord says, ‘When a lion catches a young...”",
-          "“You Israelites, listen to this message that the Lord...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Tell this message now in Ashdod city. Go to the strong...”",
-        "reference": "Amos 3:9",
-        "explanation": "Amos 3:9 records: 'Tell this message now in Ashdod city. Go to the strong cities in Egypt and speak the message there. Say this: ‘Come to the mountains in Samaria. Look at the cruel things that people are doing in Samaria. Many people are afraid.’'."
-      },
-      {
-        "id": "amo-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Amos 3:10?",
-        "options": [
-          "“The Lord God Almighty said to me, ‘Listen! Go...”",
-          "“The Lord says, ‘People have forgotten how to be honest. They...”",
-          "“He says, ‘There are many nations of people on...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord says, ‘People have forgotten how to be honest. They...”",
-        "reference": "Amos 3:10",
-        "explanation": "Amos 3:10 records: 'The Lord says, ‘People have forgotten how to be honest. They rob people and they store valuable things in their big houses. They become rich because they are so cruel.’'."
+        "correctAnswer": "God will punish the Israelites in Samaria",
+        "reference": "Amos 3:9–15",
+        "explanation": "Following God warns the Israelites, the chapter moves to God will punish the Israelites in Samaria."
       }
     ],
     "4": [
       {
         "id": "amo-4-q1",
         "questionNumber": 1,
-        "question": "According to Amos 4:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Amos Chapter 4?",
         "options": [
-          "It records: “Listen to this message, you women who live on the hill in Samaria...”",
-          "It begins with a prayer of thanksgiving for deliverance in Amos",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The musicians for the temple",
+          "Offerings for sins of a leader",
+          "God will punish the Israelites for their sins",
+          "The Israelites have not learned to obey God"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Listen to this message, you women who live on the hill in Samaria...”",
-        "reference": "Amos 4:1",
-        "explanation": "The chapter begins directly with the statement: 'Listen to this message, you women who live on the hill in Samaria. You are like fat cows that do not work hard for food. You are like the fat cows in Bashan. You do not give weak people the things that they need. You are not fair to poor people. Then you sit down and you say to your husbands, ‘Bring us more to drink.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The Israelites have not learned to obey God",
+        "reference": "Amos 4:1–13",
+        "explanation": "Amos Chapter 4 centers on the Israelites have not learned to obey God."
       },
       {
         "id": "amo-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Amos 4:2?",
+        "question": "During \"Amos Chapter 4\" (Amos 4:1), what takes place?",
         "options": [
-          "“You bring bread to say “thank you”. You even...”",
-          "“The Lord God has made this promise and he speaks only...”",
-          "“‘I sent hot winds from the east. They burned...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Listen to this message, you women who live on the hill in Samaria",
+          "So the Lord God says",
+          "You even bring lots of it and you tell everyone, You really like to do that",
+          "Then you have no money left"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord God has made this promise and he speaks only...”",
-        "reference": "Amos 4:2",
-        "explanation": "Amos 4:2 records: 'The Lord God has made this promise and he speaks only true words. He says, ‘The time will come, when your enemies will take you away with meat hooks and fish hooks.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Listen to this message, you women who live on the hill in Samaria",
+        "reference": "Amos 4:1",
+        "explanation": "Amos 4:1 notes: listen to this message, you women who live on the hill in Samaria."
       },
       {
         "id": "amo-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Amos 4:3?",
+        "question": "During \"Amos Chapter 4\" (Amos 4:2), what takes place?",
         "options": [
-          "“‘Earlier I made you hungry in all your cities....”",
-          "“‘I caused many people among you to become very...”",
-          "“There are places in your city's walls where people have broken...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Hear the Lord, those who live in heaven!",
+          "I saw something over the heads of the living things",
+          "The Lord God has made this promise and he speaks only true words",
+          "I will cry aloud like a wild dog"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“There are places in your city's walls where people have broken...”",
-        "reference": "Amos 4:3",
-        "explanation": "Amos 4:3 records: 'There are places in your city's walls where people have broken the walls. Your enemies will pull you through those places and they will throw you out towards Harmon. None of you will stay here.’'."
+        "correctAnswer": "The Lord God has made this promise and he speaks only true words",
+        "reference": "Amos 4:2",
+        "explanation": "Amos 4:2 notes: the Lord God has made this promise and he speaks only true words."
       },
       {
         "id": "amo-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Amos 4:4?",
+        "question": "During \"Amos Chapter 4\" (Amos 4:3), what takes place?",
         "options": [
-          "“‘Three months before your food was ready to pick,...”",
-          "“‘I killed many people among you, as I destroyed...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord also says, ‘You like to go to Bethel. You...”"
+          "There are places in your city's walls where people have broken the walls",
+          "Then he must put his hand on the animal's head",
+          "I will make the earth become dark in the daytime",
+          "You were the first people in Judah to copy Israel's sins"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord also says, ‘You like to go to Bethel. You...”",
-        "reference": "Amos 4:4",
-        "explanation": "Amos 4:4 records: 'The Lord also says, ‘You like to go to Bethel. You say that it is your holy place. And when you go there, you do wrong things. So go there, if you must, and do your bad things. Go to Gilgal, if you must, and do more bad things there. You bring your sacrifices there every morning as a gift. But that does not make me happy. Every three days, you bring your gifts. But that also does not make me happy.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "There are places in your city's walls where people have broken the walls",
+        "reference": "Amos 4:3",
+        "explanation": "Amos 4:3 notes: there are places in your city's walls where people have broken the walls."
       },
       {
         "id": "amo-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Amos 4:5?",
+        "question": "According to Amos 4:4, how many days are involved in this account?",
         "options": [
-          "“You bring bread to say “thank you”. You even bring lots...”",
-          "“People became weak. They went from city to city...”",
-          "“‘So I will send trouble to you Israelites again....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You bring bread to say “thank you”. You even bring lots...”",
-        "reference": "Amos 4:5",
-        "explanation": "Amos 4:5 records: 'You bring bread to say “thank you”. You even bring lots of it and you tell everyone, “Look at how much I have brought.” You really like to do that. So continue to do it, but it does not make me happy.’ The Lord God says this!'."
-      },
-      {
-        "id": "amo-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Amos 4:6?",
-        "options": [
-          "“‘I sent hot winds from the east. They burned...”",
-          "“‘Earlier I made you hungry in all your cities. There was...”",
-          "“Listen to this message, you women who live on...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“‘Earlier I made you hungry in all your cities. There was...”",
-        "reference": "Amos 4:6",
-        "explanation": "Amos 4:6 records: '‘Earlier I made you hungry in all your cities. There was no food anywhere. But you did not start to pray to me again.’ The Lord says this!'."
-      },
-      {
-        "id": "amo-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Amos 4:7?",
-        "options": [
-          "“‘I caused many people among you to become very...”",
-          "“Listen to this message, you women who live on...”",
-          "“‘Three months before your food was ready to pick, I did...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“‘Three months before your food was ready to pick, I did...”",
-        "reference": "Amos 4:7",
-        "explanation": "Amos 4:7 records: '‘Three months before your food was ready to pick, I did not send rain. So all the food became too dry. Sometimes I sent rain to one city, but I did not send it to other cities. I sent rain to one person's land, but I did not send it to another person's land. So that other person's land became too dry.'."
-      },
-      {
-        "id": "amo-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Amos 4:8?",
-        "options": [
-          "“‘I killed many people among you, as I destroyed...”",
-          "“The Lord God has made this promise and he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“People became weak. They went from city to city to look...”"
+          "30 days",
+          "120 days",
+          "5 days",
+          "Three days"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“People became weak. They went from city to city to look...”",
-        "reference": "Amos 4:8",
-        "explanation": "Amos 4:8 records: 'People became weak. They went from city to city to look for water. They were almost too weak to walk. There was not enough water. But still you did not start to pray to me again.’ The Lord says this!'."
-      },
-      {
-        "id": "amo-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Amos 4:9?",
-        "options": [
-          "“‘I sent hot winds from the east. They burned the small...”",
-          "“‘So I will send trouble to you Israelites again....”",
-          "“There are places in your city's walls where people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“‘I sent hot winds from the east. They burned the small...”",
-        "reference": "Amos 4:9",
-        "explanation": "Amos 4:9 records: '‘I sent hot winds from the east. They burned the small plants, so those plants died. Worms made the other plants sick. So the other plants died. Locusts ate your trees that give fruit. But still you did not start to pray to me again.’ The Lord says this!'."
-      },
-      {
-        "id": "amo-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Amos 4:10?",
-        "options": [
-          "“Listen to this message, you women who live on...”",
-          "“‘I caused many people among you to become very sick. It...”",
-          "“The Lord also says, ‘You like to go to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“‘I caused many people among you to become very sick. It...”",
-        "reference": "Amos 4:10",
-        "explanation": "Amos 4:10 records: '‘I caused many people among you to become very sick. It was like what happened many years ago in Egypt. At that time, very many people got sick. Then I sent soldiers to you. And they killed your young men and they took away your horses. The smell from dead bodies was very bad. But you still did not start to pray to me again.’ The Lord says this!'."
+        "correctAnswer": "Three days",
+        "reference": "Amos 4:4",
+        "explanation": "Amos 4:4 notes three days in this passage."
       }
     ],
     "5": [
       {
         "id": "amo-5-q1",
         "questionNumber": 1,
-        "question": "According to Amos 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Amos Chapter 5 begin?",
         "options": [
-          "It records: “You people of Israel's family, listen to the sad song that I will...”",
-          "It begins with a prayer of thanksgiving for deliverance in Amos",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God promises to send trouble to his people",
+          "Joshua attacks other cities and he takes them",
+          "Ezekiel has a vision of disgusting things in God's temple",
+          "The Israelites must turn away from their sins"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “You people of Israel's family, listen to the sad song that I will...”",
-        "reference": "Amos 5:1",
-        "explanation": "The chapter begins directly with the statement: 'You people of Israel's family, listen to the sad song that I will sing about you:'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The Israelites must turn away from their sins",
+        "reference": "Amos 5:1–17",
+        "explanation": "Amos Chapter 5 opens with \"The Israelites must turn away from their sins\"."
       },
       {
         "id": "amo-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Amos 5:2?",
+        "question": "During \"The Israelites must turn away from their sins\" (Amos 5:5), what takes place?",
         "options": [
-          "“Do not go to Bethel, Gilgal, or Beersheba. Do...”",
-          "“‘You are like a young woman who died young, without children....”",
-          "“He quickly destroys strong people. He knocks down their...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Elijah took off his coat",
+          "Do not go to Bethel, Gilgal, or Beersheba",
+          "I will destroy all their houses, the homes that they live in during the winter",
+          "Adam, Seth, Enosh"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“‘You are like a young woman who died young, without children....”",
-        "reference": "Amos 5:2",
-        "explanation": "Amos 5:2 records: '‘You are like a young woman who died young, without children. Now you have fallen down and you will not rise up again. You lie there on the ground. There is nobody there to help you to get up.’'."
+        "correctAnswer": "Do not go to Bethel, Gilgal, or Beersheba",
+        "reference": "Amos 5:5",
+        "explanation": "Amos 5:5 notes: do not go to Bethel, Gilgal, or Beersheba."
       },
       {
         "id": "amo-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Amos 5:4?",
+        "question": "In Amos Chapter 5, what happens right after \"The Israelites must turn away from their sins\"?",
         "options": [
-          "“You people change what is right and true to...”",
-          "“You cheat poor people so that they pay too...”",
-          "“To the people of Israel's family, the Lord says, ‘Come back...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The great day of theLordwill bring punishment",
+          "Elisha again helps the rich woman of Shunem",
+          "Boaz makes an agreement to marry Ruth",
+          "Worship God and obey him"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“To the people of Israel's family, the Lord says, ‘Come back...”",
-        "reference": "Amos 5:4",
-        "explanation": "Amos 5:4 records: 'To the people of Israel's family, the Lord says, ‘Come back to me and you will live.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "The great day of theLordwill bring punishment",
+        "reference": "Amos 5:18–20",
+        "explanation": "After the Israelites must turn away from their sins, the narrative moves to the great day of theLordwill bring punishment."
       },
       {
         "id": "amo-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Amos 5:6?",
+        "question": "Which event brings Amos Chapter 5 to a close?",
         "options": [
-          "“He quickly destroys strong people. He knocks down their...”",
-          "“This is such an evil time that clever people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Return to the Lord and you will live. If you do...”"
+          "God wants his people to do what is right",
+          "The tribe of Ephraim",
+          "God will destroy Babylon",
+          "Job's friend Bildad gives him advice"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Return to the Lord and you will live. If you do...”",
-        "reference": "Amos 5:6",
-        "explanation": "Amos 5:6 records: 'Return to the Lord and you will live. If you do not do that, he will come like fire to punish you. He will completely destroy Joseph's descendants. Bethel and all its people will burn. Nobody will be able to stop the fire.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "God wants his people to do what is right",
+        "reference": "Amos 5:21–27",
+        "explanation": "The final section of Amos Chapter 5 covers God wants his people to do what is right."
       },
       {
         "id": "amo-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Amos 5:8?",
+        "question": "In Amos 5:25, I led you through the wilderness how many years?",
         "options": [
-          "“The Lord made the groups of stars called Pleiades and Orion....”",
-          "“You cheat poor people so that they pay too...”",
-          "“Hate evil things and love good things. When you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord made the groups of stars called Pleiades and Orion....”",
-        "reference": "Amos 5:8",
-        "explanation": "Amos 5:8 records: 'The Lord made the groups of stars called Pleiades and Orion. The Lord changes the night into dawn, and he changes the day back to night again. He takes the water in the sea, and he pours it out as rain on the earth. The Lord is his name!'."
-      },
-      {
-        "id": "amo-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Amos 5:10?",
-        "options": [
-          "“This is such an evil time that clever people...”",
-          "“‘You Israelites hate honest judges. You laugh at anyone who speaks...”",
-          "“In every field and garden, people will be weeping,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "5 years",
+          "40 years",
+          "2 years",
+          "120 years"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“‘You Israelites hate honest judges. You laugh at anyone who speaks...”",
-        "reference": "Amos 5:10",
-        "explanation": "Amos 5:10 records: '‘You Israelites hate honest judges. You laugh at anyone who speaks the truth.'."
-      },
-      {
-        "id": "amo-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Amos 5:12?",
-        "options": [
-          "“Hate evil things and love good things. When you...”",
-          "“Nobody will escape! It will be like a man...”",
-          "“I, the Lord, know all the wrong things that you have...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I, the Lord, know all the wrong things that you have...”",
-        "reference": "Amos 5:12",
-        "explanation": "Amos 5:12 records: 'I, the Lord, know all the wrong things that you have done. They are very many and they are very bad. You are cruel to good people. You take bribes to tell lies. Sometimes a person gives money to you to make you tell lies. As a result, poor people do not receive justice.'."
-      },
-      {
-        "id": "amo-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Amos 5:14?",
-        "options": [
-          "“In every field and garden, people will be weeping,...”",
-          "“The Lord says, ‘When you have your festivals, I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You say that the Lord God Almighty is with you. Stop...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“You say that the Lord God Almighty is with you. Stop...”",
-        "reference": "Amos 5:14",
-        "explanation": "Amos 5:14 records: 'You say that the Lord God Almighty is with you. Stop doing evil things. Do good things, so that you will live. Then the Lord God Almighty will really be with you, as you say.'."
-      },
-      {
-        "id": "amo-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Amos 5:16?",
-        "options": [
-          "“The Lord, the Lord God Almighty says, ‘All the people will...”",
-          "“Nobody will escape! It will be like a man...”",
-          "“When you sing songs to worship me, I will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord, the Lord God Almighty says, ‘All the people will...”",
-        "reference": "Amos 5:16",
-        "explanation": "Amos 5:16 records: 'The Lord, the Lord God Almighty says, ‘All the people will be sad. They will weep and cry loudly in all the streets. They will tell the farmers to weep with them. They will tell the singers to sing sad songs for them.'."
-      },
-      {
-        "id": "amo-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Amos 5:18?",
-        "options": [
-          "“The Lord says, ‘When you have your festivals, I...”",
-          "“You want the great day of the Lord to come. But...”",
-          "“You people of Israel's family, listen to me! I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You want the great day of the Lord to come. But...”",
-        "reference": "Amos 5:18",
-        "explanation": "Amos 5:18 records: 'You want the great day of the Lord to come. But it will be very bad for you! You think that God will punish your enemies on that day. But that day will not bring light to you, it will bring darkness.'."
+        "correctAnswer": "40 years",
+        "reference": "Amos 5:25",
+        "explanation": "Amos 5:25 notes 40 years in this passage."
       }
     ],
     "6": [
       {
         "id": "amo-6-q1",
         "questionNumber": 1,
-        "question": "According to Amos 6:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Amos Chapter 6?",
         "options": [
-          "It records: “Trouble is coming to you people who live in Zion and on Samaria's...”",
-          "It begins with a prayer of thanksgiving for deliverance in Amos",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God commands his people to build the temple",
+          "God promises to send trouble to his people",
+          "Ehud leads the Israelites",
+          "David's wife Michal argues with him"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Trouble is coming to you people who live in Zion and on Samaria's...”",
-        "reference": "Amos 6:1",
-        "explanation": "The chapter begins directly with the statement: 'Trouble is coming to you people who live in Zion and on Samaria's hill. You think that you are safe. You think that you are important people who live in the best nation on earth. Israelite people respect you as their leaders.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God promises to send trouble to his people",
+        "reference": "Amos 6:1–14",
+        "explanation": "Amos Chapter 6 centers on God promises to send trouble to his people."
       },
       {
         "id": "amo-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Amos 6:2?",
+        "question": "During \"God promises to send trouble to his people\" (Amos 6:1), what takes place?",
         "options": [
-          "“Like King David, you play music on your harps...”",
-          "“Go and look at Calneh city. Go and look at Hamath...”",
-          "“At that time, if ten people are safe together...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Then King Cyrus brought the valuable things that King Nebuchadnezzar had taken from the Lord's",
+          "Trouble is coming to you people who live in Zion and on Samaria's hill",
+          "The Lord has spoken this command about you, king of Assyria",
+          "Yes, you are beautiful and your eyes are like doves"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Go and look at Calneh city. Go and look at Hamath...”",
-        "reference": "Amos 6:2",
-        "explanation": "Amos 6:2 records: 'Go and look at Calneh city. Go and look at Hamath city. Then go and look at Gath city, where the Philistines live. Are your cities stronger than their cities? Do you have more land than they do?'."
+        "correctAnswer": "Trouble is coming to you people who live in Zion and on Samaria's hill",
+        "reference": "Amos 6:1",
+        "explanation": "Amos 6:1 notes: trouble is coming to you people who live in Zion and on Samaria's hill."
       },
       {
         "id": "amo-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Amos 6:3?",
+        "question": "During \"God promises to send trouble to his people\" (Amos 6:2), what takes place?",
         "options": [
-          "“You drink lots of wine. You put beautiful oils...”",
-          "“When a man comes to carry a dead body...”",
-          "“You refuse to think that trouble might come to you. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Mithredath was the officer who took care of all Persia's riches",
+          "But as for those who serve the Lord as their king",
+          "Jerusalem is now like a hut in a vineyard or in a field of crops",
+          "Go and look at Calneh city"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“You refuse to think that trouble might come to you. But...”",
-        "reference": "Amos 6:3",
-        "explanation": "Amos 6:3 records: 'You refuse to think that trouble might come to you. But the cruel things that you do are causing trouble to come very soon.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Go and look at Calneh city",
+        "reference": "Amos 6:2",
+        "explanation": "Amos 6:2 notes: go and look at Calneh city."
       },
       {
         "id": "amo-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Amos 6:4?",
+        "question": "During \"God promises to send trouble to his people\" (Amos 6:3), what takes place?",
         "options": [
-          "“You will be the first people that your enemies...”",
-          "“When the Lord gives his command, enemies will destroy...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You lie on beautiful, expensive beds. You do not work, but...”"
+          "I am weak with love",
+          "During the third year that he ruled, he gave a big feast for his leaders and officers",
+          "The king gave plenty of his own wine to everyone to drink",
+          "You refuse to think that trouble might come to you"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“You lie on beautiful, expensive beds. You do not work, but...”",
-        "reference": "Amos 6:4",
-        "explanation": "Amos 6:4 records: 'You lie on beautiful, expensive beds. You do not work, but you rest all the time. You eat fat young sheep and calves.'."
+        "correctAnswer": "You refuse to think that trouble might come to you",
+        "reference": "Amos 6:3",
+        "explanation": "Amos 6:3 notes: you refuse to think that trouble might come to you."
       },
       {
         "id": "amo-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Amos 6:5?",
+        "question": "In Amos 6:9, at that time, if how many people are safe together in one house, they will all die?",
         "options": [
-          "“Like King David, you play music on your harps and you...”",
-          "“The Lord God Almighty has promised that this will...”",
-          "“Horses cannot run on rocks. People do not try...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Like King David, you play music on your harps and you...”",
-        "reference": "Amos 6:5",
-        "explanation": "Amos 6:5 records: 'Like King David, you play music on your harps and you sing new songs.'."
-      },
-      {
-        "id": "amo-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Amos 6:6?",
-        "options": [
-          "“At that time, if ten people are safe together...”",
-          "“You drink lots of wine. You put beautiful oils on your...”",
-          "“You are proud because you won against Lo-Debar and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You drink lots of wine. You put beautiful oils on your...”",
-        "reference": "Amos 6:6",
-        "explanation": "Amos 6:6 records: 'You drink lots of wine. You put beautiful oils on your bodies. But you are not sad that Joseph's descendants are destroying themselves as a nation.'."
-      },
-      {
-        "id": "amo-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Amos 6:7?",
-        "options": [
-          "“When a man comes to carry a dead body...”",
-          "“Trouble is coming to you people who live in...”",
-          "“You will be the first people that your enemies will take...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "50 people",
+          "12 people",
+          "Ten people",
+          "5 people"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“You will be the first people that your enemies will take...”",
-        "reference": "Amos 6:7",
-        "explanation": "Amos 6:7 records: 'You will be the first people that your enemies will take away as prisoners. You will no longer enjoy your feasts and wild parties.'."
-      },
-      {
-        "id": "amo-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Amos 6:8?",
-        "options": [
-          "“When the Lord gives his command, enemies will destroy...”",
-          "“Trouble is coming to you people who live in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord God Almighty has promised that this will surely happen....”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord God Almighty has promised that this will surely happen....”",
-        "reference": "Amos 6:8",
-        "explanation": "Amos 6:8 records: 'The Lord God Almighty has promised that this will surely happen. He has spoken this strong message: ‘The Israelites think that they are very strong. But I have turned against them. I hate their strong buildings. So I will give their great city of Samaria and everything in it to their enemies.’'."
-      },
-      {
-        "id": "amo-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Amos 6:9?",
-        "options": [
-          "“At that time, if ten people are safe together in one...”",
-          "“Horses cannot run on rocks. People do not try...”",
-          "“Go and look at Calneh city. Go and look...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“At that time, if ten people are safe together in one...”",
+        "correctAnswer": "Ten people",
         "reference": "Amos 6:9",
-        "explanation": "Amos 6:9 records: 'At that time, if ten people are safe together in one house, they will all die.'."
-      },
-      {
-        "id": "amo-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Amos 6:10?",
-        "options": [
-          "“You are proud because you won against Lo-Debar and...”",
-          "“When a man comes to carry a dead body outside to...”",
-          "“You refuse to think that trouble might come to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“When a man comes to carry a dead body outside to...”",
-        "reference": "Amos 6:10",
-        "explanation": "Amos 6:10 records: 'When a man comes to carry a dead body outside to burn it, he will ask his relative, ‘Is there anyone with you in the house?’ The relative will answer, ‘No.’ Then the man will say, ‘Be quiet! Do not speak the name of the Lord!’'."
+        "explanation": "Amos 6:9 notes ten people in this passage."
       }
     ],
     "7": [
       {
         "id": "amo-7-q1",
         "questionNumber": 1,
-        "question": "According to Amos 7:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Amos Chapter 7 begin?",
         "options": [
-          "It records: “The Lord God showed a vision to me. I saw a crowd of locusts. The...”",
-          "It begins with a prayer of thanksgiving for deliverance in Amos",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jonathan attacks the Philistines at Geba",
+          "A song to praise God for his faithful love",
+          "An enemy from the north will attack Judah",
+          "Amos has a vision of locusts"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The Lord God showed a vision to me. I saw a crowd of locusts. The...”",
-        "reference": "Amos 7:1",
-        "explanation": "The chapter begins directly with the statement: 'The Lord God showed a vision to me. I saw a crowd of locusts. The Lord was ready to send them to destroy the crops in the fields. They would come after we had taken the early crops to give to the king. Then the later crops were beginning to make grain.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Amos has a vision of locusts",
+        "reference": "Amos 7:1–3",
+        "explanation": "Amos Chapter 7 opens with \"Amos has a vision of locusts\"."
       },
       {
         "id": "amo-7-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Amos 7:2?",
+        "question": "During \"Amos has a vision of locusts\" (Amos 7:2), what takes place?",
         "options": [
-          "“I said, ‘Lord God, please do not do that!...”",
-          "“I saw that the locusts came and they ate everything. I...”",
-          "“I will send enemies to destroy the holy places...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You would not believe it even if someone told you",
+          "Mahlon married a woman called Ruth",
+          "But they made the Canaanites who lived among them do hard work for them",
+          "I saw that the locusts came and they ate everything"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I saw that the locusts came and they ate everything. I...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "I saw that the locusts came and they ate everything",
         "reference": "Amos 7:2",
-        "explanation": "Amos 7:2 records: 'I saw that the locusts came and they ate everything. I asked the Lord, ‘Lord God, please forgive your people. We cannot continue to live if those locusts destroy our food. We are too weak!’'."
+        "explanation": "Amos 7:2 notes: I saw that the locusts came and they ate everything."
       },
       {
         "id": "amo-7-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Amos 7:3?",
+        "question": "In Amos Chapter 7, what happens right after \"Amos has a vision of locusts\"?",
         "options": [
-          "“Then the Lord decided not to do it. He...”",
-          "“Amaziah was a priest at the holy place called...”",
-          "“Then the Lord decided not to do it. He said to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "King David's descendant will bring peace",
+          "God warns the Israelites about their sin",
+          "God says that Israel is guilty",
+          "Amos has a vision of fire"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Then the Lord decided not to do it. He said to...”",
-        "reference": "Amos 7:3",
-        "explanation": "Amos 7:3 records: 'Then the Lord decided not to do it. He said to me, ‘That will not happen.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Amos has a vision of fire",
+        "reference": "Amos 7:4–6",
+        "explanation": "After amos has a vision of locusts, the narrative moves to amos has a vision of fire."
       },
       {
         "id": "amo-7-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Amos 7:4?",
+        "question": "In Amos Chapter 7, what happens right after \"Amos has a vision of fire\"?",
         "options": [
-          "“Then the Lord showed this vision to me. The...”",
-          "“Amos is saying, “Our enemies will kill King Jeroboam....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“After that, the Lord God showed to me a vision of...”"
+          "Amos has a vision of a wall that God measures",
+          "A promise that God will rescue Israel",
+          "The Syrian army attacks Samaria",
+          "More of Solomon's proverbs"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“After that, the Lord God showed to me a vision of...”",
-        "reference": "Amos 7:4",
-        "explanation": "Amos 7:4 records: 'After that, the Lord God showed to me a vision of a fire. He was ready to send it to punish us. I saw that it caused the deep sea to become dry. It also burnt all the land.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Amos has a vision of a wall that God measures",
+        "reference": "Amos 7:7–9",
+        "explanation": "After amos has a vision of fire, the narrative moves to amos has a vision of a wall that God measures."
       },
       {
         "id": "amo-7-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Amos 7:5?",
+        "question": "Which event brings Amos Chapter 7 to a close?",
         "options": [
-          "“I said, ‘Lord God, please do not do that! Your people...”",
-          "“He asked me, ‘Amos, what do you see?’ I...”",
-          "“Then Amaziah said to Amos, ‘Go away, you prophet!...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I said, ‘Lord God, please do not do that! Your people...”",
-        "reference": "Amos 7:5",
-        "explanation": "Amos 7:5 records: 'I said, ‘Lord God, please do not do that! Your people cannot continue to live. We are too weak!’'."
-      },
-      {
-        "id": "amo-7-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Amos 7:6?",
-        "options": [
-          "“I will send enemies to destroy the holy places...”",
-          "“Then the Lord decided not to do it. He said to...”",
-          "“Do not speak God's message here in Bethel any...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Famine and wars will destroy Judah",
+          "Amaziah speaks against Amos",
+          "Keep away from sin",
+          "The descendants of Ram"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Then the Lord decided not to do it. He said to...”",
-        "reference": "Amos 7:6",
-        "explanation": "Amos 7:6 records: 'Then the Lord decided not to do it. He said to me, ‘That too will not happen.’'."
-      },
-      {
-        "id": "amo-7-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Amos 7:7?",
-        "options": [
-          "“Amaziah was a priest at the holy place called...”",
-          "“Then Amos answered Amaziah, ‘My job was not as...”",
-          "“Then the Lord showed this vision to me. The Lord God...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Then the Lord showed this vision to me. The Lord God...”",
-        "reference": "Amos 7:7",
-        "explanation": "Amos 7:7 records: 'Then the Lord showed this vision to me. The Lord God was standing next to a wall. In his hand was a string with a heavy weight on its end. The Lord was hanging the string down the wall. He was looking to see whether the wall was straight.'."
-      },
-      {
-        "id": "amo-7-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Amos 7:8?",
-        "options": [
-          "“Amos is saying, “Our enemies will kill King Jeroboam....”",
-          "“But the Lord told me to leave my work...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“He asked me, ‘Amos, what do you see?’ I said, ‘You...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“He asked me, ‘Amos, what do you see?’ I said, ‘You...”",
-        "reference": "Amos 7:8",
-        "explanation": "Amos 7:8 records: 'He asked me, ‘Amos, what do you see?’ I said, ‘You are measuring the wall to see if it is straight.’ The Lord God said, ‘Understand this. I am ready to measure my people with this string. I will test them and I will punish them for their sins. I will not forgive them any more.'."
-      },
-      {
-        "id": "amo-7-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Amos 7:9?",
-        "options": [
-          "“I will send enemies to destroy the holy places of Isaac's...”",
-          "“Then Amaziah said to Amos, ‘Go away, you prophet!...”",
-          "“So listen to the Lord's message to you! You...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I will send enemies to destroy the holy places of Isaac's...”",
-        "reference": "Amos 7:9",
-        "explanation": "Amos 7:9 records: 'I will send enemies to destroy the holy places of Isaac's descendants. All Israel's holy places will fall down. Enemies will use swords to kill King Jeroboam and his family.’'."
-      },
-      {
-        "id": "amo-7-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Amos 7:10?",
-        "options": [
-          "“Do not speak God's message here in Bethel any...”",
-          "“Amaziah was a priest at the holy place called Bethel. He...”",
-          "“The Lord God showed a vision to me. I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Amaziah was a priest at the holy place called Bethel. He...”",
-        "reference": "Amos 7:10",
-        "explanation": "Amos 7:10 records: 'Amaziah was a priest at the holy place called Bethel. He sent a message to Jeroboam, the king of Israel. He said, ‘Amos is speaking against you among all Israel's people. What he is saying will deceive the people of our nation.'."
+        "correctAnswer": "Amaziah speaks against Amos",
+        "reference": "Amos 7:10–17",
+        "explanation": "The final section of Amos Chapter 7 covers amaziah speaks against Amos."
       }
     ],
     "8": [
       {
         "id": "amo-8-q1",
         "questionNumber": 1,
-        "question": "According to Amos 8:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Amos Chapter 8 begin?",
         "options": [
-          "It records: “Then the Lord God showed another vision to me. I saw a basket wit...”",
-          "It begins with a prayer of thanksgiving for deliverance in Amos",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Daniel's friends refuse to worship the king's statue",
+          "Moses tells the Israelites how to be safe",
+          "Rules about grain offerings",
+          "Amos has a vision of a basket of fruit"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Then the Lord God showed another vision to me. I saw a basket wit...”",
-        "reference": "Amos 8:1",
-        "explanation": "The chapter begins directly with the statement: 'Then the Lord God showed another vision to me. I saw a basket with summer fruit in it.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Amos has a vision of a basket of fruit",
+        "reference": "Amos 8:1–3",
+        "explanation": "Amos Chapter 8 opens with \"Amos has a vision of a basket of fruit\"."
       },
       {
         "id": "amo-8-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Amos 8:2?",
+        "question": "During \"Amos has a vision of a basket of fruit\" (Amos 8:2), what takes place?",
         "options": [
-          "“You say to yourselves, ‘We want the new moon...”",
-          "“He asked me, ‘Amos, what do you see?’ I answered him,...”",
-          "“The Lord God says, ‘At that time, I will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Then you will tell your brothers, You will tell your sisters",
+          "I will not forgive them any longer",
+          "The young women are right to praise you like that",
+          "And it never happened when your ancestors were alive"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“He asked me, ‘Amos, what do you see?’ I answered him,...”",
+        "correctAnswer": "I will not forgive them any longer",
         "reference": "Amos 8:2",
-        "explanation": "Amos 8:2 records: 'He asked me, ‘Amos, what do you see?’ I answered him, ‘I see a basket of summer fruit.’ Then the Lord said to me, ‘The time has now come to punish my people. I will not forgive them any longer.'."
+        "explanation": "Amos 8:2 notes: I will not forgive them any longer."
       },
       {
         "id": "amo-8-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Amos 8:3?",
+        "question": "During \"Amos has a vision of a basket of fruit\" (Amos 8:3), what takes place?",
         "options": [
-          "“When poor people cannot pay their debts, you buy...”",
-          "“Your parties will become funerals. You will not sing...”",
-          "“On the day that I come to punish them, people will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lord says, When that happens, you will know that the Lord Almighty has sent me to you",
+          "There was as much wood from cedar trees as there were fig trees that grew in the low hills",
+          "We have pain all day, every day",
+          "On the day that I come to punish them, people will not sing in the temple"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“On the day that I come to punish them, people will...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "On the day that I come to punish them, people will not sing in the temple",
         "reference": "Amos 8:3",
-        "explanation": "Amos 8:3 records: 'On the day that I come to punish them, people will not sing in the temple. Instead, they will weep loudly. There will be dead bodies everywhere. Be quiet now!’ That is what the Lord God says.'."
+        "explanation": "Amos 8:3 notes: on the day that I come to punish them, people will not sing in the temple."
       },
       {
         "id": "amo-8-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Amos 8:4?",
+        "question": "In Amos Chapter 8, what happens after \"Amos has a vision of a basket of fruit\"?",
         "options": [
-          "“The Lord has promised this: ‘You proud descendants of...”",
-          "“The Lord God says, ‘Listen to me! At that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So listen to me, you who are cruel to helpless people....”"
+          "Trouble will come to Israel's people",
+          "Gehazi is greedy and God punishes him",
+          "Ehud leads the Israelites",
+          "The Jews punish their enemies"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So listen to me, you who are cruel to helpless people....”",
-        "reference": "Amos 8:4",
-        "explanation": "Amos 8:4 records: 'So listen to me, you who are cruel to helpless people. You try to destroy people who are poor and weak.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Trouble will come to Israel's people",
+        "reference": "Amos 8:4–14",
+        "explanation": "Following amos has a vision of a basket of fruit, the chapter moves to trouble will come to Israel's people."
       },
       {
         "id": "amo-8-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Amos 8:5?",
+        "question": "In Amos 8:8, why will the whole country shake?",
         "options": [
-          "“You say to yourselves, ‘We want the new moon festival to...”",
-          "“The whole country will shake because of your sins....”",
-          "“People will travel everywhere in the country, north and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You say to yourselves, ‘We want the new moon festival to...”",
-        "reference": "Amos 8:5",
-        "explanation": "Amos 8:5 records: 'You say to yourselves, ‘We want the new moon festival to finish so that we can sell food again. We want our Sabbath day of rest to finish so that we can sell grain.’ But when you sell things, you cheat the people who buy from you. You deceive them with false weights, and you make the price too high.'."
-      },
-      {
-        "id": "amo-8-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Amos 8:6?",
-        "options": [
-          "“The Lord God says, ‘At that time, I will...”",
-          "“When poor people cannot pay their debts, you buy them as...”",
-          "“At that time, your beautiful young women and your...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I am in trouble",
+          "Because of your sins",
+          "You told lies to us, you will always have to be our servants",
+          "The leaders of the Philistines decided to send David and his men away"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“When poor people cannot pay their debts, you buy them as...”",
-        "reference": "Amos 8:6",
-        "explanation": "Amos 8:6 records: 'When poor people cannot pay their debts, you buy them as your slaves. You pay a silver coin to buy them, which would not even buy a pair of shoes. You also mix dust with the grain that you sell.'."
-      },
-      {
-        "id": "amo-8-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Amos 8:7?",
-        "options": [
-          "“Your parties will become funerals. You will not sing...”",
-          "“Then the Lord God showed another vision to me....”",
-          "“The Lord has promised this: ‘You proud descendants of Jacob, I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The Lord has promised this: ‘You proud descendants of Jacob, I...”",
-        "reference": "Amos 8:7",
-        "explanation": "Amos 8:7 records: 'The Lord has promised this: ‘You proud descendants of Jacob, I will never forget the wrong things that you have done.'."
-      },
-      {
-        "id": "amo-8-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Amos 8:8?",
-        "options": [
-          "“The Lord God says, ‘Listen to me! At that...”",
-          "“Then the Lord God showed another vision to me....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The whole country will shake because of your sins. Everyone who...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The whole country will shake because of your sins. Everyone who...”",
+        "correctAnswer": "Because of your sins",
         "reference": "Amos 8:8",
-        "explanation": "Amos 8:8 records: 'The whole country will shake because of your sins. Everyone who lives there will weep. The ground will rise up, like the floods of the Nile River in Egypt. Then it will go down again, like the water of the Nile.’'."
-      },
-      {
-        "id": "amo-8-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Amos 8:9?",
-        "options": [
-          "“The Lord God says, ‘At that time, I will make the...”",
-          "“People will travel everywhere in the country, north and...”",
-          "“He asked me, ‘Amos, what do you see?’ I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord God says, ‘At that time, I will make the...”",
-        "reference": "Amos 8:9",
-        "explanation": "Amos 8:9 records: 'The Lord God says, ‘At that time, I will make the sun go down at noon. I will make the earth become dark in the daytime.'."
-      },
-      {
-        "id": "amo-8-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Amos 8:10?",
-        "options": [
-          "“At that time, your beautiful young women and your...”",
-          "“Your parties will become funerals. You will not sing happy songs...”",
-          "“On the day that I come to punish them,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Your parties will become funerals. You will not sing happy songs...”",
-        "reference": "Amos 8:10",
-        "explanation": "Amos 8:10 records: 'Your parties will become funerals. You will not sing happy songs but you will weep. You will wear sackcloth and you will cut off all your hair. You will be as sad as if your only son had died. That will be a very bad day for you.’'."
+        "explanation": "Amos 8:8 explains that this happened because of your sins."
       }
     ],
     "9": [
       {
         "id": "amo-9-q1",
         "questionNumber": 1,
-        "question": "According to Amos 9:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Amos Chapter 9 begin?",
         "options": [
-          "It records: “Then I saw a vision of the Lord. He was standing beside the altar...”",
-          "It begins with a prayer of thanksgiving for deliverance in Amos",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Moses explains why God will helps the Israelites",
+          "Amos has a vision of God's great power",
+          "God always does what is right",
+          "Jeremiah prays that God would save his people"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Then I saw a vision of the Lord. He was standing beside the altar...”",
-        "reference": "Amos 9:1",
-        "explanation": "The chapter begins directly with the statement: 'Then I saw a vision of the Lord. He was standing beside the altar in the temple. The Lord said, ‘Hit the tops of the pillars so that the whole foundation shakes! Cause the building to fall on the heads of all the people. If anyone is still alive after that, I will cause them to die in battle. Nobody will escape!'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Amos has a vision of God's great power",
+        "reference": "Amos 9:1–10",
+        "explanation": "Amos Chapter 9 opens with \"Amos has a vision of God's great power\"."
       },
       {
         "id": "amo-9-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Amos 9:2?",
+        "question": "During \"Amos has a vision of God's great power\" (Amos 9:1), what takes place?",
         "options": [
-          "“The Lord God Almighty will do this! When he...”",
-          "“They might try to dig deep into the earth to save...”",
-          "“‘Listen to me! I will cause trouble to come...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I give you authority to tell nations and kingdoms what will happen to them",
+          "You will see with your own eyes what I will do to them",
+          "Then I saw a vision of the Lord",
+          "Those people had iron chariots to help them fight"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They might try to dig deep into the earth to save...”",
-        "reference": "Amos 9:2",
-        "explanation": "Amos 9:2 records: 'They might try to dig deep into the earth to save themselves. But my strong hand will pull them out of there. They might climb up into the sky. But I will pull them down from there.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Then I saw a vision of the Lord",
+        "reference": "Amos 9:1",
+        "explanation": "Amos 9:1 notes: then I saw a vision of the Lord."
       },
       {
         "id": "amo-9-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Amos 9:3?",
+        "question": "During \"Amos has a vision of God's great power\" (Amos 9:2), what takes place?",
         "options": [
-          "“The Lord builds his palace up into heaven, with...”",
-          "“Those among my people who do bad things will...”",
-          "“They might try to hide on the top of Mount Carmel....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But my strong hand will pull them out of there",
+          "Adonijah has become king",
+          "I did not know where they had come from",
+          "Hebron was called Kiriath Arba at that time"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“They might try to hide on the top of Mount Carmel....”",
-        "reference": "Amos 9:3",
-        "explanation": "Amos 9:3 records: 'They might try to hide on the top of Mount Carmel. But I will find them and I will take them from there. They might try to hide from me deep down in the sea. But I will command the great sea snake to bite them.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "But my strong hand will pull them out of there",
+        "reference": "Amos 9:2",
+        "explanation": "Amos 9:2 notes: but my strong hand will pull them out of there."
       },
       {
         "id": "amo-9-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Amos 9:4?",
+        "question": "During \"Amos has a vision of God's great power\" (Amos 9:3), what takes place?",
         "options": [
-          "“The Lord says, ‘You Israelite people, do not think...”",
-          "“The Lord says, ‘When that time comes, I will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Even when their enemies take them away as prisoners, I will...”"
+          "I caused Esau's mountains to become a wilderness",
+          "These are the words of Nehemiah, Hacaliah's son",
+          "If they build houses for themselves, they will never live in them",
+          "But I will find them and I will take them from there"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Even when their enemies take them away as prisoners, I will...”",
-        "reference": "Amos 9:4",
-        "explanation": "Amos 9:4 records: 'Even when their enemies take them away as prisoners, I will cause them to die in battle. I have decided to destroy them. I will not help them.’'."
+        "correctAnswer": "But I will find them and I will take them from there",
+        "reference": "Amos 9:3",
+        "explanation": "Amos 9:3 notes: but I will find them and I will take them from there."
       },
       {
         "id": "amo-9-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Amos 9:5?",
+        "question": "In Amos Chapter 9, what happens after \"Amos has a vision of God's great power\"?",
         "options": [
-          "“The Lord God Almighty will do this! When he touches the...”",
-          "“I, the Lord God, am carefully watching you Israelites....”",
-          "“You Israelites will fight the Edomites who still remain....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord God Almighty will do this! When he touches the...”",
-        "reference": "Amos 9:5",
-        "explanation": "Amos 9:5 records: 'The Lord God Almighty will do this! When he touches the earth, it shakes. Everyone who lives there weeps. The ground rises up, like the water of the Nile River in Egypt. Then it goes down again, like the river.'."
-      },
-      {
-        "id": "amo-9-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Amos 9:6?",
-        "options": [
-          "“‘Listen to me! I will cause trouble to come...”",
-          "“The Lord builds his palace up into heaven, with its foundation...”",
-          "“The Lord says, ‘The time will come when food...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Rules about burnt offerings",
+          "Israel will become a strong kingdom again",
+          "Aaron's stick becomes a snake",
+          "The king of Zion comes to rule his people"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord builds his palace up into heaven, with its foundation...”",
-        "reference": "Amos 9:6",
-        "explanation": "Amos 9:6 records: 'The Lord builds his palace up into heaven, with its foundation on the earth. He takes up the water from the sea, and he pours it out on the earth as rain. The Lord is his name.'."
-      },
-      {
-        "id": "amo-9-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Amos 9:7?",
-        "options": [
-          "“Those among my people who do bad things will...”",
-          "“I will bring the people of Israel, my people,...”",
-          "“The Lord says, ‘You Israelite people, do not think that you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The Lord says, ‘You Israelite people, do not think that you...”",
-        "reference": "Amos 9:7",
-        "explanation": "Amos 9:7 records: 'The Lord says, ‘You Israelite people, do not think that you are more important to me than the people of Ethiopia. It is true that I led you safely out of Egypt. But I also brought the Philistines from Crete. And I brought the Aramean people from Kir.'."
-      },
-      {
-        "id": "amo-9-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Amos 9:8?",
-        "options": [
-          "“The Lord says, ‘When that time comes, I will...”",
-          "“Then I saw a vision of the Lord. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I, the Lord God, am carefully watching you Israelites. I see...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I, the Lord God, am carefully watching you Israelites. I see...”",
-        "reference": "Amos 9:8",
-        "explanation": "Amos 9:8 records: 'I, the Lord God, am carefully watching you Israelites. I see that you are a wicked nation, so I will remove you from the earth. But I will not completely destroy all the descendants of Jacob.’ That is what the Lord says.'."
-      },
-      {
-        "id": "amo-9-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Amos 9:9?",
-        "options": [
-          "“‘Listen to me! I will cause trouble to come to Israel's...”",
-          "“You Israelites will fight the Edomites who still remain....”",
-          "“Then I saw a vision of the Lord. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“‘Listen to me! I will cause trouble to come to Israel's...”",
-        "reference": "Amos 9:9",
-        "explanation": "Amos 9:9 records: '‘Listen to me! I will cause trouble to come to Israel's family, as they live among other nations. It will be like a person who shakes a sieve to remove dirt from grain.'."
-      },
-      {
-        "id": "amo-9-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Amos 9:10?",
-        "options": [
-          "“The Lord says, ‘The time will come when food...”",
-          "“Those among my people who do bad things will die. They...”",
-          "“They might try to dig deep into the earth...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Those among my people who do bad things will die. They...”",
-        "reference": "Amos 9:10",
-        "explanation": "Amos 9:10 records: 'Those among my people who do bad things will die. They say, “God will not send trouble to us. Nothing bad will happen to us.” But their enemies will kill those bad people in war.’'."
+        "correctAnswer": "Israel will become a strong kingdom again",
+        "reference": "Amos 9:11–15",
+        "explanation": "Following amos has a vision of God's great power, the chapter moves to Israel will become a strong kingdom again."
       }
     ]
   }

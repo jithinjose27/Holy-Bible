@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
 import Navbar from './components/Navbar';
 import BibleReader from './components/BibleReader';
 import SearchModal from './components/SearchModal';
@@ -20,8 +20,50 @@ import {
   loadBookChapterQA 
 } from './services/bibleService';
 
+const CONTINUE_READING_KEY = 'holy_bible_continue_reading';
+
+function readSavedContinueSpot() {
+  try {
+    const raw = localStorage.getItem(CONTINUE_READING_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed && parsed.bookId) {
+        const meta = getBookMeta(parsed.bookId);
+        if (meta) {
+          return {
+            bookId: meta.id,
+            bookName: meta.name,
+            chapter: Math.min(Math.max(1, Number(parsed.chapter) || 1), meta.chapters),
+            verse: Math.max(1, Number(parsed.verse) || 1),
+            scrollY: Math.max(0, Number(parsed.scrollY) || 0),
+            updatedAt: parsed.updatedAt || null
+          };
+        }
+      }
+    }
+    const savedBook = localStorage.getItem('holy_bible_current_book');
+    const savedCh = parseInt(localStorage.getItem('holy_bible_last_chapter') || '0', 10);
+    if (savedBook && savedCh > 0) {
+      const meta = getBookMeta(savedBook);
+      if (meta && (meta.id !== 'GEN' || savedCh > 1)) {
+        return {
+          bookId: meta.id,
+          bookName: meta.name,
+          chapter: Math.min(savedCh, meta.chapters),
+          verse: 1,
+          scrollY: 0,
+          updatedAt: null
+        };
+      }
+    }
+  } catch {}
+  return null;
+}
+
 export default function App() {
-  // Determine initial book from URL (?book=GEN) or localStorage
+  const initialContinueSpotRef = useRef(readSavedContinueSpot());
+
+  // Determine initial book from URL (?book=GEN) or saved continue-reading spot / localStorage
   const [currentBookId, setCurrentBookId] = useState(() => {
     try {
       const urlParams = new URLSearchParams(window.location.search);
@@ -29,6 +71,9 @@ export default function App() {
       if (bookParam) {
         const meta = getBookMeta(bookParam);
         if (meta) return meta.id;
+      }
+      if (initialContinueSpotRef.current?.bookId) {
+        return initialContinueSpotRef.current.bookId;
       }
       const savedBook = localStorage.getItem('holy_bible_current_book');
       if (savedBook) {
@@ -46,14 +91,19 @@ export default function App() {
     chapters: 50
   };
 
-  // Determine initial chapter from URL (?ch=1) or localStorage
+  // Determine initial chapter from URL (?ch=1) or saved continue-reading spot / localStorage
   const [currentChapter, setCurrentChapter] = useState(() => {
     try {
       const urlParams = new URLSearchParams(window.location.search);
       const chParam = parseInt(urlParams.get('ch'), 10);
-      const meta = getBookMeta(urlParams.get('book') || localStorage.getItem('holy_bible_current_book') || 'GEN');
+      const explicitBook = urlParams.get('book');
+      const fallbackBookId = explicitBook || initialContinueSpotRef.current?.bookId || localStorage.getItem('holy_bible_current_book') || 'GEN';
+      const meta = getBookMeta(fallbackBookId);
       const maxCh = meta ? meta.chapters : 50;
       if (chParam && chParam >= 1 && chParam <= maxCh) return chParam;
+      if (!explicitBook && initialContinueSpotRef.current?.chapter) {
+        return Math.min(initialContinueSpotRef.current.chapter, maxCh);
+      }
       const saved = localStorage.getItem('holy_bible_last_chapter');
       const savedInt = saved ? parseInt(saved, 10) : 1;
       return savedInt <= maxCh ? savedInt : 1;
@@ -63,6 +113,11 @@ export default function App() {
   });
 
   const [targetVerse, setTargetVerse] = useState(null);
+  const [continueReadingSpot, setContinueReadingSpot] = useState(() => initialContinueSpotRef.current);
+  const [showContinueBanner, setShowContinueBanner] = useState(() => Boolean(initialContinueSpotRef.current));
+  const [pendingRestoreSpot, setPendingRestoreSpot] = useState(null);
+  const hasUserNavigatedOrScrolledRef = useRef(false);
+  const livePositionRef = useRef(null);
 
   // Dynamic loaded book data state
   const [bookText, setBookText] = useState(null);
@@ -300,13 +355,99 @@ export default function App() {
   // Adjacent Books
   const adjacentBooks = getAdjacentBooks(currentBookId);
 
+  // Persist reading position ("Continue Reading") without overwriting saved spot on initial mount
+  const persistContinueSpot = useCallback((pos) => {
+    if (!pos || !pos.bookId) return;
+    const payload = {
+      bookId: pos.bookId,
+      bookName: pos.bookName || getBookMeta(pos.bookId)?.name || pos.bookId,
+      chapter: pos.chapter || 1,
+      verse: pos.verse || 1,
+      scrollY: Math.max(0, Math.round(pos.scrollY || 0)),
+      updatedAt: new Date().toISOString()
+    };
+    livePositionRef.current = payload;
+    try {
+      localStorage.setItem(CONTINUE_READING_KEY, JSON.stringify(payload));
+      setContinueReadingSpot(payload);
+    } catch {}
+  }, []);
+
+  const handleReadingPositionChange = useCallback((pos) => {
+    livePositionRef.current = pos;
+    if ((pos?.scrollY || 0) > 30) {
+      hasUserNavigatedOrScrolledRef.current = true;
+    }
+    if (hasUserNavigatedOrScrolledRef.current) {
+      persistContinueSpot(pos);
+    }
+  }, [persistContinueSpot]);
+
+  // Flush exact spot when user closes, hides, or backgrounds the app
+  useEffect(() => {
+    const flushOnExit = () => {
+      if (hasUserNavigatedOrScrolledRef.current && livePositionRef.current) {
+        persistContinueSpot({
+          ...livePositionRef.current,
+          scrollY: Math.round(window.scrollY || livePositionRef.current.scrollY || 0)
+        });
+      }
+    };
+
+    const handleVisibility = () => {
+      if (document.visibilityState === 'hidden') {
+        flushOnExit();
+      }
+    };
+
+    window.addEventListener('pagehide', flushOnExit);
+    window.addEventListener('beforeunload', flushOnExit);
+    document.addEventListener('visibilitychange', handleVisibility);
+
+    let capListener = null;
+    if (Capacitor.isNativePlatform()) {
+      CapApp.addListener('appStateChange', ({ isActive }) => {
+        if (!isActive) flushOnExit();
+      }).then((h) => {
+        capListener = h;
+      }).catch(() => {});
+    }
+
+    return () => {
+      window.removeEventListener('pagehide', flushOnExit);
+      window.removeEventListener('beforeunload', flushOnExit);
+      document.removeEventListener('visibilitychange', handleVisibility);
+      if (capListener) capListener.remove();
+    };
+  }, [persistContinueSpot]);
+
+  const handleContinueReading = useCallback(() => {
+    const spot = continueReadingSpot || readSavedContinueSpot();
+    if (!spot) return;
+    hasUserNavigatedOrScrolledRef.current = true;
+    setShowContinueBanner(false);
+    setPendingRestoreSpot(spot);
+    if (spot.bookId !== currentBookId) {
+      setCurrentBookId(spot.bookId);
+    }
+    if (spot.chapter !== currentChapter) {
+      setCurrentChapter(spot.chapter);
+    }
+    if (spot.verse) {
+      setTargetVerse(spot.verse);
+    }
+  }, [continueReadingSpot, currentBookId, currentChapter]);
+
   // Navigation Handlers
   const handleSelectBook = (newBookId) => {
     const meta = getBookMeta(newBookId);
     if (meta) {
+      hasUserNavigatedOrScrolledRef.current = true;
+      setShowContinueBanner(false);
       setCurrentBookId(meta.id);
       setCurrentChapter(1);
       setTargetVerse(null);
+      persistContinueSpot({ bookId: meta.id, bookName: meta.name, chapter: 1, verse: 1, scrollY: 0 });
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   };
@@ -314,8 +455,11 @@ export default function App() {
   const handleSelectChapter = (ch) => {
     const maxCh = currentBookMeta.chapters || 50;
     if (ch >= 1 && ch <= maxCh) {
+      hasUserNavigatedOrScrolledRef.current = true;
+      setShowContinueBanner(false);
       setCurrentChapter(ch);
       setTargetVerse(null);
+      persistContinueSpot({ bookId: currentBookId, bookName: currentBookMeta.name, chapter: ch, verse: 1, scrollY: 0 });
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   };
@@ -440,11 +584,21 @@ export default function App() {
   };
 
   const handleSelectVerseFromSearchOrBookmark = (ch, verseNum, bId) => {
+    hasUserNavigatedOrScrolledRef.current = true;
+    setShowContinueBanner(false);
+    const targetBookId = bId || currentBookId;
     if (bId && bId !== currentBookId) {
       setCurrentBookId(bId);
     }
     setCurrentChapter(ch);
     setTargetVerse(verseNum);
+    persistContinueSpot({
+      bookId: targetBookId,
+      bookName: getBookMeta(targetBookId)?.name || currentBookMeta.name,
+      chapter: ch,
+      verse: verseNum || 1,
+      scrollY: 0
+    });
   };
 
   // Font size classes
@@ -476,6 +630,8 @@ export default function App() {
         onOpenCopyright={() => setIsCopyrightOpen(true)}
         onOpenInstall={() => setIsInstallModalOpen(true)}
         onOpenBookReview={() => setIsBookReviewOpen(true)}
+        continueReadingSpot={continueReadingSpot}
+        onContinueReading={handleContinueReading}
         isInstalled={isInstalled}
         isOnline={isOnline}
         bookmarkCount={bookmarks.length}
@@ -506,6 +662,13 @@ export default function App() {
             clearTargetVerse={() => setTargetVerse(null)}
             highlights={highlights}
             onSetHighlight={handleSetHighlight}
+            onReadingPositionChange={handleReadingPositionChange}
+            continueReadingSpot={continueReadingSpot}
+            onContinueReading={handleContinueReading}
+            showContinueBanner={showContinueBanner}
+            onDismissContinueBanner={() => setShowContinueBanner(false)}
+            pendingRestoreSpot={pendingRestoreSpot}
+            onClearPendingRestore={() => setPendingRestoreSpot(null)}
           />
         )}
       </main>

@@ -1,309 +1,162 @@
 {
+  "book": "Haggai",
   "bookId": "HAG",
-  "bookName": "Haggai",
+  "totalChapters": 2,
+  "totalQuestions": 10,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "hag-1-q1",
         "questionNumber": 1,
-        "question": "According to Haggai 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Haggai Chapter 1 begin?",
         "options": [
-          "It records: “The Lord spoke his message to Haggai, his prophet. At that time, ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Haggai",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God commands his people to build the temple",
+          "Daniel refuses to eat King Nebuchadnezzar's food",
+          "Obey the king",
+          "Job was a good man"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The Lord spoke his message to Haggai, his prophet. At that time, ...”",
-        "reference": "Haggai 1:1",
-        "explanation": "The chapter begins directly with the statement: 'The Lord spoke his message to Haggai, his prophet. At that time, Darius was king of Persia. He had been king for one year and five months. On the first day of the next month, the Lord told Haggai to speak to Zerubbabel, Judah's ruler, and to Joshua, the leader of God's priests. Zerubbabel was the son of Shealtiel. Joshua was the son of Jehozadak. This was the Almighty Lord's message: ‘Judah's people say that this is not the right time to build a temple for me.’'."
+        "correctAnswer": "God commands his people to build the temple",
+        "reference": "Haggai 1:1–11",
+        "explanation": "Haggai Chapter 1 opens with \"God commands his people to build the temple\"."
       },
       {
         "id": "hag-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Haggai 1:2?",
+        "question": "In Haggai 1:1, who was the son of Jehozadak?",
         "options": [
-          "“I, the Almighty Lord, tell you this: Think carefully...”",
-          "“The Lord told his prophet Haggai to say this to the people:”",
-          "“You thought that you would get a lot of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Nehemiah",
+          "Hezekiah",
+          "Joshua",
+          "Moses"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord told his prophet Haggai to say this to the people:”",
-        "reference": "Haggai 1:2",
-        "explanation": "Haggai 1:2 records: 'The Lord told his prophet Haggai to say this to the people:'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Joshua",
+        "reference": "Haggai 1:1",
+        "explanation": "Haggai 1:1 records that Joshua was the son of Jehozadak."
       },
       {
         "id": "hag-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Haggai 1:3?",
+        "question": "During \"God commands his people to build the temple\" (Haggai 1:3), what takes place?",
         "options": [
-          "“You plant seeds but not many plants grow to...”",
-          "“That is why there has been no rain on...”",
-          "“The Lord told his prophet Haggai to say this to the people:”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Hannah's husband, Elkanah, said to her",
+          "Each of them had the shape of a human",
+          "I want the king to take me into his rooms",
+          "The Lord told his prophet Haggai to say this to the people"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The Lord told his prophet Haggai to say this to the people:”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The Lord told his prophet Haggai to say this to the people",
         "reference": "Haggai 1:3",
-        "explanation": "Haggai 1:3 records: 'The Lord told his prophet Haggai to say this to the people:'."
+        "explanation": "Haggai 1:3 notes: the Lord told his prophet Haggai to say this to the people."
       },
       {
         "id": "hag-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Haggai 1:4?",
+        "question": "During \"God commands his people to build the temple\" (Haggai 1:4), what takes place?",
         "options": [
-          "“The Almighty Lord also says this: Think about how...”",
-          "“I have stopped the rain, so that your fields...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“‘You people are living in beautiful houses. But my temple is...”"
+          "But my temple is still just a heap of stones!",
+          "Moses spoke to the Israelites on the first day of the 11th month in the 40th year of their",
+          "Then they went to attack the people who lived in Debir",
+          "Hannah's husband, Elkanah, said to her"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“‘You people are living in beautiful houses. But my temple is...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "But my temple is still just a heap of stones!",
         "reference": "Haggai 1:4",
-        "explanation": "Haggai 1:4 records: '‘You people are living in beautiful houses. But my temple is still just a heap of stones! It is time for you to do something about it!'."
+        "explanation": "Haggai 1:4 notes: but my temple is still just a heap of stones!."
       },
       {
         "id": "hag-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Haggai 1:5?",
+        "question": "In Haggai Chapter 1, what happens after \"God commands his people to build the temple\"?",
         "options": [
-          "“I, the Almighty Lord, tell you this: Think carefully about what...”",
-          "“Now go up to the hills to get wood...”",
-          "“Zerubbabel and Joshua, the leader of the priests, as...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I, the Almighty Lord, tell you this: Think carefully about what...”",
-        "reference": "Haggai 1:5",
-        "explanation": "Haggai 1:5 records: 'I, the Almighty Lord, tell you this: Think carefully about what is happening to you.'."
-      },
-      {
-        "id": "hag-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Haggai 1:6?",
-        "options": [
-          "“You thought that you would get a lot of...”",
-          "“You plant seeds but not many plants grow to give you...”",
-          "“Haggai, the Lord's prophet, then spoke this message from...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Moses runs away to Midian",
+          "The people of Judah obey God's command",
+          "3: Dirt on the ground becomes gnats",
+          "A promise that God will rescue Israel"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“You plant seeds but not many plants grow to give you...”",
-        "reference": "Haggai 1:6",
-        "explanation": "Haggai 1:6 records: 'You plant seeds but not many plants grow to give you food. You never have enough to eat. You drink, but you are still thirsty. You have clothes to wear, but they do not keep you warm. When you receive money for your work, you soon need to spend it. Then you have no money left.'."
-      },
-      {
-        "id": "hag-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Haggai 1:7?",
-        "options": [
-          "“That is why there has been no rain on...”",
-          "“The Lord spoke his message to Haggai, his prophet....”",
-          "“The Almighty Lord also says this: Think about how you live...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The Almighty Lord also says this: Think about how you live...”",
-        "reference": "Haggai 1:7",
-        "explanation": "Haggai 1:7 records: 'The Almighty Lord also says this: Think about how you live your lives.'."
-      },
-      {
-        "id": "hag-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Haggai 1:8?",
-        "options": [
-          "“I have stopped the rain, so that your fields...”",
-          "“The Lord spoke his message to Haggai, his prophet....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Now go up to the hills to get wood to build...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Now go up to the hills to get wood to build...”",
-        "reference": "Haggai 1:8",
-        "explanation": "Haggai 1:8 records: 'Now go up to the hills to get wood to build my temple again. If you do that, I will be happy. You will worship me there as you should do.'."
-      },
-      {
-        "id": "hag-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Haggai 1:9?",
-        "options": [
-          "“You thought that you would get a lot of food from...”",
-          "“Zerubbabel and Joshua, the leader of the priests, as...”",
-          "“The Lord told his prophet Haggai to say this...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You thought that you would get a lot of food from...”",
-        "reference": "Haggai 1:9",
-        "explanation": "Haggai 1:9 records: 'You thought that you would get a lot of food from the crops that grow in your fields. But only a few plants grew. When you brought your food home, it quickly disappeared. I blew it away! Why do you think all this happened? It happened because my temple is still a heap of stones. At the same time, you all work hard to build your own houses. I, the Almighty Lord, am telling you this!'."
-      },
-      {
-        "id": "hag-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Haggai 1:10?",
-        "options": [
-          "“Haggai, the Lord's prophet, then spoke this message from...”",
-          "“That is why there has been no rain on your fields....”",
-          "“The Lord told his prophet Haggai to say this...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“That is why there has been no rain on your fields....”",
-        "reference": "Haggai 1:10",
-        "explanation": "Haggai 1:10 records: 'That is why there has been no rain on your fields. That is why your plants do not grow well.'."
+        "correctAnswer": "The people of Judah obey God's command",
+        "reference": "Haggai 1:12–15",
+        "explanation": "Following God commands his people to build the temple, the chapter moves to the people of Judah obey God's command."
       }
     ],
     "2": [
       {
         "id": "hag-2-q1",
         "questionNumber": 1,
-        "question": "According to Haggai 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Haggai Chapter 2 begin?",
         "options": [
-          "It records: “On the 21st day of the seventh month, the Lord spoke again to Hag...”",
-          "It begins with a prayer of thanksgiving for deliverance in Haggai",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The new temple will be very beautiful",
+          "The Queen of Sheba visits Solomon",
+          "Saul fails to obey God's command",
+          "The king of Zion comes to rule his people"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “On the 21st day of the seventh month, the Lord spoke again to Hag...”",
-        "reference": "Haggai 2:1",
-        "explanation": "The chapter begins directly with the statement: 'On the 21st day of the seventh month, the Lord spoke again to Haggai, his prophet.'."
+        "correctAnswer": "The new temple will be very beautiful",
+        "reference": "Haggai 2:1–9",
+        "explanation": "Haggai Chapter 2 opens with \"The new temple will be very beautiful\"."
       },
       {
         "id": "hag-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Haggai 2:2?",
+        "question": "During \"The new temple will be very beautiful\" (Haggai 2:2), what takes place?",
         "options": [
-          "“Do not be afraid. Remember that I made a...”",
-          "“The Lord told Haggai that he must speak to Zerubbabel and...”",
-          "“This new temple will be even more beautiful than...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I asked them for news about Jerusalem",
+          "Then the men of Judah's tribe came to Hebron",
+          "There is nothing important to talk about",
+          "The Lord told Haggai that he must speak to Zerubbabel and to Joshua"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord told Haggai that he must speak to Zerubbabel and...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The Lord told Haggai that he must speak to Zerubbabel and to Joshua",
         "reference": "Haggai 2:2",
-        "explanation": "Haggai 2:2 records: 'The Lord told Haggai that he must speak to Zerubbabel and to Joshua. Shealtiel's son, Zerubbabel, was the ruler of Judah. Jehozadak's son, Joshua was the leader of the priests. The Lord also told Haggai to speak his message to all the people who had returned to live in Jerusalem. The Lord told Haggai to say this to them all:'."
+        "explanation": "Haggai 2:2 notes: the Lord told Haggai that he must speak to Zerubbabel and to Joshua."
       },
       {
         "id": "hag-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Haggai 2:4?",
+        "question": "In Haggai 2:4, who too, and all you people who belong here in Judah, be strong and brave?",
         "options": [
-          "“I will cause people in all the nations of...”",
-          "“The Almighty Lord says, ‘Ask the priests a question...”",
-          "“But now, Zerubbabel, be strong and brave! Joshua too, and all...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Joshua",
+          "Jonathan",
+          "Job",
+          "Nebuchadnezzar"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But now, Zerubbabel, be strong and brave! Joshua too, and all...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Joshua",
         "reference": "Haggai 2:4",
-        "explanation": "Haggai 2:4 records: 'But now, Zerubbabel, be strong and brave! Joshua too, and all you people who belong here in Judah, be strong and brave! Now begin to work, because I am with you to help you. That is what I, the Almighty Lord, say to you.'."
+        "explanation": "Haggai 2:4 records that Joshua too, and all you people who belong here in Judah, be strong and brave."
       },
       {
         "id": "hag-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Haggai 2:6?",
+        "question": "In Haggai Chapter 2, what happens right after \"The new temple will be very beautiful\"?",
         "options": [
-          "“This new temple will be even more beautiful than...”",
-          "“Haggai asked the priests another question: ‘If anyone touches...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I, the Almighty Lord also tell you this: Soon, I will...”"
+          "The Israelites refused to obey God",
+          "A prayer for God's help against enemies",
+          "Jonah runs away from God",
+          "God promises to bless his people"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“I, the Almighty Lord also tell you this: Soon, I will...”",
-        "reference": "Haggai 2:6",
-        "explanation": "Haggai 2:6 records: 'I, the Almighty Lord also tell you this: Soon, I will cause the heavens and the whole earth to shake. I will also cause the sea and the land to shake.'."
+        "correctAnswer": "God promises to bless his people",
+        "reference": "Haggai 2:10–19",
+        "explanation": "After the new temple will be very beautiful, the narrative moves to God promises to bless his people."
       },
       {
         "id": "hag-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Haggai 2:8?",
+        "question": "Which event brings Haggai Chapter 2 to a close?",
         "options": [
-          "“Yes, all the silver and gold in the world belongs to...”",
-          "“The Almighty Lord says, ‘Ask the priests a question...”",
-          "“Think carefully what life was like before you started...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God chooses Zerubbabel to rule as his servant",
+          "Deborah leads the Israelites",
+          "Gideon makes a gold image",
+          "The Israelites are not faithful to God"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Yes, all the silver and gold in the world belongs to...”",
-        "reference": "Haggai 2:8",
-        "explanation": "Haggai 2:8 records: 'Yes, all the silver and gold in the world belongs to me. And I promise you this:'."
-      },
-      {
-        "id": "hag-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Haggai 2:10?",
-        "options": [
-          "“Haggai asked the priests another question: ‘If anyone touches...”",
-          "“The Lord spoke again to Haggai, his prophet, on the 24th...”",
-          "“I sent bad weather and other problems to destroy...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord spoke again to Haggai, his prophet, on the 24th...”",
-        "reference": "Haggai 2:10",
-        "explanation": "Haggai 2:10 records: 'The Lord spoke again to Haggai, his prophet, on the 24th day of the ninth month, in the second year since Darius had become king. This was the Lord's message:'."
-      },
-      {
-        "id": "hag-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Haggai 2:12?",
-        "options": [
-          "“Think carefully what life was like before you started...”",
-          "“You have already eaten the crops that you stored....”",
-          "“A person might be carrying some special, holy meat in his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“A person might be carrying some special, holy meat in his...”",
-        "reference": "Haggai 2:12",
-        "explanation": "Haggai 2:12 records: 'A person might be carrying some special, holy meat in his clothes. His clothes might then touch some food. It might be bread, or soup, or wine, or oil. If the clothes that hold the holy meat touch any other food, does that other food also become holy?’ The priests replied, ‘No.’'."
-      },
-      {
-        "id": "hag-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Haggai 2:14?",
-        "options": [
-          "“I sent bad weather and other problems to destroy...”",
-          "“‘Speak to Zerubbabel, the ruler of Judah. Tell him...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So Haggai told them, ‘This is what the Lord says: This...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So Haggai told them, ‘This is what the Lord says: This...”",
-        "reference": "Haggai 2:14",
-        "explanation": "Haggai 2:14 records: 'So Haggai told them, ‘This is what the Lord says: This nation and its people are like that. They are unclean. So everything that they do is also unclean. All the gifts that they offer to me are unclean. I could not accept them.'."
-      },
-      {
-        "id": "hag-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Haggai 2:16?",
-        "options": [
-          "“In those days, you hoped to get 20 bags of grain...”",
-          "“You have already eaten the crops that you stored....”",
-          "“On the 21st day of the seventh month, the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“In those days, you hoped to get 20 bags of grain...”",
-        "reference": "Haggai 2:16",
-        "explanation": "Haggai 2:16 records: 'In those days, you hoped to get 20 bags of grain from your fields. But you only got ten bags. You hoped to get 50 jars of wine from your grapes. But you only got 20 jars.'."
-      },
-      {
-        "id": "hag-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Haggai 2:18?",
-        "options": [
-          "“‘Speak to Zerubbabel, the ruler of Judah. Tell him...”",
-          "“Remember today, the 24th day of the ninth month. You have...”",
-          "“The Lord told Haggai that he must speak to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Remember today, the 24th day of the ninth month. You have...”",
-        "reference": "Haggai 2:18",
-        "explanation": "Haggai 2:18 records: 'Remember today, the 24th day of the ninth month. You have started again to build my temple. Now you have built its foundation, think about what will happen from today.'."
+        "correctAnswer": "God chooses Zerubbabel to rule as his servant",
+        "reference": "Haggai 2:20–23",
+        "explanation": "The final section of Haggai Chapter 2 covers God chooses Zerubbabel to rule as his servant."
       }
     ]
   }

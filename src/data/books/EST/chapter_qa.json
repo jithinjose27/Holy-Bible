@@ -1,1525 +1,778 @@
 {
+  "book": "Esther",
   "bookId": "EST",
-  "bookName": "Esther",
+  "totalChapters": 10,
+  "totalQuestions": 50,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "est-1-q1",
         "questionNumber": 1,
-        "question": "According to Esther 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Esther Chapter 1 begin?",
         "options": [
-          "It records: “These things happened when King Xerxes ruled. He was the king who...”",
-          "It begins with a prayer of thanksgiving for deliverance in Esther",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God speaks in a storm",
+          "Queen Vashti does not obey King Xerxes",
+          "God tells Noah to build a big ship",
+          "The descendants of Solomon"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “These things happened when King Xerxes ruled. He was the king who...”",
-        "reference": "Esther 1:1",
-        "explanation": "The chapter begins directly with the statement: 'These things happened when King Xerxes ruled. He was the king who ruled over 127 regions, from India to Ethiopia.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Queen Vashti does not obey King Xerxes",
+        "reference": "Esther 1:1–12",
+        "explanation": "Esther Chapter 1 opens with \"Queen Vashti does not obey King Xerxes\"."
       },
       {
         "id": "est-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Esther 1:2?",
+        "question": "In Esther 1:4, the feast continued how many days?",
         "options": [
-          "“When this feast finished, he gave another feast for...”",
-          "“King Xerxes lived in the capital, the city of Susa.”",
-          "“At the same time, the king's wife, Queen Vashti,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "14 days",
+          "20 days",
+          "120 days",
+          "180 days"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“King Xerxes lived in the capital, the city of Susa.”",
-        "reference": "Esther 1:2",
-        "explanation": "Esther 1:2 records: 'King Xerxes lived in the capital, the city of Susa.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "180 days",
+        "reference": "Esther 1:4",
+        "explanation": "Esther 1:4 notes 180 days in this passage."
       },
       {
         "id": "est-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Esther 1:4?",
+        "question": "In Esther 1:5, the feast continued how many days?",
         "options": [
-          "“People at the feast drank from gold cups. Each...”",
-          "“He told them to bring Queen Vashti to him....”",
-          "“The feast continued for 180 days. King Xerxes wanted to show...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "5 days",
+          "3 days",
+          "30 days",
+          "Seven days"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The feast continued for 180 days. King Xerxes wanted to show...”",
-        "reference": "Esther 1:4",
-        "explanation": "Esther 1:4 records: 'The feast continued for 180 days. King Xerxes wanted to show everyone how rich and powerful he was. He wanted to show that he was a great king.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Seven days",
+        "reference": "Esther 1:5",
+        "explanation": "Esther 1:5 notes seven days in this passage."
       },
       {
         "id": "est-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Esther 1:6?",
+        "question": "In Esther Chapter 1, what happens after \"Queen Vashti does not obey King Xerxes\"?",
         "options": [
-          "“At the same time, the king's wife, Queen Vashti,...”",
-          "“The king spoke to his wise advisors about what...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The gardens had curtains made of expensive white linen and purple...”"
+          "The Jews finish work on Jerusalem's walls",
+          "Joshua dies and the Israelites bury him",
+          "King Solomon turns away from God",
+          "King Xerxes sends Queen Vashti away"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“The gardens had curtains made of expensive white linen and purple...”",
-        "reference": "Esther 1:6",
-        "explanation": "Esther 1:6 records: 'The gardens had curtains made of expensive white linen and purple material. They hung from silver rings on white stone pillars. White and purple strings held the curtains. There were seats made from gold and silver. The floor had many kinds of valuable stones to make it beautiful.'."
+        "correctAnswer": "King Xerxes sends Queen Vashti away",
+        "reference": "Esther 1:13–22",
+        "explanation": "Following queen Vashti does not obey King Xerxes, the chapter moves to king Xerxes sends Queen Vashti away."
       },
       {
         "id": "est-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Esther 1:8?",
+        "question": "In Esther 1:22, why were the letters in the language of each region,?",
         "options": [
-          "“Everyone could drink as much wine as they wanted. The king...”",
-          "“He told them to bring Queen Vashti to him....”",
-          "“The king asked them, ‘What should we do with...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Everyone could drink as much wine as they wanted. The king...”",
-        "reference": "Esther 1:8",
-        "explanation": "Esther 1:8 records: 'Everyone could drink as much wine as they wanted. The king told his officers to give each person what they wanted, no more and no less.'."
-      },
-      {
-        "id": "est-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Esther 1:10?",
-        "options": [
-          "“The king spoke to his wise advisors about what...”",
-          "“On the seventh day of the feast, King Xerxes was feeling...”",
-          "“When other women hear about this, they will not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“On the seventh day of the feast, King Xerxes was feeling...”",
-        "reference": "Esther 1:10",
-        "explanation": "Esther 1:10 records: 'On the seventh day of the feast, King Xerxes was feeling happy, because he had drunk so much wine. He had seven eunuchs who served him in the palace. Their names were Mehuman, Biztha, Harbona, Bigtha, Abagtha, Zethar and Carcas.'."
-      },
-      {
-        "id": "est-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Esther 1:12?",
-        "options": [
-          "“The king asked them, ‘What should we do with...”",
-          "“So we suggest this, if you agree as king....”",
-          "“The eunuchs told Queen Vashti what the king had commanded. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Because of what has happened to me",
+          "Abraham obeyed me",
+          "All the people could read and understand the law",
+          "I am the Lord your God and I am holy"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The eunuchs told Queen Vashti what the king had commanded. But...”",
-        "reference": "Esther 1:12",
-        "explanation": "Esther 1:12 records: 'The eunuchs told Queen Vashti what the king had commanded. But she refused to go to him. This made the king very angry.'."
-      },
-      {
-        "id": "est-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Esther 1:14?",
-        "options": [
-          "“When other women hear about this, they will not...”",
-          "“The king and his officers liked this idea. So...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The seven advisors who were often with the king were Carshena,...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The seven advisors who were often with the king were Carshena,...”",
-        "reference": "Esther 1:14",
-        "explanation": "Esther 1:14 records: 'The seven advisors who were often with the king were Carshena, Shethar, Admatha, Tarshish, Meres, Marsena and Memukan. These men were the most important officers in the kingdom.'."
-      },
-      {
-        "id": "est-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Esther 1:16?",
-        "options": [
-          "“One of the advisors, Memukan, replied to the king and the...”",
-          "“So we suggest this, if you agree as king....”",
-          "“These things happened when King Xerxes ruled. He was...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“One of the advisors, Memukan, replied to the king and the...”",
-        "reference": "Esther 1:16",
-        "explanation": "Esther 1:16 records: 'One of the advisors, Memukan, replied to the king and the other officers. He said, ‘Queen Vashti has not only done something wrong against you, the king. She has also done a wrong thing against all the officers and all the people too. That is all the men who live in your kingdom.'."
-      },
-      {
-        "id": "est-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Esther 1:18?",
-        "options": [
-          "“The king and his officers liked this idea. So...”",
-          "“Everywhere in Persia and Media, the wives of the king's officers...”",
-          "“During the third year that he ruled, he gave...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Everywhere in Persia and Media, the wives of the king's officers...”",
-        "reference": "Esther 1:18",
-        "explanation": "Esther 1:18 records: 'Everywhere in Persia and Media, the wives of the king's officers will know what Queen Vashti has done. From today, they will refuse to obey their husbands. They will no longer respect their husbands, and the men will be very angry.'."
+        "correctAnswer": "All the people could read and understand the law",
+        "reference": "Esther 1:22",
+        "explanation": "In Esther 1:22, this took place so that all the people could read and understand the law."
       }
     ],
     "2": [
       {
         "id": "est-2-q1",
         "questionNumber": 1,
-        "question": "According to Esther 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Esther Chapter 2 begin?",
         "options": [
-          "It records: “Some time later, King Xerxes was not feeling so angry. He thought...”",
-          "It begins with a prayer of thanksgiving for deliverance in Esther",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "King Xerxes chooses Esther as his new queen",
+          "God divides people from one another at Babel",
+          "Jerusalem's people call for help",
+          "Moses puts special clothes on the priests"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Some time later, King Xerxes was not feeling so angry. He thought...”",
-        "reference": "Esther 2:1",
-        "explanation": "The chapter begins directly with the statement: 'Some time later, King Xerxes was not feeling so angry. He thought about Vashti and what she had done. He remembered the law that he had made, that she should not be queen any more.'."
+        "correctAnswer": "King Xerxes chooses Esther as his new queen",
+        "reference": "Esther 2:1–18",
+        "explanation": "Esther Chapter 2 opens with \"King Xerxes chooses Esther as his new queen\"."
       },
       {
         "id": "est-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Esther 2:2?",
+        "question": "From where was when Nebuchadnezzar king of Babylon, he had taken Kish away in Esther 2:6?",
         "options": [
-          "“A Jewish man called Mordecai lived in Susa. He...”",
-          "“The king's servants who helped him in the palace said, ‘The...”",
-          "“Hegai liked Esther and he was kind to her....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jerusalem",
+          "Red Sea",
+          "Shechem",
+          "Egypt"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The king's servants who helped him in the palace said, ‘The...”",
-        "reference": "Esther 2:2",
-        "explanation": "Esther 2:2 records: 'The king's servants who helped him in the palace said, ‘The king should send some men to look for beautiful young women for him.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Jerusalem",
+        "reference": "Esther 2:6",
+        "explanation": "Esther 2:6 places this event in/at Jerusalem."
       },
       {
         "id": "est-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Esther 2:4?",
+        "question": "In Esther 2:7, who was taking care of a young cousin called Hadassah?",
         "options": [
-          "“Mordecai was taking care of a young cousin called...”",
-          "“Mordecai wanted to know what was happening to Esther....”",
-          "“The king may then choose the young woman who pleases him...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Goliath",
+          "Naomi",
+          "Mordecai",
+          "Joshua"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The king may then choose the young woman who pleases him...”",
-        "reference": "Esther 2:4",
-        "explanation": "Esther 2:4 records: 'The king may then choose the young woman who pleases him most. She could take the place of Vashti as queen.’ King Xerxes thought that this was a good idea. He did everything that the servants said.'."
+        "correctAnswer": "Mordecai",
+        "reference": "Esther 2:7",
+        "explanation": "Esther 2:7 records that Mordecai was taking care of a young cousin called Hadassah."
       },
       {
         "id": "est-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Esther 2:6?",
+        "question": "In Esther 2:8, who was one of the young women that the king's officers brought to Susa?",
         "options": [
-          "“Hegai liked Esther and he was kind to her....”",
-          "“When the time came for a young woman to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“When Nebuchadnezzar was king of Babylon, he had taken Kish away...”"
+          "Jonah",
+          "David",
+          "Samson",
+          "Esther"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“When Nebuchadnezzar was king of Babylon, he had taken Kish away...”",
-        "reference": "Esther 2:6",
-        "explanation": "Esther 2:6 records: 'When Nebuchadnezzar was king of Babylon, he had taken Kish away from Jerusalem as a prisoner. That was the time when Nebuchadnezzar also took Jeconiah, king of Judah, away to Babylon. He also took other Jews.'."
+        "correctAnswer": "Esther",
+        "reference": "Esther 2:8",
+        "explanation": "Esther 2:8 records that Esther was one of the young women that the king's officers brought to Susa."
       },
       {
         "id": "est-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Esther 2:8?",
+        "question": "In Esther Chapter 2, what happens after \"King Xerxes chooses Esther as his new queen\"?",
         "options": [
-          "“Esther was one of the young women that the king's officers...”",
-          "“Mordecai wanted to know what was happening to Esther....”",
-          "“One evening, it was the time for Abihail's daughter,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Esther was one of the young women that the king's officers...”",
-        "reference": "Esther 2:8",
-        "explanation": "Esther 2:8 records: 'Esther was one of the young women that the king's officers brought to Susa. That happened because of the king's command. The beautiful young women lived in the royal harem. Hegai had the authority to take care of them.'."
-      },
-      {
-        "id": "est-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Esther 2:10?",
-        "options": [
-          "“When the time came for a young woman to...”",
-          "“Esther did not tell anyone that she was a Jew. That...”",
-          "“The king loved Esther more than he loved any...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Esther did not tell anyone that she was a Jew. That...”",
-        "reference": "Esther 2:10",
-        "explanation": "Esther 2:10 records: 'Esther did not tell anyone that she was a Jew. That is what Mordecai had told her.'."
-      },
-      {
-        "id": "est-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Esther 2:12?",
-        "options": [
-          "“One evening, it was the time for Abihail's daughter,...”",
-          "“Some time later, the young women all came together...”",
-          "“All the young women stayed in the harem for twelve months....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Hannah prays to have a child",
+          "Job replies to Bildad and his other friends",
+          "Mordecai saves King Xerxes from death",
+          "Return to theLord!"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“All the young women stayed in the harem for twelve months....”",
-        "reference": "Esther 2:12",
-        "explanation": "Esther 2:12 records: 'All the young women stayed in the harem for twelve months. For six months they received myrrh oil for their bodies. Then they received perfume and different kinds of oil for another six months. After that time they could each go to the king's bedroom.'."
-      },
-      {
-        "id": "est-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Esther 2:14?",
-        "options": [
-          "“The king loved Esther more than he loved any...”",
-          "“One day, Mordecai was sitting at the king's gate....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“She would go to be with the king in the evening....”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“She would go to be with the king in the evening....”",
-        "reference": "Esther 2:14",
-        "explanation": "Esther 2:14 records: 'She would go to be with the king in the evening. She stayed with him during that night. In the morning, she went to a different part of the harem, where the king's slave wives lived. One of the king's eunuchs, Shaashgaz, took care of them there. After that, the young woman would only see the king again if he was pleased with her. Then he would ask for her by name.'."
-      },
-      {
-        "id": "est-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Esther 2:16?",
-        "options": [
-          "“Esther went to King Xerxes in his royal rooms in the...”",
-          "“Some time later, the young women all came together...”",
-          "“Some time later, King Xerxes was not feeling so...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Esther went to King Xerxes in his royal rooms in the...”",
-        "reference": "Esther 2:16",
-        "explanation": "Esther 2:16 records: 'Esther went to King Xerxes in his royal rooms in the palace. That happened in the tenth month of the year, called Tebeth. King Xerxes had ruled for seven years.'."
-      },
-      {
-        "id": "est-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Esther 2:18?",
-        "options": [
-          "“One day, Mordecai was sitting at the king's gate....”",
-          "“The king gave a great feast for all the leaders and...”",
-          "“The king's servants who helped him in the palace...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The king gave a great feast for all the leaders and...”",
-        "reference": "Esther 2:18",
-        "explanation": "Esther 2:18 records: 'The king gave a great feast for all the leaders and officers of his kingdom. He did it to give honour to Esther. He said that there would be a holiday for people in all the regions. He also gave expensive gifts to people.'."
+        "correctAnswer": "Mordecai saves King Xerxes from death",
+        "reference": "Esther 2:19–23",
+        "explanation": "Following king Xerxes chooses Esther as his new queen, the chapter moves to mordecai saves King Xerxes from death."
       }
     ],
     "3": [
       {
         "id": "est-3-q1",
         "questionNumber": 1,
-        "question": "According to Esther 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Esther Chapter 3 begin?",
         "options": [
-          "It records: “After some time, King Xerxes gave one of his officers greater aut...”",
-          "It begins with a prayer of thanksgiving for deliverance in Esther",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Mordecai refuses to give honour to Haman",
+          "God's people will win against their enemies",
+          "The prophet remembers that God is always faithful",
+          "God makes all kinds of animals and birds"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “After some time, King Xerxes gave one of his officers greater aut...”",
-        "reference": "Esther 3:1",
-        "explanation": "The chapter begins directly with the statement: 'After some time, King Xerxes gave one of his officers greater authority. The officer's name was Haman. He was the son of Hammedatha, a descendant of Agag. Haman became the most important officer who served the king.'."
+        "correctAnswer": "Mordecai refuses to give honour to Haman",
+        "reference": "Esther 3:1–4",
+        "explanation": "Esther Chapter 3 opens with \"Mordecai refuses to give honour to Haman\"."
       },
       {
         "id": "est-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Esther 3:2?",
+        "question": "During \"Mordecai refuses to give honour to Haman\" (Esther 3:2), what takes place?",
         "options": [
-          "“When Haman realized that Mordecai would not give him...”",
-          "“The king commanded that all the royal officers at the king's...”",
-          "“If you agree, we will send out a command...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "People from Ammon fought against the people of Gilead",
+          "Then Mordecai left the king's palace",
+          "What you teach causes many people to do wrong things",
+          "The king commanded that all the royal officers at the king's gate must bend down low to Haman"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The king commanded that all the royal officers at the king's...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The king commanded that all the royal officers at the king's gate must bend down low to Haman",
         "reference": "Esther 3:2",
-        "explanation": "Esther 3:2 records: 'The king commanded that all the royal officers at the king's gate must bend down low to Haman. So they all gave Haman honour when he passed them. But Mordecai refused to bend down and give honour to Haman.'."
+        "explanation": "Esther 3:2 notes: the king commanded that all the royal officers at the king's gate must bend down low to Haman."
       },
       {
         "id": "est-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Esther 3:3?",
+        "question": "During \"Mordecai refuses to give honour to Haman\" (Esther 3:3), what takes place?",
         "options": [
-          "“But he did not want to destroy only Mordecai....”",
-          "“The king took his special ring from his finger...”",
-          "“The officers at the king's gate asked Mordecai, ‘Why do you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The officers at the king's gate asked Mordecai",
+          "Jeroham was the son of Elihu",
+          "Until the Lord gives them a place to rest, as he has already given to you",
+          "Listen carefully, everyone who lives in this country"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The officers at the king's gate asked Mordecai, ‘Why do you...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "The officers at the king's gate asked Mordecai",
         "reference": "Esther 3:3",
-        "explanation": "Esther 3:3 records: 'The officers at the king's gate asked Mordecai, ‘Why do you not obey the king's command?’'."
+        "explanation": "Esther 3:3 notes: the officers at the king's gate asked Mordecai."
       },
       {
         "id": "est-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Esther 3:4?",
+        "question": "In Esther 3:4, who had told them that he was a Jew?",
         "options": [
-          "“Haman asked his advisors when would be the right...”",
-          "“He said to Haman, ‘Keep your money. You should...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“They warned Mordecai every day. But he would not agree to...”"
+          "Mordecai",
+          "Ruth",
+          "Samuel",
+          "Joseph"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“They warned Mordecai every day. But he would not agree to...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Mordecai",
         "reference": "Esther 3:4",
-        "explanation": "Esther 3:4 records: 'They warned Mordecai every day. But he would not agree to bend down low to Haman. So the officers told Haman about this. Mordecai had told them that he was a Jew. So they wanted to know if Haman would allow Mordecai to do this.'."
+        "explanation": "Esther 3:4 records that Mordecai had told them that he was a Jew."
       },
       {
         "id": "est-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Esther 3:5?",
+        "question": "In Esther Chapter 3, what happens after \"Mordecai refuses to give honour to Haman\"?",
         "options": [
-          "“When Haman realized that Mordecai would not give him honour, he...”",
-          "“Then Haman said to King Xerxes, ‘There is a...”",
-          "“On the 13th day of the first month, Haman...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Haman decides to kill all the Jews",
+          "Amos has a vision of God's great power",
+          "King Jehoahaz rules Israel",
+          "Rules about friendship offerings"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“When Haman realized that Mordecai would not give him honour, he...”",
-        "reference": "Esther 3:5",
-        "explanation": "Esther 3:5 records: 'When Haman realized that Mordecai would not give him honour, he became very angry.'."
-      },
-      {
-        "id": "est-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Esther 3:6?",
-        "options": [
-          "“If you agree, we will send out a command...”",
-          "“But he did not want to destroy only Mordecai. Haman had...”",
-          "“Men delivered the letters to all the regions of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But he did not want to destroy only Mordecai. Haman had...”",
-        "reference": "Esther 3:6",
-        "explanation": "Esther 3:6 records: 'But he did not want to destroy only Mordecai. Haman had discovered that Mordecai was a Jew. So he decided to destroy all the Jews who lived in Xerxes' whole kingdom.'."
-      },
-      {
-        "id": "est-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Esther 3:7?",
-        "options": [
-          "“The king took his special ring from his finger...”",
-          "“Haman sent a copy of his command to every...”",
-          "“Haman asked his advisors when would be the right time to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Haman asked his advisors when would be the right time to...”",
-        "reference": "Esther 3:7",
-        "explanation": "Esther 3:7 records: 'Haman asked his advisors when would be the right time to make this happen. He asked them in the first month of the year (Nisan), during Xerxes' 12th year as king. Haman's advisors threw dice to decide the right time to destroy the Jews. The dice chose the 12th month of the year (Adar). The dice were called ‘Purim’.'."
-      },
-      {
-        "id": "est-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Esther 3:8?",
-        "options": [
-          "“He said to Haman, ‘Keep your money. You should...”",
-          "“After some time, King Xerxes gave one of his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Then Haman said to King Xerxes, ‘There is a group of...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Then Haman said to King Xerxes, ‘There is a group of...”",
-        "reference": "Esther 3:8",
-        "explanation": "Esther 3:8 records: 'Then Haman said to King Xerxes, ‘There is a group of people who live in many regions of your kingdom. They have different customs to all the other people. They refuse to obey the laws of your kingdom. You should not let them live among all the other people in your kingdom.'."
-      },
-      {
-        "id": "est-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Esther 3:9?",
-        "options": [
-          "“If you agree, we will send out a command to destroy...”",
-          "“On the 13th day of the first month, Haman...”",
-          "“After some time, King Xerxes gave one of his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“If you agree, we will send out a command to destroy...”",
-        "reference": "Esther 3:9",
-        "explanation": "Esther 3:9 records: 'If you agree, we will send out a command to destroy them. Then I will give 350 tonnes of silver to the king, so that your officers can do this work.’'."
-      },
-      {
-        "id": "est-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Esther 3:10?",
-        "options": [
-          "“Men delivered the letters to all the regions of...”",
-          "“The king took his special ring from his finger and he...”",
-          "“The king commanded that all the royal officers at...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The king took his special ring from his finger and he...”",
-        "reference": "Esther 3:10",
-        "explanation": "Esther 3:10 records: 'The king took his special ring from his finger and he gave it to Hammedatha's son, Haman, the Jews' great enemy.'."
+        "correctAnswer": "Haman decides to kill all the Jews",
+        "reference": "Esther 3:5–15",
+        "explanation": "Following mordecai refuses to give honour to Haman, the chapter moves to haman decides to kill all the Jews."
       }
     ],
     "4": [
       {
         "id": "est-4-q1",
         "questionNumber": 1,
-        "question": "According to Esther 4:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Esther Chapter 4?",
         "options": [
-          "It records: “Mordecai discovered what Haman had done. He was very upset. He to...”",
-          "It begins with a prayer of thanksgiving for deliverance in Esther",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Rehoboam rules Judah as king",
+          "Things happen that are not fair",
+          "Mordecai asks Queen Esther to help the Jews",
+          "Elkanah and his family go to Shiloh"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Mordecai discovered what Haman had done. He was very upset. He to...”",
-        "reference": "Esther 4:1",
-        "explanation": "The chapter begins directly with the statement: 'Mordecai discovered what Haman had done. He was very upset. He tore his clothes and he dressed in sackcloth and ashes. He went into the city. He cried and he wept loudly as he went.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Mordecai asks Queen Esther to help the Jews",
+        "reference": "Esther 4:1–17",
+        "explanation": "Esther Chapter 4 centers on mordecai asks Queen Esther to help the Jews."
       },
       {
         "id": "est-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Esther 4:2?",
+        "question": "During \"Mordecai asks Queen Esther to help the Jews\" (Esther 4:2), what takes place?",
         "options": [
-          "“Hathach was one of the king's eunuchs who served...”",
-          "“Nobody who was wearing sackcloth could go into the yard of...”",
-          "“Hathach went back into the palace. He told Esther...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But Mordecai refused to wear them",
+          "The wheels would also go with them",
+          "Nobody who was wearing sackcloth could go into the yard of the palace",
+          "A foreign army attacked Jerusalem and they went into the city"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Nobody who was wearing sackcloth could go into the yard of...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Nobody who was wearing sackcloth could go into the yard of the palace",
         "reference": "Esther 4:2",
-        "explanation": "Esther 4:2 records: 'Nobody who was wearing sackcloth could go into the yard of the palace. So Mordecai stopped at the king's gate.'."
+        "explanation": "Esther 4:2 notes: nobody who was wearing sackcloth could go into the yard of the palace."
       },
       {
         "id": "est-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Esther 4:3?",
+        "question": "In Esther 4:6, who was outside the king's gate, in an open place?",
         "options": [
-          "“So Hathach went to speak to Mordecai. Mordecai was...”",
-          "“Then Esther sent Hathach back to Mordecai with this...”",
-          "“Jews who lived in all the regions of Xerxes' kingdom heard...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Ezekiel",
+          "Isaiah",
+          "Jezebel",
+          "Mordecai"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Jews who lived in all the regions of Xerxes' kingdom heard...”",
-        "reference": "Esther 4:3",
-        "explanation": "Esther 4:3 records: 'Jews who lived in all the regions of Xerxes' kingdom heard the king's command. So they were very sad. They were weeping and they were fasting. Many of them lay on sackcloth and ashes.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Mordecai",
+        "reference": "Esther 4:6",
+        "explanation": "Esther 4:6 records that Mordecai was outside the king's gate, in an open place."
       },
       {
         "id": "est-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Esther 4:4?",
+        "question": "In Esther 4:8, who gave Hathach a copy of the law that they had read aloud to the people in Susa?",
         "options": [
-          "“Mordecai told Hathach everything that had happened. He told...”",
-          "“‘Everybody knows the law. People cannot go to meet...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Esther's female servants and the eunuchs who took care of her...”"
+          "Saul",
+          "Jeremiah",
+          "Mordecai",
+          "Solomon"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Esther's female servants and the eunuchs who took care of her...”",
-        "reference": "Esther 4:4",
-        "explanation": "Esther 4:4 records: 'Esther's female servants and the eunuchs who took care of her told her what Mordecai was doing. So Esther was very upset. She sent clothes for Mordecai to wear instead of the sackcloth. But Mordecai refused to wear them.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Mordecai",
+        "reference": "Esther 4:8",
+        "explanation": "Esther 4:8 records that Mordecai gave Hathach a copy of the law that they had read aloud to the people in Susa."
       },
       {
         "id": "est-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Esther 4:5?",
+        "question": "According to Esther 4:16, how many days are involved in this account?",
         "options": [
-          "“Hathach was one of the king's eunuchs who served Esther. Esther...”",
-          "“Mordecai gave Hathach a copy of the law that...”",
-          "“When Mordecai heard this message from Esther,”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Hathach was one of the king's eunuchs who served Esther. Esther...”",
-        "reference": "Esther 4:5",
-        "explanation": "Esther 4:5 records: 'Hathach was one of the king's eunuchs who served Esther. Esther asked him to discover what was the matter with Mordecai.'."
-      },
-      {
-        "id": "est-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Esther 4:6?",
-        "options": [
-          "“Hathach went back into the palace. He told Esther...”",
-          "“So Hathach went to speak to Mordecai. Mordecai was outside the...”",
-          "“he sent this answer back to her: ‘Do not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "50 days",
+          "Three days",
+          "10 days",
+          "5 days"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“So Hathach went to speak to Mordecai. Mordecai was outside the...”",
-        "reference": "Esther 4:6",
-        "explanation": "Esther 4:6 records: 'So Hathach went to speak to Mordecai. Mordecai was outside the king's gate, in an open place.'."
-      },
-      {
-        "id": "est-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Esther 4:7?",
-        "options": [
-          "“Then Esther sent Hathach back to Mordecai with this...”",
-          "“You must speak now on behalf of all the...”",
-          "“Mordecai told Hathach everything that had happened. He told Hathach how...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Mordecai told Hathach everything that had happened. He told Hathach how...”",
-        "reference": "Esther 4:7",
-        "explanation": "Esther 4:7 records: 'Mordecai told Hathach everything that had happened. He told Hathach how much money Haman would pay to the king when people destroyed all the Jews.'."
-      },
-      {
-        "id": "est-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Esther 4:8?",
-        "options": [
-          "“‘Everybody knows the law. People cannot go to meet...”",
-          "“Then Esther sent this answer to Mordecai:”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Mordecai gave Hathach a copy of the law that they had...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Mordecai gave Hathach a copy of the law that they had...”",
-        "reference": "Esther 4:8",
-        "explanation": "Esther 4:8 records: 'Mordecai gave Hathach a copy of the law that they had read aloud to the people in Susa. He told Hathach to show the law to Esther and explain it to her. Mordecai also said that Esther must go and speak to the king. She must ask the king to let her people live.'."
-      },
-      {
-        "id": "est-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Esther 4:9?",
-        "options": [
-          "“Hathach went back into the palace. He told Esther what Mordecai...”",
-          "“When Mordecai heard this message from Esther,”",
-          "“‘Tell all the Jews in Susa to meet together....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Hathach went back into the palace. He told Esther what Mordecai...”",
-        "reference": "Esther 4:9",
-        "explanation": "Esther 4:9 records: 'Hathach went back into the palace. He told Esther what Mordecai had said.'."
-      },
-      {
-        "id": "est-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Esther 4:10?",
-        "options": [
-          "“he sent this answer back to her: ‘Do not...”",
-          "“Then Esther sent Hathach back to Mordecai with this message:”",
-          "“Mordecai discovered what Haman had done. He was very...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then Esther sent Hathach back to Mordecai with this message:”",
-        "reference": "Esther 4:10",
-        "explanation": "Esther 4:10 records: 'Then Esther sent Hathach back to Mordecai with this message:'."
+        "correctAnswer": "Three days",
+        "reference": "Esther 4:16",
+        "explanation": "Esther 4:16 notes three days in this passage."
       }
     ],
     "5": [
       {
         "id": "est-5-q1",
         "questionNumber": 1,
-        "question": "According to Esther 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Esther Chapter 5 begin?",
         "options": [
-          "It records: “After the Jews had fasted for three days, Esther put on her royal...”",
-          "It begins with a prayer of thanksgiving for deliverance in Esther",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Esther prepares a meal for King Xerxes and Haman",
+          "How proverbs help us",
+          "Solomon puts God's Covenant Box in the temple",
+          "Solomon's enemies cause trouble for him"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “After the Jews had fasted for three days, Esther put on her royal...”",
-        "reference": "Esther 5:1",
-        "explanation": "The chapter begins directly with the statement: 'After the Jews had fasted for three days, Esther put on her royal clothes. She went to King Xerxes' part of the palace. She stood in the yard outside his rooms. The king was sitting on his royal throne inside the palace. He could see out through the entrance of the room.'."
+        "correctAnswer": "Esther prepares a meal for King Xerxes and Haman",
+        "reference": "Esther 5:1–8",
+        "explanation": "Esther Chapter 5 opens with \"Esther prepares a meal for King Xerxes and Haman\"."
       },
       {
         "id": "est-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Esther 5:2?",
+        "question": "In Esther 5:2, who came near to him and she touched the top of the sceptre?",
         "options": [
-          "“The king said to his servants, ‘Bring Haman here...”",
-          "“The king saw Esther as she stood outside in the yard....”",
-          "“When Haman went from Queen Esther's meal that day,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Esther",
+          "Jacob",
+          "Abraham",
+          "Nebuchadnezzar"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The king saw Esther as she stood outside in the yard....”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Esther",
         "reference": "Esther 5:2",
-        "explanation": "Esther 5:2 records: 'The king saw Esther as she stood outside in the yard. He was pleased to see her. He held out his gold sceptre towards her. Esther came near to him and she touched the top of the sceptre.'."
+        "explanation": "Esther 5:2 records that Esther came near to him and she touched the top of the sceptre."
       },
       {
         "id": "est-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Esther 5:3?",
+        "question": "During \"Esther prepares a meal for King Xerxes and Haman\" (Esther 5:3), what takes place?",
         "options": [
-          "“While they were drinking wine, the king asked Esther,...”",
-          "“Haman did not show that he was angry at...”",
-          "“The king asked her, ‘What is your trouble, Queen Esther? How...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But the people in the city could not understand what was happening",
+          "Go to the hill country of the Amorites and to all the regions near there",
+          "The young women will receive special oils and perfumes to make them more beautiful",
+          "The king asked her"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The king asked her, ‘What is your trouble, Queen Esther? How...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The king asked her",
         "reference": "Esther 5:3",
-        "explanation": "Esther 5:3 records: 'The king asked her, ‘What is your trouble, Queen Esther? How can I help you? I will do for you whatever you want. I will even give you half of my kingdom!’'."
+        "explanation": "Esther 5:3 notes: the king asked her."
       },
       {
         "id": "est-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Esther 5:4?",
+        "question": "During \"Esther prepares a meal for King Xerxes and Haman\" (Esther 5:5), what takes place?",
         "options": [
-          "“Esther replied, ‘This is what I want.”",
-          "“Haman told them how rich he was, and how...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Esther replied, ‘If the king agrees, I would like you to...”"
+          "You will speak a message against the whole nation of Judah",
+          "So I will destroy those people too",
+          "Elijah said to the king",
+          "The king said to his servants, The king and Haman went to the meal that Esther had prepared"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Esther replied, ‘If the king agrees, I would like you to...”",
-        "reference": "Esther 5:4",
-        "explanation": "Esther 5:4 records: 'Esther replied, ‘If the king agrees, I would like you to do this. I would like the king and Haman to come to a special meal that I have prepared for you.’'."
+        "correctAnswer": "The king said to his servants, The king and Haman went to the meal that Esther had prepared",
+        "reference": "Esther 5:5",
+        "explanation": "Esther 5:5 notes: the king said to his servants, The king and Haman went to the meal that Esther had prepared."
       },
       {
         "id": "est-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Esther 5:5?",
+        "question": "In Esther Chapter 5, what happens after \"Esther prepares a meal for King Xerxes and Haman\"?",
         "options": [
-          "“The king said to his servants, ‘Bring Haman here quickly. Then...”",
-          "“If the king is pleased with me, and if...”",
-          "“Haman said to them, ‘Queen Esther asked me to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The king said to his servants, ‘Bring Haman here quickly. Then...”",
-        "reference": "Esther 5:5",
-        "explanation": "Esther 5:5 records: 'The king said to his servants, ‘Bring Haman here quickly. Then we can do what Esther wants.’ The king and Haman went to the meal that Esther had prepared.'."
-      },
-      {
-        "id": "est-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Esther 5:6?",
-        "options": [
-          "“When Haman went from Queen Esther's meal that day,...”",
-          "“While they were drinking wine, the king asked Esther, ‘What do...”",
-          "“But even all these things do not make me...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“While they were drinking wine, the king asked Esther, ‘What do...”",
-        "reference": "Esther 5:6",
-        "explanation": "Esther 5:6 records: 'While they were drinking wine, the king asked Esther, ‘What do you want? I will give you whatever you want. What do you want me to do for you? Even if you want half of my kingdom, I will give it to you.’'."
-      },
-      {
-        "id": "est-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Esther 5:7?",
-        "options": [
-          "“Haman did not show that he was angry at...”",
-          "“After the Jews had fasted for three days, Esther...”",
-          "“Esther replied, ‘This is what I want.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "A song to thank God for his help",
+          "God's blessings for his people",
+          "Haman prepares to kill Mordecai",
+          "Elkanah and his family go to Shiloh"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Esther replied, ‘This is what I want.”",
-        "reference": "Esther 5:7",
-        "explanation": "Esther 5:7 records: 'Esther replied, ‘This is what I want.'."
-      },
-      {
-        "id": "est-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Esther 5:8?",
-        "options": [
-          "“Haman told them how rich he was, and how...”",
-          "“After the Jews had fasted for three days, Esther...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“If the king is pleased with me, and if you agree,...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“If the king is pleased with me, and if you agree,...”",
-        "reference": "Esther 5:8",
-        "explanation": "Esther 5:8 records: 'If the king is pleased with me, and if you agree, please do what I ask. I would like the king and Haman to come again tomorrow. Come to another meal that I will prepare for you. Then I will tell you what I want, as you have asked me to do.’'."
-      },
-      {
-        "id": "est-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Esther 5:9?",
-        "options": [
-          "“When Haman went from Queen Esther's meal that day, he was...”",
-          "“Haman said to them, ‘Queen Esther asked me to...”",
-          "“The king saw Esther as she stood outside in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“When Haman went from Queen Esther's meal that day, he was...”",
-        "reference": "Esther 5:9",
-        "explanation": "Esther 5:9 records: 'When Haman went from Queen Esther's meal that day, he was very happy. But then he saw Mordecai at the king's gate. When Haman passed him, Mordecai did not get up. He did not show that he respected Haman in any way. So Haman became very angry with Mordecai.'."
-      },
-      {
-        "id": "est-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Esther 5:10?",
-        "options": [
-          "“But even all these things do not make me...”",
-          "“Haman did not show that he was angry at that time....”",
-          "“The king asked her, ‘What is your trouble, Queen...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Haman did not show that he was angry at that time....”",
-        "reference": "Esther 5:10",
-        "explanation": "Esther 5:10 records: 'Haman did not show that he was angry at that time. He went home. Then Haman told his friends and Zeresh, his wife, to meet with him.'."
+        "correctAnswer": "Haman prepares to kill Mordecai",
+        "reference": "Esther 5:9–14",
+        "explanation": "Following Esther prepares a meal for King Xerxes and Haman, the chapter moves to haman prepares to kill Mordecai."
       }
     ],
     "6": [
       {
         "id": "est-6-q1",
         "questionNumber": 1,
-        "question": "According to Esther 6:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Esther Chapter 6?",
         "options": [
-          "It records: “That night the king could not sleep. He asked a servant to bring ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Esther",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God's people will weep for the one that they killed",
+          "King Artaxerxes' letter to Ezra",
+          "King Xerxes gives great honour to Mordecai",
+          "God tells Abram to go and live in another country"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “That night the king could not sleep. He asked a servant to bring ...”",
-        "reference": "Esther 6:1",
-        "explanation": "The chapter begins directly with the statement: 'That night the king could not sleep. He asked a servant to bring the kingdom's history book. He asked the servant to read the book to him.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "King Xerxes gives great honour to Mordecai",
+        "reference": "Esther 6:1–14",
+        "explanation": "Esther Chapter 6 centers on king Xerxes gives great honour to Mordecai."
       },
       {
         "id": "est-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Esther 6:2?",
+        "question": "During \"King Xerxes gives great honour to Mordecai\" (Esther 6:2), what takes place?",
         "options": [
-          "“The king's servants said to the king, ‘Haman is...”",
-          "“The history book included a report of how two of the...”",
-          "“Then give the clothes and the horse to one...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "And do not forget what your mother has taught you",
+          "The history book included a report of how two of the king's eunuchs wanted to kill King Xerxes",
+          "Then he led Mordecai on the horse through all the streets of the city",
+          "You will be as strong as an iron pillar, or a wall that is made of bronze"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“The history book included a report of how two of the...”",
+        "correctAnswer": "The history book included a report of how two of the king's eunuchs wanted to kill King Xerxes",
         "reference": "Esther 6:2",
-        "explanation": "Esther 6:2 records: 'The history book included a report of how two of the king's eunuchs wanted to kill King Xerxes. Their names were Bigthana and Teresh. The report said that Mordecai had told the king about this.'."
+        "explanation": "Esther 6:2 notes: the history book included a report of how two of the king's eunuchs wanted to kill King Xerxes."
       },
       {
         "id": "est-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Esther 6:3?",
+        "question": "During \"King Xerxes gives great honour to Mordecai\" (Esther 6:4), what takes place?",
         "options": [
-          "“Haman came in to the king's room. The king...”",
-          "“The king said to Haman, ‘That is a good...”",
-          "“When the king heard this, he asked his servant, ‘When Mordecai...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Nations who have agreed to help you will deceive you",
+          "Now he wanted to ask the king to hang Mordecai on it to kill him",
+          "So the sailors called aloud to the Lord",
+          "At that time, I will use lamps to find people in Jerusalem who are hiding in dark places"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“When the king heard this, he asked his servant, ‘When Mordecai...”",
-        "reference": "Esther 6:3",
-        "explanation": "Esther 6:3 records: 'When the king heard this, he asked his servant, ‘When Mordecai saved my life, what great honour did we give him?’ The king's servants replied, ‘We did not do anything for him.’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Now he wanted to ask the king to hang Mordecai on it to kill him",
+        "reference": "Esther 6:4",
+        "explanation": "Esther 6:4 notes: now he wanted to ask the king to hang Mordecai on it to kill him."
       },
       {
         "id": "est-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Esther 6:4?",
+        "question": "During \"King Xerxes gives great honour to Mordecai\" (Esther 6:6), what takes place?",
         "options": [
-          "“So Haman replied to the king, ‘This is what...”",
-          "“So Haman took the king's clothes and the king's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The king said, ‘Who is now in the palace yard?’ Haman...”"
+          "The men who were with him did the same thing",
+          "Now the queen has asked me to go with the king to another meal tomorrow",
+          "Haman came in to the king's room",
+          "The roads to Zion are sad places now"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The king said, ‘Who is now in the palace yard?’ Haman...”",
-        "reference": "Esther 6:4",
-        "explanation": "Esther 6:4 records: 'The king said, ‘Who is now in the palace yard?’ Haman had just arrived at the palace. His men had built the wooden tower. Now he wanted to ask the king to hang Mordecai on it to kill him.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Haman came in to the king's room",
+        "reference": "Esther 6:6",
+        "explanation": "Esther 6:6 notes: haman came in to the king's room."
       },
       {
         "id": "est-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Esther 6:5?",
+        "question": "During \"King Xerxes gives great honour to Mordecai\" (Esther 6:9), what takes place?",
         "options": [
-          "“The king's servants said to the king, ‘Haman is in the...”",
-          "“Your servants should bring some royal clothes that you...”",
-          "“After this, Mordecai returned to sit at the king's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The king's servants said to the king, ‘Haman is in the...”",
-        "reference": "Esther 6:5",
-        "explanation": "Esther 6:5 records: 'The king's servants said to the king, ‘Haman is in the palace yard.’ The king said, ‘Bring him here to me.’'."
-      },
-      {
-        "id": "est-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Esther 6:6?",
-        "options": [
-          "“Then give the clothes and the horse to one...”",
-          "“Haman came in to the king's room. The king asked him,...”",
-          "“He told his wife, Zeresh, and his friends about...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The king asked him, Haman thought to himself",
+          "Then give the clothes and the horse to one of your royal officers",
+          "Then she will not be able to go anywhere that she likes",
+          "Then you have no money left"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Haman came in to the king's room. The king asked him,...”",
-        "reference": "Esther 6:6",
-        "explanation": "Esther 6:6 records: 'Haman came in to the king's room. The king asked him, ‘If I want to give great honour to a man, what should we do for that man?’ Haman thought to himself, ‘I am sure that I am that man. The king must want to give me honour.’'."
-      },
-      {
-        "id": "est-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Esther 6:7?",
-        "options": [
-          "“The king said to Haman, ‘That is a good...”",
-          "“That night the king could not sleep. He asked...”",
-          "“So Haman replied to the king, ‘This is what you should...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So Haman replied to the king, ‘This is what you should...”",
-        "reference": "Esther 6:7",
-        "explanation": "Esther 6:7 records: 'So Haman replied to the king, ‘This is what you should do for that man, if you want to give him honour.'."
-      },
-      {
-        "id": "est-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Esther 6:8?",
-        "options": [
-          "“So Haman took the king's clothes and the king's...”",
-          "“That night the king could not sleep. He asked...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Your servants should bring some royal clothes that you yourself have...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Your servants should bring some royal clothes that you yourself have...”",
-        "reference": "Esther 6:8",
-        "explanation": "Esther 6:8 records: 'Your servants should bring some royal clothes that you yourself have worn. They should bring a horse that you yourself have ridden on as king. They should put a crown on the horse's head to show that it belongs to you.'."
-      },
-      {
-        "id": "est-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Esther 6:9?",
-        "options": [
-          "“Then give the clothes and the horse to one of your...”",
-          "“After this, Mordecai returned to sit at the king's...”",
-          "“The history book included a report of how two...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Then give the clothes and the horse to one of your...”",
+        "correctAnswer": "Then give the clothes and the horse to one of your royal officers",
         "reference": "Esther 6:9",
-        "explanation": "Esther 6:9 records: 'Then give the clothes and the horse to one of your royal officers. Tell the officer to put the king's clothes on the man that you want to give honour to. Then the officer must put the man on the king's horse. He must lead him through all the streets of the city. As he goes, the officer must shout, “This is what the king does for a man that he wants to give honour to!” ’'."
-      },
-      {
-        "id": "est-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Esther 6:10?",
-        "options": [
-          "“He told his wife, Zeresh, and his friends about...”",
-          "“The king said to Haman, ‘That is a good idea! Go...”",
-          "“When the king heard this, he asked his servant,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The king said to Haman, ‘That is a good idea! Go...”",
-        "reference": "Esther 6:10",
-        "explanation": "Esther 6:10 records: 'The king said to Haman, ‘That is a good idea! Go quickly! Get my clothes and my horse. Go and do everything that you have suggested. Do it for the Jewish man, Mordecai, who sits at the king's gate. Be careful to do for him everything that you have said.’'."
+        "explanation": "Esther 6:9 notes: then give the clothes and the horse to one of your royal officers."
       }
     ],
     "7": [
       {
         "id": "est-7-q1",
         "questionNumber": 1,
-        "question": "According to Esther 7:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Esther Chapter 7?",
         "options": [
-          "It records: “King Xerxes and Haman went to the meal that Queen Esther had prep...”",
-          "It begins with a prayer of thanksgiving for deliverance in Esther",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God tells Moses to speak to Pharaoh",
+          "King Xerxes punishes Haman with death",
+          "God warns the Israelites",
+          "The Most Holy Place inside the temple"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “King Xerxes and Haman went to the meal that Queen Esther had prep...”",
-        "reference": "Esther 7:1",
-        "explanation": "The chapter begins directly with the statement: 'King Xerxes and Haman went to the meal that Queen Esther had prepared.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "King Xerxes punishes Haman with death",
+        "reference": "Esther 7:1–10",
+        "explanation": "Esther Chapter 7 centers on king Xerxes punishes Haman with death."
       },
       {
         "id": "est-7-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Esther 7:2?",
+        "question": "During \"King Xerxes punishes Haman with death\" (Esther 7:1), what takes place?",
         "options": [
-          "“Then King Xerxes asked Queen Esther, ‘Who is this...”",
-          "“This was the second day that they ate a special meal...”",
-          "“One of the king's eunuchs, Harbona, said, ‘There is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The flowers of Lebanon die too",
+          "Listen carefully, everyone who lives on the earth!",
+          "Elijah took off his coat",
+          "King Xerxes and Haman went to the meal that Queen Esther had prepared"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“This was the second day that they ate a special meal...”",
-        "reference": "Esther 7:2",
-        "explanation": "Esther 7:2 records: 'This was the second day that they ate a special meal together. While they were drinking wine, the king said to Esther, ‘Queen Esther, what do you want me to do for you? I will give you whatever you want. Even if you want half of my kingdom, I will give it to you.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "King Xerxes and Haman went to the meal that Queen Esther had prepared",
+        "reference": "Esther 7:1",
+        "explanation": "Esther 7:1 notes: king Xerxes and Haman went to the meal that Queen Esther had prepared."
       },
       {
         "id": "est-7-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Esther 7:3?",
+        "question": "During \"King Xerxes punishes Haman with death\" (Esther 7:2), what takes place?",
         "options": [
-          "“Esther replied, ‘The enemy of our people is this...”",
-          "“King Xerxes and Haman went to the meal that...”",
-          "“Queen Esther replied, ‘Sir, I hope that you are pleased with...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Among the other young women, my dear friend is like a lily that grows among thorn bushes",
+          "Serug, Nahor, Terah",
+          "While they were drinking wine, the king said to Esther",
+          "God blessed them"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Queen Esther replied, ‘Sir, I hope that you are pleased with...”",
-        "reference": "Esther 7:3",
-        "explanation": "Esther 7:3 records: 'Queen Esther replied, ‘Sir, I hope that you are pleased with me. If you agree, I ask you to save my life. Also save the lives of my people. That is what I ask you to do.'."
+        "correctAnswer": "While they were drinking wine, the king said to Esther",
+        "reference": "Esther 7:2",
+        "explanation": "Esther 7:2 notes: while they were drinking wine, the king said to Esther."
       },
       {
         "id": "est-7-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Esther 7:4?",
+        "question": "During \"King Xerxes punishes Haman with death\" (Esther 7:3), what takes place?",
         "options": [
-          "“The king was very angry and he stood up....”",
-          "“King Xerxes and Haman went to the meal that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Someone has sold me and my people as if we are...”"
+          "I gave them authority to rule over you",
+          "If you agree, I ask you to save my life",
+          "Abishag, the young woman from Shunem, was taking care of him",
+          "We have heard a message from the Lord"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Someone has sold me and my people as if we are...”",
-        "reference": "Esther 7:4",
-        "explanation": "Esther 7:4 records: 'Someone has sold me and my people as if we are animals. Now they will kill us and completely destroy us all. If we had been sold to become slaves, I would not have spoken to the king. It would not have been important enough for that.’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "If you agree, I ask you to save my life",
+        "reference": "Esther 7:3",
+        "explanation": "Esther 7:3 notes: if you agree, I ask you to save my life."
       },
       {
         "id": "est-7-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Esther 7:5?",
+        "question": "During \"King Xerxes punishes Haman with death\" (Esther 7:4), what takes place?",
         "options": [
-          "“Then King Xerxes asked Queen Esther, ‘Who is this man? Who...”",
-          "“Queen Esther was lying down. Haman threw himself down...”",
-          "“This was the second day that they ate a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Then King Xerxes asked Queen Esther, ‘Who is this man? Who...”",
-        "reference": "Esther 7:5",
-        "explanation": "Esther 7:5 records: 'Then King Xerxes asked Queen Esther, ‘Who is this man? Who would even think of anything like that? Where is he?’'."
-      },
-      {
-        "id": "est-7-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Esther 7:6?",
-        "options": [
-          "“One of the king's eunuchs, Harbona, said, ‘There is...”",
-          "“Esther replied, ‘The enemy of our people is this wicked man,...”",
-          "“Queen Esther replied, ‘Sir, I hope that you are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Esther replied, ‘The enemy of our people is this wicked man,...”",
-        "reference": "Esther 7:6",
-        "explanation": "Esther 7:6 records: 'Esther replied, ‘The enemy of our people is this wicked man, Haman!’ Then Haman became very afraid as he sat there with the king and the queen.'."
-      },
-      {
-        "id": "est-7-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Esther 7:7?",
-        "options": [
-          "“King Xerxes and Haman went to the meal that...”",
-          "“Someone has sold me and my people as if...”",
-          "“The king was very angry and he stood up. He left...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Because of this, the Egyptians began to be afraid of them",
+          "Then he bent down low on the ground to worship God",
+          "Someone has sold me and my people as if we are animals",
+          "Do not cause it to become too strong until the time is right"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The king was very angry and he stood up. He left...”",
-        "reference": "Esther 7:7",
-        "explanation": "Esther 7:7 records: 'The king was very angry and he stood up. He left his wine and he went into the palace garden. Haman realized that the king wanted to destroy him. So he stayed with Queen Esther and he asked her to save his life.'."
-      },
-      {
-        "id": "est-7-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Esther 7:8?",
-        "options": [
-          "“King Xerxes and Haman went to the meal that...”",
-          "“Then King Xerxes asked Queen Esther, ‘Who is this...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Queen Esther was lying down. Haman threw himself down on the...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Queen Esther was lying down. Haman threw himself down on the...”",
-        "reference": "Esther 7:8",
-        "explanation": "Esther 7:8 records: 'Queen Esther was lying down. Haman threw himself down on the couch where she was lying. At that moment, the king returned from the garden. The king shouted, ‘What is this man doing? He even attacks the queen when she is with me in my palace!’ While the king was still saying this, his servants covered Haman's head.'."
-      },
-      {
-        "id": "est-7-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Esther 7:9?",
-        "options": [
-          "“One of the king's eunuchs, Harbona, said, ‘There is a wooden...”",
-          "“This was the second day that they ate a...”",
-          "“Esther replied, ‘The enemy of our people is this...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“One of the king's eunuchs, Harbona, said, ‘There is a wooden...”",
-        "reference": "Esther 7:9",
-        "explanation": "Esther 7:9 records: 'One of the king's eunuchs, Harbona, said, ‘There is a wooden tower near Haman's home. It is 22 metres high. His men built it so that he could hang Mordecai on it. Mordecai is the man who saved the king's life.’ The king said, ‘Hang Haman on the tower until he is dead.’'."
-      },
-      {
-        "id": "est-7-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Esther 7:10?",
-        "options": [
-          "“Queen Esther replied, ‘Sir, I hope that you are...”",
-          "“So they took Haman and they hanged him on the tower...”",
-          "“The king was very angry and he stood up....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So they took Haman and they hanged him on the tower...”",
-        "reference": "Esther 7:10",
-        "explanation": "Esther 7:10 records: 'So they took Haman and they hanged him on the tower until he was dead. It was the same tower that Haman had built to kill Mordecai on. After that, the king did not feel so angry.'."
+        "correctAnswer": "Someone has sold me and my people as if we are animals",
+        "reference": "Esther 7:4",
+        "explanation": "Esther 7:4 notes: someone has sold me and my people as if we are animals."
       }
     ],
     "8": [
       {
         "id": "est-8-q1",
         "questionNumber": 1,
-        "question": "According to Esther 8:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Esther Chapter 8?",
         "options": [
-          "It records: “That day, King Xerxes took everything that had belonged to Haman,...”",
-          "It begins with a prayer of thanksgiving for deliverance in Esther",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God accuses Israel's people of sin",
+          "King Xerxes makes a law to protect the Jews",
+          "God sends down fire from heaven",
+          "God will bless his people if they obey him"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “That day, King Xerxes took everything that had belonged to Haman,...”",
-        "reference": "Esther 8:1",
-        "explanation": "The chapter begins directly with the statement: 'That day, King Xerxes took everything that had belonged to Haman, the enemy of the Jews. He gave it all to Queen Esther. Esther told the king that Mordecai was her cousin. So Mordecai came to meet the king.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "King Xerxes makes a law to protect the Jews",
+        "reference": "Esther 8:1–17",
+        "explanation": "Esther Chapter 8 centers on king Xerxes makes a law to protect the Jews."
       },
       {
         "id": "est-8-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Esther 8:2?",
+        "question": "During \"King Xerxes makes a law to protect the Jews\" (Esther 8:2), what takes place?",
         "options": [
-          "“Esther said to the king, ‘I hope that I...”",
-          "“The king had taken back his special ring from Haman. Now...”",
-          "“They called the king's secretaries to come and write...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Serug, Nahor, Terah",
+          "I was in the big city of Susa",
+          "The king had taken back his special ring from Haman",
+          "King Jehoiachin of Judah had been a prisoner in Babylon for five years"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The king had taken back his special ring from Haman. Now...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The king had taken back his special ring from Haman",
         "reference": "Esther 8:2",
-        "explanation": "Esther 8:2 records: 'The king had taken back his special ring from Haman. Now he took it off his own finger and he gave it to Mordecai. And Esther gave Mordecai authority over all the things that had belonged to Haman.'."
+        "explanation": "Esther 8:2 notes: the king had taken back his special ring from Haman."
       },
       {
         "id": "est-8-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Esther 8:3?",
+        "question": "During \"King Xerxes makes a law to protect the Jews\" (Esther 8:3), what takes place?",
         "options": [
-          "“I cannot let this evil thing happen to my...”",
-          "“Mordecai used King Xerxes' authority to write the letters....”",
-          "“Then Esther went again to speak to the king. She threw...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Job always did this after each party that his children had",
+          "Go there and take it for yourselves",
+          "Then Esther went again to speak to the king",
+          "But now the king's new law said that the Jews could fight to keep themselves safe on that day"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Then Esther went again to speak to the king. She threw...”",
+        "correctAnswer": "Then Esther went again to speak to the king",
         "reference": "Esther 8:3",
-        "explanation": "Esther 8:3 records: 'Then Esther went again to speak to the king. She threw herself down at his feet and she wept. She wanted him to stop Haman's evil idea to kill all the Jews.'."
+        "explanation": "Esther 8:3 notes: then Esther went again to speak to the king."
       },
       {
         "id": "est-8-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Esther 8:4?",
+        "question": "In Esther 8:10, who used King Xerxes' authority to write the letters?",
         "options": [
-          "“King Xerxes replied to Queen Esther and to Mordecai,...”",
-          "“The king's new law said that the Jewish people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The king held out his gold sceptre towards Esther. So she...”"
+          "Nebuchadnezzar",
+          "Isaiah",
+          "Abraham",
+          "Mordecai"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“The king held out his gold sceptre towards Esther. So she...”",
-        "reference": "Esther 8:4",
-        "explanation": "Esther 8:4 records: 'The king held out his gold sceptre towards Esther. So she stood up to speak to the king.'."
+        "correctAnswer": "Mordecai",
+        "reference": "Esther 8:10",
+        "explanation": "Esther 8:10 records that Mordecai used King Xerxes' authority to write the letters."
       },
       {
         "id": "est-8-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Esther 8:5?",
+        "question": "In Esther 8:13, why would a copy of the law go to every region of the kingdom,?",
         "options": [
-          "“Esther said to the king, ‘I hope that I have pleased...”",
-          "“Now you must use my authority to write another...”",
-          "“The law said that the Jews in all the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Everyone would know what the law said",
+          "The Israelites who came from Babylon had not obeyed him",
+          "Because of what is happening to Moab's people",
+          "Because of the mould"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Esther said to the king, ‘I hope that I have pleased...”",
-        "reference": "Esther 8:5",
-        "explanation": "Esther 8:5 records: 'Esther said to the king, ‘I hope that I have pleased the king. If you agree, and if you are pleased with me, please make another law. Stop the command that Haman, the descendant of Agag, wrote. He sent letters to all the regions of your kingdom, because he wanted to destroy all the Jewish people.'."
-      },
-      {
-        "id": "est-8-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Esther 8:6?",
-        "options": [
-          "“They called the king's secretaries to come and write...”",
-          "“I cannot let this evil thing happen to my relatives. I...”",
-          "“A copy of the law would go to every...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I cannot let this evil thing happen to my relatives. I...”",
-        "reference": "Esther 8:6",
-        "explanation": "Esther 8:6 records: 'I cannot let this evil thing happen to my relatives. I have to do something to stop it.’'."
-      },
-      {
-        "id": "est-8-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Esther 8:7?",
-        "options": [
-          "“Mordecai used King Xerxes' authority to write the letters....”",
-          "“The king's officers rode quickly on the royal horses...”",
-          "“King Xerxes replied to Queen Esther and to Mordecai, ‘You are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“King Xerxes replied to Queen Esther and to Mordecai, ‘You are...”",
-        "reference": "Esther 8:7",
-        "explanation": "Esther 8:7 records: 'King Xerxes replied to Queen Esther and to Mordecai, ‘You are right! I have already punished Haman with death because he wanted to destroy the Jews. I have also given all of his things to Esther.'."
-      },
-      {
-        "id": "est-8-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Esther 8:8?",
-        "options": [
-          "“The king's new law said that the Jewish people...”",
-          "“Then Mordecai left the king's palace. He was wearing...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Now you must use my authority to write another law. Write...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Now you must use my authority to write another law. Write...”",
-        "reference": "Esther 8:8",
-        "explanation": "Esther 8:8 records: 'Now you must use my authority to write another law. Write a law that seems right to you. Write a law that will save your people. Then mark the letters with my special ring. Any letter that has my name and the mark of my ring on it has the king's authority. Nobody can ever change it.’'."
-      },
-      {
-        "id": "est-8-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Esther 8:9?",
-        "options": [
-          "“They called the king's secretaries to come and write the new...”",
-          "“The law said that the Jews in all the...”",
-          "“All the Jews were very happy. Everyone respected them...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“They called the king's secretaries to come and write the new...”",
-        "reference": "Esther 8:9",
-        "explanation": "Esther 8:9 records: 'They called the king's secretaries to come and write the new law. They did that on the 23rd day of the third month (Sivan). Mordecai told them what to write. They sent the letters to the Jews, the rulers and the officers in all the regions of the kingdom. There were 127 regions, from India as far as Ethiopia. They wrote the letters in the languages that people spoke in each region. They also wrote to the Jews in their own language. Everyone would know what the new law said.'."
-      },
-      {
-        "id": "est-8-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Esther 8:10?",
-        "options": [
-          "“A copy of the law would go to every...”",
-          "“Mordecai used King Xerxes' authority to write the letters. He made...”",
-          "“That day, King Xerxes took everything that had belonged...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Mordecai used King Xerxes' authority to write the letters. He made...”",
-        "reference": "Esther 8:10",
-        "explanation": "Esther 8:10 records: 'Mordecai used King Xerxes' authority to write the letters. He made a mark on the letters with the king's special ring. Men who rode on the king's fastest horses quickly took the letters everywhere in the kingdom.'."
+        "correctAnswer": "Everyone would know what the law said",
+        "reference": "Esther 8:13",
+        "explanation": "In Esther 8:13, this took place so that everyone would know what the law said."
       }
     ],
     "9": [
       {
         "id": "est-9-q1",
         "questionNumber": 1,
-        "question": "According to Esther 9:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Esther Chapter 9 begin?",
         "options": [
-          "It records: “The 13th day of the 12th month (Adar) was the day when the enemie...”",
-          "It begins with a prayer of thanksgiving for deliverance in Esther",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God uses other nations to test the Israelites",
+          "Joel tells the people to be sad and cry",
+          "The Jews punish their enemies",
+          "The people pray that God will forgive them"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “The 13th day of the 12th month (Adar) was the day when the enemie...”",
-        "reference": "Esther 9:1",
-        "explanation": "The chapter begins directly with the statement: 'The 13th day of the 12th month (Adar) was the day when the enemies of the Jews had hoped to attack them. But now the king's new law said that the Jews could fight to keep themselves safe on that day. So the Jews won against their enemies.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The Jews punish their enemies",
+        "reference": "Esther 9:1–19",
+        "explanation": "Esther Chapter 9 opens with \"The Jews punish their enemies\"."
       },
       {
         "id": "est-9-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Esther 9:3?",
+        "question": "In Esther 9:2, why could nobody fight against the Jews?",
         "options": [
-          "“In Susa, the Jews killed 500 men.”",
-          "“All the king's officers and the rulers and leaders of each...”",
-          "“Those men were the ten sons of Haman, the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lord your God has chosen the Levites to serve him from among all your tribes",
+          "All the people were very afraid of them",
+          "Because of the sins of their ancestors",
+          "God had caused them to be very happy"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“All the king's officers and the rulers and leaders of each...”",
-        "reference": "Esther 9:3",
-        "explanation": "Esther 9:3 records: 'All the king's officers and the rulers and leaders of each region also helped the Jews. They did that because they were afraid of Mordecai's power.'."
+        "correctAnswer": "All the people were very afraid of them",
+        "reference": "Esther 9:2",
+        "explanation": "Esther 9:2 explains that nobody could fight against the Jews because all the people were very afraid of them."
       },
       {
         "id": "est-9-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Esther 9:6?",
+        "question": "In Esther 9:6, in Susa, the Jews killed how many men?",
         "options": [
-          "“Parmashta, Arisai, Aridai and Vaizatha.”",
-          "“Esther replied, ‘If the king agrees, please let the...”",
-          "“In Susa, the Jews killed 500 men.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "500 men",
+          "30 men",
+          "100 men",
+          "7 men"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“In Susa, the Jews killed 500 men.”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "500 men",
         "reference": "Esther 9:6",
-        "explanation": "Esther 9:6 records: 'In Susa, the Jews killed 500 men.'."
+        "explanation": "Esther 9:6 notes 500 men in this passage."
       },
       {
         "id": "est-9-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Esther 9:9?",
+        "question": "In Esther 9:10, those men were the how many sons of Haman, the enemy of the Jews?",
         "options": [
-          "“Then the king said to Queen Esther, ‘In Susa...”",
-          "“In the other regions of the kingdom, the Jews...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Parmashta, Arisai, Aridai and Vaizatha.”"
+          "120 sons",
+          "Ten sons",
+          "30 sons",
+          "70 sons"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Parmashta, Arisai, Aridai and Vaizatha.”",
-        "reference": "Esther 9:9",
-        "explanation": "Esther 9:9 records: 'Parmashta, Arisai, Aridai and Vaizatha.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Ten sons",
+        "reference": "Esther 9:10",
+        "explanation": "Esther 9:10 notes ten sons in this passage."
       },
       {
         "id": "est-9-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Esther 9:12?",
+        "question": "In Esther Chapter 9, what happens after \"The Jews punish their enemies\"?",
         "options": [
-          "“Then the king said to Queen Esther, ‘In Susa the Jews...”",
-          "“On the 14th day of the month called Adar,...”",
-          "“That is why the Jews who live in towns...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Then the king said to Queen Esther, ‘In Susa the Jews...”",
-        "reference": "Esther 9:12",
-        "explanation": "Esther 9:12 records: 'Then the king said to Queen Esther, ‘In Susa the Jews have killed 500 men and also the ten sons of Haman. So I think that they have killed even more of their enemies in the other regions of my kingdom! Now, what else do you want? If you ask me, I will do anything that you still want me to do.’'."
-      },
-      {
-        "id": "est-9-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Esther 9:15?",
-        "options": [
-          "“But the Jews in Susa did not rest until...”",
-          "“On the 14th day of the month called Adar, the Jews...”",
-          "“They should do that to remember the time when...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“On the 14th day of the month called Adar, the Jews...”",
-        "reference": "Esther 9:15",
-        "explanation": "Esther 9:15 records: 'On the 14th day of the month called Adar, the Jews in Susa all met together again. That day they killed 300 more men in Susa. But they did not take their enemies' things for themselves.'."
-      },
-      {
-        "id": "est-9-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Esther 9:18?",
-        "options": [
-          "“He told them that they should have a holiday...”",
-          "“But Esther had told the king what Haman was...”",
-          "“But the Jews in Susa did not rest until the 15th...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But the Jews in Susa did not rest until the 15th...”",
-        "reference": "Esther 9:18",
-        "explanation": "Esther 9:18 records: 'But the Jews in Susa did not rest until the 15th day of the month. That was because they killed their enemies on both the 13th day and the 14th day. On the 15th day, they ate feasts and they were very happy.'."
-      },
-      {
-        "id": "est-9-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Esther 9:21?",
-        "options": [
-          "“They remembered what Hammedatha's son, Haman, the descendant of...”",
-          "“From that time, every Jew must remember to keep...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“He told them that they should have a holiday on the...”"
+          "Locusts eat all the plants in Israel",
+          "The people do not want to hear God's true message",
+          "God will bring his people home again",
+          "The Festival of Purim"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“He told them that they should have a holiday on the...”",
-        "reference": "Esther 9:21",
-        "explanation": "Esther 9:21 records: 'He told them that they should have a holiday on the 14th and 15th days of Adar every year.'."
-      },
-      {
-        "id": "est-9-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Esther 9:24?",
-        "options": [
-          "“They remembered what Hammedatha's son, Haman, the descendant of Agag, had...”",
-          "“They made a rule for all the Jews, their...”",
-          "“The 13th day of the 12th month (Adar) was...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“They remembered what Hammedatha's son, Haman, the descendant of Agag, had...”",
-        "reference": "Esther 9:24",
-        "explanation": "Esther 9:24 records: 'They remembered what Hammedatha's son, Haman, the descendant of Agag, had done. He had been the enemy of the Jews and he had tried to destroy them all. He had thrown dice, called Purim, to choose the day when he would attack them and kill them.'."
-      },
-      {
-        "id": "est-9-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Esther 9:27?",
-        "options": [
-          "“So they sent letters to all the Jews who...”",
-          "“They made a rule for all the Jews, their descendants, and...”",
-          "“All the king's officers and the rulers and leaders...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They made a rule for all the Jews, their descendants, and...”",
-        "reference": "Esther 9:27",
-        "explanation": "Esther 9:27 records: 'They made a rule for all the Jews, their descendants, and for any other people who came to join them. The rule said that they must all have a holiday on those two days every year. They must do what Mordecai had written in his letter to them.'."
+        "correctAnswer": "The Festival of Purim",
+        "reference": "Esther 9:20–32",
+        "explanation": "Following the Jews punish their enemies, the chapter moves to the Festival of Purim."
       }
     ],
     "10": [
       {
         "id": "est-10-q1",
         "questionNumber": 1,
-        "question": "According to Esther 10:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of Esther Chapter 10?",
         "options": [
-          "It records: “King Xerxes caused everyone who lived in his kingdom to pay taxes...”",
-          "It begins with a prayer of thanksgiving for deliverance in Esther",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "King Xerxes gives great authority to Mordecai",
+          "Saul prepares to fight the Philistines",
+          "A record of Solomon's kingdom",
+          "Ezra thanks God for his help"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “King Xerxes caused everyone who lived in his kingdom to pay taxes...”",
-        "reference": "Esther 10:1",
-        "explanation": "The chapter begins directly with the statement: 'King Xerxes caused everyone who lived in his kingdom to pay taxes. It included those who lived far away, on the coast of the sea.'."
+        "correctAnswer": "King Xerxes gives great authority to Mordecai",
+        "reference": "Esther 10:1–3",
+        "explanation": "Esther Chapter 10 centers on king Xerxes gives great authority to Mordecai."
       },
       {
         "id": "est-10-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Esther 10:2?",
+        "question": "During \"King Xerxes gives great authority to Mordecai\" (Esther 10:1), what takes place?",
         "options": [
-          "“Everything that King Xerxes did was written down in...”",
-          "“Everything that King Xerxes did was written down in ‘The history...”",
-          "“King Xerxes caused everyone who lived in his kingdom...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Until the Lord gives them a place to rest, as he has already given to you",
+          "You should not let them live among all the other people in your kingdom",
+          "King Xerxes caused everyone who lived in his kingdom to pay taxes",
+          "Judah's army then attacked Jerusalem"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Everything that King Xerxes did was written down in ‘The history...”",
-        "reference": "Esther 10:2",
-        "explanation": "Esther 10:2 records: 'Everything that King Xerxes did was written down in ‘The history book of the kings of Media and Persia’. The book tells about all the great things that King Xerxes did with his power and authority. It also tells how the king gave more authority to Mordecai, who became very great.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "King Xerxes caused everyone who lived in his kingdom to pay taxes",
+        "reference": "Esther 10:1",
+        "explanation": "Esther 10:1 notes: king Xerxes caused everyone who lived in his kingdom to pay taxes."
       },
       {
         "id": "est-10-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Esther 10:3?",
+        "question": "What key idea appears in Esther 10:1 (King Xerxes gives great authority to Mordecai)?",
         "options": [
-          "“King Xerxes caused everyone who lived in his kingdom...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Jewish man, Mordecai, was the most important Jew in the...”",
-          "A general genealogy and listing of tribal leaders (3)"
+          "Listen carefully, everyone who lives on the earth!",
+          "King Xerxes caused everyone who lived in his kingdom to pay taxes",
+          "One day, the angels came to meet with the Lord in heaven",
+          "The law has no power to make things right"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The Jewish man, Mordecai, was the most important Jew in the...”",
-        "reference": "Esther 10:3",
-        "explanation": "Esther 10:3 records: 'The Jewish man, Mordecai, was the most important Jew in the whole kingdom. Only King Xerxes himself had more authority than Mordecai. The other Jews respected Mordecai because he worked hard to help them. He asked the king to make sure that all his people could live safely.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "King Xerxes caused everyone who lived in his kingdom to pay taxes",
+        "reference": "Esther 10:1",
+        "explanation": "Esther 10:1 states: king Xerxes caused everyone who lived in his kingdom to pay taxes."
       },
       {
         "id": "est-10-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Esther 10:3?",
+        "question": "During \"King Xerxes gives great authority to Mordecai\" (Esther 10:2), what takes place?",
         "options": [
-          "“King Xerxes caused everyone who lived in his kingdom...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "A general genealogy and listing of tribal leaders (3)",
-          "“The Jewish man, Mordecai, was the most important Jew in the...”"
+          "The valleys will break apart",
+          "The rulers and leaders of the regions in the kingdom also came",
+          "But now they do not respect her",
+          "Everything that King Xerxes did was written down in"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“The Jewish man, Mordecai, was the most important Jew in the...”",
-        "reference": "Esther 10:3",
-        "explanation": "Esther 10:3 records: 'The Jewish man, Mordecai, was the most important Jew in the whole kingdom. Only King Xerxes himself had more authority than Mordecai. The other Jews respected Mordecai because he worked hard to help them. He asked the king to make sure that all his people could live safely.'."
+        "correctAnswer": "Everything that King Xerxes did was written down in",
+        "reference": "Esther 10:2",
+        "explanation": "Esther 10:2 notes: everything that King Xerxes did was written down in."
       },
       {
         "id": "est-10-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Esther 10:3?",
+        "question": "During \"King Xerxes gives great authority to Mordecai\" (Esther 10:3), what takes place?",
         "options": [
-          "“The Jewish man, Mordecai, was the most important Jew in the...”",
-          "“King Xerxes caused everyone who lived in his kingdom...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "A general genealogy and listing of tribal leaders (3)"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Jewish man, Mordecai, was the most important Jew in the...”",
-        "reference": "Esther 10:3",
-        "explanation": "Esther 10:3 records: 'The Jewish man, Mordecai, was the most important Jew in the whole kingdom. Only King Xerxes himself had more authority than Mordecai. The other Jews respected Mordecai because he worked hard to help them. He asked the king to make sure that all his people could live safely.'."
-      },
-      {
-        "id": "est-10-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Esther 10:3?",
-        "options": [
-          "“King Xerxes caused everyone who lived in his kingdom...”",
-          "“The Jewish man, Mordecai, was the most important Jew in the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "A general genealogy and listing of tribal leaders (3)"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Jewish man, Mordecai, was the most important Jew in the...”",
-        "reference": "Esther 10:3",
-        "explanation": "Esther 10:3 records: 'The Jewish man, Mordecai, was the most important Jew in the whole kingdom. Only King Xerxes himself had more authority than Mordecai. The other Jews respected Mordecai because he worked hard to help them. He asked the king to make sure that all his people could live safely.'."
-      },
-      {
-        "id": "est-10-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Esther 10:3?",
-        "options": [
-          "“King Xerxes caused everyone who lived in his kingdom...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Jewish man, Mordecai, was the most important Jew in the...”",
-          "A general genealogy and listing of tribal leaders (3)"
+          "Foolish people will call to me for help, but I will not answer",
+          "And the fish in the sea",
+          "The Jewish man, Mordecai, was the most important Jew in the whole kingdom",
+          "As he counted the things, he gave them to Sheshbazzar, the leader of Judah's people"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The Jewish man, Mordecai, was the most important Jew in the...”",
+        "correctAnswer": "The Jewish man, Mordecai, was the most important Jew in the whole kingdom",
         "reference": "Esther 10:3",
-        "explanation": "Esther 10:3 records: 'The Jewish man, Mordecai, was the most important Jew in the whole kingdom. Only King Xerxes himself had more authority than Mordecai. The other Jews respected Mordecai because he worked hard to help them. He asked the king to make sure that all his people could live safely.'."
-      },
-      {
-        "id": "est-10-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Esther 10:3?",
-        "options": [
-          "“King Xerxes caused everyone who lived in his kingdom...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "A general genealogy and listing of tribal leaders (3)",
-          "“The Jewish man, Mordecai, was the most important Jew in the...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Jewish man, Mordecai, was the most important Jew in the...”",
-        "reference": "Esther 10:3",
-        "explanation": "Esther 10:3 records: 'The Jewish man, Mordecai, was the most important Jew in the whole kingdom. Only King Xerxes himself had more authority than Mordecai. The other Jews respected Mordecai because he worked hard to help them. He asked the king to make sure that all his people could live safely.'."
-      },
-      {
-        "id": "est-10-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Esther 10:3?",
-        "options": [
-          "“The Jewish man, Mordecai, was the most important Jew in the...”",
-          "“King Xerxes caused everyone who lived in his kingdom...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "A general genealogy and listing of tribal leaders (3)"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Jewish man, Mordecai, was the most important Jew in the...”",
-        "reference": "Esther 10:3",
-        "explanation": "Esther 10:3 records: 'The Jewish man, Mordecai, was the most important Jew in the whole kingdom. Only King Xerxes himself had more authority than Mordecai. The other Jews respected Mordecai because he worked hard to help them. He asked the king to make sure that all his people could live safely.'."
-      },
-      {
-        "id": "est-10-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Esther 10:3?",
-        "options": [
-          "“King Xerxes caused everyone who lived in his kingdom...”",
-          "“The Jewish man, Mordecai, was the most important Jew in the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "A general genealogy and listing of tribal leaders (3)"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Jewish man, Mordecai, was the most important Jew in the...”",
-        "reference": "Esther 10:3",
-        "explanation": "Esther 10:3 records: 'The Jewish man, Mordecai, was the most important Jew in the whole kingdom. Only King Xerxes himself had more authority than Mordecai. The other Jews respected Mordecai because he worked hard to help them. He asked the king to make sure that all his people could live safely.'."
+        "explanation": "Esther 10:3 notes: the Jewish man, Mordecai, was the most important Jew in the whole kingdom."
       }
     ]
   }

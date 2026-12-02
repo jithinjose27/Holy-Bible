@@ -1,2437 +1,1240 @@
 {
+  "book": "Mark",
   "bookId": "MRK",
-  "bookName": "Mark",
+  "totalChapters": 16,
+  "totalQuestions": 80,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "mrk-1-q1",
         "questionNumber": 1,
-        "question": "According to Mark 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 1 begin?",
         "options": [
-          "It records: “This is the start of the good news about Jesus Christ. He is the ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God wants husbands and wives to stay together",
+          "Paul warns about ideas that do not come from God",
+          "John the Baptist tells God's message to people",
+          "Live in the way that God has chosen for you"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is the start of the good news about Jesus Christ. He is the ...”",
-        "reference": "Mark 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This is the start of the good news about Jesus Christ. He is the Son of God.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "John the Baptist tells God's message to people",
+        "reference": "Mark 1:1–8",
+        "explanation": "Mark Chapter 1 opens with \"John the Baptist tells God's message to people\"."
       },
       {
         "id": "mrk-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 1:4?",
+        "question": "Where did John baptize them in Mark 1:5?",
         "options": [
-          "“John said to the people, ‘Another person will come...”",
-          "“So John went to a place in the wilderness. He baptized...”",
-          "“A voice spoke from heaven: ‘You are my Son...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jordan River",
+          "Berea",
+          "Athens",
+          "Joppa"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So John went to a place in the wilderness. He baptized...”",
-        "reference": "Mark 1:4",
-        "explanation": "Mark 1:4 records: 'So John went to a place in the wilderness. He baptized people and he spoke a message from God. John said to people, ‘You have done many wrong things. You must turn away from them and change how you live. Then God will forgive you and I will baptize you.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Jordan River",
+        "reference": "Mark 1:5",
+        "explanation": "Mark 1:5 places this event in/at Jordan River."
       },
       {
         "id": "mrk-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 1:8?",
+        "question": "In Mark Chapter 1, what happens right after \"John the Baptist tells God's message to people\"?",
         "options": [
-          "“A voice spoke from heaven: ‘You are my Son...”",
-          "“Jesus said, ‘Now is the time when the kingdom...”",
-          "“I have baptized you with water. But this man will baptize...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The fifth and sixth angels with trumpets bring more troubles",
+          "Do not boast about what you will do",
+          "People who saw Jesus after he became alive again",
+          "John baptizes Jesus and Satan tests Jesus"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I have baptized you with water. But this man will baptize...”",
-        "reference": "Mark 1:8",
-        "explanation": "Mark 1:8 records: 'I have baptized you with water. But this man will baptize you with the Holy Spirit.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "John baptizes Jesus and Satan tests Jesus",
+        "reference": "Mark 1:9–13",
+        "explanation": "After John the Baptist tells God's message to people, the narrative moves to John baptizes Jesus and Satan tests Jesus."
       },
       {
         "id": "mrk-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 1:12?",
+        "question": "In Mark Chapter 1, what happens right after \"John baptizes Jesus and Satan tests Jesus\"?",
         "options": [
-          "“Jesus said, ‘Now is the time when the kingdom...”",
-          "“Jesus continued to walk along the shore. Soon he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Immediately, the Holy Spirit sent Jesus out into the wilderness.”"
+          "The group of believers pray to God for help",
+          "Paul writes to the Christians in Thessalonica",
+          "Jesus chooses four men to be his first disciples",
+          "God chose Jesus to be a priest for ever"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Immediately, the Holy Spirit sent Jesus out into the wilderness.”",
-        "reference": "Mark 1:12",
-        "explanation": "Mark 1:12 records: 'Immediately, the Holy Spirit sent Jesus out into the wilderness.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Jesus chooses four men to be his first disciples",
+        "reference": "Mark 1:14–20",
+        "explanation": "After John baptizes Jesus and Satan tests Jesus, the narrative moves to Jesus chooses four men to be his first disciples."
       },
       {
         "id": "mrk-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 1:16?",
+        "question": "Where did Jesus travel everywhere in Mark 1:39?",
         "options": [
-          "“One day, Jesus was walking along the shore of Lake Galilee....”",
-          "“Jesus continued to walk along the shore. Soon he...”",
-          "“In the meeting place, there was a man who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“One day, Jesus was walking along the shore of Lake Galilee....”",
-        "reference": "Mark 1:16",
-        "explanation": "Mark 1:16 records: 'One day, Jesus was walking along the shore of Lake Galilee. He saw two brothers called Simon and Andrew. Their job was to catch fish. They were throwing their nets into the lake to catch fish.'."
-      },
-      {
-        "id": "mrk-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 1:20?",
-        "options": [
-          "“In the meeting place, there was a man who...”",
-          "“Immediately, Jesus asked them to come with him. They left their...”",
-          "“All the people were very surprised and they said...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Immediately, Jesus asked them to come with him. They left their...”",
-        "reference": "Mark 1:20",
-        "explanation": "Mark 1:20 records: 'Immediately, Jesus asked them to come with him. They left their father and his workers in the boat, and they went with Jesus to be his disciples.'."
-      },
-      {
-        "id": "mrk-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 1:24?",
-        "options": [
-          "“All the people were very surprised and they said...”",
-          "“So Jesus went to her and he held her...”",
-          "“He said, ‘Jesus from Nazareth, leave us alone! Do not kill...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Damascus",
+          "Samaria",
+          "Galilee",
+          "Athens"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“He said, ‘Jesus from Nazareth, leave us alone! Do not kill...”",
-        "reference": "Mark 1:24",
-        "explanation": "Mark 1:24 records: 'He said, ‘Jesus from Nazareth, leave us alone! Do not kill us! I know who you are. You are the Holy One and God has sent you.’'."
-      },
-      {
-        "id": "mrk-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 1:28?",
-        "options": [
-          "“So Jesus went to her and he held her...”",
-          "“Jesus got up very early the next morning, while...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Immediately, people began to hear the news about Jesus. Everywhere in...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Immediately, people began to hear the news about Jesus. Everywhere in...”",
-        "reference": "Mark 1:28",
-        "explanation": "Mark 1:28 records: 'Immediately, people began to hear the news about Jesus. Everywhere in Galilee, people were talking about him.'."
-      },
-      {
-        "id": "mrk-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 1:32?",
-        "options": [
-          "“That evening, when the sun had gone down, people in the...”",
-          "“Jesus got up very early the next morning, while...”",
-          "“So Jesus travelled everywhere in Galilee. He taught the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“That evening, when the sun had gone down, people in the...”",
-        "reference": "Mark 1:32",
-        "explanation": "Mark 1:32 records: 'That evening, when the sun had gone down, people in the town came to Jesus. They brought to him everyone who was ill. And they brought people with bad spirits in them. All these people were standing together near the door of the house.'."
-      },
-      {
-        "id": "mrk-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 1:36?",
-        "options": [
-          "“So Jesus travelled everywhere in Galilee. He taught the...”",
-          "“Simon and the other disciples went to look for him.”",
-          "“Jesus sent the man away immediately and he spoke...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Simon and the other disciples went to look for him.”",
-        "reference": "Mark 1:36",
-        "explanation": "Mark 1:36 records: 'Simon and the other disciples went to look for him.'."
+        "correctAnswer": "Galilee",
+        "reference": "Mark 1:39",
+        "explanation": "Mark 1:39 places this event in/at Galilee."
       }
     ],
     "2": [
       {
         "id": "mrk-2-q1",
         "questionNumber": 1,
-        "question": "According to Mark 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 2 begin?",
         "options": [
-          "It records: “Several days after that, Jesus returned to Capernaum. People hear...”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus tells a story about fig trees",
+          "Jesus helps a man who cannot walk",
+          "God has given us everything we need to grow as believers",
+          "Paul is a true apostle who wants to help the church"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Several days after that, Jesus returned to Capernaum. People hear...”",
-        "reference": "Mark 2:1",
-        "explanation": "The chapter begins directly with the statement: 'Several days after that, Jesus returned to Capernaum. People heard the news that he had come back to his home.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Jesus helps a man who cannot walk",
+        "reference": "Mark 2:1–12",
+        "explanation": "Mark Chapter 2 opens with \"Jesus helps a man who cannot walk\"."
       },
       {
         "id": "mrk-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 2:2?",
+        "question": "During \"Jesus helps a man who cannot walk\" (Mark 2:2), what takes place?",
         "options": [
-          "“Jesus saw the man and his friends. He knew...”",
-          "“Many people came into the house. The house was so full...”",
-          "“I said to this man who cannot walk, “I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "How did he become so wise?",
+          "While they were walking down the mountain, Jesus said to the three disciples",
+          "Many people came into the house",
+          "If anyone teaches a different message, I pray that God will curse them for ever"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Many people came into the house. The house was so full...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Many people came into the house",
         "reference": "Mark 2:2",
-        "explanation": "Mark 2:2 records: 'Many people came into the house. The house was so full that there was no room, even outside the door. Jesus was teaching people about the good news.'."
+        "explanation": "Mark 2:2 notes: many people came into the house."
       },
       {
         "id": "mrk-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 2:4?",
+        "question": "In Mark Chapter 2, what happens right after \"Jesus helps a man who cannot walk\"?",
         "options": [
-          "“They thought, ‘This man Jesus should not have said...”",
-          "“‘I am saying to you, stand up! Pick up...”",
-          "“They could not reach Jesus because of the crowd. So they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Pilate lets Joseph take Jesus' dead body to bury it",
+          "Paul teaches about the Lord's Supper",
+          "Jesus chooses Levi to be his disciple",
+          "Paul has served God among the Thessalonian Christians"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“They could not reach Jesus because of the crowd. So they...”",
-        "reference": "Mark 2:4",
-        "explanation": "Mark 2:4 records: 'They could not reach Jesus because of the crowd. So they made a hole in the roof above the place where Jesus was. They helped the man to go down through the hole. He was still lying on his mat.'."
+        "correctAnswer": "Jesus chooses Levi to be his disciple",
+        "reference": "Mark 2:13–17",
+        "explanation": "After Jesus helps a man who cannot walk, the narrative moves to Jesus chooses Levi to be his disciple."
       },
       {
         "id": "mrk-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 2:6?",
+        "question": "In Mark Chapter 2, what happens right after \"Jesus chooses Levi to be his disciple\"?",
         "options": [
-          "“I said to this man who cannot walk, “I...”",
-          "“Jesus went to the shore of Lake Galilee again....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But some teachers of God's Law were sitting there. They thought...”"
+          "Pilate asks Jesus questions",
+          "The Holy Spirit comes to believers in Samaria",
+          "Jesus warns some Jewish leaders about their teaching",
+          "Jesus teaches a new way"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“But some teachers of God's Law were sitting there. They thought...”",
-        "reference": "Mark 2:6",
-        "explanation": "Mark 2:6 records: 'But some teachers of God's Law were sitting there. They thought about the words that Jesus had spoken to the man.'."
+        "correctAnswer": "Jesus teaches a new way",
+        "reference": "Mark 2:18–22",
+        "explanation": "After Jesus chooses Levi to be his disciple, the narrative moves to Jesus teaches a new way."
       },
       {
         "id": "mrk-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 2:8?",
+        "question": "Which event brings Mark Chapter 2 to a close?",
         "options": [
-          "“Immediately, Jesus knew in his spirit what the teachers were thinking....”",
-          "“‘I am saying to you, stand up! Pick up...”",
-          "“Then Jesus went to eat a meal at Levi's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Immediately, Jesus knew in his spirit what the teachers were thinking....”",
-        "reference": "Mark 2:8",
-        "explanation": "Mark 2:8 records: 'Immediately, Jesus knew in his spirit what the teachers were thinking. He said to them, ‘You should not think these things.'."
-      },
-      {
-        "id": "mrk-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 2:10?",
-        "options": [
-          "“Jesus went to the shore of Lake Galilee again....”",
-          "“But I want you to know this. I, the Son of...”",
-          "“Jesus heard what these people were saying. He said...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But I want you to know this. I, the Son of...”",
-        "reference": "Mark 2:10",
-        "explanation": "Mark 2:10 records: 'But I want you to know this. I, the Son of Man, have authority on earth to forgive people for their sins.’ Then he said to the man who could not walk,'."
-      },
-      {
-        "id": "mrk-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 2:12?",
-        "options": [
-          "“Then Jesus went to eat a meal at Levi's...”",
-          "“Jesus answered them, ‘When a man marries, his friends...”",
-          "“Immediately, the man stood up. He picked up his mat and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Immediately, the man stood up. He picked up his mat and...”",
-        "reference": "Mark 2:12",
-        "explanation": "Mark 2:12 records: 'Immediately, the man stood up. He picked up his mat and he walked out of the house. Everyone watched him do this. The people were very surprised. They praised God and they said, ‘God is great. We have never seen anything like this before.’'."
-      },
-      {
-        "id": "mrk-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 2:14?",
-        "options": [
-          "“Jesus heard what these people were saying. He said...”",
-          "“Then Jesus said, ‘Nobody uses a piece of new...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“While Jesus was walking along, he saw a man called Levi,...”"
+          "The Jewish leaders put Peter and John in prison",
+          "Paul has suffered as a servant of God",
+          "Christ makes people free from special rules",
+          "Jesus explains about the day of rest"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“While Jesus was walking along, he saw a man called Levi,...”",
-        "reference": "Mark 2:14",
-        "explanation": "Mark 2:14 records: 'While Jesus was walking along, he saw a man called Levi, the son of Alphaeus. Levi's job was to take taxes from people. He was sitting in his office. Jesus said to him, ‘Come with me and be my disciple.’ Levi stood up and he went with Jesus.'."
-      },
-      {
-        "id": "mrk-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 2:16?",
-        "options": [
-          "“Some teachers of God's Law who were Pharisees saw what was...”",
-          "“Jesus answered them, ‘When a man marries, his friends...”",
-          "“On one Jewish day of rest, Jesus and his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Some teachers of God's Law who were Pharisees saw what was...”",
-        "reference": "Mark 2:16",
-        "explanation": "Mark 2:16 records: 'Some teachers of God's Law who were Pharisees saw what was happening. They said to Jesus' disciples, ‘He is eating with bad people and men who take taxes. That is not right.’'."
-      },
-      {
-        "id": "mrk-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 2:18?",
-        "options": [
-          "“Then Jesus said, ‘Nobody uses a piece of new...”",
-          "“At this time, the disciples of John the Baptist and the...”",
-          "“Jesus replied, ‘You have certainly read about what David...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“At this time, the disciples of John the Baptist and the...”",
-        "reference": "Mark 2:18",
-        "explanation": "Mark 2:18 records: 'At this time, the disciples of John the Baptist and the disciples of the Pharisees were fasting. Some people came to Jesus and they asked him this question: ‘The disciples of John and the disciples of the Pharisees often fast for a time. So why do your disciples never do that?’'."
+        "correctAnswer": "Jesus explains about the day of rest",
+        "reference": "Mark 2:23–28",
+        "explanation": "The final section of Mark Chapter 2 covers Jesus explains about the day of rest."
       }
     ],
     "3": [
       {
         "id": "mrk-3-q1",
         "questionNumber": 1,
-        "question": "According to Mark 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 3 begin?",
         "options": [
-          "It records: “Another time, Jesus went into the Jewish meeting place. A man was...”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God has raised Christians to live a new life",
+          "God has shown Paul special things",
+          "Jesus is like the most important stone in God's house",
+          "Jesus makes a man well on the day of rest"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Another time, Jesus went into the Jewish meeting place. A man was...”",
-        "reference": "Mark 3:1",
-        "explanation": "The chapter begins directly with the statement: 'Another time, Jesus went into the Jewish meeting place. A man was there. His hand was very small and weak, so he could not use it.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Jesus makes a man well on the day of rest",
+        "reference": "Mark 3:1–6",
+        "explanation": "Mark Chapter 3 opens with \"Jesus makes a man well on the day of rest\"."
       },
       {
         "id": "mrk-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 3:3?",
+        "question": "In Mark Chapter 3, what happens right after \"Jesus makes a man well on the day of rest\"?",
         "options": [
-          "“The Pharisees left the meeting place immediately. They went...”",
-          "“Jesus said to the man, ‘Stand here in front of everyone.’”",
-          "“Sick people were pushing to the front, because they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Be patient until the Lord Jesus comes again",
+          "Crowds of people come to Jesus",
+          "Jesus causes a bad spirit to leave a man",
+          "Peter writes his second letter to Christians"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Jesus said to the man, ‘Stand here in front of everyone.’”",
-        "reference": "Mark 3:3",
-        "explanation": "Mark 3:3 records: 'Jesus said to the man, ‘Stand here in front of everyone.’'."
+        "correctAnswer": "Crowds of people come to Jesus",
+        "reference": "Mark 3:7–12",
+        "explanation": "After Jesus makes a man well on the day of rest, the narrative moves to crowds of people come to Jesus."
       },
       {
         "id": "mrk-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 3:6?",
+        "question": "In Mark Chapter 3, what happens right after \"Crowds of people come to Jesus\"?",
         "options": [
-          "“The crowd was very large. So Jesus asked his...”",
-          "“Jesus went up a mountain. He chose some men...”",
-          "“The Pharisees left the meeting place immediately. They went to meet...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "A picture of two mountains",
+          "God takes care of his people",
+          "Christians should live in a way that pleases God",
+          "Jesus chooses his 12 apostles"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The Pharisees left the meeting place immediately. They went to meet...”",
-        "reference": "Mark 3:6",
-        "explanation": "Mark 3:6 records: 'The Pharisees left the meeting place immediately. They went to meet with some other people who were friends with the ruler, Herod. The Pharisees talked with them about how they could kill Jesus.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Jesus chooses his 12 apostles",
+        "reference": "Mark 3:13–19",
+        "explanation": "After crowds of people come to Jesus, the narrative moves to Jesus chooses his 12 apostles."
       },
       {
         "id": "mrk-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 3:9?",
+        "question": "In Mark 3:16, these are the names of the how many apostles : Simon, (Jesus called him Peter)?",
         "options": [
-          "“Jesus often had to say to the bad spirits,...”",
-          "“These are the names of the 12 apostles: Simon,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The crowd was very large. So Jesus asked his disciples to...”"
+          "50 apostles",
+          "3 apostles",
+          "10 apostles",
+          "12 apostles"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“The crowd was very large. So Jesus asked his disciples to...”",
-        "reference": "Mark 3:9",
-        "explanation": "Mark 3:9 records: 'The crowd was very large. So Jesus asked his disciples to prepare a small boat for him. They did this so that the people would not push against him.'."
+        "correctAnswer": "12 apostles",
+        "reference": "Mark 3:16",
+        "explanation": "Mark 3:16 notes 12 apostles in this passage."
       },
       {
         "id": "mrk-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 3:12?",
+        "question": "Which event brings Mark Chapter 3 to a close?",
         "options": [
-          "“Jesus often had to say to the bad spirits, ‘You must...”",
-          "“Jesus gave these men authority to cause bad spirits...”",
-          "“and Judas Iscariot, who later gave Jesus to his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Jesus often had to say to the bad spirits, ‘You must...”",
-        "reference": "Mark 3:12",
-        "explanation": "Mark 3:12 records: 'Jesus often had to say to the bad spirits, ‘You must not tell anyone who I am.’'."
-      },
-      {
-        "id": "mrk-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 3:15?",
-        "options": [
-          "“Andrew, Philip, Bartholomew, Matthew (he was also called Levi),...”",
-          "“Jesus gave these men authority to cause bad spirits to leave people.”",
-          "“Some teachers of God's Law came from Jerusalem. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "John hopes to visit Gaius soon",
+          "Jesus' mother and his brothers come to find him",
+          "Christians should live as God's holy people",
+          "God has a special place of rest for his people"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Jesus gave these men authority to cause bad spirits to leave people.”",
-        "reference": "Mark 3:15",
-        "explanation": "Mark 3:15 records: 'Jesus gave these men authority to cause bad spirits to leave people.'."
-      },
-      {
-        "id": "mrk-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 3:18?",
-        "options": [
-          "“People told his family what was happening. So they...”",
-          "“And if the people in one family start to...”",
-          "“Andrew, Philip, Bartholomew, Matthew (he was also called Levi), Thomas, James,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Andrew, Philip, Bartholomew, Matthew (he was also called Levi), Thomas, James,...”",
-        "reference": "Mark 3:18",
-        "explanation": "Mark 3:18 records: 'Andrew, Philip, Bartholomew, Matthew (he was also called Levi), Thomas, James, who was the son of Alphaeus, Thaddaeus, Simon the Zealot'."
-      },
-      {
-        "id": "mrk-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 3:21?",
-        "options": [
-          "“If armies in the same country start to fight...”",
-          "“I tell you this. God can forgive all the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“People told his family what was happening. So they went to...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“People told his family what was happening. So they went to...”",
-        "reference": "Mark 3:21",
-        "explanation": "Mark 3:21 records: 'People told his family what was happening. So they went to take him away with them. They did this because many people were saying that Jesus was crazy.'."
-      },
-      {
-        "id": "mrk-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 3:24?",
-        "options": [
-          "“If armies in the same country start to fight each other,...”",
-          "“Nobody can easily go into the house of a...”",
-          "“Then Jesus' mother and his brothers arrived and they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“If armies in the same country start to fight each other,...”",
-        "reference": "Mark 3:24",
-        "explanation": "Mark 3:24 records: 'If armies in the same country start to fight each other, then they will destroy their own country.'."
-      },
-      {
-        "id": "mrk-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 3:27?",
-        "options": [
-          "“Jesus said that to the teachers of God's Law...”",
-          "“Nobody can easily go into the house of a strong man...”",
-          "“Then he looked at the people who were sitting...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Nobody can easily go into the house of a strong man...”",
-        "reference": "Mark 3:27",
-        "explanation": "Mark 3:27 records: 'Nobody can easily go into the house of a strong man to rob him. To do that, he must first tie up the strong man. Then he can take away all that man's valuable things.'."
+        "correctAnswer": "Jesus' mother and his brothers come to find him",
+        "reference": "Mark 3:31–35",
+        "explanation": "The final section of Mark Chapter 3 covers Jesus' mother and his brothers come to find him."
       }
     ],
     "4": [
       {
         "id": "mrk-4-q1",
         "questionNumber": 1,
-        "question": "According to Mark 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 4 begin?",
         "options": [
-          "It records: “Again, Jesus began to teach people near the edge of Lake Galilee....”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Serve God in a way that pleases him",
+          "The Thessalonian Christians must continue to trust God",
+          "Jesus tells a story about seeds that a farmer planted",
+          "God has raised Christians to a new life"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Again, Jesus began to teach people near the edge of Lake Galilee....”",
-        "reference": "Mark 4:1",
-        "explanation": "The chapter begins directly with the statement: 'Again, Jesus began to teach people near the edge of Lake Galilee. A large crowd came together to listen to him. So he went and sat in a boat that was on the water. The crowd of people stayed on the shore.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Jesus tells a story about seeds that a farmer planted",
+        "reference": "Mark 4:1–9",
+        "explanation": "Mark Chapter 4 opens with \"Jesus tells a story about seeds that a farmer planted\"."
       },
       {
         "id": "mrk-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 4:4?",
+        "question": "During \"Jesus tells a story about seeds that a farmer planted\" (Mark 4:2), what takes place?",
         "options": [
-          "“Other seeds fell among thorn bushes. Those bushes grew...”",
-          "“While he was throwing the seeds, some of them fell on...”",
-          "“Jesus said to them, ‘God has let you understand...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But God was kind to me",
+          "Jesus used stories to teach them many things",
+          "I love you because we have all come to understand what is true",
+          "God will give to you in the same way that you give to other people"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“While he was throwing the seeds, some of them fell on...”",
-        "reference": "Mark 4:4",
-        "explanation": "Mark 4:4 records: 'While he was throwing the seeds, some of them fell on the path. The birds came and they ate those seeds.'."
+        "correctAnswer": "Jesus used stories to teach them many things",
+        "reference": "Mark 4:2",
+        "explanation": "Mark 4:2 notes: Jesus used stories to teach them many things."
       },
       {
         "id": "mrk-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 4:8?",
+        "question": "In Mark Chapter 4, what happens right after \"Jesus tells a story about seeds that a farmer planted\"?",
         "options": [
-          "“Jesus said to them, ‘God has let you understand...”",
-          "“Some seeds fell on the path. That is like...”",
-          "“But some seeds fell on good soil. Good strong plants grew...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus explains to his disciples why he tells stories",
+          "Paul wants to return to Thessalonica",
+          "Copy what good people like Demetrius do",
+          "Jesus talks with teachers in the temple as a young boy"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But some seeds fell on good soil. Good strong plants grew...”",
-        "reference": "Mark 4:8",
-        "explanation": "Mark 4:8 records: 'But some seeds fell on good soil. Good strong plants grew from these seeds. Some plants made 30 new seeds. Some plants made 60 new seeds. And some plants made 100 new seeds.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Jesus explains to his disciples why he tells stories",
+        "reference": "Mark 4:10–12",
+        "explanation": "After Jesus tells a story about seeds that a farmer planted, the narrative moves to Jesus explains to his disciples why he tells stories."
       },
       {
         "id": "mrk-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 4:12?",
+        "question": "In Mark Chapter 4, what happens right after \"Jesus explains to his disciples why he tells stories\"?",
         "options": [
-          "“Some seeds fell on the path. That is like...”",
-          "“But they have many troubles in their minds. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“This is so that: They are always looking but they do...”"
+          "Paul teaches about men and women in Christian meetings",
+          "God teaches us good things when we suffer",
+          "Jesus goes to the Festival of Huts",
+          "Jesus explains his story about a farmer's seeds"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“This is so that: They are always looking but they do...”",
-        "reference": "Mark 4:12",
-        "explanation": "Mark 4:12 records: 'This is so that: They are always looking but they do not see clearly. They are always listening but they do not understand. If they did understand, they would turn to God. Then God would forgive them.’'."
+        "correctAnswer": "Jesus explains his story about a farmer's seeds",
+        "reference": "Mark 4:13–20",
+        "explanation": "After Jesus explains to his disciples why he tells stories, the narrative moves to Jesus explains his story about a farmer's seeds."
       },
       {
         "id": "mrk-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 4:16?",
+        "question": "Which event brings Mark Chapter 4 to a close?",
         "options": [
-          "“Some of the seeds fell on soil with rocks in it....”",
-          "“But they have many troubles in their minds. They...”",
-          "“Then Jesus said, ‘You have ears, so listen well...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Some of the seeds fell on soil with rocks in it....”",
-        "reference": "Mark 4:16",
-        "explanation": "Mark 4:16 records: 'Some of the seeds fell on soil with rocks in it. This is also like some people who hear God's message. These people are happy to believe it for a time.'."
-      },
-      {
-        "id": "mrk-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 4:20?",
-        "options": [
-          "“Then Jesus said, ‘You have ears, so listen well...”",
-          "“But some seeds fell on good soil. This is like other...”",
-          "“Then he sleeps each night and he wakes up...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But some seeds fell on good soil. This is like other...”",
-        "reference": "Mark 4:20",
-        "explanation": "Mark 4:20 records: 'But some seeds fell on good soil. This is like other people who listen to the message from God. They understand the message and they believe it. These people are like good plants that grow well. From one seed, some good plants make 30 new seeds. Other good plants make 60 new seeds, and some good plants make 100 new seeds.’'."
-      },
-      {
-        "id": "mrk-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 4:24?",
-        "options": [
-          "“Then he sleeps each night and he wakes up...”",
-          "“It is like this: A man takes a seed...”",
-          "“Jesus then said, ‘Think carefully about the things that you hear....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Saul puts many believers in prison",
+          "The danger of false teachers",
+          "Jesus stops a storm on Lake Galilee",
+          "Jesus teaches God's good news and he makes sick people well"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Jesus then said, ‘Think carefully about the things that you hear....”",
-        "reference": "Mark 4:24",
-        "explanation": "Mark 4:24 records: 'Jesus then said, ‘Think carefully about the things that you hear. God will give to you in the same way that you give to other people. And you will receive even more.'."
-      },
-      {
-        "id": "mrk-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 4:28?",
-        "options": [
-          "“It is like this: A man takes a seed...”",
-          "“On that same day, in the evening, Jesus said...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The soil causes the plants to grow. The leaves of the...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The soil causes the plants to grow. The leaves of the...”",
-        "reference": "Mark 4:28",
-        "explanation": "Mark 4:28 records: 'The soil causes the plants to grow. The leaves of the plant grow first. Then the flowers appear. Then the plant makes new seeds.'."
-      },
-      {
-        "id": "mrk-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 4:32?",
-        "options": [
-          "“But when it starts to grow, it becomes bigger than the...”",
-          "“On that same day, in the evening, Jesus said...”",
-          "“Jesus woke up and he spoke strongly to the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But when it starts to grow, it becomes bigger than the...”",
-        "reference": "Mark 4:32",
-        "explanation": "Mark 4:32 records: 'But when it starts to grow, it becomes bigger than the largest bush. It will have big branches. Then the birds will come and they will live there. They will build their nests in the shade of the branches.’'."
-      },
-      {
-        "id": "mrk-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 4:36?",
-        "options": [
-          "“Jesus woke up and he spoke strongly to the...”",
-          "“So they went and left the crowd behind. Jesus was already...”",
-          "“Jesus used stories to teach them many things. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So they went and left the crowd behind. Jesus was already...”",
-        "reference": "Mark 4:36",
-        "explanation": "Mark 4:36 records: 'So they went and left the crowd behind. Jesus was already in the boat. So the disciples took him across the lake. Some other boats also went with them.'."
+        "correctAnswer": "Jesus stops a storm on Lake Galilee",
+        "reference": "Mark 4:35–41",
+        "explanation": "The final section of Mark Chapter 4 covers Jesus stops a storm on Lake Galilee."
       }
     ],
     "5": [
       {
         "id": "mrk-5-q1",
         "questionNumber": 1,
-        "question": "According to Mark 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 5 begin?",
         "options": [
-          "It records: “Jesus and his disciples arrived at the other side of the lake. Th...”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Christians have a new life as they trust God",
+          "Paul writes to Christians in Thessalonica a second time",
+          "The Holy Spirit teaches Christians God's true message",
+          "Jesus sends a man's many bad spirits into pigs"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Jesus and his disciples arrived at the other side of the lake. Th...”",
-        "reference": "Mark 5:1",
-        "explanation": "The chapter begins directly with the statement: 'Jesus and his disciples arrived at the other side of the lake. They came to a place where the Gerasene people lived.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Jesus sends a man's many bad spirits into pigs",
+        "reference": "Mark 5:1–20",
+        "explanation": "Mark Chapter 5 opens with \"Jesus sends a man's many bad spirits into pigs\"."
       },
       {
         "id": "mrk-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 5:4?",
+        "question": "During \"Jesus sends a man's many bad spirits into pigs\" (Mark 5:2), what takes place?",
         "options": [
-          "“He screamed loudly, ‘Jesus, you are the Son of...”",
-          "“The man saw Jesus a long way away and he ran...”",
-          "“A large group of pigs was eating on the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus cried with a low, sad sound",
+          "You will always have poor people with you",
+          "Jesus got out of the boat",
+          "When God created everything, it was his Son who did it"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The man saw Jesus a long way away and he ran...”",
-        "reference": "Mark 5:4",
-        "explanation": "Mark 5:4 records: 'The man saw Jesus a long way away and he ran to meet him. He went down on his knees in front of Jesus.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Jesus got out of the boat",
+        "reference": "Mark 5:2",
+        "explanation": "Mark 5:2 notes: Jesus got out of the boat."
       },
       {
         "id": "mrk-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 5:8?",
+        "question": "In Mark Chapter 5, what happens right after \"Jesus sends a man's many bad spirits into pigs\"?",
         "options": [
-          "“A large group of pigs was eating on the...”",
-          "“They came to Jesus. They saw the man that...”",
-          "“He said that because Jesus had already said to the bad...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jairus asks Jesus to make his daughter well",
+          "Do not believe false teachers",
+          "Rules for helpers in the church",
+          "Jesus tells his disciples how he will die"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“He said that because Jesus had already said to the bad...”",
-        "reference": "Mark 5:8",
-        "explanation": "Mark 5:8 records: 'He said that because Jesus had already said to the bad spirit, ‘Come out of this man.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Jairus asks Jesus to make his daughter well",
+        "reference": "Mark 5:21–24",
+        "explanation": "After Jesus sends a man's many bad spirits into pigs, the narrative moves to jairus asks Jesus to make his daughter well."
       },
       {
         "id": "mrk-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 5:12?",
+        "question": "In Mark Chapter 5, what happens right after \"Jairus asks Jesus to make his daughter well\"?",
         "options": [
-          "“They came to Jesus. They saw the man that...”",
-          "“But Jesus did not let him do this. Jesus...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The bad spirits said, ‘Jesus, send us to the pigs. Let...”"
+          "Many disciples go away from Jesus",
+          "Paul warns about ideas that do not come from God",
+          "Christians should be like lights in the world",
+          "A sick woman touches Jesus' coat"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“The bad spirits said, ‘Jesus, send us to the pigs. Let...”",
-        "reference": "Mark 5:12",
-        "explanation": "Mark 5:12 records: 'The bad spirits said, ‘Jesus, send us to the pigs. Let us go into them.’'."
+        "correctAnswer": "A sick woman touches Jesus' coat",
+        "reference": "Mark 5:25–34",
+        "explanation": "After jairus asks Jesus to make his daughter well, the narrative moves to a sick woman touches Jesus' coat."
       },
       {
         "id": "mrk-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 5:16?",
+        "question": "Which event brings Mark Chapter 5 to a close?",
         "options": [
-          "“The people who had seen this told other people what had...”",
-          "“But Jesus did not let him do this. Jesus...”",
-          "“He said, ‘My little daughter is very ill and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The people who had seen this told other people what had...”",
-        "reference": "Mark 5:16",
-        "explanation": "Mark 5:16 records: 'The people who had seen this told other people what had happened to the man. They also explained what happened to the pigs.'."
-      },
-      {
-        "id": "mrk-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 5:20?",
-        "options": [
-          "“He said, ‘My little daughter is very ill and...”",
-          "“So the man went away. He began to speak to many...”",
-          "“People had told her about Jesus. So she came...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So the man went away. He began to speak to many...”",
-        "reference": "Mark 5:20",
-        "explanation": "Mark 5:20 records: 'So the man went away. He began to speak to many people in the region called ‘The ten cities’. He told them about the great things that Jesus had done for him. All the people were very surprised.'."
-      },
-      {
-        "id": "mrk-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 5:24?",
-        "options": [
-          "“People had told her about Jesus. So she came...”",
-          "“His disciples replied, ‘You can see that the crowd...”",
-          "“So Jesus went with Jairus. A large crowd followed Jesus. The...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So Jesus went with Jairus. A large crowd followed Jesus. The...”",
-        "reference": "Mark 5:24",
-        "explanation": "Mark 5:24 records: 'So Jesus went with Jairus. A large crowd followed Jesus. The people were pushing against him.'."
-      },
-      {
-        "id": "mrk-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 5:28?",
-        "options": [
-          "“His disciples replied, ‘You can see that the crowd...”",
-          "“While Jesus was still speaking, some men arrived from...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“She thought, ‘Even if I can only touch his clothes, I...”"
+          "Abraham believed God and God accepted him",
+          "Jesus feeds a crowd of 5,000 men and their families",
+          "How to help widows in the church",
+          "Jesus makes Jairus's dead daughter become alive"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“She thought, ‘Even if I can only touch his clothes, I...”",
-        "reference": "Mark 5:28",
-        "explanation": "Mark 5:28 records: 'She thought, ‘Even if I can only touch his clothes, I will become well again.’'."
-      },
-      {
-        "id": "mrk-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 5:32?",
-        "options": [
-          "“But Jesus looked around him. He wanted to see who had...”",
-          "“While Jesus was still speaking, some men arrived from...”",
-          "“Jesus went into the house and he said to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But Jesus looked around him. He wanted to see who had...”",
-        "reference": "Mark 5:32",
-        "explanation": "Mark 5:32 records: 'But Jesus looked around him. He wanted to see who had touched him.'."
-      },
-      {
-        "id": "mrk-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 5:36?",
-        "options": [
-          "“Jesus went into the house and he said to...”",
-          "“Jesus heard what the men said to Jairus. But Jesus said...”",
-          "“Jesus got out of the boat. Immediately, a man...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Jesus heard what the men said to Jairus. But Jesus said...”",
-        "reference": "Mark 5:36",
-        "explanation": "Mark 5:36 records: 'Jesus heard what the men said to Jairus. But Jesus said to him, ‘Do not be afraid. Instead, believe.’'."
+        "correctAnswer": "Jesus makes Jairus's dead daughter become alive",
+        "reference": "Mark 5:35–43",
+        "explanation": "The final section of Mark Chapter 5 covers Jesus makes Jairus's dead daughter become alive."
       }
     ],
     "6": [
       {
         "id": "mrk-6-q1",
         "questionNumber": 1,
-        "question": "According to Mark 6:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 6 begin?",
         "options": [
-          "It records: “Jesus left that place. He went to his own town. His disciples wen...”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Pilate asks the people what he should do with Jesus",
+          "Christians receive a prize that will never spoil",
+          "Jesus speaks to the 11 apostles",
+          "People at Nazareth do not respect Jesus"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Jesus left that place. He went to his own town. His disciples wen...”",
-        "reference": "Mark 6:1",
-        "explanation": "The chapter begins directly with the statement: 'Jesus left that place. He went to his own town. His disciples went with him.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "People at Nazareth do not respect Jesus",
+        "reference": "Mark 6:1–6",
+        "explanation": "Mark Chapter 6 opens with \"People at Nazareth do not respect Jesus\"."
       },
       {
         "id": "mrk-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 6:5?",
+        "question": "In Mark 6:6, why was Jesus very surprised?",
         "options": [
-          "“Jesus told the disciples, ‘Only take a stick for...”",
-          "“Jesus could not do any powerful miracles in his own town....”",
-          "“So the 12 apostles went out. They told people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You are his children",
+          "The people there would not believe in him",
+          "God is kind and he helped me",
+          "You believed our message about the Lord Jesus"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Jesus could not do any powerful miracles in his own town....”",
-        "reference": "Mark 6:5",
-        "explanation": "Mark 6:5 records: 'Jesus could not do any powerful miracles in his own town. But he did put his hands on a few sick people and he made them well.'."
+        "correctAnswer": "The people there would not believe in him",
+        "reference": "Mark 6:6",
+        "explanation": "Mark 6:6 explains that Jesus was very surprised because the people there would not believe in him."
       },
       {
         "id": "mrk-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 6:10?",
+        "question": "In Mark Chapter 6, what happens right after \"People at Nazareth do not respect Jesus\"?",
         "options": [
-          "“The disciples caused many bad spirits to come out...”",
-          "“Herod himself had sent his soldiers to take hold...”",
-          "“In each town, stay at the first house that you go...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Titus must teach God's true message well",
+          "Jesus sends his 12 apostles to tell God's message",
+          "Paul asks Philemon to help Onesimus",
+          "God has not turned away from Israel's people"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“In each town, stay at the first house that you go...”",
-        "reference": "Mark 6:10",
-        "explanation": "Mark 6:10 records: 'In each town, stay at the first house that you go into. Continue to stay there until you leave that town.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Jesus sends his 12 apostles to tell God's message",
+        "reference": "Mark 6:7–13",
+        "explanation": "After people at Nazareth do not respect Jesus, the narrative moves to Jesus sends his 12 apostles to tell God's message."
       },
       {
         "id": "mrk-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 6:15?",
+        "question": "In Mark Chapter 6, what happens right after \"Jesus sends his 12 apostles to tell God's message\"?",
         "options": [
-          "“John had said to him, ‘Herodias is your brother's...”",
-          "“The daughter of Herodias came in and she danced....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Other people said, ‘This man is Elijah.’ And some other people...”"
+          "Timothy will be happy if he serves God faithfully",
+          "Herod kills John the Baptist",
+          "Paul received his message of good news from God",
+          "Timothy must always be ready to teach God's message"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Other people said, ‘This man is Elijah.’ And some other people...”",
-        "reference": "Mark 6:15",
-        "explanation": "Mark 6:15 records: 'Other people said, ‘This man is Elijah.’ And some other people said, ‘He is a prophet. He is like one of God's prophets who lived a long time ago.’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Herod kills John the Baptist",
+        "reference": "Mark 6:14–29",
+        "explanation": "After Jesus sends his 12 apostles to tell God's message, the narrative moves to herod kills John the Baptist."
       },
       {
         "id": "mrk-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 6:20?",
+        "question": "In Mark 6:48, why was but it very difficult for them?",
         "options": [
-          "“because Herod was afraid of John. Herod knew that John was...”",
-          "“He made a strong promise, ‘I will give you...”",
-          "“So immediately, the king sent a soldier to go...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The wind was blowing in the other direction",
+          "We belong to Jesus' kingdom, we are suffering",
+          "You belong to him",
+          "You believe in me, the Son of Man"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“because Herod was afraid of John. Herod knew that John was...”",
-        "reference": "Mark 6:20",
-        "explanation": "Mark 6:20 records: 'because Herod was afraid of John. Herod knew that John was a good man and a servant of God. So Herod kept John safe. He liked to listen to the things that John said. But he did not know what to think about those things.'."
-      },
-      {
-        "id": "mrk-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 6:25?",
-        "options": [
-          "“Then he brought it back on a plate. He...”",
-          "“The girl went quickly to Herod and she said to him,...”",
-          "“So they left all the people behind. They went...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The girl went quickly to Herod and she said to him,...”",
-        "reference": "Mark 6:25",
-        "explanation": "Mark 6:25 records: 'The girl went quickly to Herod and she said to him, ‘I want the head of John the Baptist. Put it on a plate! Do it now!’'."
-      },
-      {
-        "id": "mrk-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 6:30?",
-        "options": [
-          "“But many people saw that they were leaving the...”",
-          "“Jesus replied, ‘You should give them some food to...”",
-          "“The apostles all came to Jesus. They told him about all...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The apostles all came to Jesus. They told him about all...”",
-        "reference": "Mark 6:30",
-        "explanation": "Mark 6:30 records: 'The apostles all came to Jesus. They told him about all the things that they had done. And they told him what they had taught.'."
-      },
-      {
-        "id": "mrk-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 6:35?",
-        "options": [
-          "“Jesus asked them, ‘How many loaves of bread do...”",
-          "“Everyone ate and they all had enough food. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“When it was almost evening time, Jesus' disciples came and said...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“When it was almost evening time, Jesus' disciples came and said...”",
-        "reference": "Mark 6:35",
-        "explanation": "Mark 6:35 records: 'When it was almost evening time, Jesus' disciples came and said to him, ‘We are in a place where there are no houses. Soon it will be dark.'."
-      },
-      {
-        "id": "mrk-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 6:40?",
-        "options": [
-          "“So the people sat down in groups. Each group had 50...”",
-          "“Jesus' disciples then picked up all the bits of...”",
-          "“That evening, the boat with the disciples in it...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So the people sat down in groups. Each group had 50...”",
-        "reference": "Mark 6:40",
-        "explanation": "Mark 6:40 records: 'So the people sat down in groups. Each group had 50 or 100 people in it.'."
-      },
-      {
-        "id": "mrk-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 6:45?",
-        "options": [
-          "“But he could see his disciples. They were trying...”",
-          "“Immediately after this, Jesus said to his disciples, ‘Get into the...”",
-          "“They did not understand what Jesus had done with...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Immediately after this, Jesus said to his disciples, ‘Get into the...”",
-        "reference": "Mark 6:45",
-        "explanation": "Mark 6:45 records: 'Immediately after this, Jesus said to his disciples, ‘Get into the boat and sail across the lake to Bethsaida.’ Jesus said that he would first send the crowd away. Then he would also leave.'."
+        "correctAnswer": "The wind was blowing in the other direction",
+        "reference": "Mark 6:48",
+        "explanation": "Mark 6:48 explains that but it was very difficult for them because the wind was blowing in the other direction."
       }
     ],
     "7": [
       {
         "id": "mrk-7-q1",
         "questionNumber": 1,
-        "question": "According to Mark 7:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 7 begin?",
         "options": [
-          "It records: “A group of Pharisees and some teachers of God's Law came from Jer...”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus warns some Jewish leaders about their teaching",
+          "God has a special place of rest for his people",
+          "Paul warns about ideas that do not come from God",
+          "Paul will only boast about Jesus' death on the cross"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “A group of Pharisees and some teachers of God's Law came from Jer...”",
-        "reference": "Mark 7:1",
-        "explanation": "The chapter begins directly with the statement: 'A group of Pharisees and some teachers of God's Law came from Jerusalem to talk with Jesus.'."
+        "correctAnswer": "Jesus warns some Jewish leaders about their teaching",
+        "reference": "Mark 7:1–13",
+        "explanation": "Mark Chapter 7 opens with \"Jesus warns some Jewish leaders about their teaching\"."
       },
       {
         "id": "mrk-7-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 7:3?",
+        "question": "During \"Jesus warns some Jewish leaders about their teaching\" (Mark 7:2), what takes place?",
         "options": [
-          "“Jesus said to them, ‘You are hypocrites! What God's...”",
-          "“(The Pharisees and all the Jews do not eat food until...”",
-          "“For example, Moses wrote, “You must love your father...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Some of the disciples did not wash their hands before they ate a meal",
+          "If he did that, he would destroy his own power",
+          "If anyone does that, I pray that God would curse them",
+          "If he does that, he has not been faithful to his wife"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“(The Pharisees and all the Jews do not eat food until...”",
-        "reference": "Mark 7:3",
-        "explanation": "Mark 7:3 records: '(The Pharisees and all the Jews do not eat food until they have washed their hands carefully. They do this because of what their leaders taught them.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Some of the disciples did not wash their hands before they ate a meal",
+        "reference": "Mark 7:2",
+        "explanation": "Mark 7:2 notes: some of the disciples did not wash their hands before they ate a meal."
       },
       {
         "id": "mrk-7-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 7:6?",
+        "question": "In Mark Chapter 7, what happens right after \"Jesus warns some Jewish leaders about their teaching\"?",
         "options": [
-          "“You refuse to obey God's commands, because then you...”",
-          "“This shows that you have not obeyed what God...”",
-          "“Jesus said to them, ‘You are hypocrites! What God's prophet Isaiah...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus explains what makes people unclean",
+          "Rules for leaders in the church",
+          "Do not boast about what you will do",
+          "Many people believe Peter's message"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Jesus said to them, ‘You are hypocrites! What God's prophet Isaiah...”",
-        "reference": "Mark 7:6",
-        "explanation": "Mark 7:6 records: 'Jesus said to them, ‘You are hypocrites! What God's prophet Isaiah wrote about you long ago is true: God says, “These people say good things about me, but they do not really want to obey me.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Jesus explains what makes people unclean",
+        "reference": "Mark 7:14–23",
+        "explanation": "After Jesus warns some Jewish leaders about their teaching, the narrative moves to Jesus explains what makes people unclean."
       },
       {
         "id": "mrk-7-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 7:9?",
+        "question": "In Mark Chapter 7, what happens right after \"Jesus explains what makes people unclean\"?",
         "options": [
-          "“If he says that, you let him refuse to...”",
-          "“[You have ears, so listen well to what I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You refuse to obey God's commands, because then you can keep...”"
+          "Jesus explains that his authority comes from God the Father",
+          "Paul explains why he did not visit Corinth earlier",
+          "A foreign woman trusts Jesus to make her daughter well",
+          "John writes to his friend Gaius"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“You refuse to obey God's commands, because then you can keep...”",
-        "reference": "Mark 7:9",
-        "explanation": "Mark 7:9 records: 'You refuse to obey God's commands, because then you can keep your own ideas!'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "A foreign woman trusts Jesus to make her daughter well",
+        "reference": "Mark 7:24–30",
+        "explanation": "After Jesus explains what makes people unclean, the narrative moves to a foreign woman trusts Jesus to make her daughter well."
       },
       {
         "id": "mrk-7-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 7:12?",
+        "question": "Which event brings Mark Chapter 7 to a close?",
         "options": [
-          "“If he says that, you let him refuse to help his...”",
-          "“People do not become unclean because of things that...”",
-          "“But food does not go into people's minds. It...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“If he says that, you let him refuse to help his...”",
-        "reference": "Mark 7:12",
-        "explanation": "Mark 7:12 records: 'If he says that, you let him refuse to help his father or his mother.'."
-      },
-      {
-        "id": "mrk-7-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 7:15?",
-        "options": [
-          "“Jesus said, ‘I am surprised that you, my disciples,...”",
-          "“People do not become unclean because of things that go into...”",
-          "“They have sex with another man's wife. They are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "John baptizes Jesus and Satan tests Jesus",
+          "Jesus helps a man who could not hear or speak",
+          "We must not refuse God's help",
+          "Jesus gives food to a crowd of 4,000 people"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“People do not become unclean because of things that go into...”",
-        "reference": "Mark 7:15",
-        "explanation": "Mark 7:15 records: 'People do not become unclean because of things that go into their bodies from outside. They become unclean because of the things that come out from inside them.'."
-      },
-      {
-        "id": "mrk-7-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 7:18?",
-        "options": [
-          "“Evil thoughts come out from people's minds. As a...”",
-          "“Immediately, a certain woman heard that Jesus was there....”",
-          "“Jesus said, ‘I am surprised that you, my disciples, do not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Jesus said, ‘I am surprised that you, my disciples, do not...”",
-        "reference": "Mark 7:18",
-        "explanation": "Mark 7:18 records: 'Jesus said, ‘I am surprised that you, my disciples, do not understand what I am saying. You should understand that food will not make people unclean. Food goes into people's bodies from outside.'."
-      },
-      {
-        "id": "mrk-7-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 7:21?",
-        "options": [
-          "“Jesus left that place. He went away to the...”",
-          "“The woman replied, ‘Yes, Lord, that is true. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Evil thoughts come out from people's minds. As a result they...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Evil thoughts come out from people's minds. As a result they...”",
-        "reference": "Mark 7:21",
-        "explanation": "Mark 7:21 records: 'Evil thoughts come out from people's minds. As a result they do wrong things. They have sex in wrong ways. They rob people. They murder people.'."
-      },
-      {
-        "id": "mrk-7-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 7:24?",
-        "options": [
-          "“Jesus left that place. He went away to the region around...”",
-          "“Jesus said to the woman, ‘First, the children must...”",
-          "“Then Jesus went away from Tyre. He travelled through...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Jesus left that place. He went away to the region around...”",
-        "reference": "Mark 7:24",
-        "explanation": "Mark 7:24 records: 'Jesus left that place. He went away to the region around Tyre. He went into a house. He did not want anyone to know that he was there. But it was not possible to keep this a secret.'."
-      },
-      {
-        "id": "mrk-7-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 7:27?",
-        "options": [
-          "“The woman went to her home. She saw her...”",
-          "“Jesus said to the woman, ‘First, the children must eat all...”",
-          "“Jesus looked up towards heaven. He cried with a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Jesus said to the woman, ‘First, the children must eat all...”",
-        "reference": "Mark 7:27",
-        "explanation": "Mark 7:27 records: 'Jesus said to the woman, ‘First, the children must eat all that they want. It is not right to take food from the children and then throw it to the dogs.’'."
+        "correctAnswer": "Jesus helps a man who could not hear or speak",
+        "reference": "Mark 7:31–37",
+        "explanation": "The final section of Mark Chapter 7 covers Jesus helps a man who could not hear or speak."
       }
     ],
     "8": [
       {
         "id": "mrk-8-q1",
         "questionNumber": 1,
-        "question": "According to Mark 8:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 8 begin?",
         "options": [
-          "It records: “At that time, another large crowd had come to hear Jesus. The peo...”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus gives food to a crowd of 4,000 people",
+          "John hopes to visit Gaius soon",
+          "God's people should work together like one body",
+          "The Pharisees bring a guilty woman to Jesus"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “At that time, another large crowd had come to hear Jesus. The peo...”",
-        "reference": "Mark 8:1",
-        "explanation": "The chapter begins directly with the statement: 'At that time, another large crowd had come to hear Jesus. The people had nothing to eat. Jesus asked his disciples to come to him. He said to them,'."
+        "correctAnswer": "Jesus gives food to a crowd of 4,000 people",
+        "reference": "Mark 8:1–10",
+        "explanation": "Mark Chapter 8 opens with \"Jesus gives food to a crowd of 4,000 people\"."
       },
       {
         "id": "mrk-8-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 8:3?",
+        "question": "In Mark 8:6, then he took the how many loaves in his hands and he thanked God for them?",
         "options": [
-          "“Jesus told the crowd that they should sit down...”",
-          "“I do not want to send them back to their homes...”",
-          "“Immediately, he got into the boat with his disciples....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "14 loaves",
+          "40 loaves",
+          "10 loaves",
+          "Seven loaves"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I do not want to send them back to their homes...”",
-        "reference": "Mark 8:3",
-        "explanation": "Mark 8:3 records: 'I do not want to send them back to their homes while they are hungry. They might fall down during their journey because they are weak. Some of them have travelled a long way to come here.’'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Seven loaves",
+        "reference": "Mark 8:6",
+        "explanation": "Mark 8:6 notes seven loaves in this passage."
       },
       {
         "id": "mrk-8-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 8:6?",
+        "question": "In Mark Chapter 8, what happens right after \"Jesus gives food to a crowd of 4,000 people\"?",
         "options": [
-          "“About 4,000 people were there and ate the food....”",
-          "“Then Jesus left those Pharisees. He got back into...”",
-          "“Jesus told the crowd that they should sit down on the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christians must not judge one another",
+          "Live in a way that pleases God",
+          "Jesus speaks a second time about his death",
+          "The Pharisees want Jesus to do a miracle"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Jesus told the crowd that they should sit down on the...”",
-        "reference": "Mark 8:6",
-        "explanation": "Mark 8:6 records: 'Jesus told the crowd that they should sit down on the ground. Then he took the seven loaves in his hands and he thanked God for them. Then he broke the bread and he gave the pieces to his disciples. The disciples gave the bread to the people.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The Pharisees want Jesus to do a miracle",
+        "reference": "Mark 8:11–13",
+        "explanation": "After Jesus gives food to a crowd of 4,000 people, the narrative moves to the Pharisees want Jesus to do a miracle."
       },
       {
         "id": "mrk-8-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 8:9?",
+        "question": "In Mark Chapter 8, what happens right after \"The Pharisees want Jesus to do a miracle\"?",
         "options": [
-          "“Jesus cried with a low, sad sound. He said,...”",
-          "“The disciples began to say to each other, ‘Jesus...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“About 4,000 people were there and ate the food. Then Jesus...”"
+          "Jesus warns about the Pharisees and about Herod",
+          "God has shown Paul special things",
+          "God has prepared great things for his people",
+          "God's message is like good food that helps you to grow"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“About 4,000 people were there and ate the food. Then Jesus...”",
-        "reference": "Mark 8:9",
-        "explanation": "Mark 8:9 records: 'About 4,000 people were there and ate the food. Then Jesus sent the people away.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Jesus warns about the Pharisees and about Herod",
+        "reference": "Mark 8:14–21",
+        "explanation": "After the Pharisees want Jesus to do a miracle, the narrative moves to Jesus warns about the Pharisees and about Herod."
       },
       {
         "id": "mrk-8-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 8:12?",
+        "question": "Which event brings Mark Chapter 8 to a close?",
         "options": [
-          "“Jesus cried with a low, sad sound. He said, ‘People who...”",
-          "“Jesus said to them, ‘Be careful. Do not accept...”",
-          "“Remember that I used five loaves of bread to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Jesus cried with a low, sad sound. He said, ‘People who...”",
-        "reference": "Mark 8:12",
-        "explanation": "Mark 8:12 records: 'Jesus cried with a low, sad sound. He said, ‘People who are alive today want God to show them something powerful. But I tell you this. God will not do the powerful thing for them that they want.’'."
-      },
-      {
-        "id": "mrk-8-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 8:15?",
-        "options": [
-          "“You are like people who have eyes but they...”",
-          "“Jesus said to them, ‘Be careful. Do not accept the yeast...”",
-          "“Jesus and his disciples came to a village called...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Jesus said to them, ‘Be careful. Do not accept the yeast...”",
-        "reference": "Mark 8:15",
-        "explanation": "Mark 8:15 records: 'Jesus said to them, ‘Be careful. Do not accept the yeast of the Pharisees or the yeast of Herod.’'."
-      },
-      {
-        "id": "mrk-8-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 8:18?",
-        "options": [
-          "“Jesus said to them, ‘By now, you really should...”",
-          "“So Jesus put his hands on the man's eyes...”",
-          "“You are like people who have eyes but they cannot see...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The group of believers pray to God for help",
+          "Jesus' message to the Christians in Pergamum",
+          "Jesus teaches about true life",
+          "Peter's advice to wives and husbands"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“You are like people who have eyes but they cannot see...”",
-        "reference": "Mark 8:18",
-        "explanation": "Mark 8:18 records: 'You are like people who have eyes but they cannot see with them. You are like people who have ears but they cannot hear with them.'."
-      },
-      {
-        "id": "mrk-8-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 8:21?",
-        "options": [
-          "“The man looked up. He said, ‘I can see...”",
-          "“They replied, ‘Some people say that you are John...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Jesus said to them, ‘By now, you really should understand about me.’”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Jesus said to them, ‘By now, you really should understand about me.’”",
-        "reference": "Mark 8:21",
-        "explanation": "Mark 8:21 records: 'Jesus said to them, ‘By now, you really should understand about me.’'."
-      },
-      {
-        "id": "mrk-8-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 8:24?",
-        "options": [
-          "“The man looked up. He said, ‘I can see people. But...”",
-          "“Then Jesus and his disciples went to visit some...”",
-          "“Then Jesus began to teach his disciples about the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The man looked up. He said, ‘I can see people. But...”",
-        "reference": "Mark 8:24",
-        "explanation": "Mark 8:24 records: 'The man looked up. He said, ‘I can see people. But they look like trees that are walking about.’'."
-      },
-      {
-        "id": "mrk-8-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 8:27?",
-        "options": [
-          "“Then Jesus warned his disciples that they must not...”",
-          "“Then Jesus and his disciples went to visit some villages. They...”",
-          "“Then Jesus asked the crowd and his disciples to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then Jesus and his disciples went to visit some villages. They...”",
-        "reference": "Mark 8:27",
-        "explanation": "Mark 8:27 records: 'Then Jesus and his disciples went to visit some villages. They were near to the town of Caesarea Philippi. On the way, Jesus asked his disciples, ‘When people talk about me, who do they say that I am?’'."
+        "correctAnswer": "Jesus teaches about true life",
+        "reference": "Mark 8:34–38",
+        "explanation": "The final section of Mark Chapter 8 covers Jesus teaches about true life."
       }
     ],
     "9": [
       {
         "id": "mrk-9-q1",
         "questionNumber": 1,
-        "question": "According to Mark 9:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 9 begin?",
         "options": [
-          "It records: “Jesus then said to them, ‘I tell you this. Some people who are st...”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Continue to help other believers",
+          "Three disciples see how great Jesus is",
+          "Christians should obey people who have authority",
+          "Paul warns about false teachers"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Jesus then said to them, ‘I tell you this. Some people who are st...”",
-        "reference": "Mark 9:1",
-        "explanation": "The chapter begins directly with the statement: 'Jesus then said to them, ‘I tell you this. Some people who are standing here will see God begin to rule in his kingdom with great power. They will see that before they die.’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Three disciples see how great Jesus is",
+        "reference": "Mark 9:1–13",
+        "explanation": "Mark Chapter 9 opens with \"Three disciples see how great Jesus is\"."
       },
       {
         "id": "mrk-9-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 9:4?",
+        "question": "According to Mark 9:2, how many days are involved in this account?",
         "options": [
-          "“Then a cloud appeared and it covered them all....”",
-          "“Then Elijah and Moses appeared in front of the three disciples....”",
-          "“Then the three disciples asked Jesus, ‘Why do the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "120 days",
+          "40 days",
+          "Six days",
+          "10 days"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then Elijah and Moses appeared in front of the three disciples....”",
-        "reference": "Mark 9:4",
-        "explanation": "Mark 9:4 records: 'Then Elijah and Moses appeared in front of the three disciples. Elijah and Moses were talking with Jesus.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Six days",
+        "reference": "Mark 9:2",
+        "explanation": "Mark 9:2 notes Six days in this passage."
       },
       {
         "id": "mrk-9-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 9:8?",
+        "question": "In Mark Chapter 9, what happens right after \"Three disciples see how great Jesus is\"?",
         "options": [
-          "“Then the three disciples asked Jesus, ‘Why do the...”",
-          "“The people in the crowd saw Jesus and immediately...”",
-          "“At that moment, the three disciples looked around. They saw that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus makes many people well at Simon's house",
+          "The good news about Christ brings new life to people",
+          "Jesus helps a boy who has a bad spirit",
+          "Jesus asks Levi to come with him"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“At that moment, the three disciples looked around. They saw that...”",
-        "reference": "Mark 9:8",
-        "explanation": "Mark 9:8 records: 'At that moment, the three disciples looked around. They saw that nobody else was there now. Only Jesus was there with them.'."
+        "correctAnswer": "Jesus helps a boy who has a bad spirit",
+        "reference": "Mark 9:14–29",
+        "explanation": "After three disciples see how great Jesus is, the narrative moves to Jesus helps a boy who has a bad spirit."
       },
       {
         "id": "mrk-9-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 9:12?",
+        "question": "In Mark Chapter 9, what happens right after \"Jesus helps a boy who has a bad spirit\"?",
         "options": [
-          "“The people in the crowd saw Jesus and immediately...”",
-          "“Jesus replied, ‘You people today still do not believe...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Jesus said to them, ‘Elijah does come first. He makes everything...”"
+          "Paul teaches about the Lord's Supper",
+          "Jesus speaks a second time about his death",
+          "The Pharisees argue with the man who had been blind",
+          "Jesus tells a story about a tree and its fruit"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Jesus said to them, ‘Elijah does come first. He makes everything...”",
-        "reference": "Mark 9:12",
-        "explanation": "Mark 9:12 records: 'Jesus said to them, ‘Elijah does come first. He makes everything ready. But what is written in the Bible about the Son of Man? It says that people will cause him to suffer a lot. They will think that he is nothing.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Jesus speaks a second time about his death",
+        "reference": "Mark 9:30–32",
+        "explanation": "After Jesus helps a boy who has a bad spirit, the narrative moves to Jesus speaks a second time about his death."
       },
       {
         "id": "mrk-9-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 9:16?",
+        "question": "Which event brings Mark Chapter 9 to a close?",
         "options": [
-          "“Jesus asked his disciples, ‘What are you arguing about with the...”",
-          "“Jesus replied, ‘You people today still do not believe...”",
-          "“Jesus said to the father, ‘You should not say,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus teaches about sin and its results",
+          "God's love for his people will always continue",
+          "What it means to trust God",
+          "Jesus' teaching is new teaching"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Jesus asked his disciples, ‘What are you arguing about with the...”",
-        "reference": "Mark 9:16",
-        "explanation": "Mark 9:16 records: 'Jesus asked his disciples, ‘What are you arguing about with the teachers of God's Law?’'."
-      },
-      {
-        "id": "mrk-9-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 9:20?",
-        "options": [
-          "“Jesus said to the father, ‘You should not say,...”",
-          "“So the people brought the boy to Jesus. When the bad...”",
-          "“But Jesus held the boy's hand and he helped...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So the people brought the boy to Jesus. When the bad...”",
-        "reference": "Mark 9:20",
-        "explanation": "Mark 9:20 records: 'So the people brought the boy to Jesus. When the bad spirit saw Jesus, it immediately caused the boy's body to shake strongly. The boy fell onto the ground and he rolled about. Water was coming from his mouth.'."
-      },
-      {
-        "id": "mrk-9-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 9:24?",
-        "options": [
-          "“But Jesus held the boy's hand and he helped...”",
-          "“That was because he was teaching his disciples. He...”",
-          "“Immediately, the boy's father shouted, ‘Oh! I believe! Help me to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Immediately, the boy's father shouted, ‘Oh! I believe! Help me to...”",
-        "reference": "Mark 9:24",
-        "explanation": "Mark 9:24 records: 'Immediately, the boy's father shouted, ‘Oh! I believe! Help me to believe more!’'."
-      },
-      {
-        "id": "mrk-9-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 9:28?",
-        "options": [
-          "“That was because he was teaching his disciples. He...”",
-          "“Jesus sat down. He told the 12 apostles to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Jesus went into a house and the disciples were alone with...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Jesus went into a house and the disciples were alone with...”",
-        "reference": "Mark 9:28",
-        "explanation": "Mark 9:28 records: 'Jesus went into a house and the disciples were alone with him. Then they asked him, ‘Why could we not cause the bad spirit to leave the boy?’'."
-      },
-      {
-        "id": "mrk-9-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 9:32?",
-        "options": [
-          "“The disciples did not understand what Jesus had said. But they...”",
-          "“Jesus sat down. He told the 12 apostles to...”",
-          "“Jesus said, ‘Do not tell him to stop. That...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The disciples did not understand what Jesus had said. But they...”",
-        "reference": "Mark 9:32",
-        "explanation": "Mark 9:32 records: 'The disciples did not understand what Jesus had said. But they were afraid to ask him.'."
-      },
-      {
-        "id": "mrk-9-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 9:36?",
-        "options": [
-          "“Jesus said, ‘Do not tell him to stop. That...”",
-          "“Then Jesus brought a child to stand in the middle of...”",
-          "“If your hand causes you to do wrong things,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then Jesus brought a child to stand in the middle of...”",
-        "reference": "Mark 9:36",
-        "explanation": "Mark 9:36 records: 'Then Jesus brought a child to stand in the middle of them all. He took hold of the child and he said to the disciples,'."
+        "correctAnswer": "Jesus teaches about sin and its results",
+        "reference": "Mark 9:42–50",
+        "explanation": "The final section of Mark Chapter 9 covers Jesus teaches about sin and its results."
       }
     ],
     "10": [
       {
         "id": "mrk-10-q1",
         "questionNumber": 1,
-        "question": "According to Mark 10:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 10 begin?",
         "options": [
-          "It records: “Then Jesus left that place. He went to the part of Judea that is ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Christians should prepare to send their gift to Jerusalem",
+          "God wants husbands and wives to stay together",
+          "Jesus teaches how to help poor people",
+          "God's message shows what we are really like"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Then Jesus left that place. He went to the part of Judea that is ...”",
-        "reference": "Mark 10:1",
-        "explanation": "The chapter begins directly with the statement: 'Then Jesus left that place. He went to the part of Judea that is on the east side of the Jordan River. Crowds of people came to him again. So he taught them, as he usually did.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God wants husbands and wives to stay together",
+        "reference": "Mark 10:1–12",
+        "explanation": "Mark Chapter 10 opens with \"God wants husbands and wives to stay together\"."
       },
       {
         "id": "mrk-10-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 10:5?",
+        "question": "In Mark Chapter 10, what happens right after \"God wants husbands and wives to stay together\"?",
         "options": [
-          "“The man and the woman become like one body....”",
-          "“Jesus said to them, ‘Moses made this rule for you because...”",
-          "“In the same way, a woman must not leave...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Holy Spirit comes on the day of Pentecost",
+          "Believers must be careful to do good things",
+          "Jesus asks God to bless little children",
+          "Jesus stops a storm on Lake Galilee"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Jesus said to them, ‘Moses made this rule for you because...”",
-        "reference": "Mark 10:5",
-        "explanation": "Mark 10:5 records: 'Jesus said to them, ‘Moses made this rule for you because you did not want to obey God.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Jesus asks God to bless little children",
+        "reference": "Mark 10:13–16",
+        "explanation": "After God wants husbands and wives to stay together, the narrative moves to Jesus asks God to bless little children."
       },
       {
         "id": "mrk-10-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 10:10?",
+        "question": "In Mark 10:14, why must people become like these children?",
         "options": [
-          "“People were bringing little children to Jesus. They wanted...”",
-          "“While Jesus was starting on his journey, a man...”",
-          "“When Jesus went into the house, the disciples asked him about...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The people had wrong thoughts about the kingdom of God",
+          "I serve the Lord, I am here in prison",
+          "Because of false messages about the Lord's return",
+          "God can rule their lives"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“When Jesus went into the house, the disciples asked him about...”",
-        "reference": "Mark 10:10",
-        "explanation": "Mark 10:10 records: 'When Jesus went into the house, the disciples asked him about these things again.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God can rule their lives",
+        "reference": "Mark 10:14",
+        "explanation": "In Mark 10:14, this took place so that God can rule their lives."
       },
       {
         "id": "mrk-10-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 10:15?",
+        "question": "In Mark Chapter 10, what happens right after \"Jesus asks God to bless little children\"?",
         "options": [
-          "“Jesus said to him, ‘Why do you say that...”",
-          "“When the man heard that, his face became sad....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I tell you this. A person must become like a little...”"
+          "A rich man comes to Jesus",
+          "God's message shows what we are really like",
+          "Paul prays that the Christians will know God more",
+          "Paul writes to Christians in Thessalonica a second time"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I tell you this. A person must become like a little...”",
-        "reference": "Mark 10:15",
-        "explanation": "Mark 10:15 records: 'I tell you this. A person must become like a little child for God to rule in his life. If he does not become like a child, he will not come into the kingdom of God.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "A rich man comes to Jesus",
+        "reference": "Mark 10:17–31",
+        "explanation": "After Jesus asks God to bless little children, the narrative moves to a rich man comes to Jesus."
       },
       {
         "id": "mrk-10-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 10:20?",
+        "question": "Which event brings Mark Chapter 10 to a close?",
         "options": [
-          "“The man replied, ‘Teacher, I have obeyed all these laws since...”",
-          "“Jesus looked round and he said to his disciples,...”",
-          "“Jesus looked at them and he replied, ‘For people,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The man replied, ‘Teacher, I have obeyed all these laws since...”",
-        "reference": "Mark 10:20",
-        "explanation": "Mark 10:20 records: 'The man replied, ‘Teacher, I have obeyed all these laws since I was a young man.’'."
-      },
-      {
-        "id": "mrk-10-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 10:25?",
-        "options": [
-          "“Peter said to Jesus, ‘Look! We have left everything...”",
-          "“The hole in a needle is very small. A camel cannot...”",
-          "“Jesus and his disciples were walking along the road...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Peter says that Jesus is the Messiah",
+          "Jesus causes blind Bartimaeus to see",
+          "Paul thanks God",
+          "People in Nazareth try to kill Jesus"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“The hole in a needle is very small. A camel cannot...”",
-        "reference": "Mark 10:25",
-        "explanation": "Mark 10:25 records: 'The hole in a needle is very small. A camel cannot go through it! But it is even more difficult for a rich person to let God rule in their life.’'."
-      },
-      {
-        "id": "mrk-10-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 10:30?",
-        "options": [
-          "“He said to them, ‘Listen! We are going to...”",
-          "“They said to him, ‘When you are king, we...”",
-          "“Now, in this world, God will give those people many more...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Now, in this world, God will give those people many more...”",
-        "reference": "Mark 10:30",
-        "explanation": "Mark 10:30 records: 'Now, in this world, God will give those people many more things than they have left behind, even 100 times more! Yes, they will receive houses and brothers and sisters. They will receive mothers and children and fields. As well as all this, people will be against them. But in the future world, they will live for ever with God.'."
-      },
-      {
-        "id": "mrk-10-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 10:35?",
-        "options": [
-          "“Jesus said to them, ‘You do not understand what...”",
-          "“But Jesus told the disciples to come to him....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“James and John, who were Zebedee's sons, came to Jesus. They...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“James and John, who were Zebedee's sons, came to Jesus. They...”",
-        "reference": "Mark 10:35",
-        "explanation": "Mark 10:35 records: 'James and John, who were Zebedee's sons, came to Jesus. They said to him, ‘Teacher, we want to ask you for something. Please do it for us.’'."
-      },
-      {
-        "id": "mrk-10-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 10:40?",
-        "options": [
-          "“But I cannot promise that you will sit at my right...”",
-          "“But you should not be like that. Instead, the...”",
-          "“Somebody told Bartimaeus that Jesus from Nazareth was walking...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But I cannot promise that you will sit at my right...”",
-        "reference": "Mark 10:40",
-        "explanation": "Mark 10:40 records: 'But I cannot promise that you will sit at my right side or at my left side. God has chosen the people who will sit there. He has prepared the places for those people.’'."
-      },
-      {
-        "id": "mrk-10-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 10:45?",
-        "options": [
-          "“Many people were angry with Bartimaeus. They told him...”",
-          "“Even the Son of Man came to earth to be a...”",
-          "“Then Jesus left that place. He went to the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Even the Son of Man came to earth to be a...”",
-        "reference": "Mark 10:45",
-        "explanation": "Mark 10:45 records: 'Even the Son of Man came to earth to be a servant to other people. He did not come here to have servants who must work for him. No, he came to die so that many people can be free.’'."
+        "correctAnswer": "Jesus causes blind Bartimaeus to see",
+        "reference": "Mark 10:46–52",
+        "explanation": "The final section of Mark Chapter 10 covers Jesus causes blind Bartimaeus to see."
       }
     ],
     "11": [
       {
         "id": "mrk-11-q1",
         "questionNumber": 1,
-        "question": "According to Mark 11:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 11 begin?",
         "options": [
-          "It records: “Jesus and his disciples were coming near to Jerusalem. They were ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "An angel speaks about the birth of Jesus",
+          "Paul received his message of good news from God",
+          "Peter writes to Christians in many different places",
+          "Crowds praise Jesus as he rides into Jerusalem"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Jesus and his disciples were coming near to Jerusalem. They were ...”",
-        "reference": "Mark 11:1",
-        "explanation": "The chapter begins directly with the statement: 'Jesus and his disciples were coming near to Jerusalem. They were almost at the villages called Bethphage and Bethany, on the Mount of Olives. Then Jesus sent two of his disciples to go further.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Crowds praise Jesus as he rides into Jerusalem",
+        "reference": "Mark 11:1–11",
+        "explanation": "Mark Chapter 11 opens with \"Crowds praise Jesus as he rides into Jerusalem\"."
       },
       {
         "id": "mrk-11-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 11:3?",
+        "question": "According to Mark 11:4, how many disciples are involved in this account?",
         "options": [
-          "“The disciples answered them. They repeated what Jesus had...”",
-          "“Someone may ask you, “Why are you doing this?” Then say,...”",
-          "“Great will be the kingdom of King David, our...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Two disciples",
+          "14 disciples",
+          "30 disciples",
+          "3 disciples"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Someone may ask you, “Why are you doing this?” Then say,...”",
-        "reference": "Mark 11:3",
-        "explanation": "Mark 11:3 records: 'Someone may ask you, “Why are you doing this?” Then say, “The Master needs the donkey. He will send it back here soon.” ’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Two disciples",
+        "reference": "Mark 11:4",
+        "explanation": "Mark 11:4 notes two disciples in this passage."
       },
       {
         "id": "mrk-11-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 11:6?",
+        "question": "In Mark Chapter 11, what happens right after \"Crowds praise Jesus as he rides into Jerusalem\"?",
         "options": [
-          "“Many people went in front of Jesus, and other...”",
-          "“He saw a fig tree which was a long...”",
-          "“The disciples answered them. They repeated what Jesus had told them...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus' message to the Christians in Philadelphia",
+          "God punishes Ananias and Sapphira",
+          "A woman pours expensive oil on Jesus' head",
+          "Jesus curses a fig tree that has no fruit"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The disciples answered them. They repeated what Jesus had told them...”",
-        "reference": "Mark 11:6",
-        "explanation": "Mark 11:6 records: 'The disciples answered them. They repeated what Jesus had told them to say. The people then let them take the donkey away.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Jesus curses a fig tree that has no fruit",
+        "reference": "Mark 11:12–14",
+        "explanation": "After crowds praise Jesus as he rides into Jerusalem, the narrative moves to Jesus curses a fig tree that has no fruit."
       },
       {
         "id": "mrk-11-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 11:9?",
+        "question": "In Mark Chapter 11, what happens right after \"Jesus curses a fig tree that has no fruit\"?",
         "options": [
-          "“On the next day, they left Bethany. Jesus was...”",
-          "“Jesus would not let anyone carry things through that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Many people went in front of Jesus, and other people followed...”"
+          "Jesus tells a story about fig trees",
+          "Jesus chases traders out of the temple",
+          "God has given us the Bible to show us what is right",
+          "John sees a scroll that is closed"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Many people went in front of Jesus, and other people followed...”",
-        "reference": "Mark 11:9",
-        "explanation": "Mark 11:9 records: 'Many people went in front of Jesus, and other people followed him. All of them were shouting, ‘We praise God! May the Lord God bless the king who comes with his authority!'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Jesus chases traders out of the temple",
+        "reference": "Mark 11:15–19",
+        "explanation": "After Jesus curses a fig tree that has no fruit, the narrative moves to Jesus chases traders out of the temple."
       },
       {
         "id": "mrk-11-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 11:12?",
+        "question": "Which event brings Mark Chapter 11 to a close?",
         "options": [
-          "“On the next day, they left Bethany. Jesus was hungry.”",
-          "“When they arrived back in Jerusalem, Jesus went into...”",
-          "“When it was evening, Jesus and his disciples went...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“On the next day, they left Bethany. Jesus was hungry.”",
-        "reference": "Mark 11:12",
-        "explanation": "Mark 11:12 records: 'On the next day, they left Bethany. Jesus was hungry.'."
-      },
-      {
-        "id": "mrk-11-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 11:15?",
-        "options": [
-          "“The leaders of the priests and the teachers of...”",
-          "“When they arrived back in Jerusalem, Jesus went into the yard...”",
-          "“So Jesus said to them, ‘You must believe in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“When they arrived back in Jerusalem, Jesus went into the yard...”",
-        "reference": "Mark 11:15",
-        "explanation": "Mark 11:15 records: 'When they arrived back in Jerusalem, Jesus went into the yard of the temple. People were buying and selling things there. Jesus began to make them all leave that place. Some men were changing coins there for people. He pushed over their tables. And he pushed over the seats of the men who sold birds.'."
-      },
-      {
-        "id": "mrk-11-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 11:18?",
-        "options": [
-          "“Peter remembered what Jesus had said. So he said...”",
-          "“But when you stand up to pray, first you...”",
-          "“The leaders of the priests and the teachers of God's Law...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The leaders of the priests and the teachers of God's Law...”",
-        "reference": "Mark 11:18",
-        "explanation": "Mark 11:18 records: 'The leaders of the priests and the teachers of God's Law heard this. And they thought about how they could kill Jesus. They were afraid of him because all the crowd were listening to him. And the things that he taught caused the crowd to be very surprised.'."
-      },
-      {
-        "id": "mrk-11-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 11:21?",
-        "options": [
-          "“So I tell you this. When you pray to...”",
-          "“They asked him, ‘What authority do you have to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Peter remembered what Jesus had said. So he said to Jesus,...”"
+          "John sees the Lamb who can open the scroll",
+          "Paul is proud of the work that God has given him to do",
+          "Jesus teaches how to love all people",
+          "Jewish leaders ask Jesus about his authority"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Peter remembered what Jesus had said. So he said to Jesus,...”",
-        "reference": "Mark 11:21",
-        "explanation": "Mark 11:21 records: 'Peter remembered what Jesus had said. So he said to Jesus, ‘Teacher, look at that fig tree. You said that it should die, and it has died.’'."
-      },
-      {
-        "id": "mrk-11-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 11:24?",
-        "options": [
-          "“So I tell you this. When you pray to ask God...”",
-          "“Jesus and his disciples arrived again in Jerusalem. Jesus...”",
-          "“Then the Jewish leaders talked to each other. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So I tell you this. When you pray to ask God...”",
-        "reference": "Mark 11:24",
-        "explanation": "Mark 11:24 records: 'So I tell you this. When you pray to ask God for anything, believe in him. Believe that you have received that thing. Then you will have whatever you have asked for.'."
-      },
-      {
-        "id": "mrk-11-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 11:27?",
-        "options": [
-          "“John baptized people. Did God give him authority to...”",
-          "“Jesus and his disciples arrived again in Jerusalem. Jesus was walking...”",
-          "“He said to them, ‘Go into the village that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Jesus and his disciples arrived again in Jerusalem. Jesus was walking...”",
-        "reference": "Mark 11:27",
-        "explanation": "Mark 11:27 records: 'Jesus and his disciples arrived again in Jerusalem. Jesus was walking about in the yard at the temple. The leaders of the priests, the teachers of God's Law and the important Jews came to him.'."
+        "correctAnswer": "Jewish leaders ask Jesus about his authority",
+        "reference": "Mark 11:27–33",
+        "explanation": "The final section of Mark Chapter 11 covers jewish leaders ask Jesus about his authority."
       }
     ],
     "12": [
       {
         "id": "mrk-12-q1",
         "questionNumber": 1,
-        "question": "According to Mark 12:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 12 begin?",
         "options": [
-          "It records: “Then Jesus began to speak again to the important Jews. He told th...”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus tells a story about wicked farmers",
+          "Herod kills John the Baptist",
+          "Christians should obey people who have authority",
+          "God's kingdom is like seeds that grow into plants"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Then Jesus began to speak again to the important Jews. He told th...”",
-        "reference": "Mark 12:1",
-        "explanation": "The chapter begins directly with the statement: 'Then Jesus began to speak again to the important Jews. He told them stories. He said, ‘There was a man who planted vines to grow grapes. He built a wall around the vineyard. He dug a hole in the ground for a winepress to make wine. He also built a tower to watch over the garden. He found some farmers who would work in the vineyard for him. Then he went away to another country.'."
+        "correctAnswer": "Jesus tells a story about wicked farmers",
+        "reference": "Mark 12:1–12",
+        "explanation": "Mark Chapter 12 opens with \"Jesus tells a story about wicked farmers\"."
       },
       {
         "id": "mrk-12-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 12:4?",
+        "question": "In Mark Chapter 12, what happens right after \"Jesus tells a story about wicked farmers\"?",
         "options": [
-          "“But those farmers said to each other, “This is...”",
-          "“So the man sent another servant to the farmers. They also...”",
-          "“The Lord God did this. And we can see...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lamb opens the last seal on the scroll",
+          "The apostles do many miracles that show God's power",
+          "The Pharisees ask Jesus about taxes",
+          "Timothy should respect people in the church"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So the man sent another servant to the farmers. They also...”",
-        "reference": "Mark 12:4",
-        "explanation": "Mark 12:4 records: 'So the man sent another servant to the farmers. They also hit this servant on the head, and they did other bad things to him.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The Pharisees ask Jesus about taxes",
+        "reference": "Mark 12:13–17",
+        "explanation": "After Jesus tells a story about wicked farmers, the narrative moves to the Pharisees ask Jesus about taxes."
       },
       {
         "id": "mrk-12-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 12:8?",
+        "question": "In Mark Chapter 12, what happens right after \"The Pharisees ask Jesus about taxes\"?",
         "options": [
-          "“The Lord God did this. And we can see...”",
-          "“Jesus knew that those men were not honest. So...”",
-          "“So the farmers took the son and they killed him. Then...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christians should live to please the Lord",
+          "The Sadducees ask Jesus about life after death",
+          "Jesus teaches how to fast",
+          "God works powerfully when you pray"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“So the farmers took the son and they killed him. Then...”",
-        "reference": "Mark 12:8",
-        "explanation": "Mark 12:8 records: 'So the farmers took the son and they killed him. Then they threw his dead body out of the vineyard.’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The Sadducees ask Jesus about life after death",
+        "reference": "Mark 12:18–27",
+        "explanation": "After the Pharisees ask Jesus about taxes, the narrative moves to the Sadducees ask Jesus about life after death."
       },
       {
         "id": "mrk-12-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 12:12?",
+        "question": "In Mark 12:20, but once there were how many brothers?",
         "options": [
-          "“Jesus knew that those men were not honest. So...”",
-          "“They said to him, ‘Teacher, Moses wrote these things...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Jewish leaders knew that Jesus had told this story about...”"
+          "120 brothers",
+          "Seven brothers",
+          "30 brothers",
+          "12 brothers"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Jewish leaders knew that Jesus had told this story about...”",
-        "reference": "Mark 12:12",
-        "explanation": "Mark 12:12 records: 'The Jewish leaders knew that Jesus had told this story about them. They were the wicked farmers in the story. So they wanted to take hold of Jesus. But they were afraid of the crowd. So they left him and they went away.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Seven brothers",
+        "reference": "Mark 12:20",
+        "explanation": "Mark 12:20 notes seven brothers in this passage."
       },
       {
         "id": "mrk-12-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 12:16?",
+        "question": "Which event brings Mark Chapter 12 to a close?",
         "options": [
-          "“So they brought a coin to him. Jesus asked them, ‘Whose...”",
-          "“They said to him, ‘Teacher, Moses wrote these things...”",
-          "“You teach that at some time dead people will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So they brought a coin to him. Jesus asked them, ‘Whose...”",
-        "reference": "Mark 12:16",
-        "explanation": "Mark 12:16 records: 'So they brought a coin to him. Jesus asked them, ‘Whose picture is on this coin? Whose name is on it?’ They replied, ‘It is Caesar's picture and Caesar's name.’'."
-      },
-      {
-        "id": "mrk-12-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 12:20?",
-        "options": [
-          "“You teach that at some time dead people will...”",
-          "“But once there were seven brothers. The oldest brother married a...”",
-          "“God is not the God of people who are...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul received his message of good news from God",
+          "Jesus talks about a poor widow's offering",
+          "Zechariah's sings to praise God",
+          "Paul will send Titus to Corinth"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“But once there were seven brothers. The oldest brother married a...”",
-        "reference": "Mark 12:20",
-        "explanation": "Mark 12:20 records: 'But once there were seven brothers. The oldest brother married a woman. But he died before they had any children.'."
-      },
-      {
-        "id": "mrk-12-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 12:24?",
-        "options": [
-          "“God is not the God of people who are...”",
-          "“The second most important command is this: “You should...”",
-          "“Jesus said to the Sadducees, ‘You are completely wrong. This is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Jesus said to the Sadducees, ‘You are completely wrong. This is...”",
-        "reference": "Mark 12:24",
-        "explanation": "Mark 12:24 records: 'Jesus said to the Sadducees, ‘You are completely wrong. This is because you do not know the Bible. And you do not know how powerful God is.'."
-      },
-      {
-        "id": "mrk-12-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 12:28?",
-        "options": [
-          "“The second most important command is this: “You should...”",
-          "“Jesus was teaching people in the yard at the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“One of the teachers of God's Law came near to the...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“One of the teachers of God's Law came near to the...”",
-        "reference": "Mark 12:28",
-        "explanation": "Mark 12:28 records: 'One of the teachers of God's Law came near to the group of people. He heard Jesus speaking with the leaders. The teacher knew that Jesus had answered them well. So then the teacher asked Jesus, ‘Which command is the most important among God's laws?’'."
-      },
-      {
-        "id": "mrk-12-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 12:32?",
-        "options": [
-          "“The teacher of God's Law said to Jesus, ‘Teacher, you have...”",
-          "“Jesus was teaching people in the yard at the...”",
-          "“They want to sit in the best seats in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The teacher of God's Law said to Jesus, ‘Teacher, you have...”",
-        "reference": "Mark 12:32",
-        "explanation": "Mark 12:32 records: 'The teacher of God's Law said to Jesus, ‘Teacher, you have answered well. You are right to say that the Lord is the only God. And there is no other God except him.'."
-      },
-      {
-        "id": "mrk-12-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 12:36?",
-        "options": [
-          "“They want to sit in the best seats in...”",
-          "“The Holy Spirit caused David himself to say: “The Lord God...”",
-          "“Jesus asked his disciples to come to him. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Holy Spirit caused David himself to say: “The Lord God...”",
-        "reference": "Mark 12:36",
-        "explanation": "Mark 12:36 records: 'The Holy Spirit caused David himself to say: “The Lord God said to my Lord: Sit at my right side until I win against your enemies. Then you will be able to put your feet on them.”'."
+        "correctAnswer": "Jesus talks about a poor widow's offering",
+        "reference": "Mark 12:41–44",
+        "explanation": "The final section of Mark Chapter 12 covers Jesus talks about a poor widow's offering."
       }
     ],
     "13": [
       {
         "id": "mrk-13-q1",
         "questionNumber": 1,
-        "question": "According to Mark 13:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 13 begin?",
         "options": [
-          "It records: “Then Jesus left the temple. While he was leaving, one of his disc...”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul teaches about the Lord's Supper",
+          "Jesus says that enemies will destroy the temple",
+          "Continue to love each other",
+          "God blesses those who belong to Christ"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Then Jesus left the temple. While he was leaving, one of his disc...”",
-        "reference": "Mark 13:1",
-        "explanation": "The chapter begins directly with the statement: 'Then Jesus left the temple. While he was leaving, one of his disciples said to him, ‘Teacher, look at these great buildings! The stones in the walls of the temple are really great!’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Jesus says that enemies will destroy the temple",
+        "reference": "Mark 13:1–2",
+        "explanation": "Mark Chapter 13 opens with \"Jesus says that enemies will destroy the temple\"."
       },
       {
         "id": "mrk-13-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 13:3?",
+        "question": "In Mark Chapter 13, what happens right after \"Jesus says that enemies will destroy the temple\"?",
         "options": [
-          "“Many people will say that they have come on...”",
-          "“After that, Jesus was sitting on the Mount of Olives. He...”",
-          "“Yes, you must first tell the good news about...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The danger of false teachers",
+          "Jesus makes many sick people well",
+          "Jesus warns about a time of great trouble",
+          "What it means to trust God"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“After that, Jesus was sitting on the Mount of Olives. He...”",
-        "reference": "Mark 13:3",
-        "explanation": "Mark 13:3 records: 'After that, Jesus was sitting on the Mount of Olives. He could look across the valley at the temple. Peter, James, John and Andrew went together to talk with him alone.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Jesus warns about a time of great trouble",
+        "reference": "Mark 13:3–23",
+        "explanation": "After Jesus says that enemies will destroy the temple, the narrative moves to Jesus warns about a time of great trouble."
       },
       {
         "id": "mrk-13-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 13:6?",
+        "question": "In Mark 13:9, why will this happen?",
         "options": [
-          "“So be careful! People will be against you. They...”",
-          "“All people will hate you because you are my...”",
-          "“Many people will say that they have come on my behalf....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I taught people the good news about Jesus",
+          "You are my disciples",
+          "We love our Christian friends",
+          "Because of God's work that you now belong to Christ Jesus"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Many people will say that they have come on my behalf....”",
-        "reference": "Mark 13:6",
-        "explanation": "Mark 13:6 records: 'Many people will say that they have come on my behalf. They will say, “I am the Messiah!” and they will deceive many people.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "You are my disciples",
+        "reference": "Mark 13:9",
+        "explanation": "Mark 13:9 explains that this will happen because you are my disciples."
       },
       {
         "id": "mrk-13-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 13:9?",
+        "question": "In Mark 13:13, why will all people hate you?",
         "options": [
-          "“At that time, a man will let people kill...”",
-          "“A person who is outside in his field must...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So be careful! People will be against you. They will take...”"
+          "Because of the troubles in your thoughts",
+          "You are my disciples",
+          "Because of all the wrong things that we have done",
+          "I could not find my friend Titus there"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“So be careful! People will be against you. They will take...”",
-        "reference": "Mark 13:9",
-        "explanation": "Mark 13:9 records: 'So be careful! People will be against you. They will take you to stand in front of their leaders. They will punish you with whips in their meeting places. They will take you to stand in front of kings and rulers. This will happen because you are my disciples. You will tell them the good news about me.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "You are my disciples",
+        "reference": "Mark 13:13",
+        "explanation": "Mark 13:13 explains that all people will hate you because you are my disciples."
       },
       {
         "id": "mrk-13-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 13:12?",
+        "question": "In Mark Chapter 13, what happens right after \"Jesus warns about a time of great trouble\"?",
         "options": [
-          "“At that time, a man will let people kill his own...”",
-          "“A person who is on the roof of his...”",
-          "“Very bad troubles will happen to people at that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“At that time, a man will let people kill his own...”",
-        "reference": "Mark 13:12",
-        "explanation": "Mark 13:12 records: 'At that time, a man will let people kill his own brother. A father will let people kill his own child. Children will be against their parents. They will even ask people to kill their parents.'."
-      },
-      {
-        "id": "mrk-13-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 13:15?",
-        "options": [
-          "“You must pray to God that this time of...”",
-          "“A person who is on the roof of his house must...”",
-          "“Some people will even say, “I am the Messiah.”...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "A rich man comes to Jesus",
+          "Jesus speaks about the time when he will return",
+          "Paul writes to Timothy",
+          "Christians must help each other"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“A person who is on the roof of his house must...”",
-        "reference": "Mark 13:15",
-        "explanation": "Mark 13:15 records: 'A person who is on the roof of his house must not go down into the house. He must not stop to get anything from his home.'."
-      },
-      {
-        "id": "mrk-13-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 13:18?",
-        "options": [
-          "“At that time, someone may say to you, “Look,...”",
-          "“Stars will fall out of the sky. And the...”",
-          "“You must pray to God that this time of trouble will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“You must pray to God that this time of trouble will...”",
-        "reference": "Mark 13:18",
-        "explanation": "Mark 13:18 records: 'You must pray to God that this time of trouble will not happen in winter.'."
-      },
-      {
-        "id": "mrk-13-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 13:21?",
-        "options": [
-          "“Then, after all these bad things have happened, the...”",
-          "“Here is a lesson for you to learn about...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“At that time, someone may say to you, “Look, here is...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“At that time, someone may say to you, “Look, here is...”",
-        "reference": "Mark 13:21",
-        "explanation": "Mark 13:21 records: 'At that time, someone may say to you, “Look, here is the Messiah!” Or they may say, “Look, he is there!” If they say that, do not believe them.'."
-      },
-      {
-        "id": "mrk-13-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 13:24?",
-        "options": [
-          "“Then, after all these bad things have happened, the sun will...”",
-          "“Then he will send his angels. They will go...”",
-          "“One day, the earth and the sky will have...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Then, after all these bad things have happened, the sun will...”",
-        "reference": "Mark 13:24",
-        "explanation": "Mark 13:24 records: 'Then, after all these bad things have happened, the sun will become dark. The moon will not shine any more.'."
-      },
-      {
-        "id": "mrk-13-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 13:27?",
-        "options": [
-          "“I tell you this. The people who are alive...”",
-          "“Then he will send his angels. They will go in every...”",
-          "“It is like when a man begins a journey....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then he will send his angels. They will go in every...”",
-        "reference": "Mark 13:27",
-        "explanation": "Mark 13:27 records: 'Then he will send his angels. They will go in every direction, to every part of the earth and to every part of the sky. They will bring together all the people that God has chosen.'."
+        "correctAnswer": "Jesus speaks about the time when he will return",
+        "reference": "Mark 13:24–27",
+        "explanation": "After Jesus warns about a time of great trouble, the narrative moves to Jesus speaks about the time when he will return."
       }
     ],
     "14": [
       {
         "id": "mrk-14-q1",
         "questionNumber": 1,
-        "question": "According to Mark 14:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 14 begin?",
         "options": [
-          "It records: “It was now two days before the Passover Festival. It was the time...”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God will punish false teachers",
+          "The Jewish leaders want to kill Jesus",
+          "There is only one true message of good news",
+          "Herod's soldiers kill the young boys in Bethlehem"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “It was now two days before the Passover Festival. It was the time...”",
-        "reference": "Mark 14:1",
-        "explanation": "The chapter begins directly with the statement: 'It was now two days before the Passover Festival. It was the time when Jews eat flat bread which has no yeast in it. The leaders of the priests and the teachers of God's Law wanted to kill Jesus. But they wanted to take hold of him secretly. So they tried to decide how they could do that.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The Jewish leaders want to kill Jesus",
+        "reference": "Mark 14:1–2",
+        "explanation": "Mark Chapter 14 opens with \"The Jewish leaders want to kill Jesus\"."
       },
       {
         "id": "mrk-14-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 14:7?",
+        "question": "In Mark Chapter 14, what happens right after \"The Jewish leaders want to kill Jesus\"?",
         "options": [
-          "“Then Judas Iscariot went to the leaders of the...”",
-          "“You will always have poor people with you. You can help...”",
-          "“He will go to a house. You must say...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Peter writes to Christians in many different places",
+          "The Lord Jesus will certainly return to this world",
+          "A woman pours expensive oil on Jesus' head",
+          "Jesus makes an officer's son well"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You will always have poor people with you. You can help...”",
-        "reference": "Mark 14:7",
-        "explanation": "Mark 14:7 records: 'You will always have poor people with you. You can help them at any time that you want. But you will not always have me with you.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "A woman pours expensive oil on Jesus' head",
+        "reference": "Mark 14:3–9",
+        "explanation": "After the Jewish leaders want to kill Jesus, the narrative moves to a woman pours expensive oil on Jesus' head."
       },
       {
         "id": "mrk-14-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 14:14?",
+        "question": "In Mark Chapter 14, what happens right after \"A woman pours expensive oil on Jesus' head\"?",
         "options": [
-          "“When it was evening, Jesus arrived with the 12...”",
-          "“The Son of Man must die in the way...”",
-          "“He will go to a house. You must say to the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "John sees God on his throne in heaven",
+          "Christians should pray for all people",
+          "Judas agrees to give Jesus to his enemies",
+          "Paul writes to Christians in Ephesus"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“He will go to a house. You must say to the...”",
-        "reference": "Mark 14:14",
-        "explanation": "Mark 14:14 records: 'He will go to a house. You must say to the master of that house, “The Teacher sends this message to you: Where is the room for visitors? I will eat the Passover meal there with my disciples.”'."
+        "correctAnswer": "Judas agrees to give Jesus to his enemies",
+        "reference": "Mark 14:10–11",
+        "explanation": "After a woman pours expensive oil on Jesus' head, the narrative moves to judas agrees to give Jesus to his enemies."
       },
       {
         "id": "mrk-14-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 14:21?",
+        "question": "In Mark 14:13, so Jesus sent how many disciples to prepare the meal?",
         "options": [
-          "“Jesus said to them, ‘This is my blood that...”",
-          "“Jesus then said, ‘But after that happens, I will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Son of Man must die in the way that the...”"
+          "50 disciples",
+          "100 disciples",
+          "Two disciples",
+          "5 disciples"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Son of Man must die in the way that the...”",
-        "reference": "Mark 14:21",
-        "explanation": "Mark 14:21 records: 'The Son of Man must die in the way that the Bible says. But it will be very bad for the man who gives me to my enemies. It would have been better for that man if he had not been born.’'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Two disciples",
+        "reference": "Mark 14:13",
+        "explanation": "Mark 14:13 notes two disciples in this passage."
       },
       {
         "id": "mrk-14-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 14:28?",
+        "question": "Which event brings Mark Chapter 14 to a close?",
         "options": [
-          "“Jesus then said, ‘But after that happens, I will become alive...”",
-          "“But Peter said very strongly, ‘I will die with...”",
-          "“Jesus went a short way beyond them. He went...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Jesus then said, ‘But after that happens, I will become alive...”",
-        "reference": "Mark 14:28",
-        "explanation": "Mark 14:28 records: 'Jesus then said, ‘But after that happens, I will become alive again. Then I will go to Galilee, and you will meet me there.’'."
-      },
-      {
-        "id": "mrk-14-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 14:35?",
-        "options": [
-          "“You must keep awake and you must pray. Then...”",
-          "“Jesus went a short way beyond them. He went down on...”",
-          "“Stand up, we will go now. Look! The man...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Jesus went a short way beyond them. He went down on...”",
-        "reference": "Mark 14:35",
-        "explanation": "Mark 14:35 records: 'Jesus went a short way beyond them. He went down on the ground. He prayed that, if possible, God would save him from this time of trouble.'."
-      },
-      {
-        "id": "mrk-14-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 14:42?",
-        "options": [
-          "“When they arrived, Judas went immediately to Jesus. He...”",
-          "“I was with you every day when I was...”",
-          "“Stand up, we will go now. Look! The man who will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Stand up, we will go now. Look! The man who will...”",
-        "reference": "Mark 14:42",
-        "explanation": "Mark 14:42 records: 'Stand up, we will go now. Look! The man who will give me to my enemies is here.’'."
-      },
-      {
-        "id": "mrk-14-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 14:49?",
-        "options": [
-          "“But the young man left the piece of cloth...”",
-          "“Many people said things against Jesus that were not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I was with you every day when I was teaching people...”"
+          "God has chosen Paul to help the Gentiles",
+          "God has a special place of rest for his people",
+          "The danger of false teachers",
+          "Peter says three times that he does not know Jesus"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“I was with you every day when I was teaching people...”",
-        "reference": "Mark 14:49",
-        "explanation": "Mark 14:49 records: 'I was with you every day when I was teaching people in the yard of the temple. You did not try to take hold of me then. But this must happen in the way that the Bible says it would happen.’'."
-      },
-      {
-        "id": "mrk-14-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 14:56?",
-        "options": [
-          "“Many people said things against Jesus that were not true. But...”",
-          "“Even then, these people who were speaking against Jesus...”",
-          "“Then Caiaphas tore his clothes to show that he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Many people said things against Jesus that were not true. But...”",
-        "reference": "Mark 14:56",
-        "explanation": "Mark 14:56 records: 'Many people said things against Jesus that were not true. But they did not agree with each other in what they said.'."
-      },
-      {
-        "id": "mrk-14-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 14:63?",
-        "options": [
-          "“Peter was still sitting outside in the yard. One...”",
-          "“Then Caiaphas tore his clothes to show that he was angry....”",
-          "“But Peter again said that it was not true....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then Caiaphas tore his clothes to show that he was angry....”",
-        "reference": "Mark 14:63",
-        "explanation": "Mark 14:63 records: 'Then Caiaphas tore his clothes to show that he was angry. He said, ‘We do not need anyone else to speak against Jesus.'."
+        "correctAnswer": "Peter says three times that he does not know Jesus",
+        "reference": "Mark 14:66–72",
+        "explanation": "The final section of Mark Chapter 14 covers Peter says three times that he does not know Jesus."
       }
     ],
     "15": [
       {
         "id": "mrk-15-q1",
         "questionNumber": 1,
-        "question": "According to Mark 15:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 15 begin?",
         "options": [
-          "It records: “Very early the next morning, all the Jewish leaders met together....”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Christians must live in a way that pleases God",
+          "Jesus prays alone in a quiet place",
+          "Pilate asks Jesus questions",
+          "The way to true life is like a narrow road"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Very early the next morning, all the Jewish leaders met together....”",
-        "reference": "Mark 15:1",
-        "explanation": "The chapter begins directly with the statement: 'Very early the next morning, all the Jewish leaders met together. The leaders of the priests met with the leaders, the teachers of God's Law, and the other important Jews. They decided what they would do. They tied Jesus' hands and feet and they took him to Pilate's house. They put him under Pilate's authority.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Pilate asks Jesus questions",
+        "reference": "Mark 15:1–5",
+        "explanation": "Mark Chapter 15 opens with \"Pilate asks Jesus questions\"."
       },
       {
         "id": "mrk-15-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 15:4?",
+        "question": "In Mark Chapter 15, what happens right after \"Pilate asks Jesus questions\"?",
         "options": [
-          "“A man called Barabbas was in the prison at...”",
-          "“So Pilate asked him again, ‘What is your answer? You should...”",
-          "“But the leaders of the priests talked strongly to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Pilate asks the people what he should do with Jesus",
+          "Three women discover that Jesus is alive again",
+          "Paul explains why he did not visit Corinth earlier",
+          "Peter tells a man to walk again"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So Pilate asked him again, ‘What is your answer? You should...”",
-        "reference": "Mark 15:4",
-        "explanation": "Mark 15:4 records: 'So Pilate asked him again, ‘What is your answer? You should say something! Listen! They are saying that you have done many bad things.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Pilate asks the people what he should do with Jesus",
+        "reference": "Mark 15:6–20",
+        "explanation": "After pilate asks Jesus questions, the narrative moves to pilate asks the people what he should do with Jesus."
       },
       {
         "id": "mrk-15-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 15:8?",
+        "question": "In Mark Chapter 15, what happens right after \"Pilate asks the people what he should do with Jesus\"?",
         "options": [
-          "“But the leaders of the priests talked strongly to...”",
-          "“Pilate decided to do what the crowd wanted. So...”",
-          "“The crowd came to Pilate. They asked him to do what...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Joseph takes Mary and Jesus back to Israel",
+          "Judas agrees to give Jesus to his enemies",
+          "Peter speaks about the Holy Spirit and about Jesus",
+          "The soldiers fix Jesus on a cross to kill him"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The crowd came to Pilate. They asked him to do what...”",
-        "reference": "Mark 15:8",
-        "explanation": "Mark 15:8 records: 'The crowd came to Pilate. They asked him to do what he usually did at this time.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The soldiers fix Jesus on a cross to kill him",
+        "reference": "Mark 15:21–32",
+        "explanation": "After pilate asks the people what he should do with Jesus, the narrative moves to the soldiers fix Jesus on a cross to kill him."
       },
       {
         "id": "mrk-15-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 15:12?",
+        "question": "Where had these women travelled with Jesus when he was in Mark 15:41?",
         "options": [
-          "“Pilate decided to do what the crowd wanted. So...”",
-          "“They took a stick and they hit him on...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Pilate asked the crowd again, ‘So what should I do to...”"
+          "Capernaum",
+          "Galilee",
+          "Ephesus",
+          "Philippi"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Pilate asked the crowd again, ‘So what should I do to...”",
-        "reference": "Mark 15:12",
-        "explanation": "Mark 15:12 records: 'Pilate asked the crowd again, ‘So what should I do to Jesus? He is the man that you call “the king of the Jews”.’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Galilee",
+        "reference": "Mark 15:41",
+        "explanation": "Mark 15:41 places this event in/at Galilee."
       },
       {
         "id": "mrk-15-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 15:16?",
+        "question": "Which event brings Mark Chapter 15 to a close?",
         "options": [
-          "“So the soldiers took Jesus to the yard at the ruler's...”",
-          "“They took a stick and they hit him on...”",
-          "“They tried to give Jesus some wine to drink....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So the soldiers took Jesus to the yard at the ruler's...”",
-        "reference": "Mark 15:16",
-        "explanation": "Mark 15:16 records: 'So the soldiers took Jesus to the yard at the ruler's house. They told all the soldiers in their group to come there.'."
-      },
-      {
-        "id": "mrk-15-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 15:20?",
-        "options": [
-          "“They tried to give Jesus some wine to drink....”",
-          "“When they had stopped laughing at him, they took the purple...”",
-          "“They also put two robbers on crosses near to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“When they had stopped laughing at him, they took the purple...”",
-        "reference": "Mark 15:20",
-        "explanation": "Mark 15:20 records: 'When they had stopped laughing at him, they took the purple coat off him. They put his own clothes back on him. Then they took him away to the place where they would kill him on a cross.'."
-      },
-      {
-        "id": "mrk-15-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 15:24?",
-        "options": [
-          "“They also put two robbers on crosses near to...”",
-          "“The leaders of the priests and the teachers of...”",
-          "“Then the soldiers fixed Jesus onto the cross. They took his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus teaches about sin and its results",
+          "Paul writes to the Christians in Rome",
+          "Pilate lets Joseph take Jesus' dead body to bury it",
+          "Christians are free from the authority of God's Law"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Then the soldiers fixed Jesus onto the cross. They took his...”",
-        "reference": "Mark 15:24",
-        "explanation": "Mark 15:24 records: 'Then the soldiers fixed Jesus onto the cross. They took his clothes for themselves. They played a game with dice to decide which soldier would receive each of his clothes.'."
-      },
-      {
-        "id": "mrk-15-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 15:28?",
-        "options": [
-          "“The leaders of the priests and the teachers of...”",
-          "“Some people who were standing near there heard him....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The people who walked near there insulted Jesus. They laughed at...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The people who walked near there insulted Jesus. They laughed at...”",
-        "reference": "Mark 15:28",
-        "explanation": "Mark 15:28 records: 'The people who walked near there insulted Jesus. They laughed at him and they said, ‘Oh! You said that you would destroy the temple. And you said that in three days you would build it again.'."
-      },
-      {
-        "id": "mrk-15-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 15:32?",
-        "options": [
-          "“If he is the Messiah, the king of Israel, he should...”",
-          "“Some people who were standing near there heard him....”",
-          "“The captain of the soldiers was standing there in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“If he is the Messiah, the king of Israel, he should...”",
-        "reference": "Mark 15:32",
-        "explanation": "Mark 15:32 records: 'If he is the Messiah, the king of Israel, he should come down from the cross now. Then we would see it and we would believe in him.’ The two men who were on the crosses next to Jesus also insulted him.'."
-      },
-      {
-        "id": "mrk-15-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 15:36?",
-        "options": [
-          "“The captain of the soldiers was standing there in...”",
-          "“One man ran to get a piece of cloth. He poured...”",
-          "“That evening, a man called Joseph went to see...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“One man ran to get a piece of cloth. He poured...”",
-        "reference": "Mark 15:36",
-        "explanation": "Mark 15:36 records: 'One man ran to get a piece of cloth. He poured bitter wine on it, and he put it on the end of a stick. Then he lifted it up to Jesus so that he could drink the wine from it. The man said, ‘Wait! Now we will see if Elijah comes to take him down from the cross.’'."
+        "correctAnswer": "Pilate lets Joseph take Jesus' dead body to bury it",
+        "reference": "Mark 15:42–47",
+        "explanation": "The final section of Mark Chapter 15 covers pilate lets Joseph take Jesus' dead body to bury it."
       }
     ],
     "16": [
       {
         "id": "mrk-16-q1",
         "questionNumber": 1,
-        "question": "According to Mark 16:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Mark Chapter 16 begin?",
         "options": [
-          "It records: “After the day of rest had finished, the women bought some spices....”",
-          "It begins with a prayer of thanksgiving for deliverance in Mark",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Three women discover that Jesus is alive again",
+          "Christians show their faith by what they do",
+          "Paul writes a letter to Titus",
+          "People will turn away from God in the last days"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “After the day of rest had finished, the women bought some spices....”",
-        "reference": "Mark 16:1",
-        "explanation": "The chapter begins directly with the statement: 'After the day of rest had finished, the women bought some spices. They wanted to mix these with some oil to put on Jesus' body. These women were Mary from Magdala, Salome, and Mary the mother of James.'."
+        "correctAnswer": "Three women discover that Jesus is alive again",
+        "reference": "Mark 16:1–8",
+        "explanation": "Mark Chapter 16 opens with \"Three women discover that Jesus is alive again\"."
       },
       {
         "id": "mrk-16-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Mark 16:2?",
+        "question": "In Mark Chapter 16, what happens right after \"Three women discover that Jesus is alive again\"?",
         "options": [
-          "“When the women went into the grave hole, they...”",
-          "“They went out at dawn on the first day of the...”",
-          "“[Jesus became alive again early on the first day...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus asks Levi to come with him",
+          "People who saw Jesus after he became alive again",
+          "The believers share their lives together",
+          "Jesus warns about a time of great trouble"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“They went out at dawn on the first day of the...”",
-        "reference": "Mark 16:2",
-        "explanation": "Mark 16:2 records: 'They went out at dawn on the first day of the week, Sunday. They went to the grave in the rock where Joseph had put Jesus' dead body.'."
+        "correctAnswer": "People who saw Jesus after he became alive again",
+        "reference": "Mark 16:9–13",
+        "explanation": "After three women discover that Jesus is alive again, the narrative moves to people who saw Jesus after he became alive again."
       },
       {
         "id": "mrk-16-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Mark 16:4?",
+        "question": "According to Mark 16:13, how many disciples are involved in this account?",
         "options": [
-          "“But now you must go to tell his disciples...”",
-          "“Mary told them that Jesus was alive. And she...”",
-          "“Then they looked and they saw the stone. It was a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "50 disciples",
+          "3 disciples",
+          "Two disciples",
+          "30 disciples"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Then they looked and they saw the stone. It was a...”",
-        "reference": "Mark 16:4",
-        "explanation": "Mark 16:4 records: 'Then they looked and they saw the stone. It was a very big stone. But someone had already rolled it away from the entrance.'."
+        "correctAnswer": "Two disciples",
+        "reference": "Mark 16:13",
+        "explanation": "Mark 16:13 notes two disciples in this passage."
       },
       {
         "id": "mrk-16-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Mark 16:6?",
+        "question": "In Mark Chapter 16, what happens right after \"People who saw Jesus after he became alive again\"?",
         "options": [
-          "“[Jesus became alive again early on the first day...”",
-          "“Those two disciples went and told all the other...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The young man said to them, ‘Do not be afraid. You...”"
+          "Paul's advice to Timothy about how to lead the church",
+          "Jesus speaks to the 11 apostles",
+          "Luke explains about his report",
+          "Christians should obey ruling powers"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The young man said to them, ‘Do not be afraid. You...”",
-        "reference": "Mark 16:6",
-        "explanation": "Mark 16:6 records: 'The young man said to them, ‘Do not be afraid. You are looking for Jesus from Nazareth. The soldiers killed him on a cross, but he has become alive again. He is not here. Look! You can see the place where the men put him.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Jesus speaks to the 11 apostles",
+        "reference": "Mark 16:14–18",
+        "explanation": "After people who saw Jesus after he became alive again, the narrative moves to Jesus speaks to the 11 apostles."
       },
       {
         "id": "mrk-16-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Mark 16:8?",
+        "question": "Which event brings Mark Chapter 16 to a close?",
         "options": [
-          "“Then the women went out from the grave hole, and they...”",
-          "“Mary told them that Jesus was alive. And she...”",
-          "“Then Jesus said to them, ‘Go to all people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Then the women went out from the grave hole, and they...”",
-        "reference": "Mark 16:8",
-        "explanation": "Mark 16:8 records: 'Then the women went out from the grave hole, and they ran away from that place. They were very upset and they had trouble in their minds. Because they were afraid, they did not say anything to anyone.'."
-      },
-      {
-        "id": "mrk-16-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Mark 16:10?",
-        "options": [
-          "“Those two disciples went and told all the other...”",
-          "“She went to the people who had been with Jesus. They...”",
-          "“These miracles will happen when people believe in me....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "A foreign woman trusts Jesus to make her daughter well",
+          "God takes Jesus up to heaven",
+          "Timothy should respect people in the church",
+          "The Word came into the world as a man"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“She went to the people who had been with Jesus. They...”",
-        "reference": "Mark 16:10",
-        "explanation": "Mark 16:10 records: 'She went to the people who had been with Jesus. They were all very sad and they were crying.'."
-      },
-      {
-        "id": "mrk-16-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Mark 16:12?",
-        "options": [
-          "“Then Jesus said to them, ‘Go to all people...”",
-          "“So, after the Lord Jesus had spoken to the...”",
-          "“After these things had happened, Jesus appeared to two other disciples....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“After these things had happened, Jesus appeared to two other disciples....”",
-        "reference": "Mark 16:12",
-        "explanation": "Mark 16:12 records: 'After these things had happened, Jesus appeared to two other disciples. They were walking away from Jerusalem to their village. It seemed to them that Jesus was different.'."
-      },
-      {
-        "id": "mrk-16-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Mark 16:14?",
-        "options": [
-          "“These miracles will happen when people believe in me....”",
-          "“After the day of rest had finished, the women...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“After that, Jesus appeared to the 11 apostles while they were...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“After that, Jesus appeared to the 11 apostles while they were...”",
-        "reference": "Mark 16:14",
-        "explanation": "Mark 16:14 records: 'After that, Jesus appeared to the 11 apostles while they were eating. He told them that they were wrong not to believe. They should have been ready to believe. People had seen that he was now alive again. But the disciples had not believed them.'."
-      },
-      {
-        "id": "mrk-16-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Mark 16:16?",
-        "options": [
-          "“If a person believes in me, then you should baptize that...”",
-          "“So, after the Lord Jesus had spoken to the...”",
-          "“The women asked each other, ‘Who will roll away...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“If a person believes in me, then you should baptize that...”",
-        "reference": "Mark 16:16",
-        "explanation": "Mark 16:16 records: 'If a person believes in me, then you should baptize that person. And God will save that person. But if a person does not believe, God will judge that person to be guilty.'."
-      },
-      {
-        "id": "mrk-16-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Mark 16:18?",
-        "options": [
-          "“After the day of rest had finished, the women...”",
-          "“If they pick up a snake, it will not hurt them....”",
-          "“When the women went into the grave hole, they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If they pick up a snake, it will not hurt them....”",
-        "reference": "Mark 16:18",
-        "explanation": "Mark 16:18 records: 'If they pick up a snake, it will not hurt them. If they drink poison, it will not hurt them. They will put their hands on ill people and God will make those people well.’'."
+        "correctAnswer": "God takes Jesus up to heaven",
+        "reference": "Mark 16:19–20",
+        "explanation": "The final section of Mark Chapter 16 covers God takes Jesus up to heaven."
       }
     ]
   }

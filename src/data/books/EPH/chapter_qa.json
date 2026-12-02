@@ -1,917 +1,470 @@
 {
+  "book": "Ephesians",
   "bookId": "EPH",
-  "bookName": "Ephesians",
+  "totalChapters": 6,
+  "totalQuestions": 30,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "eph-1-q1",
         "questionNumber": 1,
-        "question": "According to Ephesians 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ephesians Chapter 1 begin?",
         "options": [
-          "It records: “This letter is from me, Paul. God chose me to be an apostle of Ch...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ephesians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "A wicked person must not remain as part of the church",
+          "Paul writes to Christians in Ephesus",
+          "Timothy must keep God's true message safe",
+          "Paul asks Philemon to help Onesimus"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This letter is from me, Paul. God chose me to be an apostle of Ch...”",
-        "reference": "Ephesians 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This letter is from me, Paul. God chose me to be an apostle of Christ Jesus. I am writing to you, God's own people who live in Ephesus. You are those who continue to believe in Christ Jesus, and so you belong to him.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Paul writes to Christians in Ephesus",
+        "reference": "Ephesians 1:1–2",
+        "explanation": "Ephesians Chapter 1 opens with \"Paul writes to Christians in Ephesus\"."
       },
       {
         "id": "eph-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ephesians 1:2?",
+        "question": "In Ephesians 1:2 (Paul writes to Christians in Ephesus), what teaching or encouragement is given?",
         "options": [
-          "“Long ago, he already decided to accept us into...”",
-          "“I pray that God, our Father, and the Lord Jesus Christ...”",
-          "“He has let us know his great purpose, which...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I want to tell you many more things, but I do not want to write about them in a letter",
+          "As a single group, Christ brought Jews and Gentiles back to God",
+          "I pray that God, our Father, and the Lord Jesus Christ will continue to help you",
+          "Then you will tell other people everywhere in the world about me"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I pray that God, our Father, and the Lord Jesus Christ...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "I pray that God, our Father, and the Lord Jesus Christ will continue to help you",
         "reference": "Ephesians 1:2",
-        "explanation": "Ephesians 1:2 records: 'I pray that God, our Father, and the Lord Jesus Christ will continue to help you. I pray that they will give you peace in your minds.'."
+        "explanation": "Ephesians 1:2 notes: I pray that God, our Father, and the Lord Jesus Christ will continue to help you."
       },
       {
         "id": "eph-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ephesians 1:4?",
+        "question": "In Ephesians Chapter 1, what happens right after \"Paul writes to Christians in Ephesus\"?",
         "options": [
-          "“When Christ died as a sacrifice on the cross,...”",
-          "“God is able to make all things happen just...”",
-          "“Before God made the world, he chose us to be his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus tells a story about seeds that a farmer planted",
+          "John writes to a special lady and her children",
+          "People who belong to Christ have a new nature",
+          "God blesses those who belong to Christ"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Before God made the world, he chose us to be his...”",
-        "reference": "Ephesians 1:4",
-        "explanation": "Ephesians 1:4 records: 'Before God made the world, he chose us to be his people because of Christ. He chose us so that we would please him. Because we belong to Christ, God accepts us as completely good. This shows how much he loves us.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God blesses those who belong to Christ",
+        "reference": "Ephesians 1:3–14",
+        "explanation": "After Paul writes to Christians in Ephesus, the narrative moves to God blesses those who belong to Christ."
       },
       {
         "id": "eph-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ephesians 1:6?",
+        "question": "In Ephesians 1:14, why will at that time we be completely free,?",
         "options": [
-          "“He has let us know his great purpose, which...”",
-          "“You believers in Ephesus also heard God's true message....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“As a result, we praise him, because he is great and...”"
+          "Those men are weak, they often do wrong things",
+          "We belong to God",
+          "We belong to Christ, we enjoy all the good things that come from heaven",
+          "God's Spirit is with us, we continue to be brave"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“As a result, we praise him, because he is great and...”",
-        "reference": "Ephesians 1:6",
-        "explanation": "Ephesians 1:6 records: 'As a result, we praise him, because he is great and he has been so kind to us. He has given us so much because of his Son, whom he loves very much.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "We belong to God",
+        "reference": "Ephesians 1:14",
+        "explanation": "Ephesians 1:14 explains that at that time we will be completely free, because we belong to God."
       },
       {
         "id": "eph-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ephesians 1:8?",
+        "question": "Which event brings Ephesians Chapter 1 to a close?",
         "options": [
-          "“Even more than that, God has shown how wise he is....”",
-          "“God is able to make all things happen just...”",
-          "“People have told me that you continue to trust...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Even more than that, God has shown how wise he is....”",
-        "reference": "Ephesians 1:8",
-        "explanation": "Ephesians 1:8 records: 'Even more than that, God has shown how wise he is. He understands what we need.'."
-      },
-      {
-        "id": "eph-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ephesians 1:10?",
-        "options": [
-          "“You believers in Ephesus also heard God's true message....”",
-          "“God will make that plan happen when the time is completely...”",
-          "“God is very great! He is the Father of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christians should obey people who have authority",
+          "Paul prays for the Ephesian Christians",
+          "God sends two servants to speak his messages",
+          "Rich Christians should help other people"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“God will make that plan happen when the time is completely...”",
-        "reference": "Ephesians 1:10",
-        "explanation": "Ephesians 1:10 records: 'God will make that plan happen when the time is completely right. At that time, he will bring everything together so that Christ rules all of them. That includes the things that are in heaven, and the things that are on earth.'."
-      },
-      {
-        "id": "eph-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ephesians 1:12?",
-        "options": [
-          "“People have told me that you continue to trust...”",
-          "“You will also know how very powerful God is....”",
-          "“We were the first people to trust in Christ, God's Messiah....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We were the first people to trust in Christ, God's Messiah....”",
-        "reference": "Ephesians 1:12",
-        "explanation": "Ephesians 1:12 records: 'We were the first people to trust in Christ, God's Messiah. God wanted us to show how great he is. He wanted people to praise him because of us.'."
-      },
-      {
-        "id": "eph-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ephesians 1:14?",
-        "options": [
-          "“God is very great! He is the Father of...”",
-          "“There, Christ rules over every other ruler and leader....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God has put his Holy Spirit inside us now. As a...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“God has put his Holy Spirit inside us now. As a...”",
-        "reference": "Ephesians 1:14",
-        "explanation": "Ephesians 1:14 records: 'God has put his Holy Spirit inside us now. As a result, we know that one day we will receive all the good things that God has promised. At that time we will be completely free, because we belong to God. So we praise God and we say that he is great!'."
-      },
-      {
-        "id": "eph-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ephesians 1:16?",
-        "options": [
-          "“I am always thanking God because of you. Whenever I pray...”",
-          "“You will also know how very powerful God is....”",
-          "“This letter is from me, Paul. God chose me...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I am always thanking God because of you. Whenever I pray...”",
-        "reference": "Ephesians 1:16",
-        "explanation": "Ephesians 1:16 records: 'I am always thanking God because of you. Whenever I pray to God, I always ask him to help you.'."
-      },
-      {
-        "id": "eph-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ephesians 1:18?",
-        "options": [
-          "“There, Christ rules over every other ruler and leader....”",
-          "“I pray that God will bring light into your minds. Then...”",
-          "“I pray that God, our Father, and the Lord...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I pray that God will bring light into your minds. Then...”",
-        "reference": "Ephesians 1:18",
-        "explanation": "Ephesians 1:18 records: 'I pray that God will bring light into your minds. Then you will understand about the many good things that he has prepared for you. You know that you will receive those things because he has chosen you to be his people. God has prepared very valuable things for you in heaven.'."
+        "correctAnswer": "Paul prays for the Ephesian Christians",
+        "reference": "Ephesians 1:15–23",
+        "explanation": "The final section of Ephesians Chapter 1 covers Paul prays for the Ephesian Christians."
       }
     ],
     "2": [
       {
         "id": "eph-2-q1",
         "questionNumber": 1,
-        "question": "According to Ephesians 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ephesians Chapter 2 begin?",
         "options": [
-          "It records: “Remember how you lived before. You did not obey God and you did b...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ephesians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God works powerfully when you pray",
+          "Paul speaks against Peter",
+          "Jesus teaches about bad thoughts",
+          "God has raised Christians to a new life"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Remember how you lived before. You did not obey God and you did b...”",
-        "reference": "Ephesians 2:1",
-        "explanation": "The chapter begins directly with the statement: 'Remember how you lived before. You did not obey God and you did bad things. As a result, you were dead in your spirits.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God has raised Christians to a new life",
+        "reference": "Ephesians 2:1–10",
+        "explanation": "Ephesians Chapter 2 opens with \"God has raised Christians to a new life\"."
       },
       {
         "id": "eph-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ephesians 2:2?",
+        "question": "In Ephesians 2:2 (God has raised Christians to a new life), what teaching or encouragement is given?",
         "options": [
-          "“Because of our sins, we were dead in our...”",
-          "“You lived in a bad way, like the people who belong...”",
-          "“He has not saved you as a result of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You lived in a bad way, like the people who belong to this world",
+          "You are happy now because God is saving you from sin",
+          "Christ himself did this to bring us to himself as a beautiful group of his people",
+          "So now we understand about life with God for ever"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You lived in a bad way, like the people who belong...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "You lived in a bad way, like the people who belong to this world",
         "reference": "Ephesians 2:2",
-        "explanation": "Ephesians 2:2 records: 'You lived in a bad way, like the people who belong to this world. You were obeying Satan, who rules the powerful spirits in the air. Those spirits are working now in everyone who refuses to obey God.'."
+        "explanation": "Ephesians 2:2 notes: you lived in a bad way, like the people who belong to this world."
       },
       {
         "id": "eph-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ephesians 2:4?",
+        "question": "In Ephesians 2:5, why did but God give us a new life,?",
         "options": [
-          "“He wanted to show, for all future time, how...”",
-          "“So you who were born as Gentiles should remember...”",
-          "“But God is very good and kind! He loved us very much.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We are united with Christ",
+          "The strong rain and the stones of ice caused them to have such terrible pain",
+          "You did not believe my message, you will not be able to speak",
+          "I trust you to do what is right"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But God is very good and kind! He loved us very much.”",
-        "reference": "Ephesians 2:4",
-        "explanation": "Ephesians 2:4 records: 'But God is very good and kind! He loved us very much.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "We are united with Christ",
+        "reference": "Ephesians 2:5",
+        "explanation": "Ephesians 2:5 explains that but God gave us a new life, because we are united with Christ."
       },
       {
         "id": "eph-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ephesians 2:6?",
+        "question": "In Ephesians 2:11, why did jews insult you?",
         "options": [
-          "“He has not saved you as a result of...”",
-          "“You were far away from God. But now, God...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Also, God raised us up with Christ, so that we now...”"
+          "Fire has made it pure",
+          "God had taken him away",
+          "Nobody has circumcised you",
+          "God punished him instead of us"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Also, God raised us up with Christ, so that we now...”",
-        "reference": "Ephesians 2:6",
-        "explanation": "Ephesians 2:6 records: 'Also, God raised us up with Christ, so that we now sit with Christ in heaven. God has done this for us because we are united with Christ Jesus.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Nobody has circumcised you",
+        "reference": "Ephesians 2:11",
+        "explanation": "Ephesians 2:11 explains that jews insulted you because nobody has circumcised you."
       },
       {
         "id": "eph-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ephesians 2:8?",
+        "question": "In Ephesians Chapter 2, what happens after \"God has raised Christians to a new life\"?",
         "options": [
-          "“When you believed in Jesus, God saved you because he is...”",
-          "“So you who were born as Gentiles should remember...”",
-          "“When his body died on the cross, Christ took...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“When you believed in Jesus, God saved you because he is...”",
-        "reference": "Ephesians 2:8",
-        "explanation": "Ephesians 2:8 records: 'When you believed in Jesus, God saved you because he is very kind. You could not save yourselves, but that is God's gift to you.'."
-      },
-      {
-        "id": "eph-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ephesians 2:10?",
-        "options": [
-          "“You were far away from God. But now, God...”",
-          "“It is God who has worked in us to make us...”",
-          "“When Christ came, he told people God's good news...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“It is God who has worked in us to make us...”",
-        "reference": "Ephesians 2:10",
-        "explanation": "Ephesians 2:10 records: 'It is God who has worked in us to make us what we are. He has given us a new life because we are united with Christ Jesus. He saved us so that now we can do good things in our lives. Those are good things that he has already prepared for us to do.'."
-      },
-      {
-        "id": "eph-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ephesians 2:12?",
-        "options": [
-          "“When his body died on the cross, Christ took...”",
-          "“So now, you Gentiles are not strangers among God's...”",
-          "“At that time, you did not know about Christ, God's special...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“At that time, you did not know about Christ, God's special...”",
-        "reference": "Ephesians 2:12",
-        "explanation": "Ephesians 2:12 records: 'At that time, you did not know about Christ, God's special Messiah. You did not belong to the nation of Israel's people. You did not know about the good things that God had promised to his people. You were living in this world with nothing good to hope for. You were living without God's help.'."
-      },
-      {
-        "id": "eph-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ephesians 2:14?",
-        "options": [
-          "“When Christ came, he told people God's good news...”",
-          "“He makes the whole building stand together strongly. In...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“It is Christ himself who has brought peace between Jews and...”"
+          "A woman and a dragon appear in the sky",
+          "Jesus speaks to Saul on the way to Damascus",
+          "Jesus makes an officer's son well",
+          "Christ has brought Jews and Gentiles together"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“It is Christ himself who has brought peace between Jews and...”",
-        "reference": "Ephesians 2:14",
-        "explanation": "Ephesians 2:14 records: 'It is Christ himself who has brought peace between Jews and Gentiles. He has brought those two groups together, to be one group. He has destroyed the things that made them separate. As a result, they are no longer enemies.'."
-      },
-      {
-        "id": "eph-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ephesians 2:16?",
-        "options": [
-          "“As a single group, Christ brought Jews and Gentiles back to...”",
-          "“So now, you Gentiles are not strangers among God's...”",
-          "“Remember how you lived before. You did not obey...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“As a single group, Christ brought Jews and Gentiles back to...”",
-        "reference": "Ephesians 2:16",
-        "explanation": "Ephesians 2:16 records: 'As a single group, Christ brought Jews and Gentiles back to God. He stopped them from hating each other. He did this by his death on the cross.'."
-      },
-      {
-        "id": "eph-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ephesians 2:18?",
-        "options": [
-          "“He makes the whole building stand together strongly. In...”",
-          "“Now all of us have received the same Holy Spirit, because...”",
-          "“At one time, all of us lived like those...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Now all of us have received the same Holy Spirit, because...”",
-        "reference": "Ephesians 2:18",
-        "explanation": "Ephesians 2:18 records: 'Now all of us have received the same Holy Spirit, because of what Christ has done for us. As a result, we can all come near to God the Father.'."
+        "correctAnswer": "Christ has brought Jews and Gentiles together",
+        "reference": "Ephesians 2:11–22",
+        "explanation": "Following God has raised Christians to a new life, the chapter moves to Christ has brought Jews and Gentiles together."
       }
     ],
     "3": [
       {
         "id": "eph-3-q1",
         "questionNumber": 1,
-        "question": "According to Ephesians 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ephesians Chapter 3 begin?",
         "options": [
-          "It records: “That is why I pray for you. I, Paul, am in prison because I serve...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ephesians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Christians should obey ruling powers",
+          "Wise men come to worship Jesus",
+          "What it means to trust God",
+          "God has chosen Paul to help the Gentiles"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “That is why I pray for you. I, Paul, am in prison because I serve...”",
-        "reference": "Ephesians 3:1",
-        "explanation": "The chapter begins directly with the statement: 'That is why I pray for you. I, Paul, am in prison because I serve Christ Jesus. He has sent me to help you Gentiles.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God has chosen Paul to help the Gentiles",
+        "reference": "Ephesians 3:1–13",
+        "explanation": "Ephesians Chapter 3 opens with \"God has chosen Paul to help the Gentiles\"."
       },
       {
         "id": "eph-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ephesians 3:2?",
+        "question": "In Ephesians 3:1 (God has chosen Paul to help the Gentiles), what teaching or encouragement is given?",
         "options": [
-          "“God did not tell this secret message to the...”",
-          "“You must have heard that God has chosen me to do...”",
-          "“I help everyone to know how God makes his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I left you in Crete so that you could finish certain things",
+          "At that time we will be completely free, because we belong to God",
+          "Those other people speak about Christ because they want to seem important",
+          "I, Paul, am in prison because I serve Christ Jesus"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You must have heard that God has chosen me to do...”",
-        "reference": "Ephesians 3:2",
-        "explanation": "Ephesians 3:2 records: 'You must have heard that God has chosen me to do that. He has been very kind to give me this work to help you.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "I, Paul, am in prison because I serve Christ Jesus",
+        "reference": "Ephesians 3:1",
+        "explanation": "Ephesians 3:1 notes: I, Paul, am in prison because I serve Christ Jesus."
       },
       {
         "id": "eph-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ephesians 3:4?",
+        "question": "In Ephesians 3:2 (God has chosen Paul to help the Gentiles), what teaching or encouragement is given?",
         "options": [
-          "“I tell that good news to other people, because...”",
-          "“This had always been God's purpose, from the beginning...”",
-          "“When you read those words, you will be able to understand....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We nearly died, but God saved us from that great danger",
+          "Rehoboam was the father of Abijah",
+          "You must have heard that God has chosen me to do that",
+          "People also called him Barsabbas and sometimes people called him Justus"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“When you read those words, you will be able to understand....”",
-        "reference": "Ephesians 3:4",
-        "explanation": "Ephesians 3:4 records: 'When you read those words, you will be able to understand. I have come to know God's true message about Christ.'."
+        "correctAnswer": "You must have heard that God has chosen me to do that",
+        "reference": "Ephesians 3:2",
+        "explanation": "Ephesians 3:2 notes: you must have heard that God has chosen me to do that."
       },
       {
         "id": "eph-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ephesians 3:6?",
+        "question": "In Ephesians 3:3 (God has chosen Paul to help the Gentiles), what teaching or encouragement is given?",
         "options": [
-          "“I help everyone to know how God makes his...”",
-          "“So do not be tired or afraid. I am...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“This is the message of God's good news: Gentiles, as well...”"
+          "I am not good enough even to undo his shoes for him",
+          "All these things will come to an end",
+          "From the time when he is born, the Holy Spirit will live in him",
+          "God has clearly shown to me his true purpose"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“This is the message of God's good news: Gentiles, as well...”",
-        "reference": "Ephesians 3:6",
-        "explanation": "Ephesians 3:6 records: 'This is the message of God's good news: Gentiles, as well as Jews, may receive the good things that God has prepared for his children. We may all belong to the same group of God's people, like we are his body. Everyone who is united with Christ Jesus receives the good things that God has promised.'."
+        "correctAnswer": "God has clearly shown to me his true purpose",
+        "reference": "Ephesians 3:3",
+        "explanation": "Ephesians 3:3 notes: God has clearly shown to me his true purpose."
       },
       {
         "id": "eph-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ephesians 3:8?",
+        "question": "In Ephesians Chapter 3, what happens after \"God has chosen Paul to help the Gentiles\"?",
         "options": [
-          "“I am the least important of all God's people. But God...”",
-          "“This had always been God's purpose, from the beginning...”",
-          "“Every family, those in heaven and those on earth,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I am the least important of all God's people. But God...”",
-        "reference": "Ephesians 3:8",
-        "explanation": "Ephesians 3:8 records: 'I am the least important of all God's people. But God has given this special work to me because he is so kind. He has sent me to tell his good news to the Gentiles. Then they know about the many valuable things that Christ has prepared for us.'."
-      },
-      {
-        "id": "eph-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ephesians 3:10?",
-        "options": [
-          "“So do not be tired or afraid. I am...”",
-          "“But now God wants the people of his church to show...”",
-          "“I pray that Christ will make his home in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But now God wants the people of his church to show...”",
-        "reference": "Ephesians 3:10",
-        "explanation": "Ephesians 3:10 records: 'But now God wants the people of his church to show everyone how wise he is in every way. He wants the spiritual rulers and everything that has authority in the heavens to know this.'."
-      },
-      {
-        "id": "eph-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ephesians 3:12?",
-        "options": [
-          "“Every family, those in heaven and those on earth,...”",
-          "“Christ's love for us is so great that nobody...”",
-          "“Because we are united with Christ, we can come near to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Because we are united with Christ, we can come near to...”",
-        "reference": "Ephesians 3:12",
-        "explanation": "Ephesians 3:12 records: 'Because we are united with Christ, we can come near to God. We are not afraid to do that. We can be sure that God will accept us, because we trust in Christ.'."
-      },
-      {
-        "id": "eph-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ephesians 3:14?",
-        "options": [
-          "“I pray that Christ will make his home in...”",
-          "“That is why I pray for you. I, Paul,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Yes, that is why I pray for you. I go down...”"
+          "Peter tells Christians to be faithful to God",
+          "Melchizedek served God as a king and a priest",
+          "Peter says that he believes in Jesus",
+          "Paul prays that the Ephesian Christians will know God's great love"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Yes, that is why I pray for you. I go down...”",
-        "reference": "Ephesians 3:14",
-        "explanation": "Ephesians 3:14 records: 'Yes, that is why I pray for you. I go down on my knees to pray to God, our Father.'."
-      },
-      {
-        "id": "eph-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ephesians 3:16?",
-        "options": [
-          "“I pray that God will cause you to be strong in...”",
-          "“Christ's love for us is so great that nobody...”",
-          "“You must have heard that God has chosen me...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I pray that God will cause you to be strong in...”",
-        "reference": "Ephesians 3:16",
-        "explanation": "Ephesians 3:16 records: 'I pray that God will cause you to be strong in your spirits. God has great and valuable things in heaven to help you. I pray that God's Spirit will help you with God's own power.'."
-      },
-      {
-        "id": "eph-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ephesians 3:18?",
-        "options": [
-          "“That is why I pray for you. I, Paul,...”",
-          "“Then you will understand, with all God's people, how much Christ...”",
-          "“When you read those words, you will be able...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Then you will understand, with all God's people, how much Christ...”",
-        "reference": "Ephesians 3:18",
-        "explanation": "Ephesians 3:18 records: 'Then you will understand, with all God's people, how much Christ loves us. That love is very wide and long and high and deep!'."
+        "correctAnswer": "Paul prays that the Ephesian Christians will know God's great love",
+        "reference": "Ephesians 3:14–21",
+        "explanation": "Following God has chosen Paul to help the Gentiles, the chapter moves to Paul prays that the Ephesian Christians will know God's great love."
       }
     ],
     "4": [
       {
         "id": "eph-4-q1",
         "questionNumber": 1,
-        "question": "According to Ephesians 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ephesians Chapter 4 begin?",
         "options": [
-          "It records: “Because I serve the Lord, I am here in prison. I really want you ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ephesians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The Lord Jesus will certainly return to this world",
+          "The Word came into the world as a man",
+          "God's people should work together like one body",
+          "Jesus' message to the Christians in Thyatira"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Because I serve the Lord, I am here in prison. I really want you ...”",
-        "reference": "Ephesians 4:1",
-        "explanation": "The chapter begins directly with the statement: 'Because I serve the Lord, I am here in prison. I really want you to live as God's own people should live. God has called you to come to him. He has chosen you to be his own people.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God's people should work together like one body",
+        "reference": "Ephesians 4:1–16",
+        "explanation": "Ephesians Chapter 4 opens with \"God's people should work together like one body\"."
       },
       {
         "id": "eph-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ephesians 4:3?",
+        "question": "In Ephesians 4:1 (God's people should work together like one body), what teaching or encouragement is given?",
         "options": [
-          "“There is one God, who is the Father of...”",
-          "“Do your best to let God's Spirit keep you united. You...”",
-          "“So the man who came down is also the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Because I serve the Lord, I am here in prison",
+          "I am a prisoner because I serve Christ",
+          "The promise is this",
+          "These things are a true message from God"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Do your best to let God's Spirit keep you united. You...”",
-        "reference": "Ephesians 4:3",
-        "explanation": "Ephesians 4:3 records: 'Do your best to let God's Spirit keep you united. You belong together so live in peace with each other.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Because I serve the Lord, I am here in prison",
+        "reference": "Ephesians 4:1",
+        "explanation": "Ephesians 4:1 notes: because I serve the Lord, I am here in prison."
       },
       {
         "id": "eph-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ephesians 4:6?",
+        "question": "In Ephesians 4:2 (God's people should work together like one body), what teaching or encouragement is given?",
         "options": [
-          "“It says: ‘He went up.’ That must mean that...”",
-          "“In that way, all of us will become united,...”",
-          "“There is one God, who is the Father of all of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I have authority over death and over the place for dead people",
+          "Do not think that you are better than other people",
+          "You will not need anything more",
+          "Do not frighten them with punishment"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“There is one God, who is the Father of all of...”",
-        "reference": "Ephesians 4:6",
-        "explanation": "Ephesians 4:6 records: 'There is one God, who is the Father of all of us. He has authority over all of us. He works through all of us. He is in all of us.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Do not think that you are better than other people",
+        "reference": "Ephesians 4:2",
+        "explanation": "Ephesians 4:2 notes: do not think that you are better than other people."
       },
       {
         "id": "eph-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ephesians 4:9?",
+        "question": "In Ephesians 4:3 (God's people should work together like one body), what teaching or encouragement is given?",
         "options": [
-          "“He gave all these gifts to help God's people...”",
-          "“As its head, he helps the whole body to...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“It says: ‘He went up.’ That must mean that Christ had...”"
+          "Neither we ourselves, nor even an angel from heaven, should ever teach a different message",
+          "I want him to tell you what is happening to us here, so that you will feel stronger",
+          "Do your best to let God's Spirit keep you united",
+          "You have always helped me with that work"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“It says: ‘He went up.’ That must mean that Christ had...”",
-        "reference": "Ephesians 4:9",
-        "explanation": "Ephesians 4:9 records: 'It says: ‘He went up.’ That must mean that Christ had also come down. He came down to a lower place, the earth.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Do your best to let God's Spirit keep you united",
+        "reference": "Ephesians 4:3",
+        "explanation": "Ephesians 4:3 notes: do your best to let God's Spirit keep you united."
       },
       {
         "id": "eph-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ephesians 4:12?",
+        "question": "In Ephesians Chapter 4, what happens after \"God's people should work together like one body\"?",
         "options": [
-          "“He gave all these gifts to help God's people to serve...”",
-          "“Instead, we will love each other and we will...”",
-          "“They do not feel ashamed when they do all...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“He gave all these gifts to help God's people to serve...”",
-        "reference": "Ephesians 4:12",
-        "explanation": "Ephesians 4:12 records: 'He gave all these gifts to help God's people to serve him in different ways. As a result, the church, which is like Christ's body, would become strong.'."
-      },
-      {
-        "id": "eph-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ephesians 4:15?",
-        "options": [
-          "“They cannot understand God's true message because their minds...”",
-          "“Instead, we will love each other and we will speak God's...”",
-          "“They taught you to change the way that you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Instead, we will love each other and we will speak God's...”",
-        "reference": "Ephesians 4:15",
-        "explanation": "Ephesians 4:15 records: 'Instead, we will love each other and we will speak God's true message. As a result, we will become more and more like Christ in every way. He is the head of his body, which is the church.'."
-      },
-      {
-        "id": "eph-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ephesians 4:18?",
-        "options": [
-          "“I am sure that you have heard about him...”",
-          "“So you must stop telling lies. Each of you...”",
-          "“They cannot understand God's true message because their minds are in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“They cannot understand God's true message because their minds are in...”",
-        "reference": "Ephesians 4:18",
-        "explanation": "Ephesians 4:18 records: 'They cannot understand God's true message because their minds are in the dark. They have not accepted the life that God gives. They have decided that they do not want to know about God. They do not even try to understand.'."
-      },
-      {
-        "id": "eph-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ephesians 4:21?",
-        "options": [
-          "“Take up the new nature that God has prepared...”",
-          "“Any of you who robbed people before must now...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I am sure that you have heard about him properly. People...”"
+          "Joseph takes Mary and Jesus to Egypt",
+          "Jesus causes a bad spirit to leave a man",
+          "Nicodemus goes to talk with Jesus at night",
+          "Christians must live in a way that pleases God"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“I am sure that you have heard about him properly. People...”",
-        "reference": "Ephesians 4:21",
-        "explanation": "Ephesians 4:21 records: 'I am sure that you have heard about him properly. People taught you the true message that comes from Jesus.'."
-      },
-      {
-        "id": "eph-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ephesians 4:24?",
-        "options": [
-          "“Take up the new nature that God has prepared for you....”",
-          "“Do not give the devil a chance to hurt...”",
-          "“Do not be jealous of other people. Do not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Take up the new nature that God has prepared for you....”",
-        "reference": "Ephesians 4:24",
-        "explanation": "Ephesians 4:24 records: 'Take up the new nature that God has prepared for you. That nature is like God's own nature. Then you will live in a truly good way that pleases God.'."
-      },
-      {
-        "id": "eph-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ephesians 4:27?",
-        "options": [
-          "“Do not do anything that will make God's Holy...”",
-          "“Do not give the devil a chance to hurt you like that.”",
-          "“Do not think that you are better than other...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Do not give the devil a chance to hurt you like that.”",
-        "reference": "Ephesians 4:27",
-        "explanation": "Ephesians 4:27 records: 'Do not give the devil a chance to hurt you like that.'."
+        "correctAnswer": "Christians must live in a way that pleases God",
+        "reference": "Ephesians 4:17–32",
+        "explanation": "Following God's people should work together like one body, the chapter moves to Christians must live in a way that pleases God."
       }
     ],
     "5": [
       {
         "id": "eph-5-q1",
         "questionNumber": 1,
-        "question": "According to Ephesians 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ephesians Chapter 5 begin?",
         "options": [
-          "It records: “You are God's children and he loves you very much. So you must tr...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ephesians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul warns Christians to be careful how they live",
+          "Forgive and comfort the wicked person",
+          "Believe in Jesus Christ and obey God",
+          "God has raised Christians to live a new life"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “You are God's children and he loves you very much. So you must tr...”",
-        "reference": "Ephesians 5:1",
-        "explanation": "The chapter begins directly with the statement: 'You are God's children and he loves you very much. So you must try to be like him.'."
+        "correctAnswer": "Paul warns Christians to be careful how they live",
+        "reference": "Ephesians 5:1–20",
+        "explanation": "Ephesians Chapter 5 opens with \"Paul warns Christians to be careful how they live\"."
       },
       {
         "id": "eph-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ephesians 5:3?",
+        "question": "In Ephesians 5:1 (Paul warns Christians to be careful how they live), what teaching or encouragement is given?",
         "options": [
-          "“Do not let anyone have a chance to deceive...”",
-          "“So, as God's people, you must never have sex in a...”",
-          "“You should learn more and more to do the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You are God's children and he loves you very much",
+          "I am sure that I have the Lord's authority to say it",
+          "Then a cloud hid him and they could not see him any more",
+          "Also, remember what happened to the cities of Sodom and Gomorrah"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So, as God's people, you must never have sex in a...”",
-        "reference": "Ephesians 5:3",
-        "explanation": "Ephesians 5:3 records: 'So, as God's people, you must never have sex in a wrong way. Do not do any kind of bad thing like that. Do not want to have many things for your own pleasure. That is not how God's people should live.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "You are God's children and he loves you very much",
+        "reference": "Ephesians 5:1",
+        "explanation": "Ephesians 5:1 notes: you are God's children and he loves you very much."
       },
       {
         "id": "eph-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ephesians 5:6?",
+        "question": "In Ephesians 5:2 (Paul warns Christians to be careful how they live), what teaching or encouragement is given?",
         "options": [
-          "“The light helps you to live in a way...”",
-          "“But when God's light shines on something, people can...”",
-          "“Do not let anyone have a chance to deceive you with...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Show that you love other people",
+          "Jesus is the one who saves us",
+          "God is so very kind that he has done all this for us!",
+          "I have already been able to help other Gentiles in this way"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Do not let anyone have a chance to deceive you with...”",
-        "reference": "Ephesians 5:6",
-        "explanation": "Ephesians 5:6 records: 'Do not let anyone have a chance to deceive you with a false message about those kinds of bad things. God will certainly punish people who do not obey him.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Show that you love other people",
+        "reference": "Ephesians 5:2",
+        "explanation": "Ephesians 5:2 notes: show that you love other people."
       },
       {
         "id": "eph-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ephesians 5:9?",
+        "question": "In Ephesians 5:3 (Paul warns Christians to be careful how they live), what teaching or encouragement is given?",
         "options": [
-          "“People like that should be ashamed of the things...”",
-          "“Many bad things are happening in these days. So,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The light helps you to live in a way that is...”"
+          "Do not argue with other people or insult them",
+          "So, as God's people, you must never have sex in a wrong way",
+          "I, Paul, am in prison because I serve Christ Jesus",
+          "And it was our Lord Christ Jesus who made it happen"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The light helps you to live in a way that is...”",
-        "reference": "Ephesians 5:9",
-        "explanation": "Ephesians 5:9 records: 'The light helps you to live in a way that is good, right and true.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "So, as God's people, you must never have sex in a wrong way",
+        "reference": "Ephesians 5:3",
+        "explanation": "Ephesians 5:3 notes: so, as God's people, you must never have sex in a wrong way."
       },
       {
         "id": "eph-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ephesians 5:12?",
+        "question": "In Ephesians Chapter 5, what happens after \"Paul warns Christians to be careful how they live\"?",
         "options": [
-          "“People like that should be ashamed of the things that they...”",
-          "“So you must be very careful how you live....”",
-          "“He will help you to speak to each other...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“People like that should be ashamed of the things that they...”",
-        "reference": "Ephesians 5:12",
-        "explanation": "Ephesians 5:12 records: 'People like that should be ashamed of the things that they do secretly. Those things are too bad for us even to talk about.'."
-      },
-      {
-        "id": "eph-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ephesians 5:15?",
-        "options": [
-          "“Do not drink too much wine so that you...”",
-          "“So you must be very careful how you live. Live like...”",
-          "“Wives, obey your own husbands, as you obey the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul will only boast about Jesus' death on the cross",
+          "Paul talks about wives and husbands",
+          "Paul thanks God for the Thessalonian Christians",
+          "God works powerfully when you pray"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“So you must be very careful how you live. Live like...”",
-        "reference": "Ephesians 5:15",
-        "explanation": "Ephesians 5:15 records: 'So you must be very careful how you live. Live like people who are wise. Do not live like fools.'."
-      },
-      {
-        "id": "eph-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ephesians 5:18?",
-        "options": [
-          "“Serve one another to show that you respect Christ...”",
-          "“Husbands, love your wives, as Christ loved the church....”",
-          "“Do not drink too much wine so that you become drunk....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Do not drink too much wine so that you become drunk....”",
-        "reference": "Ephesians 5:18",
-        "explanation": "Ephesians 5:18 records: 'Do not drink too much wine so that you become drunk. That will destroy your life. Instead, let God's Spirit fill you.'."
-      },
-      {
-        "id": "eph-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ephesians 5:21?",
-        "options": [
-          "“As the church serves Christ as its master, so...”",
-          "“So husbands should love their wives, just as they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Serve one another to show that you respect Christ as your master.”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Serve one another to show that you respect Christ as your master.”",
-        "reference": "Ephesians 5:21",
-        "explanation": "Ephesians 5:21 records: 'Serve one another to show that you respect Christ as your master.'."
-      },
-      {
-        "id": "eph-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ephesians 5:24?",
-        "options": [
-          "“As the church serves Christ as its master, so wives should...”",
-          "“Christ himself did this to bring us to himself...”",
-          "“The Bible says this: ‘When a man marries, he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“As the church serves Christ as its master, so wives should...”",
-        "reference": "Ephesians 5:24",
-        "explanation": "Ephesians 5:24 records: 'As the church serves Christ as its master, so wives should serve their husbands in everything.'."
-      },
-      {
-        "id": "eph-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ephesians 5:27?",
-        "options": [
-          "“We are like the parts of Christ's body.”",
-          "“Christ himself did this to bring us to himself as a...”",
-          "“You are God's children and he loves you very...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Christ himself did this to bring us to himself as a...”",
-        "reference": "Ephesians 5:27",
-        "explanation": "Ephesians 5:27 records: 'Christ himself did this to bring us to himself as a beautiful group of his people. His church would belong to him completely. It would be pure, without anything bad to spoil it.'."
+        "correctAnswer": "Paul talks about wives and husbands",
+        "reference": "Ephesians 5:21–33",
+        "explanation": "Following Paul warns Christians to be careful how they live, the chapter moves to Paul talks about wives and husbands."
       }
     ],
     "6": [
       {
         "id": "eph-6-q1",
         "questionNumber": 1,
-        "question": "According to Ephesians 6:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Ephesians Chapter 6 begin?",
         "options": [
-          "It records: “You who are children, obey your parents. Because you belong to th...”",
-          "It begins with a prayer of thanksgiving for deliverance in Ephesians",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul is proud of the work that God has given him to do",
+          "Christians should obey people who have authority",
+          "Jesus goes to the Festival of Huts",
+          "Paul talks about children and parents"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “You who are children, obey your parents. Because you belong to th...”",
-        "reference": "Ephesians 6:1",
-        "explanation": "The chapter begins directly with the statement: 'You who are children, obey your parents. Because you belong to the Lord, that is the right thing to do.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Paul talks about children and parents",
+        "reference": "Ephesians 6:1–4",
+        "explanation": "Ephesians Chapter 6 opens with \"Paul talks about children and parents\"."
       },
       {
         "id": "eph-6-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Ephesians 6:2?",
+        "question": "In Ephesians Chapter 6, what happens right after \"Paul talks about children and parents\"?",
         "options": [
-          "“You who are slaves, obey your human masters. Respect...”",
-          "“God's Law says: ‘Always respect your father and your mother.’ That...”",
-          "“You who are masters, be good to your slaves...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Paul talks about slaves and masters",
+          "God is pure like light",
+          "Abraham believed God and God accepted him",
+          "Paul explains what it means to be God's children"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God's Law says: ‘Always respect your father and your mother.’ That...”",
-        "reference": "Ephesians 6:2",
-        "explanation": "Ephesians 6:2 records: 'God's Law says: ‘Always respect your father and your mother.’ That is the first command of God's Law that also has a promise.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Paul talks about slaves and masters",
+        "reference": "Ephesians 6:5–9",
+        "explanation": "After Paul talks about children and parents, the narrative moves to Paul talks about slaves and masters."
       },
       {
         "id": "eph-6-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Ephesians 6:4?",
+        "question": "In Ephesians Chapter 6, what happens right after \"Paul talks about slaves and masters\"?",
         "options": [
-          "“Be happy to obey your human masters. Remember that...”",
-          "“Use all the help that God gives to us....”",
-          "“Fathers, do not do things that make your children angry. Instead,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "People in Nazareth try to kill Jesus",
+          "How to be truly wise",
+          "Paul prays for the Ephesian Christians",
+          "God helps Christians to fight against evil things"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Fathers, do not do things that make your children angry. Instead,...”",
-        "reference": "Ephesians 6:4",
-        "explanation": "Ephesians 6:4 records: 'Fathers, do not do things that make your children angry. Instead, teach them carefully as they grow up. Help them to understand the message of the Lord, and help them to obey it.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God helps Christians to fight against evil things",
+        "reference": "Ephesians 6:10–20",
+        "explanation": "After Paul talks about slaves and masters, the narrative moves to God helps Christians to fight against evil things."
       },
       {
         "id": "eph-6-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Ephesians 6:6?",
+        "question": "Which event brings Ephesians Chapter 6 to a close?",
         "options": [
-          "“You who are masters, be good to your slaves...”",
-          "“Because of that, take all the help that God...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Do not do good work only when they can see you....”"
+          "Jesus' message to the Christians in Sardis",
+          "Jesus died so that God could forgive our sins",
+          "Jesus offered himself as the complete sacrifice for sins",
+          "Paul finishes his letter"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Do not do good work only when they can see you....”",
-        "reference": "Ephesians 6:6",
-        "explanation": "Ephesians 6:6 records: 'Do not do good work only when they can see you. Some people only work to make other people like them. Instead, work well all the time, as slaves who serve Christ. Work in the way that God wants you to work.'."
+        "correctAnswer": "Paul finishes his letter",
+        "reference": "Ephesians 6:21–24",
+        "explanation": "The final section of Ephesians Chapter 6 covers Paul finishes his letter."
       },
       {
         "id": "eph-6-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Ephesians 6:8?",
+        "question": "In Ephesians 6:22, why is I want him to tell you what happening to us here,?",
         "options": [
-          "“You know that anyone who does some good thing will receive...”",
-          "“Use all the help that God gives to us....”",
-          "“Be prepared to tell people the good news about...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You know that anyone who does some good thing will receive...”",
-        "reference": "Ephesians 6:8",
-        "explanation": "Ephesians 6:8 records: 'You know that anyone who does some good thing will receive a good gift from the Lord. This will happen whether that person is a slave or a free person.'."
-      },
-      {
-        "id": "eph-6-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Ephesians 6:10?",
-        "options": [
-          "“Because of that, take all the help that God...”",
-          "“At the end of my letter, I want to say this...”",
-          "“Remember that God has saved you from your sins....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“At the end of my letter, I want to say this...”",
-        "reference": "Ephesians 6:10",
-        "explanation": "Ephesians 6:10 records: 'At the end of my letter, I want to say this to you: Be strong with the strength of the Lord. Let his great power make you strong.'."
-      },
-      {
-        "id": "eph-6-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Ephesians 6:12?",
-        "options": [
-          "“Be prepared to tell people the good news about...”",
-          "“Please pray for me, too. Pray that God will...”",
-          "“We are not fighting against human enemies. Instead, we are fighting...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We are not fighting against human enemies. Instead, we are fighting...”",
-        "reference": "Ephesians 6:12",
-        "explanation": "Ephesians 6:12 records: 'We are not fighting against human enemies. Instead, we are fighting against the rulers and the powerful spirits that have authority over this dark world. We are fighting against the evil spirits who live in the heavens.'."
-      },
-      {
-        "id": "eph-6-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Ephesians 6:14?",
-        "options": [
-          "“Remember that God has saved you from your sins....”",
-          "“My Christian friend, Tychicus, will tell you all the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So you must stand strongly. This is God's armour that you...”"
+          "God has helped you to see",
+          "Those people turned against God, he let those bad things rule their lives",
+          "God gives us life, we are alive",
+          "You will feel stronger"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“So you must stand strongly. This is God's armour that you...”",
-        "reference": "Ephesians 6:14",
-        "explanation": "Ephesians 6:14 records: 'So you must stand strongly. This is God's armour that you must wear: God's true message will be like a belt that you tie round your body. Always do what is right. That will be like a metal shirt that you wear to keep your body safe.'."
-      },
-      {
-        "id": "eph-6-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Ephesians 6:16?",
-        "options": [
-          "“As well as all that, have faith to trust God. That...”",
-          "“Please pray for me, too. Pray that God will...”",
-          "“I pray that God the Father and our Lord...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“As well as all that, have faith to trust God. That...”",
-        "reference": "Ephesians 6:16",
-        "explanation": "Ephesians 6:16 records: 'As well as all that, have faith to trust God. That will be like a shield that you hold in front of you. It will stop the devil from hurting you with his arrows that burn with fire.'."
-      },
-      {
-        "id": "eph-6-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Ephesians 6:18?",
-        "options": [
-          "“My Christian friend, Tychicus, will tell you all the...”",
-          "“As you stand strongly like that, always pray for God's help....”",
-          "“You who are children, obey your parents. Because you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“As you stand strongly like that, always pray for God's help....”",
-        "reference": "Ephesians 6:18",
-        "explanation": "Ephesians 6:18 records: 'As you stand strongly like that, always pray for God's help. Pray about everything as God's Spirit helps you to pray. For this purpose, watch carefully all the time. Also, continue to pray for all God's people everywhere.'."
+        "correctAnswer": "You will feel stronger",
+        "reference": "Ephesians 6:22",
+        "explanation": "In Ephesians 6:22, this took place so that you will feel stronger."
       }
     ]
   }

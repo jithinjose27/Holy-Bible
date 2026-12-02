@@ -1,157 +1,85 @@
 {
+  "book": "Obadiah",
   "bookId": "OBA",
-  "bookName": "Obadiah",
+  "totalChapters": 1,
+  "totalQuestions": 5,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "oba-1-q1",
         "questionNumber": 1,
-        "question": "According to Obadiah 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Obadiah Chapter 1 begin?",
         "options": [
-          "It records: “This is the vision that Obadiah saw. The Almighty Lord says this ...”",
-          "It begins with a prayer of thanksgiving for deliverance in Obadiah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Gideon dies",
+          "God will punish Edom's people",
+          "The man and the woman do not obey God",
+          "Trust God and he will keep you safe"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is the vision that Obadiah saw. The Almighty Lord says this ...”",
-        "reference": "Obadiah 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This is the vision that Obadiah saw. The Almighty Lord says this about Edom. We have heard a message from the Lord. Someone has taken a message to the nations to say, ‘Get ready to attack Edom!’'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God will punish Edom's people",
+        "reference": "Obadiah 1:1–9",
+        "explanation": "Obadiah Chapter 1 opens with \"God will punish Edom's people\"."
       },
       {
         "id": "oba-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Obadiah 1:2?",
+        "question": "During \"God will punish Edom's people\" (Obadiah 1:2), what takes place?",
         "options": [
-          "“‘If robbers came to rob you in the night,...”",
-          "“The Lord says to Edom, ‘Listen to me! I will make...”",
-          "“Brave soldiers from Teman will be very afraid. All...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Eber had two sons",
+          "God did that two years before the earthquake came",
+          "I will make you very weak",
+          "Then Aaron's sons will put the pieces of meat onto the wood that is burning"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord says to Edom, ‘Listen to me! I will make...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "I will make you very weak",
         "reference": "Obadiah 1:2",
-        "explanation": "Obadiah 1:2 records: 'The Lord says to Edom, ‘Listen to me! I will make you very weak. All the other nations will think that you are useless.'."
+        "explanation": "Obadiah 1:2 notes: I will make you very weak."
       },
       {
         "id": "oba-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Obadiah 1:4?",
+        "question": "In Obadiah Chapter 1, what happens right after \"God will punish Edom's people\"?",
         "options": [
-          "“Even the nations who have been your friends will...”",
-          "“A foreign army attacked Jerusalem and they went into...”",
-          "“You might try to fly high in the sky like an...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Mordecai asks Queen Esther to help the Jews",
+          "Edom's people helped Judah's enemy",
+          "Jeremiah is very upset",
+          "God is punishing Jerusalem's people"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“You might try to fly high in the sky like an...”",
-        "reference": "Obadiah 1:4",
-        "explanation": "Obadiah 1:4 records: 'You might try to fly high in the sky like an eagle. You might even try to make your home among the stars. But I would bring you down from there!’ That is what the Lord says.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Edom's people helped Judah's enemy",
+        "reference": "Obadiah 1:10–14",
+        "explanation": "After God will punish Edom's people, the narrative moves to edom's people helped Judah's enemy."
       },
       {
         "id": "oba-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Obadiah 1:6?",
+        "question": "Which event brings Obadiah Chapter 1 to a close?",
         "options": [
-          "“Brave soldiers from Teman will be very afraid. All...”",
-          "“When my people were in great trouble, you should...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Esau's people will lose everything! Nothing will remain. Your enemies will...”"
+          "Queen Vashti does not obey King Xerxes",
+          "Circumcision is a sign of God's covenant with Abraham",
+          "Jeremiah warns the people of Judah not to be proud",
+          "The day when God will judge people"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Esau's people will lose everything! Nothing will remain. Your enemies will...”",
-        "reference": "Obadiah 1:6",
-        "explanation": "Obadiah 1:6 records: 'Esau's people will lose everything! Nothing will remain. Your enemies will take all your valuable things, even if you hide them!'."
+        "correctAnswer": "The day when God will judge people",
+        "reference": "Obadiah 1:15–21",
+        "explanation": "The final section of Obadiah Chapter 1 covers the day when God will judge people."
       },
       {
         "id": "oba-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Obadiah 1:8?",
+        "question": "Where will the people who have become free go up in Obadiah 1:21?",
         "options": [
-          "“The Lord says, ‘At that time, I will destroy the wise...”",
-          "“A foreign army attacked Jerusalem and they went into...”",
-          "“The day of the Lord will come soon. Then...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord says, ‘At that time, I will destroy the wise...”",
-        "reference": "Obadiah 1:8",
-        "explanation": "Obadiah 1:8 records: 'The Lord says, ‘At that time, I will destroy the wise men of Edom. Yes, I will remove the clever men from Esau's mountain!'."
-      },
-      {
-        "id": "oba-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Obadiah 1:10?",
-        "options": [
-          "“When my people were in great trouble, you should...”",
-          "“You were cruel to Jacob's descendants. They were your brothers but...”",
-          "“But on Mount Zion, there will be people who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“You were cruel to Jacob's descendants. They were your brothers but...”",
-        "reference": "Obadiah 1:10",
-        "explanation": "Obadiah 1:10 records: 'You were cruel to Jacob's descendants. They were your brothers but you killed them. Because of that, you will become very ashamed. You will come to a final end.'."
-      },
-      {
-        "id": "oba-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Obadiah 1:12?",
-        "options": [
-          "“The day of the Lord will come soon. Then...”",
-          "“Israel's people from the Negev Desert will take the...”",
-          "“When your brothers were in great trouble, that should not have...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Mount Carmel",
+          "Babylon",
+          "Mount Zion",
+          "Jerusalem"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“When your brothers were in great trouble, that should not have...”",
-        "reference": "Obadiah 1:12",
-        "explanation": "Obadiah 1:12 records: 'When your brothers were in great trouble, that should not have made you happy. You should not have laughed at Judah's people when their enemy was destroying them. You should not have boasted when you saw that they were suffering.'."
-      },
-      {
-        "id": "oba-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Obadiah 1:14?",
-        "options": [
-          "“But on Mount Zion, there will be people who...”",
-          "“This is the vision that Obadiah saw. The Almighty...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“You waited beside the road from the city. You attacked people...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“You waited beside the road from the city. You attacked people...”",
-        "reference": "Obadiah 1:14",
-        "explanation": "Obadiah 1:14 records: 'You waited beside the road from the city. You attacked people who were trying to escape. You caught people who were running away. You gave them back to their enemies. You should not have done that to my people when they were in great trouble.'."
-      },
-      {
-        "id": "oba-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Obadiah 1:16?",
-        "options": [
-          "“You went on my holy hill and you drank there. In...”",
-          "“Israel's people from the Negev Desert will take the...”",
-          "“The Lord says to Edom, ‘Listen to me! I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“You went on my holy hill and you drank there. In...”",
-        "reference": "Obadiah 1:16",
-        "explanation": "Obadiah 1:16 records: 'You went on my holy hill and you drank there. In the same way, people of all nations will have to drink. They will continue to drink my punishment until they can drink no more. Finally, they will completely disappear.'."
-      },
-      {
-        "id": "oba-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Obadiah 1:18?",
-        "options": [
-          "“This is the vision that Obadiah saw. The Almighty...”",
-          "“Jacob's descendants will be like a hot fire. Yes, Joseph's descendants...”",
-          "“You might try to fly high in the sky...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Jacob's descendants will be like a hot fire. Yes, Joseph's descendants...”",
-        "reference": "Obadiah 1:18",
-        "explanation": "Obadiah 1:18 records: 'Jacob's descendants will be like a hot fire. Yes, Joseph's descendants will be like flames of fire. They will completely destroy Esau's descendants, as a fire destroys dry grass. None of Esau's descendants will remain.’ That is what the Lord says.'."
+        "correctAnswer": "Mount Zion",
+        "reference": "Obadiah 1:21",
+        "explanation": "Obadiah 1:21 places this event in/at Mount Zion."
       }
     ]
   }

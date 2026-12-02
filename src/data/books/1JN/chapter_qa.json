@@ -1,765 +1,393 @@
 {
+  "book": "1 John",
   "bookId": "1JN",
-  "bookName": "1 John",
+  "totalChapters": 5,
+  "totalQuestions": 25,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "1jn-1-q1",
         "questionNumber": 1,
-        "question": "According to 1 John 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 John Chapter 1 begin?",
         "options": [
-          "It records: “We have an important message to tell you. We want to tell you abo...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 John",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus Christ is the only foundation for true teaching",
+          "John writes the truth about Jesus",
+          "The Thessalonian Christians must continue to trust God",
+          "An angel sends some shepherds to see the baby Jesus"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “We have an important message to tell you. We want to tell you abo...”",
-        "reference": "1 John 1:1",
-        "explanation": "The chapter begins directly with the statement: 'We have an important message to tell you. We want to tell you about the person who was already there before the beginning of the world. We have heard him speak. We have seen him with our own eyes. We watched him and we touched him. He is the Word that gives us life with God.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "John writes the truth about Jesus",
+        "reference": "1 John 1:1–4",
+        "explanation": "1 John Chapter 1 opens with \"John writes the truth about Jesus\"."
       },
       {
         "id": "1jn-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 John 1:2?",
+        "question": "In 1 John 1:2 (John writes the truth about Jesus), what teaching or encouragement is given?",
         "options": [
-          "“We are telling you the good news that Jesus...”",
-          "“He showed himself clearly when he lived on this earth. From...”",
-          "“Instead, we should agree that we have done wrong...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You are not living in God's true way",
+          "Jesus died as a sacrifice to take the punishment for our sin",
+          "From long ago he was together with God the Father, and he lives for ever",
+          "Sin is when we do not obey God's rules"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“He showed himself clearly when he lived on this earth. From...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "From long ago he was together with God the Father, and he lives for ever",
         "reference": "1 John 1:2",
-        "explanation": "1 John 1:2 records: 'He showed himself clearly when he lived on this earth. From long ago he was together with God the Father, and he lives for ever. We saw him and we are telling you what is true. He is the one who has shown himself to us.'."
+        "explanation": "1 John 1:2 notes: from long ago he was together with God the Father, and he lives for ever."
       },
       {
         "id": "1jn-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 John 1:3?",
+        "question": "In 1 John 1:3 (John writes the truth about Jesus), what teaching or encouragement is given?",
         "options": [
-          "“Do you say that you share in the life...”",
-          "“We have an important message to tell you. We...”",
-          "“We also want you to share this new life with us....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We also want you to share this new life with us",
+          "When the sun rises, its heat causes plants to become dry",
+          "Jesus is the one who saves us",
+          "One day, about 120 people who believed in Jesus were meeting together"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We also want you to share this new life with us....”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "We also want you to share this new life with us",
         "reference": "1 John 1:3",
-        "explanation": "1 John 1:3 records: 'We also want you to share this new life with us. We share this life with God the Father and Jesus Christ his Son. That is why we are telling you about everything that we have seen and heard.'."
+        "explanation": "1 John 1:3 notes: we also want you to share this new life with us."
       },
       {
         "id": "1jn-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 John 1:4?",
+        "question": "In 1 John Chapter 1, what happens right after \"John writes the truth about Jesus\"?",
         "options": [
-          "“But when we live in a right way, it...”",
-          "“We have an important message to tell you. We...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We are writing to you so that together we all may...”"
+          "God is pure like light",
+          "Christians have their home in heaven",
+          "God has prepared good things for his servants",
+          "People talk about whether Jesus is the Messiah"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“We are writing to you so that together we all may...”",
-        "reference": "1 John 1:4",
-        "explanation": "1 John 1:4 records: 'We are writing to you so that together we all may be completely happy.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "God is pure like light",
+        "reference": "1 John 1:5–7",
+        "explanation": "After John writes the truth about Jesus, the narrative moves to God is pure like light."
       },
       {
         "id": "1jn-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 John 1:5?",
+        "question": "Which event brings 1 John Chapter 1 to a close?",
         "options": [
-          "“We are telling you the good news that Jesus Christ spoke...”",
-          "“If we say that we never do any wrong...”",
-          "“He showed himself clearly when he lived on this...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We are telling you the good news that Jesus Christ spoke...”",
-        "reference": "1 John 1:5",
-        "explanation": "1 John 1:5 records: 'We are telling you the good news that Jesus Christ spoke to us. This is the message: God is completely pure, like light. There is nothing dark in him.'."
-      },
-      {
-        "id": "1jn-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 John 1:6?",
-        "options": [
-          "“Instead, we should agree that we have done wrong...”",
-          "“Do you say that you share in the life that God...”",
-          "“We also want you to share this new life...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Peter tells Christians to be faithful to God",
+          "God forgives our sins if we ask him",
+          "Christians show their faith by what they do",
+          "People from many places come to Jesus"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“Do you say that you share in the life that God...”",
-        "reference": "1 John 1:6",
-        "explanation": "1 John 1:6 records: 'Do you say that you share in the life that God gives? If you say that, but if you still live in the dark, you are telling a lie. You are not living in God's true way.'."
-      },
-      {
-        "id": "1jn-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 John 1:7?",
-        "options": [
-          "“We have an important message to tell you. We...”",
-          "“We are writing to you so that together we...”",
-          "“But when we live in a right way, it is like...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But when we live in a right way, it is like...”",
-        "reference": "1 John 1:7",
-        "explanation": "1 John 1:7 records: 'But when we live in a right way, it is like living in the light. God is always in the light. So, if we live in the light, we share together in the life which God gives. And when Jesus, the Son of God, died on the cross, he saved us from all our sins. The blood of his sacrifice makes us clean.'."
-      },
-      {
-        "id": "1jn-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 John 1:8?",
-        "options": [
-          "“We have an important message to tell you. We...”",
-          "“We are telling you the good news that Jesus...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“If we say that we never do any wrong thing, we...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“If we say that we never do any wrong thing, we...”",
-        "reference": "1 John 1:8",
-        "explanation": "1 John 1:8 records: 'If we say that we never do any wrong thing, we are deceiving ourselves. Even though we may think it is true, it is a lie.'."
-      },
-      {
-        "id": "1jn-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 John 1:9?",
-        "options": [
-          "“Instead, we should agree that we have done wrong things and...”",
-          "“He showed himself clearly when he lived on this...”",
-          "“Do you say that you share in the life...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Instead, we should agree that we have done wrong things and...”",
-        "reference": "1 John 1:9",
-        "explanation": "1 John 1:9 records: 'Instead, we should agree that we have done wrong things and tell that to God. Then God will forgive us for our sins. He always does what he has promised to do. He always does what is right. He will forgive us and he will make us clean again, whatever bad things we may have done.'."
-      },
-      {
-        "id": "1jn-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 John 1:10?",
-        "options": [
-          "“We also want you to share this new life...”",
-          "“God says that all people have done wrong things. So, if...”",
-          "“But when we live in a right way, it...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God says that all people have done wrong things. So, if...”",
-        "reference": "1 John 1:10",
-        "explanation": "1 John 1:10 records: 'God says that all people have done wrong things. So, if we say that we have not done any wrong thing, we are saying that God tells lies. It shows that we have not accepted his message at all.'."
+        "correctAnswer": "God forgives our sins if we ask him",
+        "reference": "1 John 1:8–10",
+        "explanation": "The final section of 1 John Chapter 1 covers God forgives our sins if we ask him."
       }
     ],
     "2": [
       {
         "id": "1jn-2-q1",
         "questionNumber": 1,
-        "question": "According to 1 John 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 John Chapter 2 begin?",
         "options": [
-          "It records: “I am writing this letter to you, my friends who are like my littl...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 John",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus' mother and his brothers come to find him",
+          "What it means to trust God",
+          "Jesus is the light of the world",
+          "Jesus died so that God could forgive our sins"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “I am writing this letter to you, my friends who are like my littl...”",
-        "reference": "1 John 2:1",
-        "explanation": "The chapter begins directly with the statement: 'I am writing this letter to you, my friends who are like my little children. I am writing to you because I do not want you to do wrong things. But if anyone among you does something wrong, there is someone who will speak to God on our behalf. That person is Jesus Christ, who always does only what is right. He will ask our Father God to forgive you.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Jesus died so that God could forgive our sins",
+        "reference": "1 John 2:1–2",
+        "explanation": "1 John Chapter 2 opens with \"Jesus died so that God could forgive our sins\"."
       },
       {
         "id": "1jn-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 John 2:2?",
+        "question": "In 1 John 2:2 (Jesus died so that God could forgive our sins), what teaching or encouragement is given?",
         "options": [
-          "“But anyone who obeys God's message shows that he...”",
-          "“Jesus died as a sacrifice to take the punishment for our...”",
-          "“A person might say that he is living in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus died as a sacrifice to take the punishment for our sin",
+          "So, my Christian friends, do not be surprised when people who belong to this world hate you",
+          "People like that say that they know God",
+          "God sent his Holy Spirit from heaven to help people to tell the good news to you"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Jesus died as a sacrifice to take the punishment for our...”",
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Jesus died as a sacrifice to take the punishment for our sin",
         "reference": "1 John 2:2",
-        "explanation": "1 John 2:2 records: 'Jesus died as a sacrifice to take the punishment for our sin. Then God could forgive us. Jesus did that not only for us. He did it for all people in the world, so that God could forgive them for their sins.'."
+        "explanation": "1 John 2:2 notes: Jesus died as a sacrifice to take the punishment for our sin."
       },
       {
         "id": "1jn-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 John 2:4?",
+        "question": "In 1 John Chapter 2, what happens right after \"Jesus died so that God could forgive our sins\"?",
         "options": [
-          "“My friends, I am telling you to love one...”",
-          "“But if someone hates other believers, he is still...”",
-          "“Someone might say, ‘I belong to God.’ But if he does...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christians must live in a way that pleases God",
+          "Christians will suffer as they serve Christ",
+          "God has shown Paul special things",
+          "The ancestors of Jesus"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Someone might say, ‘I belong to God.’ But if he does...”",
-        "reference": "1 John 2:4",
-        "explanation": "1 John 2:4 records: 'Someone might say, ‘I belong to God.’ But if he does not obey God's commands, that person is telling a lie. He is not living in the way that God's true message teaches us.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Christians must live in a way that pleases God",
+        "reference": "1 John 2:3–17",
+        "explanation": "After Jesus died so that God could forgive our sins, the narrative moves to Christians must live in a way that pleases God."
       },
       {
         "id": "1jn-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 John 2:6?",
+        "question": "In 1 John Chapter 2, what happens right after \"Christians must live in a way that pleases God\"?",
         "options": [
-          "“A person might say that he is living in...”",
-          "“You who are older, like fathers, I am writing...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“If we say that we are living in God's true way,...”"
+          "Paul tells Timothy to teach God's message faithfully",
+          "God chose Jesus to be a priest for ever",
+          "John the Baptist prepares people to meet Jesus",
+          "John talks about the enemies of Christ"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“If we say that we are living in God's true way,...”",
-        "reference": "1 John 2:6",
-        "explanation": "1 John 2:6 records: 'If we say that we are living in God's true way, then we must live in the way that Jesus lived.'."
+        "correctAnswer": "John talks about the enemies of Christ",
+        "reference": "1 John 2:18–23",
+        "explanation": "After Christians must live in a way that pleases God, the narrative moves to John talks about the enemies of Christ."
       },
       {
         "id": "1jn-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 John 2:8?",
+        "question": "Which event brings 1 John Chapter 2 to a close?",
         "options": [
-          "“But there is something new about it. This rule has become...”",
-          "“But if someone hates other believers, he is still...”",
-          "“Do not live like people who do not know...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But there is something new about it. This rule has become...”",
-        "reference": "1 John 2:8",
-        "explanation": "1 John 2:8 records: 'But there is something new about it. This rule has become true in the way that Christ lived. Now it has also become true in your lives. God's true message has brought light to shine in your lives. You no longer live in the dark where you do bad things.'."
-      },
-      {
-        "id": "1jn-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 John 2:10?",
-        "options": [
-          "“You who are older, like fathers, I am writing...”",
-          "“Anyone who loves other believers shows that he is living in...”",
-          "“One day, those people and the things that they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Anyone who loves other believers shows that he is living in...”",
-        "reference": "1 John 2:10",
-        "explanation": "1 John 2:10 records: 'Anyone who loves other believers shows that he is living in the light. There is nothing that will make him turn away from God.'."
-      },
-      {
-        "id": "1jn-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 John 2:12?",
-        "options": [
-          "“Do not live like people who do not know...”",
-          "“These people used to be in our group of...”",
-          "“My little children, I am writing to you because God has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“My little children, I am writing to you because God has...”",
-        "reference": "1 John 2:12",
-        "explanation": "1 John 2:12 records: 'My little children, I am writing to you because God has forgiven your sins. He has done this because of Christ.'."
-      },
-      {
-        "id": "1jn-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 John 2:14?",
-        "options": [
-          "“One day, those people and the things that they...”",
-          "“That is why I am writing to you. It...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Yes, my children, I write to you because you know God,...”"
+          "God wants everyone to be right with him",
+          "Jesus goes to the Festival of Huts",
+          "God has raised Christians to a new life",
+          "The Holy Spirit teaches Christians God's true message"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Yes, my children, I write to you because you know God,...”",
-        "reference": "1 John 2:14",
-        "explanation": "1 John 2:14 records: 'Yes, my children, I write to you because you know God, our Father. Fathers, I write to you because you know Christ. He was already there before the world began. Young men, I write to you because you are strong. You continue to obey God's message, and you have won against Satan.'."
-      },
-      {
-        "id": "1jn-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 John 2:16?",
-        "options": [
-          "“What are the wrong things that belong to this world? People...”",
-          "“These people used to be in our group of...”",
-          "“Anyone who says that Jesus is not God's Son...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“What are the wrong things that belong to this world? People...”",
-        "reference": "1 John 2:16",
-        "explanation": "1 John 2:16 records: 'What are the wrong things that belong to this world? People want to do bad things to make themselves happy. People want to have things that they see, even bad things. People want to show other people how rich they are. These ideas do not come from God, our Father. They are the thoughts of people who belong to the world.'."
-      },
-      {
-        "id": "1jn-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 John 2:18?",
-        "options": [
-          "“That is why I am writing to you. It...”",
-          "“My children, the world will soon end. You have heard that...”",
-          "“That is the real life that continues for ever....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“My children, the world will soon end. You have heard that...”",
-        "reference": "1 John 2:18",
-        "explanation": "1 John 2:18 records: 'My children, the world will soon end. You have heard that the enemy of Christ will appear. You can see that many enemies of Christ have already appeared. This shows us that the world will end soon.'."
+        "correctAnswer": "The Holy Spirit teaches Christians God's true message",
+        "reference": "1 John 2:24–29",
+        "explanation": "The final section of 1 John Chapter 2 covers the Holy Spirit teaches Christians God's true message."
       }
     ],
     "3": [
       {
         "id": "1jn-3-q1",
         "questionNumber": 1,
-        "question": "According to 1 John 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 John Chapter 3 begin?",
         "options": [
-          "It records: “Think about how much God the Father loves us. He calls us his chi...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 John",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus explains about the work that he must do",
+          "Jesus Christ appears to John",
+          "Christians are God's children",
+          "Jesus makes Jairus's dead daughter become alive"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Think about how much God the Father loves us. He calls us his chi...”",
-        "reference": "1 John 3:1",
-        "explanation": "The chapter begins directly with the statement: 'Think about how much God the Father loves us. He calls us his children! God loves us so much that we really have become his children. The people who belong to this world do not understand who God is. Because of that, they do not understand who we are.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Christians are God's children",
+        "reference": "1 John 3:1–10",
+        "explanation": "1 John Chapter 3 opens with \"Christians are God's children\"."
       },
       {
         "id": "1jn-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 John 3:2?",
+        "question": "In 1 John 3:2 (Christians are God's children), what teaching or encouragement is given?",
         "options": [
-          "“You know that Jesus came into the world so...”",
-          "“My friends, we are already children of God. We do not...”",
-          "“Everybody who is a child of God does not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I want you to know that you have true life with God for ever",
+          "So the wise people in this world are not important",
+          "We do not yet know clearly what we will become",
+          "And if we love God, our Father, we will love his other children too"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“My friends, we are already children of God. We do not...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "We do not yet know clearly what we will become",
         "reference": "1 John 3:2",
-        "explanation": "1 John 3:2 records: 'My friends, we are already children of God. We do not yet know clearly what we will become. But we do know this: when Christ returns to this world, we will become like him. We will be like him because we will see him as he really is.'."
+        "explanation": "1 John 3:2 notes: we do not yet know clearly what we will become."
       },
       {
         "id": "1jn-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 John 3:4?",
+        "question": "In 1 John 3:3 (Christians are God's children), what teaching or encouragement is given?",
         "options": [
-          "“My little children, do not let anyone deceive you...”",
-          "“Yes, we must love one another. That is the...”",
-          "“If a person continues to do wrong things, he is choosing...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You belong to God the Father and to the Lord Jesus Christ",
+          "I pray that God will be kind to you and that he will give you peace in your minds more and more",
+          "I pray that you will understand more about every good thing that is ours because of Christ",
+          "Christ is completely good"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“If a person continues to do wrong things, he is choosing...”",
-        "reference": "1 John 3:4",
-        "explanation": "1 John 3:4 records: 'If a person continues to do wrong things, he is choosing not to obey God's rules. Sin is when we do not obey God's rules.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Christ is completely good",
+        "reference": "1 John 3:3",
+        "explanation": "1 John 3:3 notes: Christ is completely good."
       },
       {
         "id": "1jn-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 John 3:6?",
+        "question": "In 1 John Chapter 3, what happens after \"Christians are God's children\"?",
         "options": [
-          "“Everybody who is a child of God does not...”",
-          "“So, my Christian friends, do not be surprised when...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Anyone who lives together with Christ does not continue to do...”"
+          "Christ is more important than anything",
+          "Christians must love each other",
+          "God makes his home with believers",
+          "Paul has continued to serve God through many troubles"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Anyone who lives together with Christ does not continue to do...”",
-        "reference": "1 John 3:6",
-        "explanation": "1 John 3:6 records: 'Anyone who lives together with Christ does not continue to do wrong things. If anyone continues to do wrong things, that person has not understood who Christ is. He does not know Christ.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Christians must love each other",
+        "reference": "1 John 3:11–24",
+        "explanation": "Following Christians are God's children, the chapter moves to Christians must love each other."
       },
       {
         "id": "1jn-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 John 3:8?",
+        "question": "In 1 John 3:12, why did cain bad things and he killed Abel?",
         "options": [
-          "“People who continue to do wrong things show that they belong...”",
-          "“Yes, we must love one another. That is the...”",
-          "“Anyone who hates other believers is like someone who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“People who continue to do wrong things show that they belong...”",
-        "reference": "1 John 3:8",
-        "explanation": "1 John 3:8 records: 'People who continue to do wrong things show that they belong to the devil. The devil has always been doing wrong things from the beginning. This is why the Son of God came to the world. He came to destroy everything that the devil has done.'."
-      },
-      {
-        "id": "1jn-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 John 3:10?",
-        "options": [
-          "“So, my Christian friends, do not be surprised when...”",
-          "“In this way, we can see clearly who are God's children...”",
-          "“When another believer has trouble, we need to be...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You have done bad things",
+          "Abel did things that were right",
+          "You believed, God raised you to have a new life",
+          "God loves us and because we believe his true message"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“In this way, we can see clearly who are God's children...”",
-        "reference": "1 John 3:10",
-        "explanation": "1 John 3:10 records: 'In this way, we can see clearly who are God's children and who are the devil's children. Anyone who does not live in a way that is good and right does not belong to God. People like that do not love other believers.'."
-      },
-      {
-        "id": "1jn-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 John 3:12?",
-        "options": [
-          "“Anyone who hates other believers is like someone who...”",
-          "“Then we will know that we truly belong to...”",
-          "“We should not be like Cain. He belonged to Satan and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“We should not be like Cain. He belonged to Satan and...”",
+        "correctAnswer": "Abel did things that were right",
         "reference": "1 John 3:12",
-        "explanation": "1 John 3:12 records: 'We should not be like Cain. He belonged to Satan and he even killed his brother, Abel. Why did he do that? Cain did bad things and he killed Abel because Abel did things that were right.'."
-      },
-      {
-        "id": "1jn-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 John 3:14?",
-        "options": [
-          "“When another believer has trouble, we need to be...”",
-          "“My friends, if our thoughts do not tell us...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“We know that we now have new life with God. Death...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“We know that we now have new life with God. Death...”",
-        "reference": "1 John 3:14",
-        "explanation": "1 John 3:14 records: 'We know that we now have new life with God. Death no longer has power over us. We know this because we love our Christian friends. But anyone who does not love other believers is still under the power of death.'."
-      },
-      {
-        "id": "1jn-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 John 3:16?",
-        "options": [
-          "“This is how we know what true love is: Jesus Christ...”",
-          "“Then we will know that we truly belong to...”",
-          "“This is God's command to us: we must believe...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“This is how we know what true love is: Jesus Christ...”",
-        "reference": "1 John 3:16",
-        "explanation": "1 John 3:16 records: 'This is how we know what true love is: Jesus Christ gave his own life on the cross. He died on our behalf. So we too ought to give our lives for other believers.'."
-      },
-      {
-        "id": "1jn-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 John 3:18?",
-        "options": [
-          "“My friends, if our thoughts do not tell us...”",
-          "“My little children, we should not show love for each other...”",
-          "“Think about how much God the Father loves us....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“My little children, we should not show love for each other...”",
-        "reference": "1 John 3:18",
-        "explanation": "1 John 3:18 records: 'My little children, we should not show love for each other only by what we say. We should also show true love by the things that we do.'."
+        "explanation": "1 John 3:12 explains that cain did bad things and he killed Abel because abel did things that were right."
       }
     ],
     "4": [
       {
         "id": "1jn-4-q1",
         "questionNumber": 1,
-        "question": "According to 1 John 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 John Chapter 4 begin?",
         "options": [
-          "It records: “My friends, do not believe everyone who says that they speak God'...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 John",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "When we suffer, we still need to trust God",
+          "Paul thanks God for the Thessalonian Christians",
+          "Anna thanks God for Jesus",
+          "The Holy Spirit and false spirits"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “My friends, do not believe everyone who says that they speak God'...”",
-        "reference": "1 John 4:1",
-        "explanation": "The chapter begins directly with the statement: 'My friends, do not believe everyone who says that they speak God's message. There are many false prophets who are travelling around everywhere. They say that they have a message from God's Spirit, but the message comes from a false spirit. So check each message carefully to see if it is really from God.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The Holy Spirit and false spirits",
+        "reference": "1 John 4:1–6",
+        "explanation": "1 John Chapter 4 opens with \"The Holy Spirit and false spirits\"."
       },
       {
         "id": "1jn-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 John 4:2?",
+        "question": "In 1 John 4:1 (The Holy Spirit and false spirits), what teaching or encouragement is given?",
         "options": [
-          "“Those false prophets belong to this world. Their message...”",
-          "“How do you know whether a person has God's Spirit in...”",
-          "“This is how God showed that he loves us:...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You do not understand us completely yet",
+          "Fathers, I write to you because you know Christ",
+          "One day, those people and the things that they want will not be there any longer",
+          "There are many false prophets who are travelling around everywhere"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“How do you know whether a person has God's Spirit in...”",
-        "reference": "1 John 4:2",
-        "explanation": "1 John 4:2 records: 'How do you know whether a person has God's Spirit in him? He must agree that Jesus is God's Messiah who was born as a human baby. If someone says that, then he has God's Spirit.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "There are many false prophets who are travelling around everywhere",
+        "reference": "1 John 4:1",
+        "explanation": "1 John 4:1 notes: there are many false prophets who are travelling around everywhere."
       },
       {
         "id": "1jn-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 John 4:4?",
+        "question": "In 1 John 4:2 (The Holy Spirit and false spirits), what teaching or encouragement is given?",
         "options": [
-          "“My friends, we should all love each other. It...”",
-          "“My friends, this shows how much God has loved...”",
-          "“My little children, you belong to God. You have won against...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But God's Holy Spirit helped you to be happy",
+          "God promised this good news long ago, before it happened",
+          "How do you know whether a person has God's Spirit in him?",
+          "I want you to know that you have true life with God for ever"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“My little children, you belong to God. You have won against...”",
-        "reference": "1 John 4:4",
-        "explanation": "1 John 4:4 records: 'My little children, you belong to God. You have won against those people with a false message. You have been able to do that because God's Holy Spirit is in you. He is more powerful than the spirit that belongs to this world.'."
+        "correctAnswer": "How do you know whether a person has God's Spirit in him?",
+        "reference": "1 John 4:2",
+        "explanation": "1 John 4:2 notes: how do you know whether a person has God's Spirit in him?."
       },
       {
         "id": "1jn-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 John 4:6?",
+        "question": "In 1 John 4:3 (The Holy Spirit and false spirits), what teaching or encouragement is given?",
         "options": [
-          "“This is how God showed that he loves us:...”",
-          "“God has given us his Holy Spirit to live...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“But we belong to God. Everyone who knows God believes our...”"
+          "Everyone who knows God believes our message",
+          "Please do not become easily confused about this",
+          "But if someone does not agree to say that about Jesus, he does not have God's Spirit",
+          "We will be obeying God's true message"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“But we belong to God. Everyone who knows God believes our...”",
-        "reference": "1 John 4:6",
-        "explanation": "1 John 4:6 records: 'But we belong to God. Everyone who knows God believes our message. But anyone who does not belong to God does not believe it. So that is how we know if someone's message comes from God's Spirit or not. God's Spirit brings us a true message, but false spirits tell lies.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "But if someone does not agree to say that about Jesus, he does not have God's Spirit",
+        "reference": "1 John 4:3",
+        "explanation": "1 John 4:3 notes: but if someone does not agree to say that about Jesus, he does not have God's Spirit."
       },
       {
         "id": "1jn-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 John 4:8?",
+        "question": "In 1 John Chapter 4, what happens after \"The Holy Spirit and false spirits\"?",
         "options": [
-          "“Anyone who does not love other people does not know God....”",
-          "“My friends, this shows how much God has loved...”",
-          "“If anyone says clearly that Jesus is the Son...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Anyone who does not love other people does not know God....”",
-        "reference": "1 John 4:8",
-        "explanation": "1 John 4:8 records: 'Anyone who does not love other people does not know God. We know this because God's own nature is love.'."
-      },
-      {
-        "id": "1jn-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 John 4:10?",
-        "options": [
-          "“God has given us his Holy Spirit to live...”",
-          "“This shows what love is: It is not that we have...”",
-          "“That is how we are able to love other...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“This shows what love is: It is not that we have...”",
-        "reference": "1 John 4:10",
-        "explanation": "1 John 4:10 records: 'This shows what love is: It is not that we have loved God, but that he loved us. He loved us so much that he sent his Son to save us from sin. He sent Jesus to die as a sacrifice, to take the punishment for our sins.'."
-      },
-      {
-        "id": "1jn-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 John 4:12?",
-        "options": [
-          "“If anyone says clearly that Jesus is the Son...”",
-          "“We are able to love God and other people...”",
-          "“Nobody has ever seen God. But, if we love each other,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Nobody has ever seen God. But, if we love each other,...”",
-        "reference": "1 John 4:12",
-        "explanation": "1 John 4:12 records: 'Nobody has ever seen God. But, if we love each other, it shows that God lives in us. As a result, we can love people completely, in the same way that God loves us.'."
-      },
-      {
-        "id": "1jn-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 John 4:14?",
-        "options": [
-          "“That is how we are able to love other...”",
-          "“My friends, do not believe everyone who says that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“God the Father sent his Son to come into the world....”"
+          "Christians must be ready for Christ to return",
+          "God's message is like a lamp that gives light",
+          "Saul teaches people in Damascus about Jesus",
+          "God is love so Christians must love each other"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“God the Father sent his Son to come into the world....”",
-        "reference": "1 John 4:14",
-        "explanation": "1 John 4:14 records: 'God the Father sent his Son to come into the world. God sent him to save the people of the world from their sins. We apostles have seen that this is true. So now we are telling people about it.'."
-      },
-      {
-        "id": "1jn-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 John 4:16?",
-        "options": [
-          "“So we know the kind of love that God has for...”",
-          "“We are able to love God and other people...”",
-          "“How do you know whether a person has God's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So we know the kind of love that God has for...”",
-        "reference": "1 John 4:16",
-        "explanation": "1 John 4:16 records: 'So we know the kind of love that God has for us. We believe that God has put that love in us. God's nature is love. So, if someone continues to love other people, he is living together with God. And God lives in him.'."
-      },
-      {
-        "id": "1jn-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 John 4:18?",
-        "options": [
-          "“My friends, do not believe everyone who says that...”",
-          "“If we really love God, we will not be afraid of...”",
-          "“My little children, you belong to God. You have...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“If we really love God, we will not be afraid of...”",
-        "reference": "1 John 4:18",
-        "explanation": "1 John 4:18 records: 'If we really love God, we will not be afraid of him. We cannot love him completely and also be afraid. We would only be afraid of God if we thought that he would punish us. So, if someone is afraid that God will punish them, it shows that they do not completely know God's love.'."
+        "correctAnswer": "God is love so Christians must love each other",
+        "reference": "1 John 4:7–21",
+        "explanation": "Following the Holy Spirit and false spirits, the chapter moves to God is love so Christians must love each other."
       }
     ],
     "5": [
       {
         "id": "1jn-5-q1",
         "questionNumber": 1,
-        "question": "According to 1 John 5:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 1 John Chapter 5 begin?",
         "options": [
-          "It records: “Everyone who believes that Jesus is God's Messiah has become a ch...”",
-          "It begins with a prayer of thanksgiving for deliverance in 1 John",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The time for God to judge people is like a harvest",
+          "Believe in Jesus Christ and obey God",
+          "John baptizes Jesus and Satan tests Jesus",
+          "God has raised Christians to live a new life"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Everyone who believes that Jesus is God's Messiah has become a ch...”",
-        "reference": "1 John 5:1",
-        "explanation": "The chapter begins directly with the statement: 'Everyone who believes that Jesus is God's Messiah has become a child of God. And if we love God, our Father, we will love his other children too.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Believe in Jesus Christ and obey God",
+        "reference": "1 John 5:1–12",
+        "explanation": "1 John Chapter 5 opens with \"Believe in Jesus Christ and obey God\"."
       },
       {
         "id": "1jn-5-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 1 John 5:2?",
+        "question": "In 1 John 5:1 (Believe in Jesus Christ and obey God), what teaching or encouragement is given?",
         "options": [
-          "“It is only people who believe that Jesus is...”",
-          "“How do we know that we love God's children? We know...”",
-          "“We believe people who tell us about things that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Then they will know what things are right",
+          "John himself was not that light",
+          "Everyone who believes that Jesus is God's Messiah has become a child of God",
+          "There were wild animals with Jesus in the wilderness"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“How do we know that we love God's children? We know...”",
-        "reference": "1 John 5:2",
-        "explanation": "1 John 5:2 records: 'How do we know that we love God's children? We know it when we love God and we do what he tells us to do.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Everyone who believes that Jesus is God's Messiah has become a child of God",
+        "reference": "1 John 5:1",
+        "explanation": "1 John 5:1 notes: everyone who believes that Jesus is God's Messiah has become a child of God."
       },
       {
         "id": "1jn-5-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 1 John 5:4?",
+        "question": "In 1 John 5:2 (Believe in Jesus Christ and obey God), what teaching or encouragement is given?",
         "options": [
-          "“So there are three things that show us clearly...”",
-          "“This is what God has told us: God has...”",
-          "“Because we have become God's children, we can live in a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "How do we know that we love God's children?",
+          "Anyone who does that belongs to God the Father and to his Son, Jesus",
+          "But if someone hates other believers, he is still living in a bad way",
+          "But he fell down in that field and he died"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Because we have become God's children, we can live in a...”",
-        "reference": "1 John 5:4",
-        "explanation": "1 John 5:4 records: 'Because we have become God's children, we can live in a good way. We can refuse to live like people who belong to this world. We are able to win against the wrong ways of this world because we trust Jesus Christ.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "How do we know that we love God's children?",
+        "reference": "1 John 5:2",
+        "explanation": "1 John 5:2 notes: how do we know that we love God's children?."
       },
       {
         "id": "1jn-5-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 1 John 5:6?",
+        "question": "In 1 John 5:3 (Believe in Jesus Christ and obey God), what teaching or encouragement is given?",
         "options": [
-          "“We believe people who tell us about things that...”",
-          "“I write these things to you who believe that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Jesus Christ is the one who came into the world. John...”"
+          "There were wild animals with Jesus in the wilderness",
+          "God is able to make all things happen just like he decides",
+          "When Onesimus ran away from you, perhaps God let that happen",
+          "Because, if we really love God, we will obey his commands"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Jesus Christ is the one who came into the world. John...”",
-        "reference": "1 John 5:6",
-        "explanation": "1 John 5:6 records: 'Jesus Christ is the one who came into the world. John baptized Jesus in water. When Jesus died, his blood poured out. God showed that Jesus is his Son with the water and with the blood. It was not only with the water of Jesus' baptism. It was also with the blood of his death. God's Holy Spirit also shows us that Jesus is God's Son. The Holy Spirit always says what is true.'."
+        "correctAnswer": "Because, if we really love God, we will obey his commands",
+        "reference": "1 John 5:3",
+        "explanation": "1 John 5:3 notes: because, if we really love God, we will obey his commands."
       },
       {
         "id": "1jn-5-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 1 John 5:8?",
+        "question": "In 1 John Chapter 5, what happens after \"Believe in Jesus Christ and obey God\"?",
         "options": [
-          "“Those things are the Holy Spirit, the water of Jesus' baptism...”",
-          "“This is what God has told us: God has...”",
-          "“Since we know that, we also know that God...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Those things are the Holy Spirit, the water of Jesus' baptism...”",
-        "reference": "1 John 5:8",
-        "explanation": "1 John 5:8 records: 'Those things are the Holy Spirit, the water of Jesus' baptism and the blood of his death on the cross. These all show us the same thing, that Jesus came from God.'."
-      },
-      {
-        "id": "1jn-5-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 1 John 5:10?",
-        "options": [
-          "“I write these things to you who believe that...”",
-          "“Anyone who believes in Jesus, the Son of God, will know...”",
-          "“Any wrong thing that a person does is sin....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Anyone who believes in Jesus, the Son of God, will know...”",
-        "reference": "1 John 5:10",
-        "explanation": "1 John 5:10 records: 'Anyone who believes in Jesus, the Son of God, will know that what God says is true. But anyone who does not believe God is saying that God tells lies. He does not believe the message that God has told us clearly about his Son.'."
-      },
-      {
-        "id": "1jn-5-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 1 John 5:12?",
-        "options": [
-          "“Since we know that, we also know that God...”",
-          "“We know that we belong to God. We know...”",
-          "“So whoever belongs to the Son has this true life. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Jesus teaches about bad thoughts",
+          "God's message helps us to grow strong as believers",
+          "People who believe in Jesus have true life with God",
+          "Jesus teaches about valuable things in heaven"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“So whoever belongs to the Son has this true life. But...”",
-        "reference": "1 John 5:12",
-        "explanation": "1 John 5:12 records: 'So whoever belongs to the Son has this true life. But anyone who does not belong to the Son of God does not have this true life.'."
-      },
-      {
-        "id": "1jn-5-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 1 John 5:14?",
-        "options": [
-          "“Any wrong thing that a person does is sin....”",
-          "“Everyone who believes that Jesus is God's Messiah has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Also, we can trust God to help us when we turn...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Also, we can trust God to help us when we turn...”",
-        "reference": "1 John 5:14",
-        "explanation": "1 John 5:14 records: 'Also, we can trust God to help us when we turn to him. We know that he will hear us. When we ask for anything that he wants us to have, he listens to us.'."
-      },
-      {
-        "id": "1jn-5-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 1 John 5:16?",
-        "options": [
-          "“If you see that another Christian is doing something bad, this...”",
-          "“We know that we belong to God. We know...”",
-          "“How do we know that we love God's children?...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“If you see that another Christian is doing something bad, this...”",
-        "reference": "1 John 5:16",
-        "explanation": "1 John 5:16 records: 'If you see that another Christian is doing something bad, this is what you should do. If it is a sin that does not cause death, pray that God will help him. Then God will help that person to live for ever with him. That is for a sin which does not cause death. But there is a sin that causes death. If another Christian does that, I am not saying that you should pray for God to help that person.'."
-      },
-      {
-        "id": "1jn-5-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 1 John 5:18?",
-        "options": [
-          "“Everyone who believes that Jesus is God's Messiah has...”",
-          "“Nobody who has become a child of God continues to do...”",
-          "“Because we have become God's children, we can live...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Nobody who has become a child of God continues to do...”",
-        "reference": "1 John 5:18",
-        "explanation": "1 John 5:18 records: 'Nobody who has become a child of God continues to do wrong things. Instead, the Son of God keeps him safe. Satan cannot do anything against a child of God.'."
+        "correctAnswer": "People who believe in Jesus have true life with God",
+        "reference": "1 John 5:13–21",
+        "explanation": "Following believe in Jesus Christ and obey God, the chapter moves to people who believe in Jesus have true life with God."
       }
     ]
   }

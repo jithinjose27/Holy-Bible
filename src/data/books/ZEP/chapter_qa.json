@@ -1,461 +1,239 @@
 {
+  "book": "Zephaniah",
   "bookId": "ZEP",
-  "bookName": "Zephaniah",
+  "totalChapters": 3,
+  "totalQuestions": 15,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "zep-1-q1",
         "questionNumber": 1,
-        "question": "According to Zephaniah 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Zephaniah Chapter 1 begin?",
         "options": [
-          "It records: “This is the Lord's message, which he gave to Cushi's son, Zephani...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zephaniah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Some Israelite tribes do not chase out the Canaanites",
+          "God will punish Judah",
+          "Eliphaz warns Job again",
+          "Good news about God's future blessing"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This is the Lord's message, which he gave to Cushi's son, Zephani...”",
-        "reference": "Zephaniah 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This is the Lord's message, which he gave to Cushi's son, Zephaniah. Cushi was the son of Gedaliah. Gedaliah was the son of Amariah, and Amariah was the son of Hezekiah. The Lord gave this message to Zephaniah when Josiah ruled Judah as king. Josiah was the son of Amon, king of Judah.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God will punish Judah",
+        "reference": "Zephaniah 1:1–13",
+        "explanation": "Zephaniah Chapter 1 opens with \"God will punish Judah\"."
       },
       {
         "id": "zep-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zephaniah 1:2?",
+        "question": "During \"God will punish Judah\" (Zephaniah 1:3), what takes place?",
         "options": [
-          "“I will destroy the people who worship the sun,...”",
-          "“The Lord says, ‘I will destroy everything that is on the earth.”",
-          "“At that time, I will also punish everyone who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lord helped the men of Judah so that they took the towns in the hill country for themselves",
+          "I will destroy people and animals",
+          "Only wild animals will eat the fruit from those trees",
+          "You mountains of Gilboa, may there be no rain or dew on you now"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord says, ‘I will destroy everything that is on the earth.”",
-        "reference": "Zephaniah 1:2",
-        "explanation": "Zephaniah 1:2 records: 'The Lord says, ‘I will destroy everything that is on the earth.'."
+        "correctAnswer": "I will destroy people and animals",
+        "reference": "Zephaniah 1:3",
+        "explanation": "Zephaniah 1:3 notes: I will destroy people and animals."
       },
       {
         "id": "zep-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zephaniah 1:3?",
+        "question": "During \"God will punish Judah\" (Zephaniah 1:4), what takes place?",
         "options": [
-          "“I will destroy those people who have turned away...”",
-          "“The Lord says, ‘On that day, you will hear...”",
-          "“I will destroy people and animals. I will destroy the birds...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Solomon brought his horses from Egypt and from Kue",
+          "I will remove from these places everyone who serves the false god Baal",
+          "Unless the Lord Almighty had left some of us alive, we would have become like Sodom",
+          "Everyone can see that Jerusalem has become an unclean place"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I will destroy people and animals. I will destroy the birds...”",
-        "reference": "Zephaniah 1:3",
-        "explanation": "Zephaniah 1:3 records: 'I will destroy people and animals. I will destroy the birds in the sky. and the fish in the sea. I will remove all the wicked people who cause trouble. Yes, I will remove all the people who live on the earth. No one will remain.’ That is what the Lord says.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "I will remove from these places everyone who serves the false god Baal",
+        "reference": "Zephaniah 1:4",
+        "explanation": "Zephaniah 1:4 notes: I will remove from these places everyone who serves the false god Baal."
       },
       {
         "id": "zep-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zephaniah 1:4?",
+        "question": "In Zephaniah Chapter 1, what happens after \"God will punish Judah\"?",
         "options": [
-          "“Be quiet and listen to the Lord God! The...”",
-          "“Weep, you people who live near Jerusalem's market! All...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“‘I will attack Judah and the people who live in Jerusalem....”"
+          "God rescues Daniel from the lions",
+          "Offerings for a priest's sins",
+          "God accuses his people",
+          "The great day of punishment will soon come"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“‘I will attack Judah and the people who live in Jerusalem....”",
-        "reference": "Zephaniah 1:4",
-        "explanation": "Zephaniah 1:4 records: '‘I will attack Judah and the people who live in Jerusalem. I will remove from these places everyone who serves the false god Baal. I will remove all Baal's priests. Nobody will remember them any more.'."
+        "correctAnswer": "The great day of punishment will soon come",
+        "reference": "Zephaniah 1:14–18",
+        "explanation": "Following God will punish Judah, the chapter moves to the great day of punishment will soon come."
       },
       {
         "id": "zep-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zephaniah 1:5?",
+        "question": "In Zephaniah 1:15, why will people be very upset?",
         "options": [
-          "“I will destroy the people who worship the sun, the moon...”",
-          "“The Lord says, ‘When the day comes for me...”",
-          "“At that time, I will use lamps to find...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I will destroy the people who worship the sun, the moon...”",
-        "reference": "Zephaniah 1:5",
-        "explanation": "Zephaniah 1:5 records: 'I will destroy the people who worship the sun, the moon and the stars. They stand on their roofs to do that. Some people promise to be faithful to me, but they also worship their god Molech. So I will destroy those people too.'."
-      },
-      {
-        "id": "zep-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zephaniah 1:6?",
-        "options": [
-          "“At that time, I will also punish everyone who...”",
-          "“I will destroy those people who have turned away from me,...”",
-          "“But their enemies will take away their valuable things....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I will destroy those people who have turned away from me,...”",
-        "reference": "Zephaniah 1:6",
-        "explanation": "Zephaniah 1:6 records: 'I will destroy those people who have turned away from me, the Lord. They do not ask me for help or advice.’'."
-      },
-      {
-        "id": "zep-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zephaniah 1:7?",
-        "options": [
-          "“The Lord says, ‘On that day, you will hear...”",
-          "“The great day of the Lord will soon be...”",
-          "“Be quiet and listen to the Lord God! The day of...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Because of the mould",
+          "You are very kind, you did not turn away from them or destroy them",
+          "Because of the trouble that comes to them",
+          "Because of our sins and the evil things that our ancestors did, other people insult us"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Be quiet and listen to the Lord God! The day of...”",
-        "reference": "Zephaniah 1:7",
-        "explanation": "Zephaniah 1:7 records: 'Be quiet and listen to the Lord God! The day of the Lord will soon come. The Lord is ready to offer Judah's people as a sacrifice. He has chosen their enemies to do this.'."
-      },
-      {
-        "id": "zep-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zephaniah 1:8?",
-        "options": [
-          "“Weep, you people who live near Jerusalem's market! All...”",
-          "“It will be a day when God shows his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord says, ‘When the day comes for me to offer...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord says, ‘When the day comes for me to offer...”",
-        "reference": "Zephaniah 1:8",
-        "explanation": "Zephaniah 1:8 records: 'The Lord says, ‘When the day comes for me to offer that sacrifice, I will punish Judah's leaders and the king's sons. I will punish everyone who wears the clothes of foreign people.'."
-      },
-      {
-        "id": "zep-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zephaniah 1:9?",
-        "options": [
-          "“At that time, I will also punish everyone who worships foreign...”",
-          "“At that time, I will use lamps to find...”",
-          "“There will be the loud noise of trumpets. Soldiers...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“At that time, I will also punish everyone who worships foreign...”",
-        "reference": "Zephaniah 1:9",
-        "explanation": "Zephaniah 1:9 records: 'At that time, I will also punish everyone who worships foreign gods. I will punish those who rob other people to fill their master's house with valuable things. They are cruel people who tell lies.’'."
-      },
-      {
-        "id": "zep-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zephaniah 1:10?",
-        "options": [
-          "“But their enemies will take away their valuable things....”",
-          "“The Lord says, ‘On that day, you will hear people at...”",
-          "“The Lord says, ‘I will cause people to suffer...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord says, ‘On that day, you will hear people at...”",
-        "reference": "Zephaniah 1:10",
-        "explanation": "Zephaniah 1:10 records: 'The Lord says, ‘On that day, you will hear people at the Fish Gate. They will be shouting because they are afraid. People will be crying loudly in the new part of Jerusalem. There will be loud noises in the hills around the city.'."
+        "correctAnswer": "Because of the trouble that comes to them",
+        "reference": "Zephaniah 1:15",
+        "explanation": "Zephaniah 1:15 explains that this happened because of the trouble that comes to them."
       }
     ],
     "2": [
       {
         "id": "zep-2-q1",
         "questionNumber": 1,
-        "question": "According to Zephaniah 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Zephaniah Chapter 2 begin?",
         "options": [
-          "It records: “Come together! Yes, come together now! You are a nation of people...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zephaniah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God's people should turn back to him",
+          "The Jews' enemies try to stop work on Jerusalem's walls",
+          "David sleeps with Uriah's wife Bathsheba",
+          "The great day when God will judge people"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Come together! Yes, come together now! You are a nation of people...”",
-        "reference": "Zephaniah 2:1",
-        "explanation": "The chapter begins directly with the statement: 'Come together! Yes, come together now! You are a nation of people who should be ashamed of yourselves.'."
+        "correctAnswer": "God's people should turn back to him",
+        "reference": "Zephaniah 2:1–3",
+        "explanation": "Zephaniah Chapter 2 opens with \"God's people should turn back to him\"."
       },
       {
         "id": "zep-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zephaniah 2:2?",
+        "question": "During \"God's people should turn back to him\" (Zephaniah 2:2), what takes place?",
         "options": [
-          "“Terrible trouble will come to you people who came...”",
-          "“The Lord has decided the day for your punishment, so come...”",
-          "“The Lord Almighty, Israel's God, says, ‘I promise this,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "But I, the Lord, brought you to a good land",
+          "Everyone who sees that place will laugh at it",
+          "The Lord has decided the day for your punishment, so come together before it happens",
+          "Even if I did marry a man immediately, when might I give birth to sons?"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord has decided the day for your punishment, so come...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "The Lord has decided the day for your punishment, so come together before it happens",
         "reference": "Zephaniah 2:2",
-        "explanation": "Zephaniah 2:2 records: 'The Lord has decided the day for your punishment, so come together before it happens. It will happen very quickly, as wind blows away chaff. The Lord's great anger will suddenly hit you. Do something before that day arrives!'."
+        "explanation": "Zephaniah 2:2 notes: the Lord has decided the day for your punishment, so come together before it happens."
       },
       {
         "id": "zep-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zephaniah 2:3?",
+        "question": "In Zephaniah Chapter 2, what happens right after \"God's people should turn back to him\"?",
         "options": [
-          "“Your land beside the sea will become fields where...”",
-          "“God will punish the people of Moab and Ammon...”",
-          "“Turn to the Lord, all you humble people of Judah who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God will destroy the Philistines",
+          "A prayer for help to understand God's ways",
+          "Jeremiah complains to God about wicked people",
+          "Job hopes for good things to come"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Turn to the Lord, all you humble people of Judah who...”",
-        "reference": "Zephaniah 2:3",
-        "explanation": "Zephaniah 2:3 records: 'Turn to the Lord, all you humble people of Judah who obey his commands. Do things that are good and right and be humble. Then perhaps the Lord will protect you from his punishment, on the day of his great anger.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "God will destroy the Philistines",
+        "reference": "Zephaniah 2:4–7",
+        "explanation": "After God's people should turn back to him, the narrative moves to God will destroy the Philistines."
       },
       {
         "id": "zep-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zephaniah 2:4?",
+        "question": "In Zephaniah Chapter 2, what happens right after \"God will destroy the Philistines\"?",
         "options": [
-          "“The land will belong to the people of Judah's...”",
-          "“The Lord will cause them to be very afraid....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“No people will remain in Gaza. Ashkelon will become a heap...”"
+          "Saul becomes the first king of Israel",
+          "God promises to punish the Assyrians",
+          "God will punish Moab and Ammon",
+          "Some men in Anathoth want to kill Jeremiah"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“No people will remain in Gaza. Ashkelon will become a heap...”",
-        "reference": "Zephaniah 2:4",
-        "explanation": "Zephaniah 2:4 records: 'No people will remain in Gaza. Ashkelon will become a heap of stones. Enemies will chase out the people of Ashdod in one morning. They will also destroy Ekron.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God will punish Moab and Ammon",
+        "reference": "Zephaniah 2:8–11",
+        "explanation": "After God will destroy the Philistines, the narrative moves to God will punish Moab and Ammon."
       },
       {
         "id": "zep-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zephaniah 2:5?",
+        "question": "Which event brings Zephaniah Chapter 2 to a close?",
         "options": [
-          "“Terrible trouble will come to you people who came from Crete,...”",
-          "“The Lord says, ‘I have heard the people of...”",
-          "“The Lord will also punish you people of Ethiopia....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God will punish Ethiopia and Assyria",
+          "God will destroy Jerusalem's enemies",
+          "Job hopes for good things to come",
+          "God accuses the Israelites"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Terrible trouble will come to you people who came from Crete,...”",
-        "reference": "Zephaniah 2:5",
-        "explanation": "Zephaniah 2:5 records: 'Terrible trouble will come to you people who came from Crete, you people who live beside the sea! The Lord has spoken against you, Philistines who live in the land of Canaan! He says, ‘I will destroy everyone who lives there!’'."
-      },
-      {
-        "id": "zep-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zephaniah 2:6?",
-        "options": [
-          "“The Lord Almighty, Israel's God, says, ‘I promise this,...”",
-          "“Your land beside the sea will become fields where shepherds feed...”",
-          "“The Lord will attack the people who live in...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Your land beside the sea will become fields where shepherds feed...”",
-        "reference": "Zephaniah 2:6",
-        "explanation": "Zephaniah 2:6 records: 'Your land beside the sea will become fields where shepherds feed their sheep. They will have safe places there for their sheep and goats.'."
-      },
-      {
-        "id": "zep-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zephaniah 2:7?",
-        "options": [
-          "“God will punish the people of Moab and Ammon...”",
-          "“Sheep, goats and cows will lie down there, as...”",
-          "“The land will belong to the people of Judah's tribe who...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The land will belong to the people of Judah's tribe who...”",
-        "reference": "Zephaniah 2:7",
-        "explanation": "Zephaniah 2:7 records: 'The land will belong to the people of Judah's tribe who are still alive. They will live safely there. They will use the houses in Ashkelon as places to rest in the evening. The Lord, their God, will take care of them. He will give them success again.'."
-      },
-      {
-        "id": "zep-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zephaniah 2:8?",
-        "options": [
-          "“The Lord will cause them to be very afraid....”",
-          "“Come together! Yes, come together now! You are a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord says, ‘I have heard the people of Moab and...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord says, ‘I have heard the people of Moab and...”",
-        "reference": "Zephaniah 2:8",
-        "explanation": "Zephaniah 2:8 records: 'The Lord says, ‘I have heard the people of Moab and the people of Ammon. They have insulted my people and they have laughed at them. They have boasted that they would attack my people's land and take it for themselves.’'."
-      },
-      {
-        "id": "zep-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zephaniah 2:9?",
-        "options": [
-          "“The Lord Almighty, Israel's God, says, ‘I promise this, as surely...”",
-          "“The Lord will also punish you people of Ethiopia....”",
-          "“Come together! Yes, come together now! You are a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord Almighty, Israel's God, says, ‘I promise this, as surely...”",
-        "reference": "Zephaniah 2:9",
-        "explanation": "Zephaniah 2:9 records: 'The Lord Almighty, Israel's God, says, ‘I promise this, as surely as I live. I will cause Moab and Ammon to become like the cities of Sodom and Gomorrah. Weeds will cover the land. People will dig salt out of the ground. It will become a wilderness for ever. My people who are still alive will take the land for themselves. They will keep all the valuable things.’'."
-      },
-      {
-        "id": "zep-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zephaniah 2:10?",
-        "options": [
-          "“The Lord will attack the people who live in...”",
-          "“God will punish the people of Moab and Ammon as they...”",
-          "“The Lord has decided the day for your punishment,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God will punish the people of Moab and Ammon as they...”",
-        "reference": "Zephaniah 2:10",
-        "explanation": "Zephaniah 2:10 records: 'God will punish the people of Moab and Ammon as they deserve. They have been very proud people. They have laughed at the people who belong to the Lord Almighty.'."
+        "correctAnswer": "God will punish Ethiopia and Assyria",
+        "reference": "Zephaniah 2:12–15",
+        "explanation": "The final section of Zephaniah Chapter 2 covers God will punish Ethiopia and Assyria."
       }
     ],
     "3": [
       {
         "id": "zep-3-q1",
         "questionNumber": 1,
-        "question": "According to Zephaniah 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does Zephaniah Chapter 3 begin?",
         "options": [
-          "It records: “Terrible trouble will come to this city! It is a dirty, wicked pl...”",
-          "It begins with a prayer of thanksgiving for deliverance in Zephaniah",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "The work of Merari's clan",
+          "God will punish Jerusalem",
+          "King Ahaziah rules Judah",
+          "Rules about a person who has become well again"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Terrible trouble will come to this city! It is a dirty, wicked pl...”",
-        "reference": "Zephaniah 3:1",
-        "explanation": "The chapter begins directly with the statement: 'Terrible trouble will come to this city! It is a dirty, wicked place, full of cruel people.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "God will punish Jerusalem",
+        "reference": "Zephaniah 3:1–8",
+        "explanation": "Zephaniah Chapter 3 opens with \"God will punish Jerusalem\"."
       },
       {
         "id": "zep-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in Zephaniah 3:2?",
+        "question": "During \"God will punish Jerusalem\" (Zephaniah 3:2), what takes place?",
         "options": [
-          "“But the Lord is in the city and he...”",
-          "“The people of the city do not obey any laws. They...”",
-          "“‘At that time, I will change people so that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Elkanah was the son of Jeroham",
+          "The people of the city do not obey any laws",
+          "But each of them had four faces and four wings",
+          "There he found a ship that was ready to sail to Tarshish"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“The people of the city do not obey any laws. They...”",
+        "correctAnswer": "The people of the city do not obey any laws",
         "reference": "Zephaniah 3:2",
-        "explanation": "Zephaniah 3:2 records: 'The people of the city do not obey any laws. They do not listen to advice. They do not trust in the Lord. They do not ask their God to help them.'."
+        "explanation": "Zephaniah 3:2 notes: the people of the city do not obey any laws."
       },
       {
         "id": "zep-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in Zephaniah 3:4?",
+        "question": "During \"God will punish Jerusalem\" (Zephaniah 3:3), what takes place?",
         "options": [
-          "“I thought, “Now you people of Jerusalem will respect...”",
-          "“At that time, you people of Jerusalem will not...”",
-          "“The city's prophets are proud people that nobody can trust. Its...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Two wings of each living thing touched the wings of the living things on each side of them",
+          "The city's rulers roar like lions to make people afraid",
+          "Jonathan's dead body lies on Gilboa's hills",
+          "When Jonathan shot arrows from his bow, his enemies fell to the ground, dead"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“The city's prophets are proud people that nobody can trust. Its...”",
-        "reference": "Zephaniah 3:4",
-        "explanation": "Zephaniah 3:4 records: 'The city's prophets are proud people that nobody can trust. Its priests do not obey God's laws. They cause God's temple to be an unclean place.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "The city's rulers roar like lions to make people afraid",
+        "reference": "Zephaniah 3:3",
+        "explanation": "Zephaniah 3:3 notes: the city's rulers roar like lions to make people afraid."
       },
       {
         "id": "zep-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in Zephaniah 3:6?",
+        "question": "In Zephaniah Chapter 3, what happens right after \"God will punish Jerusalem\"?",
         "options": [
-          "“‘At that time, I will change people so that...”",
-          "“The Israelites who remain will be honest people. They...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“The Lord says, ‘I have destroyed nations. I have knocked down...”"
+          "King Xerxes gives great honour to Mordecai",
+          "The Israelites travelled in the desert for 40 years",
+          "God will bring people together to worship him",
+          "Think before you make a promise to God"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“The Lord says, ‘I have destroyed nations. I have knocked down...”",
-        "reference": "Zephaniah 3:6",
-        "explanation": "Zephaniah 3:6 records: 'The Lord says, ‘I have destroyed nations. I have knocked down the strong walls and towers of their cities. I have caused their streets to be empty, with no people in them. Nobody lives in their cities any more.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "God will bring people together to worship him",
+        "reference": "Zephaniah 3:9–13",
+        "explanation": "After God will punish Jerusalem, the narrative moves to God will bring people together to worship him."
       },
       {
         "id": "zep-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in Zephaniah 3:8?",
+        "question": "Which event brings Zephaniah Chapter 3 to a close?",
         "options": [
-          "“So you must wait for me to act. Wait for the...”",
-          "“At that time, you people of Jerusalem will not...”",
-          "“The Lord has taken away the punishment that you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“So you must wait for me to act. Wait for the...”",
-        "reference": "Zephaniah 3:8",
-        "explanation": "Zephaniah 3:8 records: 'So you must wait for me to act. Wait for the day when I will show who is right. I have decided to bring together nations and kingdoms. Then I will punish them with my great anger. I will be so angry that I destroy the whole earth, like a fire that destroys everything.’ That is what the Lord says.'."
-      },
-      {
-        "id": "zep-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in Zephaniah 3:10?",
-        "options": [
-          "“The Israelites who remain will be honest people. They...”",
-          "“My people who now live far away, beyond the rivers of...”",
-          "“The Lord, your God, is with you. He is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Naomi's husband and her sons all die",
+          "God will take care of his people",
+          "God answers prayer",
+          "Job says that his friends are not helping him"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“My people who now live far away, beyond the rivers of...”",
-        "reference": "Zephaniah 3:10",
-        "explanation": "Zephaniah 3:10 records: 'My people who now live far away, beyond the rivers of Ethiopia, will bring offerings to me.'."
-      },
-      {
-        "id": "zep-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in Zephaniah 3:12?",
-        "options": [
-          "“The Lord has taken away the punishment that you...”",
-          "“Listen to me! At that time, I will punish...”",
-          "“But I will leave a group of poor and humble people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But I will leave a group of poor and humble people...”",
-        "reference": "Zephaniah 3:12",
-        "explanation": "Zephaniah 3:12 records: 'But I will leave a group of poor and humble people among you. They will trust me, the Lord, to keep them safe.'."
-      },
-      {
-        "id": "zep-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in Zephaniah 3:14?",
-        "options": [
-          "“The Lord, your God, is with you. He is...”",
-          "“Terrible trouble will come to this city! It is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Be happy and sing, you people of Zion! Yes, shout aloud,...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Be happy and sing, you people of Zion! Yes, shout aloud,...”",
-        "reference": "Zephaniah 3:14",
-        "explanation": "Zephaniah 3:14 records: 'Be happy and sing, you people of Zion! Yes, shout aloud, you people of Israel! People of Jerusalem, use everything in you to show how happy you are!'."
-      },
-      {
-        "id": "zep-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in Zephaniah 3:16?",
-        "options": [
-          "“On that day, people will say to Jerusalem, ‘Do not be...”",
-          "“Listen to me! At that time, I will punish...”",
-          "“The city's rulers roar like lions to make people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“On that day, people will say to Jerusalem, ‘Do not be...”",
-        "reference": "Zephaniah 3:16",
-        "explanation": "Zephaniah 3:16 records: 'On that day, people will say to Jerusalem, ‘Do not be afraid, people of Zion! Do not let fear make you weak!'."
-      },
-      {
-        "id": "zep-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in Zephaniah 3:18?",
-        "options": [
-          "“Terrible trouble will come to this city! It is...”",
-          "“The Lord says, ‘I will bring together those people who were...”",
-          "“But the Lord is in the city and he...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord says, ‘I will bring together those people who were...”",
-        "reference": "Zephaniah 3:18",
-        "explanation": "Zephaniah 3:18 records: 'The Lord says, ‘I will bring together those people who were sad because they could not meet together at the festivals. I will take away the trouble that you have had, and you will no longer feel ashamed.'."
+        "correctAnswer": "God will take care of his people",
+        "reference": "Zephaniah 3:14–20",
+        "explanation": "The final section of Zephaniah Chapter 3 covers God will take care of his people."
       }
     ]
   }

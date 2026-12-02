@@ -57,11 +57,14 @@ export default function ChapterQASection({
     try {
       const saved = JSON.parse(localStorage.getItem('holy_bible_quiz_scores') || '{}');
       const prev = saved[scoreKey] || (bookId === 'GEN' ? saved[String(chapter)] : null);
-      if (!prev || finalScore >= prev.score) {
+      const totalQ = chapterQuestions.length || 1;
+      const newPct = Math.round((finalScore / totalQ) * 100);
+      const prevPct = prev ? (prev.percentage ?? Math.round((prev.score / (prev.total || totalQ)) * 100)) : -1;
+      if (!prev || prev.total !== totalQ || newPct >= prevPct) {
         const record = {
           score: finalScore,
-          total: chapterQuestions.length,
-          percentage: Math.round((finalScore / chapterQuestions.length) * 100),
+          total: totalQ,
+          percentage: newPct,
           updatedAt: new Date().toISOString()
         };
         saved[scoreKey] = record;
@@ -176,7 +179,7 @@ export default function ChapterQASection({
           Chapter Review — Questions and Answers
         </h2>
         <p className="mt-2 text-sm text-stone-600 dark:text-stone-400 max-w-xl mx-auto">
-          Test your comprehension of Genesis Chapter {chapter} with 10 questions grounded directly in the biblical text.
+          Test your comprehension of {bookName} Chapter {chapter} with {chapterQuestions.length} story-based questions grounded directly in the biblical text.
         </p>
 
         {/* Mode Switcher Tabs */}
@@ -201,7 +204,7 @@ export default function ChapterQASection({
             }`}
           >
             <Layers className="w-4 h-4 text-amber-600 dark:text-amber-400" />
-            <span>Study Mode (All 10 Questions)</span>
+            <span>Study Mode (All {chapterQuestions.length} Questions)</span>
           </button>
         </div>
       </div>
@@ -218,7 +221,7 @@ export default function ChapterQASection({
                     Question {currentIndex + 1} of {chapterQuestions.length}
                   </span>
                   <span className="text-xs text-stone-500 dark:text-stone-400">
-                    Genesis {chapter}
+                    {bookName} {chapter}
                   </span>
                   {bestScore && (
                     <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900/40 px-2 py-0.5 rounded">
@@ -375,29 +378,35 @@ export default function ChapterQASection({
                   Quiz Completed!
                 </h3>
                 <p className="text-stone-600 dark:text-stone-400 text-sm mt-1">
-                  You reviewed all 10 questions for Genesis Chapter {chapter}.
+                  You reviewed all {chapterQuestions.length} questions for {bookName} Chapter {chapter}.
                 </p>
               </div>
 
               {/* Score Display Card */}
-              <div className="inline-block p-6 rounded-2xl bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 shadow-sm">
-                <div className="text-4xl sm:text-5xl font-extrabold text-amber-700 dark:text-amber-400">
-                  {score} / 10
-                </div>
-                <div className="text-xs uppercase font-bold tracking-wider text-stone-500 dark:text-stone-400 mt-2">
-                  {Math.round((score / 10) * 100)}% Accuracy
-                </div>
-                <div className="mt-3 text-xs sm:text-sm font-medium text-stone-700 dark:text-stone-300">
-                  {score === 10 && "🌟 Perfect score! Outstanding knowledge of this chapter!"}
-                  {score >= 8 && score < 10 && "👏 Excellent work! You have a strong grasp of Genesis " + chapter + "."}
-                  {score >= 6 && score < 8 && "👍 Good effort! Review the Scripture references to master this chapter."}
-                  {score < 6 && "📖 Keep reading and reflecting on God's Word. Try studying with Study Mode!"}
-                </div>
-                <div className="mt-2.5 pt-2 border-t border-stone-200/60 dark:border-stone-700/60 text-[11px] text-stone-500 dark:text-stone-400 flex items-center justify-center gap-1.5">
-                  <Trophy className="w-3.5 h-3.5 text-amber-500 inline" />
-                  <span>Saved locally to your device for offline progress tracking</span>
-                </div>
-              </div>
+              {(() => {
+                const totalQ = chapterQuestions.length || 1;
+                const accuracy = Math.round((score / totalQ) * 100);
+                return (
+                  <div className="inline-block p-6 rounded-2xl bg-white dark:bg-stone-800 border border-stone-200 dark:border-stone-700 shadow-sm">
+                    <div className="text-4xl sm:text-5xl font-extrabold text-amber-700 dark:text-amber-400">
+                      {score} / {totalQ}
+                    </div>
+                    <div className="text-xs uppercase font-bold tracking-wider text-stone-500 dark:text-stone-400 mt-2">
+                      {accuracy}% Accuracy
+                    </div>
+                    <div className="mt-3 text-xs sm:text-sm font-medium text-stone-700 dark:text-stone-300">
+                      {accuracy === 100 && "🌟 Perfect score! Outstanding knowledge of this chapter!"}
+                      {accuracy >= 80 && accuracy < 100 && `👏 Excellent work! You have a strong grasp of ${bookName} ${chapter}.`}
+                      {accuracy >= 60 && accuracy < 80 && "👍 Good effort! Review the Scripture references to master this chapter."}
+                      {accuracy < 60 && "📖 Keep reading and reflecting on God's Word. Try studying with Study Mode!"}
+                    </div>
+                    <div className="mt-2.5 pt-2 border-t border-stone-200/60 dark:border-stone-700/60 text-[11px] text-stone-500 dark:text-stone-400 flex items-center justify-center gap-1.5">
+                      <Trophy className="w-3.5 h-3.5 text-amber-500 inline" />
+                      <span>Saved locally to your device for offline progress tracking</span>
+                    </div>
+                  </div>
+                );
+              })()}
 
               {/* Action Buttons */}
               <div className="flex flex-wrap items-center justify-center gap-3 pt-4">
@@ -427,7 +436,7 @@ export default function ChapterQASection({
           {/* Study Mode Controls Toolbar */}
           <div className="flex items-center justify-between gap-3 p-3 rounded-xl bg-stone-100 dark:bg-stone-800/60 border border-stone-200 dark:border-stone-800">
             <span className="text-xs font-semibold text-stone-600 dark:text-stone-400">
-              Showing all 10 questions for Genesis {chapter}
+              Showing all {chapterQuestions.length} questions for {bookName} {chapter}
             </span>
             <div className="flex items-center gap-2">
               <button
@@ -553,7 +562,7 @@ export default function ChapterQASection({
           className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold bg-stone-200/60 dark:bg-stone-800 hover:bg-stone-200 dark:hover:bg-stone-700 text-stone-700 dark:text-stone-300 transition cursor-pointer"
         >
           <ArrowUp className="w-3.5 h-3.5" />
-          <span>Back to Top of Genesis {chapter}</span>
+          <span>Back to Top of {bookName} {chapter}</span>
         </button>
       </div>
     </section>

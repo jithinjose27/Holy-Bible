@@ -1,461 +1,239 @@
 {
+  "book": "2 Peter",
   "bookId": "2PE",
-  "bookName": "2 Peter",
+  "totalChapters": 3,
+  "totalQuestions": 15,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "2pe-1-q1",
         "questionNumber": 1,
-        "question": "According to 2 Peter 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Peter Chapter 1 begin?",
         "options": [
-          "It records: “This letter is from me, Simon Peter. I am Jesus Christ's servant ...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Peter",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Peter writes his second letter to Christians",
+          "Christians should pray for all people",
+          "Paul writes to the Christians in Thessalonica",
+          "Jesus makes a man's hand well on the day of rest"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This letter is from me, Simon Peter. I am Jesus Christ's servant ...”",
-        "reference": "2 Peter 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This letter is from me, Simon Peter. I am Jesus Christ's servant and his apostle. I am writing to you people who believe in Jesus Christ, as we do. That is a valuable gift that God has given to us all. He has done this because Jesus is completely good and right. Jesus is the one who saves us. He is the God that we serve.'."
+        "correctAnswer": "Peter writes his second letter to Christians",
+        "reference": "2 Peter 1:1–2",
+        "explanation": "2 Peter Chapter 1 opens with \"Peter writes his second letter to Christians\"."
       },
       {
         "id": "2pe-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Peter 1:2?",
+        "question": "In 2 Peter 1:3, why is this possible?",
         "options": [
-          "“God has done all this to help you. So...”",
-          "“I pray that God will help you and give you peace...”",
-          "“But some people do not live in these good...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The crowd was so angry",
+          "God himself has shown it to them clearly",
+          "God wanted them to do it",
+          "Now we know him"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I pray that God will help you and give you peace...”",
-        "reference": "2 Peter 1:2",
-        "explanation": "2 Peter 1:2 records: 'I pray that God will help you and give you peace in your minds more and more. You will grow as believers because you know God and you know Jesus, our Lord.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Now we know him",
+        "reference": "2 Peter 1:3",
+        "explanation": "2 Peter 1:3 explains that this is possible because now we know him."
       },
       {
         "id": "2pe-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Peter 1:4?",
+        "question": "In 2 Peter Chapter 1, what happens right after \"Peter writes his second letter to Christians\"?",
         "options": [
-          "“You should not only please God, but you should...”",
-          "“Then God will bring you safely into the kingdom...”",
-          "“Because of this, God has promised that he will do very...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Christians should obey ruling powers",
+          "Paul warns Christians not to believe in special rules",
+          "God's Holy Spirit gives new life",
+          "God has given us everything we need to grow as believers"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Because of this, God has promised that he will do very...”",
-        "reference": "2 Peter 1:4",
-        "explanation": "2 Peter 1:4 records: 'Because of this, God has promised that he will do very great and valuable things for us. As a result, you can do what is right, like God does. The people who belong to this world want to do bad things. Those bad things make them become worse and worse. But God gives you the power to be free from all that.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "God has given us everything we need to grow as believers",
+        "reference": "2 Peter 1:3–15",
+        "explanation": "After Peter writes his second letter to Christians, the narrative moves to God has given us everything we need to grow as believers."
       },
       {
         "id": "2pe-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Peter 1:6?",
+        "question": "In 2 Peter Chapter 1, what happens right after \"God has given us everything we need to grow as believers\"?",
         "options": [
-          "“But some people do not live in these good...”",
-          "“While I am still alive on this earth I...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Then you should learn to control yourselves properly. That is not...”"
+          "Peter himself saw how great Christ is",
+          "John writes the truth about Jesus",
+          "God makes his home with believers",
+          "God's kingdom is like seeds that grow into plants"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Then you should learn to control yourselves properly. That is not...”",
-        "reference": "2 Peter 1:6",
-        "explanation": "2 Peter 1:6 records: 'Then you should learn to control yourselves properly. That is not all. You should also learn to be patient and brave. And you should live in a way that pleases God.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Peter himself saw how great Christ is",
+        "reference": "2 Peter 1:16–17",
+        "explanation": "After God has given us everything we need to grow as believers, the narrative moves to Peter himself saw how great Christ is."
       },
       {
         "id": "2pe-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Peter 1:8?",
+        "question": "Which event brings 2 Peter Chapter 1 to a close?",
         "options": [
-          "“You should continue to grow as believers in all these ways....”",
-          "“Then God will bring you safely into the kingdom...”",
-          "“After I am no longer with you, I want...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God used the prophets to speak his message",
+          "Paul writes to Christians in Galatia",
+          "Jesus is God's complete message about himself",
+          "Jesus teaches about valuable things in heaven"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“You should continue to grow as believers in all these ways....”",
-        "reference": "2 Peter 1:8",
-        "explanation": "2 Peter 1:8 records: 'You should continue to grow as believers in all these ways. Then it will show that you really know our Lord Jesus Christ. People will see that your life has good results.'."
-      },
-      {
-        "id": "2pe-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Peter 1:10?",
-        "options": [
-          "“While I am still alive on this earth I...”",
-          "“So, my friends, try very much to live in a way...”",
-          "“We were with him on the holy mountain when...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So, my friends, try very much to live in a way...”",
-        "reference": "2 Peter 1:10",
-        "explanation": "2 Peter 1:10 records: 'So, my friends, try very much to live in a way that pleases God. God has chosen you to be his own people. Show that you really do belong to him! If you do these things, you will never turn away from God.'."
-      },
-      {
-        "id": "2pe-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Peter 1:12?",
-        "options": [
-          "“After I am no longer with you, I want...”",
-          "“We also have the prophets' messages from long ago....”",
-          "“You already know these things. You know that they are completely...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“You already know these things. You know that they are completely...”",
-        "reference": "2 Peter 1:12",
-        "explanation": "2 Peter 1:12 records: 'You already know these things. You know that they are completely true. But because they are important, I will continue to tell you about them again and again.'."
-      },
-      {
-        "id": "2pe-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Peter 1:14?",
-        "options": [
-          "“We were with him on the holy mountain when...”",
-          "“This letter is from me, Simon Peter. I am...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I know that I will die soon. Our Lord Jesus Christ...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I know that I will die soon. Our Lord Jesus Christ...”",
-        "reference": "2 Peter 1:14",
-        "explanation": "2 Peter 1:14 records: 'I know that I will die soon. Our Lord Jesus Christ has shown me that clearly.'."
-      },
-      {
-        "id": "2pe-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Peter 1:16?",
-        "options": [
-          "“We told you that our Lord Jesus Christ is powerful. We...”",
-          "“We also have the prophets' messages from long ago....”",
-          "“God is very powerful because he is God. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“We told you that our Lord Jesus Christ is powerful. We...”",
-        "reference": "2 Peter 1:16",
-        "explanation": "2 Peter 1:16 records: 'We told you that our Lord Jesus Christ is powerful. We also told you that he will return to earth again. We were not telling you false stories that came from people's clever ideas. Instead, we were telling you what we ourselves had seen. We ourselves saw that the Lord Jesus is very great.'."
-      },
-      {
-        "id": "2pe-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Peter 1:18?",
-        "options": [
-          "“This letter is from me, Simon Peter. I am...”",
-          "“We also have the prophets' messages from long ago. They show...”",
-          "“God has done all this to help you. So...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“We also have the prophets' messages from long ago. They show...”",
-        "reference": "2 Peter 1:18",
-        "explanation": "2 Peter 1:18 records: 'We also have the prophets' messages from long ago. They show us very clearly that these things are true. The prophets' words are like a light that shines in a dark place. That light continues to shine in the dark until the dawn comes. So you need to think about those messages carefully. Then the morning star will rise at dawn and it will bring light deep inside you.'."
+        "correctAnswer": "God used the prophets to speak his message",
+        "reference": "2 Peter 1:19–21",
+        "explanation": "The final section of 2 Peter Chapter 1 covers God used the prophets to speak his message."
       }
     ],
     "2": [
       {
         "id": "2pe-2-q1",
         "questionNumber": 1,
-        "question": "According to 2 Peter 2:1, what is the opening statement or setting of this chapter?",
+        "question": "What is the main focus of 2 Peter Chapter 2?",
         "options": [
-          "It records: “Many years ago, there were false prophets among God's people. The...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Peter",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "God will punish false teachers",
+          "Paul is a true apostle who wants to help the church",
+          "Paul explains about Hagar and Sarah",
+          "Jesus explains about the day of rest"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Many years ago, there were false prophets among God's people. The...”",
-        "reference": "2 Peter 2:1",
-        "explanation": "The chapter begins directly with the statement: 'Many years ago, there were false prophets among God's people. They did not speak God's true messages. In the same way, there will also be false teachers among you. They will come among you and they will teach you things that are not true. Their wrong ideas will deceive people. Those false teachers will even speak against the Master, who paid the price for their sins. As a result, they will bring trouble on themselves that quickly destroys them.'."
+        "correctAnswer": "God will punish false teachers",
+        "reference": "2 Peter 2:1–22",
+        "explanation": "2 Peter Chapter 2 centers on God will punish false teachers."
       },
       {
         "id": "2pe-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Peter 2:2?",
+        "question": "In 2 Peter 2:1 (God will punish false teachers), what teaching or encouragement is given?",
         "options": [
-          "“Also, a long time ago, God punished all the...”",
-          "“Many people will believe these false teachers. They will live in...”",
-          "“We know that the Lord God has done all...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "The Lord Jesus himself first spoke that message about how God would save people",
+          "The mother of Simon's wife was ill in bed",
+          "Many years ago, there were false prophets among God's people",
+          "And you should choose leaders of the believers in every town, as I told you"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Many people will believe these false teachers. They will live in...”",
-        "reference": "2 Peter 2:2",
-        "explanation": "2 Peter 2:2 records: 'Many people will believe these false teachers. They will live in a bad way, like the false teachers. As a result, other people will say bad things against God's true way to live.'."
+        "correctAnswerIndex": 2,
+        "correctAnswer": "Many years ago, there were false prophets among God's people",
+        "reference": "2 Peter 2:1",
+        "explanation": "2 Peter 2:1 notes: many years ago, there were false prophets among God's people."
       },
       {
         "id": "2pe-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Peter 2:4?",
+        "question": "In 2 Peter 2:2 (God will punish false teachers), what teaching or encouragement is given?",
         "options": [
-          "“But God saved Lot from danger. Lot was a...”",
-          "“The angels are more powerful than the false teachers...”",
-          "“God even punished the angels who refused to obey him. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "One day, Zechariah's group of priests was working at the temple",
+          "I am always ready to work for God",
+          "Also remember that some angels refused to obey God",
+          "Many people will believe these false teachers"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“God even punished the angels who refused to obey him. He...”",
-        "reference": "2 Peter 2:4",
-        "explanation": "2 Peter 2:4 records: 'God even punished the angels who refused to obey him. He threw them down into the deep hole of hell. He tied them up and he kept them in that completely dark place. They will remain there until the day when God will judge them.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Many people will believe these false teachers",
+        "reference": "2 Peter 2:2",
+        "explanation": "2 Peter 2:2 notes: many people will believe these false teachers."
       },
       {
         "id": "2pe-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Peter 2:6?",
+        "question": "In 2 Peter 2:3 (God will punish false teachers), what teaching or encouragement is given?",
         "options": [
-          "“We know that the Lord God has done all...”",
-          "“They have caused other people to have much trouble....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Later, God punished the people who lived in the cities of...”"
+          "When God comforts us, that helps us to comfort you too",
+          "I am happy when I hear that my children are living like that",
+          "Now, at the proper time, he has made his message clear",
+          "The false teachers want you to give them money"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“Later, God punished the people who lived in the cities of...”",
-        "reference": "2 Peter 2:6",
-        "explanation": "2 Peter 2:6 records: 'Later, God punished the people who lived in the cities of Sodom and Gomorrah. Because they did bad things, God decided to destroy them. He burned those cities completely, so that only ashes remained. When God did that, he showed what will happen to all people who refuse to obey him.'."
+        "correctAnswer": "The false teachers want you to give them money",
+        "reference": "2 Peter 2:3",
+        "explanation": "2 Peter 2:3 notes: the false teachers want you to give them money."
       },
       {
         "id": "2pe-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Peter 2:8?",
+        "question": "In 2 Peter 2:12, why are wild animals born?",
         "options": [
-          "“Lot lived among those bad people. Every day, he saw the...”",
-          "“The angels are more powerful than the false teachers...”",
-          "“These false teachers have left the way which is...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "People can catch them and kill them",
+          "Because of what Christ has done",
+          "You all belong to Christ Jesus",
+          "We have all come to understand what is true"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Lot lived among those bad people. Every day, he saw the...”",
-        "reference": "2 Peter 2:8",
-        "explanation": "2 Peter 2:8 records: 'Lot lived among those bad people. Every day, he saw the bad things that they did. Every day, he heard the bad things that they said. As a result, Lot had much trouble in his mind, because he was a good man.'."
-      },
-      {
-        "id": "2pe-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Peter 2:10?",
-        "options": [
-          "“They have caused other people to have much trouble....”",
-          "“God will certainly punish those people who want to enjoy bad...”",
-          "“These false teachers promise good things that will never...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“God will certainly punish those people who want to enjoy bad...”",
-        "reference": "2 Peter 2:10",
-        "explanation": "2 Peter 2:10 records: 'God will certainly punish those people who want to enjoy bad things for themselves. They do the wrong things that their bodies want to do. They do not want to obey anyone's authority. These false teachers are not afraid of what other people think about them. They think that they themselves are very important. They are not afraid to say many bad things against the great angels in heaven.'."
-      },
-      {
-        "id": "2pe-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Peter 2:12?",
-        "options": [
-          "“These false teachers have left the way which is...”",
-          "“The false teachers tell these believers to do whatever...”",
-          "“But these false teachers speak against things that they do not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But these false teachers speak against things that they do not...”",
+        "correctAnswer": "People can catch them and kill them",
         "reference": "2 Peter 2:12",
-        "explanation": "2 Peter 2:12 records: 'But these false teachers speak against things that they do not understand. They are like wild animals. Their minds cannot think properly. They only do what their nature causes them to do. Wild animals are born so that people can catch them and kill them. In the same way, God will destroy the false teachers.'."
-      },
-      {
-        "id": "2pe-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Peter 2:14?",
-        "options": [
-          "“These false teachers promise good things that will never...”",
-          "“It would have been better for them if they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“All the time, they are looking for women who will have...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“All the time, they are looking for women who will have...”",
-        "reference": "2 Peter 2:14",
-        "explanation": "2 Peter 2:14 records: 'All the time, they are looking for women who will have sex with them. They never stop doing wicked things. They teach people who have weak minds to believe wrong things. They just want more and more things to make themselves happy. God will certainly punish these people, because they are so bad.'."
-      },
-      {
-        "id": "2pe-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Peter 2:16?",
-        "options": [
-          "“But a donkey told him that he was not obeying God....”",
-          "“The false teachers tell these believers to do whatever...”",
-          "“Many years ago, there were false prophets among God's...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But a donkey told him that he was not obeying God....”",
-        "reference": "2 Peter 2:16",
-        "explanation": "2 Peter 2:16 records: 'But a donkey told him that he was not obeying God. We know that donkeys cannot talk. But that donkey spoke with a human voice. It stopped the prophet Balaam from doing more stupid things.'."
-      },
-      {
-        "id": "2pe-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Peter 2:18?",
-        "options": [
-          "“It would have been better for them if they...”",
-          "“The messages that these teachers speak seem very important. But their...”",
-          "“The false teachers want you to give them money....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The messages that these teachers speak seem very important. But their...”",
-        "reference": "2 Peter 2:18",
-        "explanation": "2 Peter 2:18 records: 'The messages that these teachers speak seem very important. But their words really mean nothing. In that way, they lead people away from God. Some people have not been believers for very long. They have only just become free from the wrong things that people do. But the false teachers tell these people to do bad things that will make them happy.'."
+        "explanation": "In 2 Peter 2:12, this took place so that people can catch them and kill them."
       }
     ],
     "3": [
       {
         "id": "2pe-3-q1",
         "questionNumber": 1,
-        "question": "According to 2 Peter 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Peter Chapter 3 begin?",
         "options": [
-          "It records: “My friends, this is the second letter that I have written to you....”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Peter",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul is proud of the work that God has given him to do",
+          "The true message about Jesus Christ",
+          "Jesus teaches God's good news and he makes sick people well",
+          "The Lord Jesus will certainly return to this world"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “My friends, this is the second letter that I have written to you....”",
-        "reference": "2 Peter 3:1",
-        "explanation": "The chapter begins directly with the statement: 'My friends, this is the second letter that I have written to you. I have written both these letters to help you to understand some things. You already know these things. Now I want you to think about them carefully.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "The Lord Jesus will certainly return to this world",
+        "reference": "2 Peter 3:1–7",
+        "explanation": "2 Peter Chapter 3 opens with \"The Lord Jesus will certainly return to this world\"."
       },
       {
         "id": "2pe-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Peter 3:2?",
+        "question": "In 2 Peter 3:2 (The Lord Jesus will certainly return to this world), what teaching or encouragement is given?",
         "options": [
-          "“These people choose to forget things that they really...”",
-          "“I want you to remember the messages from God that his...”",
-          "“The Lord is not being slow to do what...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Because of that, nobody should have a reason to say that the leader has done anything wrong",
+          "I pray that they will give you peace in your minds",
+          "I want you to remember the messages from God that his own prophets spoke a long time ago",
+          "Then, on the day when our Lord Jesus Christ returns, you will not be guilty of anything wrong"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“I want you to remember the messages from God that his...”",
+        "correctAnswerIndex": 2,
+        "correctAnswer": "I want you to remember the messages from God that his own prophets spoke a long time ago",
         "reference": "2 Peter 3:2",
-        "explanation": "2 Peter 3:2 records: 'I want you to remember the messages from God that his own prophets spoke a long time ago. Also, I want you to remember what our Lord Jesus told you to do. He is the one who saves us. He sent us, his apostles, to teach you his message.'."
+        "explanation": "2 Peter 3:2 notes: I want you to remember the messages from God that his own prophets spoke a long time ago."
       },
       {
         "id": "2pe-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Peter 3:3?",
+        "question": "In 2 Peter 3:3 (The Lord Jesus will certainly return to this world), what teaching or encouragement is given?",
         "options": [
-          "“Also, God used water to destroy that same world...”",
-          "“The great day of the Lord will suddenly happen....”",
-          "“The first thing that you should understand is this. In the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "You know that you will receive those things because he has chosen you to be his people",
+          "But he is being patient with you",
+          "The first thing that you should understand is this",
+          "Also remember that some angels refused to obey God"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“The first thing that you should understand is this. In the...”",
+        "correctAnswer": "The first thing that you should understand is this",
         "reference": "2 Peter 3:3",
-        "explanation": "2 Peter 3:3 records: 'The first thing that you should understand is this. In the last days of this world, some people will laugh at you because you believe in God. These people will do whatever bad things they want to do.'."
+        "explanation": "2 Peter 3:3 notes: the first thing that you should understand is this."
       },
       {
         "id": "2pe-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Peter 3:4?",
+        "question": "In 2 Peter Chapter 3, what happens right after \"The Lord Jesus will certainly return to this world\"?",
         "options": [
-          "“But God has also spoken his word to say...”",
-          "“Certainly, God will destroy everything in this way one...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“They will say, ‘Christ promised that he would return to this...”"
+          "Christians must be ready for Christ to return",
+          "Christ came to save people like Paul",
+          "Christians show their faith by what they do",
+          "John the Baptist says that Jesus is God's Son"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“They will say, ‘Christ promised that he would return to this...”",
-        "reference": "2 Peter 3:4",
-        "explanation": "2 Peter 3:4 records: 'They will say, ‘Christ promised that he would return to this world. But he has not returned! Our ancestors have already died, but since God made the world in the beginning, nothing has changed.’'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Christians must be ready for Christ to return",
+        "reference": "2 Peter 3:8–13",
+        "explanation": "After the Lord Jesus will certainly return to this world, the narrative moves to Christians must be ready for Christ to return."
       },
       {
         "id": "2pe-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Peter 3:5?",
+        "question": "Which event brings 2 Peter Chapter 3 to a close?",
         "options": [
-          "“These people choose to forget things that they really know. A...”",
-          "“My friends, here is one thing that you must...”",
-          "“Yes, you should continue to obey God while you...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“These people choose to forget things that they really know. A...”",
-        "reference": "2 Peter 3:5",
-        "explanation": "2 Peter 3:5 records: 'These people choose to forget things that they really know. A long time ago, God spoke his word and he made the sky and the earth. He caused land to come up through water. He made the land to be separate from the water.'."
-      },
-      {
-        "id": "2pe-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Peter 3:6?",
-        "options": [
-          "“The Lord is not being slow to do what...”",
-          "“Also, God used water to destroy that same world long ago....”",
-          "“But God has promised to make a new sky...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Also, God used water to destroy that same world long ago....”",
-        "reference": "2 Peter 3:6",
-        "explanation": "2 Peter 3:6 records: 'Also, God used water to destroy that same world long ago. He spoke his word and he covered the land with water.'."
-      },
-      {
-        "id": "2pe-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Peter 3:7?",
-        "options": [
-          "“The great day of the Lord will suddenly happen....”",
-          "“So, my friends, live in a good way, because...”",
-          "“But God has also spoken his word to say what will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“But God has also spoken his word to say what will...”",
-        "reference": "2 Peter 3:7",
-        "explanation": "2 Peter 3:7 records: 'But God has also spoken his word to say what will happen to the world in a future time. The sky and the earth that we see now will continue for a time. But God is keeping them until the day when he will destroy them with fire. On that day he will judge all people. He will destroy the people who have turned away from him.'."
-      },
-      {
-        "id": "2pe-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Peter 3:8?",
-        "options": [
-          "“Certainly, God will destroy everything in this way one...”",
-          "“Remember that our Lord wants to save people from...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“My friends, here is one thing that you must remember. In...”"
+          "Jesus makes a man well on the day of rest",
+          "Jesus is born in Bethlehem",
+          "Paul talks about slaves and masters",
+          "Peter tells Christians to be faithful to God"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“My friends, here is one thing that you must remember. In...”",
-        "reference": "2 Peter 3:8",
-        "explanation": "2 Peter 3:8 records: 'My friends, here is one thing that you must remember. In the Lord God's mind, one day and 1,000 years are the same. For him, 1,000 years is like a single day.'."
-      },
-      {
-        "id": "2pe-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Peter 3:9?",
-        "options": [
-          "“The Lord is not being slow to do what he has...”",
-          "“Yes, you should continue to obey God while you...”",
-          "“He wrote about them in all his letters. Some...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“The Lord is not being slow to do what he has...”",
-        "reference": "2 Peter 3:9",
-        "explanation": "2 Peter 3:9 records: 'The Lord is not being slow to do what he has promised to do. Some people may think that he is being slow to do it. But he is being patient with you. He does not want to destroy anyone. He wants all people to turn away from the wrong things that they do.'."
-      },
-      {
-        "id": "2pe-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Peter 3:10?",
-        "options": [
-          "“But God has promised to make a new sky...”",
-          "“The great day of the Lord will suddenly happen. That will...”",
-          "“My friends, you already know about these false teachers....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The great day of the Lord will suddenly happen. That will...”",
-        "reference": "2 Peter 3:10",
-        "explanation": "2 Peter 3:10 records: 'The great day of the Lord will suddenly happen. That will surprise people, like when someone comes to rob them. There will be a very loud noise in the sky. The whole sky will go away. Fire will burn the whole universe and it will destroy everything. The earth and everything that people have done on it will then be in the open.'."
+        "correctAnswer": "Peter tells Christians to be faithful to God",
+        "reference": "2 Peter 3:14–18",
+        "explanation": "The final section of 2 Peter Chapter 3 covers Peter tells Christians to be faithful to God."
       }
     ]
   }

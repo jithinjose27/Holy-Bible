@@ -1,613 +1,316 @@
 {
+  "book": "2 Timothy",
   "bookId": "2TI",
-  "bookName": "2 Timothy",
+  "totalChapters": 4,
+  "totalQuestions": 20,
+  "questionsPerChapter": 5,
   "chapters": {
     "1": [
       {
         "id": "2ti-1-q1",
         "questionNumber": 1,
-        "question": "According to 2 Timothy 1:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Timothy Chapter 1 begin?",
         "options": [
-          "It records: “This letter is from me, Paul. God chose me to be an apostle of Ch...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Timothy",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Paul writes a second letter to Timothy",
+          "Jesus teaches about anger",
+          "Zechariah's sings to praise God",
+          "Jesus Christ appears to John"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “This letter is from me, Paul. God chose me to be an apostle of Ch...”",
-        "reference": "2 Timothy 1:1",
-        "explanation": "The chapter begins directly with the statement: 'This letter is from me, Paul. God chose me to be an apostle of Christ Jesus. God sent me to tell people about the true life that he has promised us. We receive this life when we belong to Christ Jesus.'."
+        "correctAnswer": "Paul writes a second letter to Timothy",
+        "reference": "2 Timothy 1:1–7",
+        "explanation": "2 Timothy Chapter 1 opens with \"Paul writes a second letter to Timothy\"."
       },
       {
         "id": "2ti-1-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Timothy 1:2?",
+        "question": "In 2 Timothy 1:2 (Paul writes a second letter to Timothy), what teaching or encouragement is given?",
         "options": [
-          "“I also remember how you truly believe in Christ....”",
-          "“I am writing to you, Timothy. You are like my own...”",
-          "“God is the one who has saved us. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God says that all people have done wrong things",
+          "I am writing to you, Timothy",
+          "And we have been like that with you even more",
+          "Then, on the day when Jesus Christ returns, his work in you will be finished"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“I am writing to you, Timothy. You are like my own...”",
+        "correctAnswer": "I am writing to you, Timothy",
         "reference": "2 Timothy 1:2",
-        "explanation": "2 Timothy 1:2 records: 'I am writing to you, Timothy. You are like my own child, and I love you very much. I pray that God the Father and Christ Jesus our Lord will continue to help you and be kind to you. I pray that they will give you peace in your mind.'."
+        "explanation": "2 Timothy 1:2 notes: I am writing to you, Timothy."
       },
       {
         "id": "2ti-1-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Timothy 1:3?",
+        "question": "In 2 Timothy 1:3 (Paul writes a second letter to Timothy), what teaching or encouragement is given?",
         "options": [
-          "“For that reason, I want you to remember the...”",
-          "“Now Christ Jesus has come to save us, and...”",
-          "“Like my ancestors, I serve God in a good way, that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Also, because I am in prison, most of the other believers here trust the Lord even more",
+          "You also helped me when I was free and I could teach the good news",
+          "Some people have refused to do what is right, even when they know what they should do",
+          "Like my ancestors, I serve God in a good way, that I know is right"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Like my ancestors, I serve God in a good way, that...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Like my ancestors, I serve God in a good way, that I know is right",
         "reference": "2 Timothy 1:3",
-        "explanation": "2 Timothy 1:3 records: 'Like my ancestors, I serve God in a good way, that I know is right. When I pray to God, at night and during the day, I always remember to pray for you. And I thank God for you.'."
+        "explanation": "2 Timothy 1:3 notes: like my ancestors, I serve God in a good way, that I know is right."
       },
       {
         "id": "2ti-1-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Timothy 1:4?",
+        "question": "In 2 Timothy Chapter 1, what happens right after \"Paul writes a second letter to Timothy\"?",
         "options": [
-          "“Be strong, because God has given us his Spirit....”",
-          "“That is the same good news that God has...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“I remember how you wept when I said ‘goodbye’ to you....”"
+          "Michael and his angels throw Satan out of heaven",
+          "Paul tells Timothy to teach God's message faithfully",
+          "The Lamb's 144,000 people sing a new song",
+          "The Holy Spirit comes on the day of Pentecost"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“I remember how you wept when I said ‘goodbye’ to you....”",
-        "reference": "2 Timothy 1:4",
-        "explanation": "2 Timothy 1:4 records: 'I remember how you wept when I said ‘goodbye’ to you. I want to see you again very much, so that I may be completely happy.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Paul tells Timothy to teach God's message faithfully",
+        "reference": "2 Timothy 1:8–14",
+        "explanation": "After Paul writes a second letter to Timothy, the narrative moves to Paul tells Timothy to teach God's message faithfully."
       },
       {
         "id": "2ti-1-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Timothy 1:5?",
+        "question": "Which event brings 2 Timothy Chapter 1 to a close?",
         "options": [
-          "“I also remember how you truly believe in Christ. Your grandmother,...”",
-          "“So do not be ashamed of the message about...”",
-          "“That is why I am suffering like this. But...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I also remember how you truly believe in Christ. Your grandmother,...”",
-        "reference": "2 Timothy 1:5",
-        "explanation": "2 Timothy 1:5 records: 'I also remember how you truly believe in Christ. Your grandmother, Lois, and your mother, Eunice, already believed in Christ before you did. Now I am sure that you yourself also really trust him.'."
-      },
-      {
-        "id": "2ti-1-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Timothy 1:6?",
-        "options": [
-          "“God is the one who has saved us. He...”",
-          "“For that reason, I want you to remember the spiritual gift...”",
-          "“You have heard me tell you about God's true...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“For that reason, I want you to remember the spiritual gift...”",
-        "reference": "2 Timothy 1:6",
-        "explanation": "2 Timothy 1:6 records: 'For that reason, I want you to remember the spiritual gift that God gave you when I put my hands on you. Use that gift more and more to serve God well.'."
-      },
-      {
-        "id": "2ti-1-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Timothy 1:7?",
-        "options": [
-          "“Now Christ Jesus has come to save us, and...”",
-          "“God has given you his good message to keep...”",
-          "“Be strong, because God has given us his Spirit. And his...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“Be strong, because God has given us his Spirit. And his...”",
-        "reference": "2 Timothy 1:7",
-        "explanation": "2 Timothy 1:7 records: 'Be strong, because God has given us his Spirit. And his Spirit does not cause us to be afraid. Instead, his Spirit causes us to be powerful to serve God. He helps us to love God and other people. And he helps us to control ourselves properly.'."
-      },
-      {
-        "id": "2ti-1-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Timothy 1:8?",
-        "options": [
-          "“That is the same good news that God has...”",
-          "“You know that almost all the believers in Asia...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“So do not be ashamed of the message about our Lord...”"
+          "Jesus' message to the Christians in Philadelphia",
+          "Christians should live to please the Lord",
+          "Christians should obey people who have authority",
+          "Onesiphorus has helped Paul in prison"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“So do not be ashamed of the message about our Lord...”",
-        "reference": "2 Timothy 1:8",
-        "explanation": "2 Timothy 1:8 records: 'So do not be ashamed of the message about our Lord that we tell people. And do not be ashamed of me because I am in a prison. I am a prisoner because I serve Christ. You must understand that you will have trouble because you tell people the good news about Jesus Christ. So be ready to have the same kind of trouble as I have. Let God make you strong when you have trouble.'."
-      },
-      {
-        "id": "2ti-1-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Timothy 1:9?",
-        "options": [
-          "“God is the one who has saved us. He has chosen...”",
-          "“That is why I am suffering like this. But...”",
-          "“But Onesiphorus has stayed to help me. I pray...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“God is the one who has saved us. He has chosen...”",
-        "reference": "2 Timothy 1:9",
-        "explanation": "2 Timothy 1:9 records: 'God is the one who has saved us. He has chosen us to serve him with good, clean lives. He did not save us because of any good things that we have done. He chose to do it because he is very kind. He decided to do that before time began, because of what Christ Jesus would do for us.'."
-      },
-      {
-        "id": "2ti-1-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Timothy 1:10?",
-        "options": [
-          "“You have heard me tell you about God's true...”",
-          "“Now Christ Jesus has come to save us, and we have...”",
-          "“When he came here to Rome, he looked carefully...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Now Christ Jesus has come to save us, and we have...”",
-        "reference": "2 Timothy 1:10",
-        "explanation": "2 Timothy 1:10 records: 'Now Christ Jesus has come to save us, and we have seen how kind God is. Christ has destroyed death's power over us. We have heard the good news that he brought to us. So now we understand about life with God for ever.'."
+        "correctAnswer": "Onesiphorus has helped Paul in prison",
+        "reference": "2 Timothy 1:15–18",
+        "explanation": "The final section of 2 Timothy Chapter 1 covers onesiphorus has helped Paul in prison."
       }
     ],
     "2": [
       {
         "id": "2ti-2-q1",
         "questionNumber": 1,
-        "question": "According to 2 Timothy 2:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Timothy Chapter 2 begin?",
         "options": [
-          "It records: “Timothy, you are like my own child. Let God make you strong. He i...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Timothy",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Jesus helps a man who has a bad disease of his skin",
+          "God is great and we should praise him",
+          "Peter speaks about the Holy Spirit and about Jesus",
+          "Timothy should serve God faithfully like a good soldier"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Timothy, you are like my own child. Let God make you strong. He i...”",
-        "reference": "2 Timothy 2:1",
-        "explanation": "The chapter begins directly with the statement: 'Timothy, you are like my own child. Let God make you strong. He is kind, so trust him to help you, because you belong to Christ Jesus.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Timothy should serve God faithfully like a good soldier",
+        "reference": "2 Timothy 2:1–13",
+        "explanation": "2 Timothy Chapter 2 opens with \"Timothy should serve God faithfully like a good soldier\"."
       },
       {
         "id": "2ti-2-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Timothy 2:2?",
+        "question": "In 2 Timothy 2:1 (Timothy should serve God faithfully like a good soldier), what teaching or encouragement is given?",
         "options": [
-          "“It is the same with an athlete who runs...”",
-          "“You have heard the message that I have taught. Many other...”",
-          "“And I have many troubles because I tell that...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "We ourselves were not strong enough to continue",
+          "Timothy, you are like my own child",
+          "I did not know him",
+          "So the Lord saved me from the danger of death"
         ],
         "correctAnswerIndex": 1,
-        "correctAnswer": "“You have heard the message that I have taught. Many other...”",
-        "reference": "2 Timothy 2:2",
-        "explanation": "2 Timothy 2:2 records: 'You have heard the message that I have taught. Many other people also heard it and they agree that it is true. Now you must tell the same message to other people who will be able to teach it to even more people. They should be people that you can trust as honest people and who can teach well.'."
+        "correctAnswer": "Timothy, you are like my own child",
+        "reference": "2 Timothy 2:1",
+        "explanation": "2 Timothy 2:1 notes: timothy, you are like my own child."
       },
       {
         "id": "2ti-2-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Timothy 2:4?",
+        "question": "In 2 Timothy 2:2 (Timothy should serve God faithfully like a good soldier), what teaching or encouragement is given?",
         "options": [
-          "“Think carefully about what I am saying to you....”",
-          "“We all know that this is true: ‘If we...”",
-          "“Any soldier who fights in a war does not become busy...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "God sends them as his servants to help the people that he will save",
+          "Instead, he sends them away from the group of believers",
+          "You have heard the message that I have taught",
+          "God chose you so that Jesus Christ's blood would make you really clean"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“Any soldier who fights in a war does not become busy...”",
-        "reference": "2 Timothy 2:4",
-        "explanation": "2 Timothy 2:4 records: 'Any soldier who fights in a war does not become busy with other things. He only wants to fight well to make his captain happy.'."
+        "correctAnswer": "You have heard the message that I have taught",
+        "reference": "2 Timothy 2:2",
+        "explanation": "2 Timothy 2:2 notes: you have heard the message that I have taught."
       },
       {
         "id": "2ti-2-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Timothy 2:6?",
+        "question": "In 2 Timothy 2:3 (Timothy should serve God faithfully like a good soldier), what teaching or encouragement is given?",
         "options": [
-          "“And I have many troubles because I tell that...”",
-          "“Even if we no longer trust him, he will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“A farmer works hard to grow plants for food. So he...”"
+          "I want you to remember these important things",
+          "Jesus continued to walk along the shore",
+          "When Christ Jesus comes to rule as king, he will judge everyone",
+          "Be patient through the troubles that we Christians have"
         ],
         "correctAnswerIndex": 3,
-        "correctAnswer": "“A farmer works hard to grow plants for food. So he...”",
-        "reference": "2 Timothy 2:6",
-        "explanation": "2 Timothy 2:6 records: 'A farmer works hard to grow plants for food. So he should be the first person to receive some of that food.'."
+        "correctAnswer": "Be patient through the troubles that we Christians have",
+        "reference": "2 Timothy 2:3",
+        "explanation": "2 Timothy 2:3 notes: be patient through the troubles that we Christians have."
       },
       {
         "id": "2ti-2-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Timothy 2:8?",
+        "question": "In 2 Timothy Chapter 2, what happens after \"Timothy should serve God faithfully like a good soldier\"?",
         "options": [
-          "“Jesus Christ is a descendant of King David. God caused Jesus...”",
-          "“We all know that this is true: ‘If we...”",
-          "“Always try very much to serve God in a...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Serve God in a way that pleases him",
+          "Onesiphorus has helped Paul in prison",
+          "Jude warns about false teachers",
+          "Be happy to share what God has given to you"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“Jesus Christ is a descendant of King David. God caused Jesus...”",
-        "reference": "2 Timothy 2:8",
-        "explanation": "2 Timothy 2:8 records: 'Jesus Christ is a descendant of King David. God caused Jesus to become alive again after his death. Remember that! These facts are part of the good news that I tell people.'."
-      },
-      {
-        "id": "2ti-2-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Timothy 2:10?",
-        "options": [
-          "“Even if we no longer trust him, he will...”",
-          "“So I continue to be patient and brave during all these...”",
-          "“It causes people to become sick in their spirits....”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“So I continue to be patient and brave during all these...”",
-        "reference": "2 Timothy 2:10",
-        "explanation": "2 Timothy 2:10 records: 'So I continue to be patient and brave during all these troubles. I do that so that I can help the people that God has chosen to belong to him. I want God to save them too, because of what Christ Jesus has done for them. As a result, they will live with God for ever, in the beautiful place where he lives.'."
-      },
-      {
-        "id": "2ti-2-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Timothy 2:12?",
-        "options": [
-          "“Always try very much to serve God in a...”",
-          "“But the group of true believers remains strong, like...”",
-          "“If we continue to be strong during troubles here, we will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“If we continue to be strong during troubles here, we will...”",
-        "reference": "2 Timothy 2:12",
-        "explanation": "2 Timothy 2:12 records: 'If we continue to be strong during troubles here, we will also rule with him there in heaven. But if we say that we do not know Christ, he will also say that he does not know us.'."
-      },
-      {
-        "id": "2ti-2-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Timothy 2:14?",
-        "options": [
-          "“It causes people to become sick in their spirits....”",
-          "“It is like that with people who serve God...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Continue to tell these things to God's people there, so that...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Continue to tell these things to God's people there, so that...”",
-        "reference": "2 Timothy 2:14",
-        "explanation": "2 Timothy 2:14 records: 'Continue to tell these things to God's people there, so that they remember them. Use God's authority and warn them not to argue about words. To argue about little things does not help anyone. Instead, it destroys those people who listen.'."
-      },
-      {
-        "id": "2ti-2-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Timothy 2:16?",
-        "options": [
-          "“But stay away from people who talk about silly things that...”",
-          "“But the group of true believers remains strong, like...”",
-          "“Do not join with people who want to argue...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But stay away from people who talk about silly things that...”",
-        "reference": "2 Timothy 2:16",
-        "explanation": "2 Timothy 2:16 records: 'But stay away from people who talk about silly things that are not important to God. A message like that causes people to live more and more in a way that does not please God.'."
-      },
-      {
-        "id": "2ti-2-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Timothy 2:18?",
-        "options": [
-          "“It is like that with people who serve God...”",
-          "“They no longer teach God's true message. They say that God...”",
-          "“When people speak against God's true message, teach them...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“They no longer teach God's true message. They say that God...”",
-        "reference": "2 Timothy 2:18",
-        "explanation": "2 Timothy 2:18 records: 'They no longer teach God's true message. They say that God will not raise dead people any more. They say that he has already given life to dead people. In this way they have confused the minds of some people, so that they no longer believe in Christ.'."
+        "correctAnswer": "Serve God in a way that pleases him",
+        "reference": "2 Timothy 2:14–26",
+        "explanation": "Following timothy should serve God faithfully like a good soldier, the chapter moves to serve God in a way that pleases him."
       }
     ],
     "3": [
       {
         "id": "2ti-3-q1",
         "questionNumber": 1,
-        "question": "According to 2 Timothy 3:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Timothy Chapter 3 begin?",
         "options": [
-          "It records: “Let me tell you this. During the last days of this world, there w...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Timothy",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "People will turn away from God in the last days",
+          "Forgive and comfort the wicked person",
+          "Those who belong to Christ become new people",
+          "Paul finishes his second letter to Timothy"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Let me tell you this. During the last days of this world, there w...”",
-        "reference": "2 Timothy 3:1",
-        "explanation": "The chapter begins directly with the statement: 'Let me tell you this. During the last days of this world, there will be times of great trouble.'."
+        "correctAnswer": "People will turn away from God in the last days",
+        "reference": "2 Timothy 3:1–9",
+        "explanation": "2 Timothy Chapter 3 opens with \"People will turn away from God in the last days\"."
       },
       {
         "id": "2ti-3-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Timothy 3:2?",
+        "question": "In 2 Timothy 3:2 (People will turn away from God in the last days), what teaching or encouragement is given?",
         "options": [
-          "“Those people will seem to be serving God. But...”",
-          "“People will love only themselves, and they will want lots of...”",
-          "“But they will not continue to do many more...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I love you because we have all come to understand what is true",
+          "Peter stood up and he said to them",
+          "You learned about this when people first told you God's true message, his good news",
+          "People will love only themselves, and they will want lots of money for themselves"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“People will love only themselves, and they will want lots of...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "People will love only themselves, and they will want lots of money for themselves",
         "reference": "2 Timothy 3:2",
-        "explanation": "2 Timothy 3:2 records: 'People will love only themselves, and they will want lots of money for themselves. They will be proud and they will say how great they are. They will insult other people. They will not obey their parents. They will not thank anyone who helps them. They will not respect anything that is good.'."
+        "explanation": "2 Timothy 3:2 notes: people will love only themselves, and they will want lots of money for themselves."
       },
       {
         "id": "2ti-3-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Timothy 3:3?",
+        "question": "In 2 Timothy 3:4 (People will turn away from God in the last days), what teaching or encouragement is given?",
         "options": [
-          "“Among those people, there are some men who find...”",
-          "“But you, Timothy, have heard my message and you...”",
-          "“They will not be kind to other people, but they will...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "I am an apostle of Jesus Christ",
+          "People will turn against their friends",
+          "But God's Holy Spirit helped you to be happy",
+          "You must stay away from people like that"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“They will not be kind to other people, but they will...”",
-        "reference": "2 Timothy 3:3",
-        "explanation": "2 Timothy 3:3 records: 'They will not be kind to other people, but they will like to argue. They will tell lies to hurt other people. They will be unable to control themselves properly. They will be cruel and they will hate anything that is good.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "People will turn against their friends",
+        "reference": "2 Timothy 3:4",
+        "explanation": "2 Timothy 3:4 notes: people will turn against their friends."
       },
       {
         "id": "2ti-3-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Timothy 3:4?",
+        "question": "In 2 Timothy Chapter 3, what happens right after \"People will turn away from God in the last days\"?",
         "options": [
-          "“They are always trying to learn new things, but...”",
-          "“You also know what happened to me in the...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“People will turn against their friends. They will do foolish things....”"
+          "Timothy should expect to suffer like Paul",
+          "Joseph takes Mary and Jesus back to Israel",
+          "Jesus teaches a new way",
+          "Christians must help each other"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“People will turn against their friends. They will do foolish things....”",
-        "reference": "2 Timothy 3:4",
-        "explanation": "2 Timothy 3:4 records: 'People will turn against their friends. They will do foolish things. They will boast that they are very important. They will not love God, but instead they will only want to enjoy themselves.'."
+        "correctAnswerIndex": 0,
+        "correctAnswer": "Timothy should expect to suffer like Paul",
+        "reference": "2 Timothy 3:10–13",
+        "explanation": "After people will turn away from God in the last days, the narrative moves to timothy should expect to suffer like Paul."
       },
       {
         "id": "2ti-3-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Timothy 3:5?",
+        "question": "Which event brings 2 Timothy Chapter 3 to a close?",
         "options": [
-          "“Those people will seem to be serving God. But really they...”",
-          "“These are people who speak against God's true message,...”",
-          "“It is not only me. Every Christian who wants...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“Those people will seem to be serving God. But really they...”",
-        "reference": "2 Timothy 3:5",
-        "explanation": "2 Timothy 3:5 records: 'Those people will seem to be serving God. But really they refuse to accept God's power to help them. You must stay away from people like that.'."
-      },
-      {
-        "id": "2ti-3-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Timothy 3:6?",
-        "options": [
-          "“But they will not continue to do many more...”",
-          "“Among those people, there are some men who find a way...”",
-          "“Bad people like that will become even worse. Some...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Among those people, there are some men who find a way...”",
-        "reference": "2 Timothy 3:6",
-        "explanation": "2 Timothy 3:6 records: 'Among those people, there are some men who find a way into people's homes. They get power over silly women who feel very guilty about their sins. Those women want to do wrong things and they cannot stop themselves.'."
-      },
-      {
-        "id": "2ti-3-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Timothy 3:7?",
-        "options": [
-          "“But you, Timothy, have heard my message and you...”",
-          "“But you must continue to believe the things that...”",
-          "“They are always trying to learn new things, but they can...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Be happy to share what God has given to you",
+          "Rules for helpers in the church",
+          "God has given us the Bible to show us what is right",
+          "God is love so Christians must love each other"
         ],
         "correctAnswerIndex": 2,
-        "correctAnswer": "“They are always trying to learn new things, but they can...”",
-        "reference": "2 Timothy 3:7",
-        "explanation": "2 Timothy 3:7 records: 'They are always trying to learn new things, but they can never really understand God's true message.'."
-      },
-      {
-        "id": "2ti-3-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Timothy 3:8?",
-        "options": [
-          "“You also know what happened to me in the...”",
-          "“Even when you were a child, you already knew...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“These are people who speak against God's true message, in the...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“These are people who speak against God's true message, in the...”",
-        "reference": "2 Timothy 3:8",
-        "explanation": "2 Timothy 3:8 records: 'These are people who speak against God's true message, in the same way that Jannes and Jambres spoke against Moses. Their minds have become confused. The way that they serve God is false.'."
-      },
-      {
-        "id": "2ti-3-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Timothy 3:9?",
-        "options": [
-          "“But they will not continue to do many more bad things....”",
-          "“It is not only me. Every Christian who wants...”",
-          "“Everything that is written in the Bible comes from...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“But they will not continue to do many more bad things....”",
-        "reference": "2 Timothy 3:9",
-        "explanation": "2 Timothy 3:9 records: 'But they will not continue to do many more bad things. Everyone will see clearly that they are fools. That is what happened to Jannes and Jambres.'."
-      },
-      {
-        "id": "2ti-3-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Timothy 3:10?",
-        "options": [
-          "“Bad people like that will become even worse. Some...”",
-          "“But you, Timothy, have heard my message and you know it...”",
-          "“Let me tell you this. During the last days...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“But you, Timothy, have heard my message and you know it...”",
-        "reference": "2 Timothy 3:10",
-        "explanation": "2 Timothy 3:10 records: 'But you, Timothy, have heard my message and you know it well. You also know the way in which I have lived. You know my purpose in life. You know how I trust God. You know how patient I have been. You know my love for God and for other people. You know that I have been strong during troubles.'."
+        "correctAnswer": "God has given us the Bible to show us what is right",
+        "reference": "2 Timothy 3:14–17",
+        "explanation": "The final section of 2 Timothy Chapter 3 covers God has given us the Bible to show us what is right."
       }
     ],
     "4": [
       {
         "id": "2ti-4-q1",
         "questionNumber": 1,
-        "question": "According to 2 Timothy 4:1, what is the opening statement or setting of this chapter?",
+        "question": "How does 2 Timothy Chapter 4 begin?",
         "options": [
-          "It records: “Timothy, I tell you this seriously, as God and Christ Jesus see e...”",
-          "It begins with a prayer of thanksgiving for deliverance in 2 Timothy",
-          "It opens with a formal census and counting of the congregation",
-          "It records a severe judgment pronounced against neighboring nations"
+          "Christians show their faith by what they do",
+          "Paul will only boast about Jesus' death on the cross",
+          "Jesus became human to save people from their sins",
+          "Timothy must always be ready to teach God's message"
         ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "It records: “Timothy, I tell you this seriously, as God and Christ Jesus see e...”",
-        "reference": "2 Timothy 4:1",
-        "explanation": "The chapter begins directly with the statement: 'Timothy, I tell you this seriously, as God and Christ Jesus see everything that we do. When Christ Jesus comes to rule as king, he will judge everyone. He will judge the people who are alive and also those who have already died. When he appears, he will decide what should happen to them all. So I tell you this now:'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Timothy must always be ready to teach God's message",
+        "reference": "2 Timothy 4:1–8",
+        "explanation": "2 Timothy Chapter 4 opens with \"Timothy must always be ready to teach God's message\"."
       },
       {
         "id": "2ti-4-q2",
         "questionNumber": 2,
-        "question": "What key instruction, event, or declaration is set forth in 2 Timothy 4:2?",
+        "question": "In 2 Timothy 4:2 (Timothy must always be ready to teach God's message), what teaching or encouragement is given?",
         "options": [
-          "“But you yourself must continue to think seriously and...”",
-          "“Tell God's message to people. Always be ready to speak God's...”",
-          "“Timothy, please come to see me as soon as...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Like my ancestors, I serve God in a good way, that I know is right",
+          "Jesus Christ is our Saviour, and God will be happy to welcome you into his kingdom",
+          "Nothing can spoil them",
+          "Tell God's message to people"
         ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Tell God's message to people. Always be ready to speak God's...”",
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Tell God's message to people",
         "reference": "2 Timothy 4:2",
-        "explanation": "2 Timothy 4:2 records: 'Tell God's message to people. Always be ready to speak God's message clearly to people, whether they want to listen to you or not. Warn people when they are doing something wrong. Tell them to stop doing wrong things, and explain to them what they ought to do. But be very patient while you teach them what is true.'."
+        "explanation": "2 Timothy 4:2 notes: tell God's message to people."
       },
       {
         "id": "2ti-4-q3",
         "questionNumber": 3,
-        "question": "What significant action or revelation occurs in 2 Timothy 4:4?",
+        "question": "In 2 Timothy Chapter 4, what happens after \"Timothy must always be ready to teach God's message\"?",
         "options": [
-          "“I have worked to serve Christ well. I have...”",
-          "“Only Luke is with me now. Bring Mark with...”",
-          "“People will refuse to listen to God's true message. Instead, they...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Herod's soldiers kill the young boys in Bethlehem",
+          "The way to true life is like a narrow road",
+          "Many people believe Peter's message",
+          "Paul finishes his second letter to Timothy"
         ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“People will refuse to listen to God's true message. Instead, they...”",
-        "reference": "2 Timothy 4:4",
-        "explanation": "2 Timothy 4:4 records: 'People will refuse to listen to God's true message. Instead, they will want to listen to silly stories that are false.'."
+        "correctAnswerIndex": 3,
+        "correctAnswer": "Paul finishes his second letter to Timothy",
+        "reference": "2 Timothy 4:9–22",
+        "explanation": "Following timothy must always be ready to teach God's message, the chapter moves to Paul finishes his second letter to Timothy."
       },
       {
         "id": "2ti-4-q4",
         "questionNumber": 4,
-        "question": "What truth or description is highlighted in 2 Timothy 4:6?",
+        "question": "Where did I have send tychicus in 2 Timothy 4:12?",
         "options": [
-          "“Timothy, please come to see me as soon as...”",
-          "“I left a coat with Carpus in Troas. Bring...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“As for me, it is nearly time for me to die....”"
+          "Berea",
+          "Ephesus",
+          "Galilee",
+          "Troas"
         ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“As for me, it is nearly time for me to die....”",
-        "reference": "2 Timothy 4:6",
-        "explanation": "2 Timothy 4:6 records: 'As for me, it is nearly time for me to die. My death will be like a drink offering that they pour out to God. My life as God's servant will end.'."
+        "correctAnswerIndex": 1,
+        "correctAnswer": "Ephesus",
+        "reference": "2 Timothy 4:12",
+        "explanation": "2 Timothy 4:12 places this event in/at Ephesus."
       },
       {
         "id": "2ti-4-q5",
         "questionNumber": 5,
-        "question": "According to the text, what happened or was commanded in 2 Timothy 4:8?",
+        "question": "In 2 Timothy 4:14, why will the Lord punish him?",
         "options": [
-          "“So now a gift is waiting for me. The Lord will...”",
-          "“Only Luke is with me now. Bring Mark with...”",
-          "“You must also be careful that he does not...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
+          "Because of the wrong things that he did",
+          "I believe in Christ, God accepts me as right with him",
+          "The people there would not believe in him",
+          "The two servants of God are now dead"
         ],
         "correctAnswerIndex": 0,
-        "correctAnswer": "“So now a gift is waiting for me. The Lord will...”",
-        "reference": "2 Timothy 4:8",
-        "explanation": "2 Timothy 4:8 records: 'So now a gift is waiting for me. The Lord will make me completely right with him. That will be like a crown which the Lord will give me on that great day when he judges people. He is the judge who is fair and right. He will not only give that gift to me. He will give it to all those people who love him. They will be happy to see him when he comes again.'."
-      },
-      {
-        "id": "2ti-4-q6",
-        "questionNumber": 6,
-        "question": "What central message or instruction is delivered in 2 Timothy 4:10?",
-        "options": [
-          "“I left a coat with Carpus in Troas. Bring...”",
-          "“Demas has left me and he has gone to Thessalonica city....”",
-          "“But the Lord was there to help me. He...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“Demas has left me and he has gone to Thessalonica city....”",
-        "reference": "2 Timothy 4:10",
-        "explanation": "2 Timothy 4:10 records: 'Demas has left me and he has gone to Thessalonica city. He wanted to enjoy the things of this world too much. Crescens has gone to Galatia region. Titus has gone to Dalmatia region.'."
-      },
-      {
-        "id": "2ti-4-q7",
-        "questionNumber": 7,
-        "question": "What detail regarding God's work, covenant, or people is given in 2 Timothy 4:12?",
-        "options": [
-          "“You must also be careful that he does not...”",
-          "“Say ‘hello’ for me to Priscilla and Aquila, and...”",
-          "“I have sent Tychicus to Ephesus.”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 2,
-        "correctAnswer": "“I have sent Tychicus to Ephesus.”",
-        "reference": "2 Timothy 4:12",
-        "explanation": "2 Timothy 4:12 records: 'I have sent Tychicus to Ephesus.'."
-      },
-      {
-        "id": "2ti-4-q8",
-        "questionNumber": 8,
-        "question": "What phrase or account is recorded in 2 Timothy 4:14?",
-        "options": [
-          "“But the Lord was there to help me. He...”",
-          "“Please try to come before the winter. Eubulus, Pudens,...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary",
-          "“Alexander, the man who makes things from metal, caused a lot...”"
-        ],
-        "correctAnswerIndex": 3,
-        "correctAnswer": "“Alexander, the man who makes things from metal, caused a lot...”",
+        "correctAnswer": "Because of the wrong things that he did",
         "reference": "2 Timothy 4:14",
-        "explanation": "2 Timothy 4:14 records: 'Alexander, the man who makes things from metal, caused a lot of trouble for me. The Lord will punish him because of the wrong things that he did.'."
-      },
-      {
-        "id": "2ti-4-q9",
-        "questionNumber": 9,
-        "question": "How does the passage describe the circumstances or people in 2 Timothy 4:16?",
-        "options": [
-          "“I had to explain to a judge that I had not...”",
-          "“Say ‘hello’ for me to Priscilla and Aquila, and...”",
-          "“Timothy, I tell you this seriously, as God and...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 0,
-        "correctAnswer": "“I had to explain to a judge that I had not...”",
-        "reference": "2 Timothy 4:16",
-        "explanation": "2 Timothy 4:16 records: 'I had to explain to a judge that I had not done anything wrong. The first time I did that, nobody helped me. All my friends stayed away. I pray that God will forgive them for that.'."
-      },
-      {
-        "id": "2ti-4-q10",
-        "questionNumber": 10,
-        "question": "In the concluding portion of the chapter, what takes place in 2 Timothy 4:18?",
-        "options": [
-          "“Please try to come before the winter. Eubulus, Pudens,...”",
-          "“The Lord will continue to save me from every bad thing....”",
-          "“Do this, because a time will come when people...”",
-          "An instruction regarding sacrificial regulations in the temple sanctuary"
-        ],
-        "correctAnswerIndex": 1,
-        "correctAnswer": "“The Lord will continue to save me from every bad thing....”",
-        "reference": "2 Timothy 4:18",
-        "explanation": "2 Timothy 4:18 records: 'The Lord will continue to save me from every bad thing. And he will bring me safely to heaven, where he rules. He is great and we should praise him for ever! Amen.'."
+        "explanation": "2 Timothy 4:14 explains that this happened because of the wrong things that he did."
       }
     ]
   }
